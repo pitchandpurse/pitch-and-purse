@@ -1,0 +1,744 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pitch & Purse — Admin</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg:#080810; --surface:#0f0f1a; --surface2:#161625;
+  --border:#1c1c2e; --border2:#252540;
+  --green:#00e676; --amber:#ffab00; --red:#ff3d57; --blue:#448aff;
+  --muted:#30304a; --text:#e8e8f4; --subtext:#6060a0; --subtext2:#9090b8;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+body{background:var(--bg);color:var(--text);font-family:'DM Sans',sans-serif;min-height:100vh;}
+
+/* ── LOGIN SCREEN ── */
+#loginScreen{display:flex;align-items:center;justify-content:center;min-height:100vh;}
+.login-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:48px 40px;width:100%;max-width:360px;text-align:center;}
+.login-logo{font-family:'Bebas Neue',sans-serif;font-size:36px;letter-spacing:2px;margin-bottom:6px;}
+.login-logo span{color:var(--green);}
+.login-sub{font-size:12px;color:var(--subtext);margin-bottom:32px;letter-spacing:1px;text-transform:uppercase;}
+.login-label{display:block;text-align:left;font-size:11px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:var(--subtext);margin-bottom:6px;}
+.login-input{width:100%;background:var(--bg);border:1px solid var(--border);border-radius:6px;padding:10px 14px;font-family:'DM Mono',monospace;font-size:13px;color:var(--text);outline:none;margin-bottom:20px;transition:border-color .15s;}
+.login-input:focus{border-color:var(--green);}
+.login-btn{width:100%;background:var(--green);color:#000;border:none;border-radius:6px;padding:11px;font-family:'DM Sans',sans-serif;font-size:13px;font-weight:700;letter-spacing:1px;text-transform:uppercase;cursor:pointer;transition:opacity .15s;}
+.login-btn:hover{opacity:.9;}
+.login-err{color:var(--red);font-size:12px;margin-top:12px;display:none;}
+
+/* ── ADMIN SHELL ── */
+#adminShell{display:none;}
+.admin-header{padding:24px 40px;border-bottom:1px solid var(--border);display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;}
+.admin-logo{font-family:'Bebas Neue',sans-serif;font-size:32px;letter-spacing:2px;}
+.admin-logo span{color:var(--green);}
+.admin-badge{font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase;background:rgba(255,61,87,.1);color:var(--red);border:1px solid rgba(255,61,87,.25);padding:4px 10px;border-radius:4px;}
+.logout-btn{background:transparent;border:1px solid var(--muted);color:var(--subtext);padding:6px 14px;border-radius:4px;font-family:'DM Sans',sans-serif;font-size:12px;cursor:pointer;transition:all .15s;}
+.logout-btn:hover{border-color:var(--red);color:var(--red);}
+
+/* ── TABS ── */
+.admin-tabs{display:flex;border-bottom:1px solid var(--border);padding:0 40px;}
+.admin-tab{padding:14px 20px;background:transparent;border:none;font-family:'DM Sans',sans-serif;font-size:12px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:var(--subtext);cursor:pointer;border-bottom:2px solid transparent;margin-bottom:-1px;transition:all .15s;}
+.admin-tab.active{color:var(--green);border-bottom-color:var(--green);}
+
+/* ── MAIN CONTENT ── */
+.admin-content{padding:32px 40px;max-width:1100px;}
+.section-title{font-family:'Bebas Neue',sans-serif;font-size:28px;letter-spacing:1.5px;margin-bottom:6px;}
+.section-sub{font-size:13px;color:var(--subtext2);margin-bottom:24px;}
+
+/* ── FORM ── */
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:24px;}
+.form-full{grid-column:1/-1;}
+.form-group{display:flex;flex-direction:column;gap:6px;}
+.form-label{font-size:11px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:var(--subtext);}
+.form-input, .form-select, .form-textarea{background:var(--surface2);border:1px solid var(--border);border-radius:6px;padding:9px 13px;font-family:'DM Sans',sans-serif;font-size:13px;color:var(--text);outline:none;transition:border-color .15s;width:100%;}
+.form-input:focus,.form-select:focus,.form-textarea:focus{border-color:var(--green);}
+.form-select option{background:#0f0f1a;}
+.form-textarea{resize:vertical;min-height:80px;font-family:'DM Sans',sans-serif;}
+.form-hint{font-size:11px;color:var(--subtext);margin-top:2px;}
+.btn-primary{background:var(--green);color:#000;border:none;border-radius:6px;padding:10px 24px;font-family:'DM Sans',sans-serif;font-size:13px;font-weight:700;letter-spacing:.5px;cursor:pointer;transition:opacity .15s;}
+.btn-primary:hover{opacity:.85;}
+.btn-primary:disabled{opacity:.4;cursor:not-allowed;}
+.btn-danger{background:transparent;border:1px solid var(--red);color:var(--red);border-radius:6px;padding:7px 14px;font-family:'DM Sans',sans-serif;font-size:12px;font-weight:600;cursor:pointer;transition:all .15s;}
+.btn-danger:hover{background:rgba(255,61,87,.1);}
+.btn-secondary{background:transparent;border:1px solid var(--border2);color:var(--subtext2);border-radius:6px;padding:7px 14px;font-family:'DM Sans',sans-serif;font-size:12px;font-weight:600;cursor:pointer;transition:all .15s;}
+.btn-secondary:hover{border-color:var(--text);color:var(--text);}
+.toast{position:fixed;bottom:28px;right:28px;background:var(--surface2);border:1px solid var(--border2);border-radius:8px;padding:12px 20px;font-size:13px;font-weight:500;z-index:999;opacity:0;transform:translateY(8px);transition:all .25s;pointer-events:none;}
+.toast.show{opacity:1;transform:translateY(0);}
+.toast.success{border-color:var(--green);color:var(--green);}
+.toast.error{border-color:var(--red);color:var(--red);}
+
+/* ── RUMOURS TABLE ── */
+.rumours-table-wrap{overflow-x:auto;margin-top:24px;}
+.rumours-table{width:100%;border-collapse:collapse;}
+.rumours-table th{font-size:9px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--subtext);padding:8px 12px;text-align:left;border-bottom:1px solid var(--border);white-space:nowrap;}
+.rumours-table td{padding:11px 12px;border-bottom:1px solid var(--border);font-size:12px;color:var(--subtext2);vertical-align:top;}
+.rumours-table tr:hover td{background:rgba(255,255,255,.015);}
+.r-club-tag{font-size:10px;font-weight:700;letter-spacing:.5px;background:rgba(255,255,255,.04);border:1px solid var(--border);padding:2px 7px;border-radius:3px;color:var(--text);white-space:nowrap;}
+.r-player-name{font-weight:600;color:var(--text);margin-bottom:3px;}
+.r-detail-cell{max-width:240px;line-height:1.4;}
+.status-pip{display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:5px;}
+.status-pip.active{background:var(--green);}
+.status-pip.confirmed{background:var(--blue);}
+.status-pip.expired{background:var(--muted);}
+.status-pip.denied{background:var(--red);}
+.heat-pip{display:inline-flex;gap:1px;}
+.heat-pip .hf{font-size:11px;filter:grayscale(1);opacity:.2;}
+.heat-pip .hf.lit{filter:none;opacity:1;}
+.actions-cell{display:flex;gap:6px;flex-wrap:wrap;}
+.inline-edit-row{background:rgba(0,230,118,.03) !important;}
+.inline-edit-row td{padding:14px 12px !important;}
+.divider{height:1px;background:var(--border);margin:28px 0;}
+.psr-section .form-grid{grid-template-columns:1fr 1fr 1fr;}
+.club-filter-row{display:flex;align-items:center;gap:10px;margin-bottom:16px;flex-wrap:wrap;}
+.club-filter-label{font-size:11px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:var(--subtext);}
+.club-filter-select{background:var(--surface2);border:1px solid var(--border);border-radius:6px;padding:7px 12px;font-family:'DM Sans',sans-serif;font-size:12px;color:var(--text);outline:none;cursor:pointer;}
+.club-filter-select:focus{border-color:var(--green);}
+
+@media(max-width:640px){
+  .admin-header,.admin-content,.admin-tabs{padding-left:16px;padding-right:16px;}
+  .form-grid{grid-template-columns:1fr;}
+  .form-full{grid-column:auto;}
+  .psr-section .form-grid{grid-template-columns:1fr;}
+}
+</style>
+</head>
+<body>
+
+<!-- LOGIN -->
+<div id="loginScreen">
+  <div class="login-card">
+    <div class="login-logo">Pitch <span>&</span> Purse</div>
+    <div class="login-sub">Admin Dashboard</div>
+    <label class="login-label" for="adminPass">Admin Password</label>
+    <input class="login-input" type="password" id="adminPass" placeholder="Enter password…" onkeydown="if(event.key==='Enter')login()"/>
+    <button class="login-btn" onclick="login()">Sign In</button>
+    <div class="login-err" id="loginErr">Incorrect password. Try again.</div>
+  </div>
+</div>
+
+<!-- ADMIN SHELL -->
+<div id="adminShell">
+  <div class="admin-header">
+    <div style="display:flex;align-items:center;gap:14px;">
+      <div class="admin-logo">Pitch <span>&</span> Purse</div>
+      <div class="admin-badge">Admin</div>
+    </div>
+    <button class="logout-btn" onclick="logout()">Sign Out</button>
+  </div>
+
+  <div class="admin-tabs">
+    <button class="admin-tab active" onclick="switchAdminTab('rumours',this)">Rumours</button>
+    <button class="admin-tab" onclick="switchAdminTab('psr',this)">PSR Data</button>
+    <button class="admin-tab" onclick="switchAdminTab('analytics',this)">Analytics</button>
+  </div>
+
+  <!-- RUMOURS TAB -->
+  <div id="tab-rumours" class="admin-content">
+    <div class="section-title">Rumour Manager</div>
+    <div class="section-sub">Add new rumours or update existing ones. Heat auto-decays by age unless you set an override.</div>
+
+    <!-- ADD FORM -->
+    <div class="form-grid">
+      <div class="form-group">
+        <label class="form-label">Club</label>
+        <select class="form-select" id="r-club"></select>
+      </div>
+      <div class="form-group">
+        <label class="form-label">Player Name</label>
+        <input class="form-input" type="text" id="r-player" placeholder="e.g. Anthony Gordon"/>
+      </div>
+      <div class="form-group">
+        <label class="form-label">Direction</label>
+        <select class="form-select" id="r-direction">
+          <option value="in">▲ Incoming</option>
+          <option value="out">▼ Outgoing</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label class="form-label">Source(s)</label>
+        <input class="form-input" type="text" id="r-source" placeholder="e.g. Sky Sports / ESPN"/>
+      </div>
+      <div class="form-group">
+        <label class="form-label">No. of Sources</label>
+        <input class="form-input" type="number" id="r-sources-count" min="1" max="10" value="1"/>
+      </div>
+      <div class="form-group">
+        <label class="form-label">Heat Override <span style="color:var(--subtext);font-weight:400;letter-spacing:0;text-transform:none;font-size:10px;">(leave blank = age-decay)</span></label>
+        <select class="form-select" id="r-heat">
+          <option value="">Auto (age-decay)</option>
+          <option value="3">🔥🔥🔥 Hot</option>
+          <option value="2">🔥🔥 Warm</option>
+          <option value="1">🔥 Cool</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label class="form-label">Status</label>
+        <select class="form-select" id="r-status">
+          <option value="active">Active</option>
+          <option value="confirmed">Confirmed</option>
+          <option value="denied">Denied</option>
+          <option value="expired">Expired</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label class="form-label">Expires At <span style="color:var(--subtext);font-weight:400;letter-spacing:0;text-transform:none;font-size:10px;">(optional)</span></label>
+        <input class="form-input" type="datetime-local" id="r-expires"/>
+        <span class="form-hint">Leave blank = never auto-expires</span>
+      </div>
+      <div class="form-group form-full">
+        <label class="form-label">Detail / Summary</label>
+        <textarea class="form-textarea" id="r-detail" placeholder="Describe the rumour in 1–3 sentences…"></textarea>
+      </div>
+    </div>
+    <button class="btn-primary" id="addRumourBtn" onclick="addRumour()">+ Add Rumour</button>
+
+    <div class="divider"></div>
+
+    <!-- FILTER -->
+    <div class="club-filter-row">
+      <span class="club-filter-label">Filter by club:</span>
+      <select class="club-filter-select" id="rumourFilterClub" onchange="loadRumours()">
+        <option value="">All Clubs</option>
+      </select>
+      <select class="club-filter-select" id="rumourFilterStatus" onchange="loadRumours()">
+        <option value="">All Statuses</option>
+        <option value="active">Active</option>
+        <option value="confirmed">Confirmed</option>
+        <option value="denied">Denied</option>
+        <option value="expired">Expired</option>
+      </select>
+    </div>
+
+    <div class="rumours-table-wrap">
+      <table class="rumours-table">
+        <thead><tr>
+          <th>Club</th><th>Player</th><th>Dir</th><th>Detail</th>
+          <th>Source</th><th>Heat</th><th>Status</th><th>Age</th><th>Actions</th>
+        </tr></thead>
+        <tbody id="rumoursBody"><tr><td colspan="9" style="color:var(--subtext);padding:20px;text-align:center;">Loading…</td></tr></tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- PSR TAB -->
+  <div id="tab-psr" class="admin-content psr-section" style="display:none">
+    <div class="section-title">PSR Data</div>
+    <div class="section-sub">Update quarterly. Changes go live immediately on the public tracker.</div>
+    <div class="club-filter-row">
+      <span class="club-filter-label">Club:</span>
+      <select class="club-filter-select" id="psrClubSelect" onchange="loadPsrForClub()"></select>
+    </div>
+    <div id="psrForm" style="display:none">
+      <div class="form-grid">
+        <div class="form-group">
+          <label class="form-label">Status</label>
+          <select class="form-select" id="psr-status">
+            <option value="green">🟢 Free to Spend</option>
+            <option value="amber">🟡 Limited Headroom</option>
+            <option value="red">🔴 Must Sell First</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Status Label</label>
+          <input class="form-input" type="text" id="psr-status-label" placeholder="e.g. Free to Spend"/>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Spend Range</label>
+          <input class="form-input" type="text" id="psr-spend-range" placeholder="e.g. £80m–£130m"/>
+        </div>
+        <div class="form-group">
+          <label class="form-label">PSR Limit Used (%)</label>
+          <input class="form-input" type="number" id="psr-used" min="0" max="100"/>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Revenue</label>
+          <input class="form-input" type="text" id="psr-revenue" placeholder="e.g. £617m"/>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Wage / Revenue %</label>
+          <input class="form-input" type="text" id="psr-wage-ratio" placeholder="e.g. 62%"/>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Must Sell First?</label>
+          <select class="form-select" id="psr-must-sell">
+            <option value="false">No</option>
+            <option value="true">Yes</option>
+          </select>
+        </div>
+        <div class="form-group form-full">
+          <label class="form-label">Verdict</label>
+          <textarea class="form-textarea" id="psr-verdict" style="min-height:100px;"></textarea>
+        </div>
+      </div>
+      <button class="btn-primary" onclick="savePsr()">Save PSR Data</button>
+    </div>
+  </div>
+
+  <!-- ANALYTICS TAB -->
+  <div id="tab-analytics" class="admin-content" style="display:none">
+    <div class="section-title">Analytics Data</div>
+    <div class="section-sub">Update annually or after new Deloitte/Companies House filings. All figures in £m.</div>
+    <div class="club-filter-row">
+      <span class="club-filter-label">Club:</span>
+      <select class="club-filter-select" id="analyticsClubSelect" onchange="loadAnalyticsForClub()"></select>
+    </div>
+    <div id="analyticsForm" style="display:none">
+      <div class="form-grid">
+        <div class="form-group">
+          <label class="form-label">Financial Year</label>
+          <input class="form-input" type="text" id="an-year" placeholder="e.g. FY2023/24"/>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Total Revenue (£m)</label>
+          <input class="form-input" type="number" id="an-revenue"/>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Broadcast (£m)</label>
+          <input class="form-input" type="number" id="an-broadcast"/>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Broadcast Estimated?</label>
+          <select class="form-select" id="an-broadcast-est">
+            <option value="false">No — exact figure</option>
+            <option value="true">Yes — estimated</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Matchday (£m)</label>
+          <input class="form-input" type="number" id="an-matchday"/>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Matchday Estimated?</label>
+          <select class="form-select" id="an-matchday-est">
+            <option value="false">No — exact figure</option>
+            <option value="true">Yes — estimated</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Commercial (£m)</label>
+          <input class="form-input" type="number" id="an-commercial"/>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Commercial Estimated?</label>
+          <select class="form-select" id="an-commercial-est">
+            <option value="false">No — exact figure</option>
+            <option value="true">Yes — estimated</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Total Wages (£m)</label>
+          <input class="form-input" type="number" id="an-wages"/>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Net Transfer Spend (£m)</label>
+          <input class="form-input" type="number" id="an-net-transfer"/>
+          <span class="form-hint">Negative = net spend. Positive = net income.</span>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Operating Profit/Loss (£m)</label>
+          <input class="form-input" type="number" id="an-op-profit"/>
+          <span class="form-hint">Negative = loss.</span>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Total Debt (£m)</label>
+          <input class="form-input" type="number" id="an-debt"/>
+        </div>
+      </div>
+      <button class="btn-primary" onclick="saveAnalytics()">Save Analytics</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+// ══════════════════════════════════════════════════════════════
+// SUPABASE CONFIG — must match pl-transfer-tracker.html
+// ══════════════════════════════════════════════════════════════
+const SUPABASE_URL      = 'https://mypiidduemhkiumuxahv.supabase.co';
+const SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im15cGlpZGR1ZW1oa2l1bXV4YWh2Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzI5MDg0NDgsImV4cCI6MjA4ODQ4NDQ0OH0.nfgJ8_c5R7pUJyUzq6TXT2yNClmThyHpSxPqft7Qj3g';
+
+// !! IMPORTANT !!
+// The SERVICE ROLE KEY allows writes. This page must NEVER be
+// deployed publicly — keep it local or behind basic auth on your
+// hosting provider. Never commit this key to a public repo.
+const SUPABASE_SERVICE_KEY = `sb_secret_p5QooE8TxnxBKLCkPfhiFQ_zzSfN8DR...`;
+// ── SIMPLE LOCAL-ONLY PASSWORD ────────────────────────────────
+// This is a client-side gate only. The real security is:
+//   (a) RLS on Supabase — anon key can only read
+//   (b) Service key is NEVER used on the public tracker page
+//   (c) Keep this admin.html off your public web server
+// Change 'pitchandpurse2026' to your own strong password.
+const ADMIN_PASSWORD = 'Atletico5280!3602!';
+
+let authed = false;
+
+function login() {
+  const pw = document.getElementById('adminPass').value;
+  if (pw === ADMIN_PASSWORD) {
+    authed = true;
+    document.getElementById('loginScreen').style.display = 'none';
+    document.getElementById('adminShell').style.display = 'block';
+    init();
+  } else {
+    document.getElementById('loginErr').style.display = 'block';
+  }
+}
+
+function logout() {
+  authed = false;
+  document.getElementById('adminShell').style.display = 'none';
+  document.getElementById('loginScreen').style.display = 'flex';
+  document.getElementById('adminPass').value = '';
+}
+
+// ── SUPABASE HELPERS ──────────────────────────────────────────
+async function sbRead(table, params = '') {
+  const r = await fetch(`${SUPABASE_URL}/rest/v1/${table}?${params}`, {
+    headers: { 'apikey': SUPABASE_ANON_KEY, 'Authorization': `Bearer ${SUPABASE_ANON_KEY}` }
+  });
+  if (!r.ok) throw new Error(await r.text());
+  return r.json();
+}
+
+async function sbWrite(method, table, body, match = '') {
+  const url = `${SUPABASE_URL}/rest/v1/${table}${match ? '?' + match : ''}`;
+  const r = await fetch(url, {
+    method,
+    headers: {
+      'apikey': SUPABASE_SERVICE_KEY,
+      'Authorization': `Bearer ${SUPABASE_SERVICE_KEY}`,
+      'Content-Type': 'application/json',
+      'Prefer': method === 'POST' ? 'return=representation' : 'return=minimal'
+    },
+    body: JSON.stringify(body)
+  });
+  if (!r.ok) throw new Error(await r.text());
+  return method === 'POST' ? r.json() : null;
+}
+
+// ── TOAST ─────────────────────────────────────────────────────
+function toast(msg, type = 'success') {
+  const el = document.getElementById('toast');
+  el.textContent = msg;
+  el.className = `toast ${type} show`;
+  setTimeout(() => el.classList.remove('show'), 3000);
+}
+
+// ── CLUB LIST ─────────────────────────────────────────────────
+const CLUBS = [
+  'Arsenal','Manchester City','Liverpool','Chelsea','Tottenham',
+  'Manchester United','Newcastle','Aston Villa','Brighton','West Ham',
+  'Crystal Palace','Fulham','Brentford','Wolves','Nottingham Forest',
+  'Bournemouth','Everton','Leicester City','Ipswich Town','Southampton'
+].sort();
+
+function populateClubSelects() {
+  const selects = ['r-club','rumourFilterClub','psrClubSelect','analyticsClubSelect'];
+  selects.forEach(id => {
+    const el = document.getElementById(id);
+    const hasAll = id === 'rumourFilterClub';
+    if (!hasAll) el.innerHTML = '';
+    CLUBS.forEach(c => {
+      const opt = document.createElement('option');
+      opt.value = c; opt.textContent = c;
+      el.appendChild(opt);
+    });
+  });
+}
+
+// ── RUMOURS ──────────────────────────────────────────────────
+function daysAgo(ts) {
+  const d = (Date.now() - new Date(ts)) / 86400000;
+  if (d < 1) return 'today';
+  if (d < 2) return '1d ago';
+  return `${Math.floor(d)}d ago`;
+}
+
+function computedHeat(heatOverride, createdAt) {
+  if (heatOverride) return heatOverride;
+  const days = (Date.now() - new Date(createdAt)) / 86400000;
+  if (days < 3) return 3;
+  if (days < 7) return 2;
+  return 1;
+}
+
+async function loadRumours() {
+  const clubFilter   = document.getElementById('rumourFilterClub').value;
+  const statusFilter = document.getElementById('rumourFilterStatus').value;
+  let params = 'order=created_at.desc';
+  if (clubFilter)   params += `&club_name=eq.${encodeURIComponent(clubFilter)}`;
+  if (statusFilter) params += `&status=eq.${statusFilter}`;
+
+  const tbody = document.getElementById('rumoursBody');
+  tbody.innerHTML = `<tr><td colspan="9" style="color:var(--subtext);padding:20px;text-align:center;">Loading…</td></tr>`;
+  try {
+    const rows = await sbRead('rumours', params);
+    if (!rows.length) {
+      tbody.innerHTML = `<tr><td colspan="9" style="color:var(--subtext);padding:20px;text-align:center;">No rumours found.</td></tr>`;
+      return;
+    }
+    tbody.innerHTML = rows.map(r => {
+      const heat = computedHeat(r.heat_override, r.created_at);
+      const flames = [1,2,3].map(i => `<span class="hf${i<=heat?' lit':''}" style="font-size:12px;filter:${i<=heat?'none':'grayscale(1)'};opacity:${i<=heat?1:.15}">🔥</span>`).join('');
+      return `<tr id="row-${r.id}">
+        <td><span class="r-club-tag">${r.club_name}</span></td>
+        <td><div class="r-player-name">${r.player}</div></td>
+        <td>${r.direction === 'in' ? '▲ In' : '▼ Out'}</td>
+        <td class="r-detail-cell" style="max-width:200px;font-size:11px;line-height:1.4;">${r.detail}</td>
+        <td style="font-size:11px;">${r.source}</td>
+        <td>${flames} ${r.heat_override ? '<span style="font-size:9px;color:var(--amber)">locked</span>' : '<span style="font-size:9px;color:var(--subtext)">auto</span>'}</td>
+        <td><span class="status-pip ${r.status}"></span>${r.status}</td>
+        <td style="font-family:'DM Mono',monospace;font-size:11px;white-space:nowrap;">${daysAgo(r.created_at)}</td>
+        <td>
+          <div class="actions-cell">
+            <button class="btn-secondary" onclick="editRumour(${r.id})">Edit</button>
+            <button class="btn-danger" onclick="expireRumour(${r.id})">Expire</button>
+          </div>
+        </td>
+      </tr>`;
+    }).join('');
+  } catch(e) {
+    toast('Failed to load rumours: ' + e.message, 'error');
+  }
+}
+
+async function addRumour() {
+  const btn = document.getElementById('addRumourBtn');
+  const payload = {
+    club_name:     document.getElementById('r-club').value,
+    player:        document.getElementById('r-player').value.trim(),
+    direction:     document.getElementById('r-direction').value,
+    detail:        document.getElementById('r-detail').value.trim(),
+    source:        document.getElementById('r-source').value.trim(),
+    sources_count: parseInt(document.getElementById('r-sources-count').value) || 1,
+    heat_override: document.getElementById('r-heat').value || null,
+    status:        document.getElementById('r-status').value,
+    expires_at:    document.getElementById('r-expires').value || null
+  };
+  if (!payload.player || !payload.detail || !payload.source) {
+    toast('Player, detail, and source are required.', 'error'); return;
+  }
+  btn.disabled = true;
+  try {
+    await sbWrite('POST', 'rumours', payload);
+    toast('✓ Rumour added successfully');
+    // Clear form
+    ['r-player','r-detail','r-source','r-expires'].forEach(id => document.getElementById(id).value = '');
+    document.getElementById('r-sources-count').value = '1';
+    document.getElementById('r-heat').value = '';
+    document.getElementById('r-status').value = 'active';
+    loadRumours();
+  } catch(e) {
+    toast('Error: ' + e.message, 'error');
+  }
+  btn.disabled = false;
+}
+
+async function expireRumour(id) {
+  if (!confirm('Mark this rumour as expired?')) return;
+  try {
+    await sbWrite('PATCH', 'rumours', { status: 'expired' }, `id=eq.${id}`);
+    toast('✓ Rumour expired');
+    loadRumours();
+  } catch(e) {
+    toast('Error: ' + e.message, 'error');
+  }
+}
+
+async function editRumour(id) {
+  // Inline edit — replace the row with an edit form
+  const row = document.getElementById(`row-${id}`);
+  const rows = await sbRead('rumours', `id=eq.${id}`);
+  if (!rows.length) return;
+  const r = rows[0];
+  row.className = 'inline-edit-row';
+  row.innerHTML = `
+    <td colspan="9">
+      <div style="display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:10px;align-items:end;">
+        <div>
+          <div class="form-label" style="margin-bottom:4px;">Status</div>
+          <select class="form-select" id="edit-status-${id}" style="font-size:12px;">
+            <option value="active" ${r.status==='active'?'selected':''}>Active</option>
+            <option value="confirmed" ${r.status==='confirmed'?'selected':''}>Confirmed</option>
+            <option value="denied" ${r.status==='denied'?'selected':''}>Denied</option>
+            <option value="expired" ${r.status==='expired'?'selected':''}>Expired</option>
+          </select>
+        </div>
+        <div>
+          <div class="form-label" style="margin-bottom:4px;">Heat Override</div>
+          <select class="form-select" id="edit-heat-${id}" style="font-size:12px;">
+            <option value="" ${!r.heat_override?'selected':''}>Auto (age-decay)</option>
+            <option value="3" ${r.heat_override==3?'selected':''}>🔥🔥🔥 Hot</option>
+            <option value="2" ${r.heat_override==2?'selected':''}>🔥🔥 Warm</option>
+            <option value="1" ${r.heat_override==1?'selected':''}>🔥 Cool</option>
+          </select>
+        </div>
+        <div>
+          <div class="form-label" style="margin-bottom:4px;">Sources Count</div>
+          <input class="form-input" type="number" id="edit-src-${id}" value="${r.sources_count}" min="1" max="10" style="font-size:12px;"/>
+        </div>
+        <div style="display:flex;gap:8px;padding-top:18px;">
+          <button class="btn-primary" style="font-size:12px;padding:8px 16px;" onclick="saveRumourEdit(${id})">Save</button>
+          <button class="btn-secondary" style="font-size:12px;" onclick="loadRumours()">Cancel</button>
+        </div>
+      </div>
+      <div style="margin-top:10px;">
+        <div class="form-label" style="margin-bottom:4px;">Detail</div>
+        <textarea class="form-textarea" id="edit-detail-${id}" style="min-height:60px;font-size:12px;">${r.detail}</textarea>
+      </div>
+    </td>`;
+}
+
+async function saveRumourEdit(id) {
+  try {
+    await sbWrite('PATCH', 'rumours', {
+      status:        document.getElementById(`edit-status-${id}`).value,
+      heat_override: document.getElementById(`edit-heat-${id}`).value || null,
+      sources_count: parseInt(document.getElementById(`edit-src-${id}`).value) || 1,
+      detail:        document.getElementById(`edit-detail-${id}`).value.trim()
+    }, `id=eq.${id}`);
+    toast('✓ Rumour updated');
+    loadRumours();
+  } catch(e) {
+    toast('Error: ' + e.message, 'error');
+  }
+}
+
+// ── PSR DATA ──────────────────────────────────────────────────
+async function loadPsrForClub() {
+  const club = document.getElementById('psrClubSelect').value;
+  if (!club) return;
+  try {
+    const rows = await sbRead('psr_data', `club_name=eq.${encodeURIComponent(club)}&season=eq.2025%2F26`);
+    const form = document.getElementById('psrForm');
+    form.style.display = 'block';
+    if (rows.length) {
+      const r = rows[0];
+      document.getElementById('psr-status').value       = r.status;
+      document.getElementById('psr-status-label').value = r.status_label;
+      document.getElementById('psr-spend-range').value  = r.spend_range;
+      document.getElementById('psr-used').value         = r.psr_used;
+      document.getElementById('psr-revenue').value      = r.revenue;
+      document.getElementById('psr-wage-ratio').value   = r.wage_ratio;
+      document.getElementById('psr-must-sell').value    = r.must_sell ? 'true' : 'false';
+      document.getElementById('psr-verdict').value      = r.verdict;
+    }
+  } catch(e) {
+    toast('Error loading PSR: ' + e.message, 'error');
+  }
+}
+
+async function savePsr() {
+  const club = document.getElementById('psrClubSelect').value;
+  const payload = {
+    club_name:    club,
+    season:       '2025/26',
+    status:       document.getElementById('psr-status').value,
+    status_label: document.getElementById('psr-status-label').value.trim(),
+    spend_range:  document.getElementById('psr-spend-range').value.trim(),
+    psr_used:     parseInt(document.getElementById('psr-used').value),
+    revenue:      document.getElementById('psr-revenue').value.trim(),
+    wage_ratio:   document.getElementById('psr-wage-ratio').value.trim(),
+    must_sell:    document.getElementById('psr-must-sell').value === 'true',
+    verdict:      document.getElementById('psr-verdict').value.trim()
+  };
+  try {
+    // Upsert — insert or update on (club_name, season)
+    await fetch(`${SUPABASE_URL}/rest/v1/psr_data`, {
+      method: 'POST',
+      headers: {
+        'apikey': SUPABASE_SERVICE_KEY,
+        'Authorization': `Bearer ${SUPABASE_SERVICE_KEY}`,
+        'Content-Type': 'application/json',
+        'Prefer': 'resolution=merge-duplicates,return=minimal'
+      },
+      body: JSON.stringify(payload)
+    });
+    toast('✓ PSR data saved');
+  } catch(e) {
+    toast('Error: ' + e.message, 'error');
+  }
+}
+
+// ── ANALYTICS ─────────────────────────────────────────────────
+async function loadAnalyticsForClub() {
+  const club = document.getElementById('analyticsClubSelect').value;
+  if (!club) return;
+  try {
+    const rows = await sbRead('analytics', `club_name=eq.${encodeURIComponent(club)}&order=financial_year.desc&limit=1`);
+    const form = document.getElementById('analyticsForm');
+    form.style.display = 'block';
+    if (rows.length) {
+      const r = rows[0];
+      document.getElementById('an-year').value            = r.financial_year;
+      document.getElementById('an-revenue').value         = r.revenue;
+      document.getElementById('an-broadcast').value       = r.broadcast;
+      document.getElementById('an-broadcast-est').value   = r.broadcast_est ? 'true' : 'false';
+      document.getElementById('an-matchday').value        = r.matchday;
+      document.getElementById('an-matchday-est').value    = r.matchday_est ? 'true' : 'false';
+      document.getElementById('an-commercial').value      = r.commercial;
+      document.getElementById('an-commercial-est').value  = r.commercial_est ? 'true' : 'false';
+      document.getElementById('an-wages').value           = r.wages;
+      document.getElementById('an-net-transfer').value    = r.net_transfer;
+      document.getElementById('an-op-profit').value       = r.op_profit;
+      document.getElementById('an-debt').value            = r.debt;
+    }
+  } catch(e) {
+    toast('Error loading analytics: ' + e.message, 'error');
+  }
+}
+
+async function saveAnalytics() {
+  const club = document.getElementById('analyticsClubSelect').value;
+  const payload = {
+    club_name:       club,
+    financial_year:  document.getElementById('an-year').value.trim(),
+    revenue:         parseFloat(document.getElementById('an-revenue').value),
+    broadcast:       parseFloat(document.getElementById('an-broadcast').value),
+    broadcast_est:   document.getElementById('an-broadcast-est').value === 'true',
+    matchday:        parseFloat(document.getElementById('an-matchday').value),
+    matchday_est:    document.getElementById('an-matchday-est').value === 'true',
+    commercial:      parseFloat(document.getElementById('an-commercial').value),
+    commercial_est:  document.getElementById('an-commercial-est').value === 'true',
+    wages:           parseFloat(document.getElementById('an-wages').value),
+    net_transfer:    parseFloat(document.getElementById('an-net-transfer').value),
+    op_profit:       parseFloat(document.getElementById('an-op-profit').value),
+    debt:            parseFloat(document.getElementById('an-debt').value)
+  };
+  try {
+    await fetch(`${SUPABASE_URL}/rest/v1/analytics`, {
+      method: 'POST',
+      headers: {
+        'apikey': SUPABASE_SERVICE_KEY,
+        'Authorization': `Bearer ${SUPABASE_SERVICE_KEY}`,
+        'Content-Type': 'application/json',
+        'Prefer': 'resolution=merge-duplicates,return=minimal'
+      },
+      body: JSON.stringify(payload)
+    });
+    toast('✓ Analytics saved');
+  } catch(e) {
+    toast('Error: ' + e.message, 'error');
+  }
+}
+
+// ── TAB SWITCHING ─────────────────────────────────────────────
+function switchAdminTab(tab, btn) {
+  document.querySelectorAll('.admin-tab').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  ['rumours','psr','analytics'].forEach(t => {
+    document.getElementById(`tab-${t}`).style.display = t === tab ? 'block' : 'none';
+  });
+}
+
+// ── INIT ──────────────────────────────────────────────────────
+function init() {
+  populateClubSelects();
+  loadRumours();
+}
+</script>
+</body>
+</html>

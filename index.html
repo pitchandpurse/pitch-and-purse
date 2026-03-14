@@ -1,0 +1,1064 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pitch & Purse — PL Transfer Tracker</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg:#080810; --surface:#0f0f1a; --surface2:#161625;
+  --border:#1c1c2e; --border2:#252540;
+  --green:#00e676; --amber:#ffab00; --red:#ff3d57; --blue:#448aff;
+  --muted:#30304a; --text:#e8e8f4; --subtext:#6060a0; --subtext2:#9090b8;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+body{background:var(--bg);color:var(--text);font-family:'DM Sans',sans-serif;min-height:100vh;overflow-x:hidden;}
+body::before{content:'';position:fixed;inset:0;background-image:linear-gradient(rgba(0,230,118,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(0,230,118,.025) 1px,transparent 1px);background-size:52px 52px;pointer-events:none;z-index:0;}
+
+/* HEADER */
+header{position:relative;z-index:10;padding:36px 48px 28px;border-bottom:1px solid var(--border);display:flex;align-items:flex-end;justify-content:space-between;flex-wrap:wrap;gap:16px;}
+.logo{font-family:'Bebas Neue',sans-serif;font-size:44px;letter-spacing:3px;line-height:1;}
+.logo span{color:var(--green);}
+.hright{text-align:right;}
+.hright .season{font-size:11px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--subtext);display:block;margin-bottom:4px;}
+.hright .updated{font-family:'DM Mono',monospace;font-size:13px;color:var(--amber);}
+
+/* BANNERS */
+.banner{position:relative;z-index:10;background:rgba(255,171,0,.05);border-bottom:1px solid rgba(255,171,0,.15);padding:10px 48px;font-size:12px;color:var(--amber);display:flex;align-items:center;gap:8px;}
+.rule-notice{position:relative;z-index:10;margin:24px 48px 0;background:rgba(68,138,255,.05);border:1px solid rgba(68,138,255,.18);border-radius:8px;padding:12px 20px;font-size:13px;color:var(--subtext2);display:flex;align-items:center;gap:12px;}
+.rule-notice strong{color:var(--blue);}
+
+/* CONTROLS */
+.controls{position:relative;z-index:10;padding:20px 48px;display:flex;align-items:center;gap:10px;flex-wrap:wrap;border-bottom:1px solid var(--border);margin-top:20px;}
+.filter-label{font-size:11px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--subtext);margin-right:4px;}
+.filter-btn{background:transparent;border:1px solid var(--muted);color:var(--subtext);padding:6px 15px;border-radius:4px;font-family:'DM Sans',sans-serif;font-size:12px;font-weight:500;cursor:pointer;transition:all .15s;}
+.filter-btn:hover{border-color:var(--text);color:var(--text);}
+.filter-btn.active{border-color:var(--green);color:var(--green);background:rgba(0,230,118,.07);}
+.search-box{margin-left:auto;background:var(--surface);border:1px solid var(--border);border-radius:4px;padding:6px 13px;font-family:'DM Mono',monospace;font-size:12px;color:var(--text);width:210px;outline:none;transition:border-color .15s;}
+.search-box::placeholder{color:var(--muted);}
+.search-box:focus{border-color:var(--green);}
+
+/* LEGEND */
+.legend{position:relative;z-index:10;padding:14px 48px;display:flex;gap:24px;flex-wrap:wrap;border-bottom:1px solid var(--border);}
+.legend-item{display:flex;align-items:center;gap:7px;font-size:12px;color:var(--subtext2);}
+.ldot{width:8px;height:8px;border-radius:50%;flex-shrink:0;}
+
+/* MAIN */
+main{position:relative;z-index:10;padding:28px 48px 72px;}
+.results-count{font-size:12px;color:var(--subtext);font-family:'DM Mono',monospace;margin-bottom:18px;}
+.results-count span{color:var(--green);}
+.clubs-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:16px;}
+
+/* CLUB CARD */
+.club-card{background:var(--surface);border:1px solid var(--border);border-radius:10px;overflow:hidden;transition:border-color .2s,transform .2s;animation:fadeUp .4s ease both;}
+.club-card:hover{border-color:var(--border2);transform:translateY(-2px);}
+.club-card::before{content:'';display:block;height:3px;}
+.club-card.green::before{background:var(--green);}
+.club-card.amber::before{background:var(--amber);}
+.club-card.red::before{background:var(--red);}
+
+/* TAB BAR */
+.tab-bar{display:flex;border-bottom:1px solid var(--border);}
+.tab-btn{flex:1;padding:10px 0;background:transparent;border:none;font-family:'DM Sans',sans-serif;font-size:11px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:var(--subtext);cursor:pointer;border-bottom:2px solid transparent;margin-bottom:-1px;transition:color .15s,border-color .15s;}
+.tab-btn:hover{color:var(--subtext2);}
+.tab-btn.active{color:var(--text);border-bottom-color:var(--green);}
+.tab-count{display:inline-flex;align-items:center;justify-content:center;width:16px;height:16px;border-radius:50%;background:rgba(0,230,118,.12);color:var(--green);font-size:9px;font-weight:700;margin-left:5px;}
+
+/* TAB PANELS */
+.tab-panel{display:none;padding:20px;}
+.tab-panel.active{display:block;}
+
+/* FINANCIALS */
+.card-header{display:flex;align-items:flex-start;justify-content:space-between;margin-bottom:14px;}
+.club-name{font-family:'Bebas Neue',sans-serif;font-size:22px;letter-spacing:1px;line-height:1;}
+.club-sub{font-size:10px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:var(--subtext);margin-top:3px;}
+.status-badge{display:flex;align-items:center;gap:5px;padding:4px 10px;border-radius:100px;font-size:10px;font-weight:700;letter-spacing:.5px;text-transform:uppercase;white-space:nowrap;}
+.status-badge.green{background:rgba(0,230,118,.1);color:var(--green);}
+.status-badge.amber{background:rgba(255,171,0,.1);color:var(--amber);}
+.status-badge.red{background:rgba(255,61,87,.1);color:var(--red);}
+.sdot{width:5px;height:5px;border-radius:50%;flex-shrink:0;}
+.green .sdot{background:var(--green);}
+.amber .sdot{background:var(--amber);}
+.red .sdot{background:var(--red);}
+.must-sell-tag{display:inline-flex;align-items:center;gap:5px;background:rgba(255,61,87,.08);border:1px solid rgba(255,61,87,.25);color:var(--red);font-size:10px;font-weight:600;letter-spacing:1px;text-transform:uppercase;padding:3px 9px;border-radius:4px;margin-bottom:12px;}
+.spend-label{font-size:10px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:var(--subtext);margin-bottom:4px;}
+.spend-range{font-family:'Bebas Neue',sans-serif;font-size:30px;letter-spacing:1px;line-height:1;margin-bottom:14px;}
+.spend-range.green{color:var(--green);}
+.spend-range.amber{color:var(--amber);}
+.spend-range.red{color:var(--red);}
+.psr-row{margin-bottom:14px;}
+.psr-head{display:flex;justify-content:space-between;margin-bottom:5px;}
+.psr-lbl{font-size:10px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:var(--subtext);}
+.psr-val{font-family:'DM Mono',monospace;font-size:11px;color:var(--subtext2);}
+.psr-track{height:3px;background:var(--muted);border-radius:2px;overflow:hidden;}
+.psr-fill{height:100%;border-radius:2px;}
+.psr-fill.green{background:var(--green);}
+.psr-fill.amber{background:var(--amber);}
+.psr-fill.red{background:var(--red);}
+.metrics-row{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:14px;}
+.metric-box{background:rgba(255,255,255,.02);border:1px solid var(--border);border-radius:6px;padding:9px 11px;}
+.metric-box-lbl{font-size:9px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:var(--subtext);margin-bottom:3px;}
+.metric-box-val{font-family:'DM Mono',monospace;font-size:13px;font-weight:500;color:var(--text);}
+.verdict{font-size:12px;line-height:1.6;color:var(--subtext2);border-top:1px solid var(--border);padding-top:13px;}
+
+/* RUMOURS */
+.rumour-list{display:flex;flex-direction:column;}
+.rumour-item{padding:14px 0;border-bottom:1px solid var(--border);display:grid;grid-template-columns:1fr auto;gap:12px;align-items:start;animation:fadeUp .25s ease both;}
+.rumour-item:last-child{border-bottom:none;padding-bottom:0;}
+.rumour-item:first-child{padding-top:0;}
+.r-dir{display:inline-flex;align-items:center;gap:4px;font-size:9px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;padding:2px 7px;border-radius:3px;margin-bottom:5px;}
+.r-dir.in{background:rgba(0,230,118,.1);color:var(--green);}
+.r-dir.out{background:rgba(255,61,87,.1);color:var(--red);}
+.r-player{font-family:'Bebas Neue',sans-serif;font-size:18px;letter-spacing:.5px;line-height:1;margin-bottom:4px;}
+.r-detail{font-size:12px;color:var(--subtext2);line-height:1.5;margin-bottom:7px;}
+.r-source{display:inline-flex;align-items:center;gap:4px;font-size:10px;color:var(--subtext);border:1px solid var(--border);padding:2px 8px;border-radius:3px;text-decoration:none;transition:border-color .15s,color .15s;}
+.r-source:hover{border-color:var(--green);color:var(--green);}
+.no-rumours{padding:24px 0;text-align:center;color:var(--subtext);font-size:13px;}
+.rumour-footer{margin-top:12px;padding-top:10px;border-top:1px solid var(--border);font-size:10px;color:var(--subtext);line-height:1.5;font-style:italic;}
+
+/* HEAT WIDGET */
+.heat-widget{display:flex;flex-direction:column;align-items:center;gap:5px;flex-shrink:0;min-width:60px;}
+.heat-lbl-top{font-size:9px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--subtext);}
+.heat-flames{display:flex;gap:1px;}
+.heat-flames .fl{font-size:14px;filter:grayscale(1);opacity:.15;transition:all .3s;}
+.heat-flames .fl.lit{filter:grayscale(0);opacity:1;}
+.heat-tag{font-size:10px;font-weight:700;padding:2px 8px;border-radius:100px;text-transform:uppercase;}
+.heat-tag.hot{background:rgba(255,61,87,.12);color:#ff6b7a;}
+.heat-tag.warm{background:rgba(255,171,0,.12);color:var(--amber);}
+.heat-tag.cool{background:rgba(112,112,160,.15);color:var(--subtext2);}
+.heat-meta{display:flex;flex-direction:column;align-items:center;gap:2px;}
+.heat-meta-row{font-family:'DM Mono',monospace;font-size:9px;color:var(--subtext);white-space:nowrap;}
+
+/* CLUB BADGE */
+.card-badge-wrap {
+  position: relative;
+  width: 100%;
+  height: 80px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+}
+.card-badge-bg {
+  position: absolute;
+  inset: 0;
+  opacity: 0.13;
+  transition: opacity .3s;
+}
+.club-card:hover .card-badge-bg { opacity: 0.18; }
+.card-badge-img {
+  position: relative;
+  z-index: 2;
+  width: 52px;
+  height: 52px;
+  object-fit: contain;
+  filter: drop-shadow(0 2px 8px rgba(0,0,0,.5));
+}
+.card-badge-img.errored { display: none; }
+.card-badge-name {
+  position: relative;
+  z-index: 2;
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 26px;
+  letter-spacing: 1.5px;
+  color: #fff;
+  text-shadow: 0 1px 8px rgba(0,0,0,.7);
+  line-height: 1;
+}
+.card-badge-sub {
+  position: relative;
+  z-index: 2;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: rgba(255,255,255,.55);
+  margin-top: 3px;
+}
+
+/* FOOTER */
+footer{position:relative;z-index:10;border-top:1px solid var(--border);padding:20px 48px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;}
+.footer-note{font-size:11px;color:var(--subtext);max-width:580px;line-height:1.6;}
+.footer-brand{font-family:'Bebas Neue',sans-serif;font-size:18px;letter-spacing:2px;color:var(--muted);}
+.footer-brand span{color:var(--green);}
+.empty-state{grid-column:1/-1;text-align:center;padding:80px 20px;color:var(--subtext);font-size:15px;}
+
+@keyframes fadeUp{from{opacity:0;transform:translateY(12px);}to{opacity:1;transform:translateY(0);}}
+
+/* ── ANALYTICS SECTION ── */
+.analytics{position:relative;z-index:10;border-top:2px solid var(--border);padding:48px 48px 72px;}
+.analytics-header{display:flex;align-items:flex-end;justify-content:space-between;flex-wrap:wrap;gap:16px;margin-bottom:32px;}
+.analytics-title{font-family:'Bebas Neue',sans-serif;font-size:36px;letter-spacing:2px;line-height:1;}
+.analytics-title span{color:var(--green);}
+.analytics-sub{font-size:13px;color:var(--subtext2);margin-top:6px;max-width:480px;line-height:1.5;}
+.mode-toggle{display:flex;background:var(--surface);border:1px solid var(--border);border-radius:6px;overflow:hidden;}
+.mode-btn{padding:9px 20px;background:transparent;border:none;font-family:'DM Sans',sans-serif;font-size:12px;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:var(--subtext);cursor:pointer;transition:all .15s;}
+.mode-btn.active{background:var(--green);color:#000;}
+.lt-controls{display:flex;align-items:center;gap:8px;margin-bottom:20px;flex-wrap:wrap;}
+.lt-sort-label{font-size:11px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:var(--subtext);}
+.lt-sort-btn{background:transparent;border:1px solid var(--muted);color:var(--subtext);padding:5px 12px;border-radius:4px;font-family:'DM Sans',sans-serif;font-size:11px;font-weight:600;cursor:pointer;transition:all .15s;white-space:nowrap;}
+.lt-sort-btn:hover{border-color:var(--text);color:var(--text);}
+.lt-sort-btn.active{border-color:var(--green);color:var(--green);background:rgba(0,230,118,.07);}
+.lt-table{width:100%;border-collapse:collapse;}
+.lt-table th{font-size:9px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--subtext);padding:8px 12px;text-align:right;border-bottom:1px solid var(--border);white-space:nowrap;}
+.lt-table th:first-child,.lt-table th:nth-child(2){text-align:left;}
+.lt-table td{padding:10px 12px;border-bottom:1px solid var(--border);font-size:13px;text-align:right;color:var(--subtext2);}
+.lt-table td:first-child{text-align:left;width:32px;color:var(--subtext);font-family:'DM Mono',monospace;font-size:11px;}
+.lt-table td:nth-child(2){text-align:left;}
+.lt-table tr:last-child td{border-bottom:none;}
+.lt-table tr:hover td{background:rgba(255,255,255,.02);}
+.lt-club-cell{display:flex;align-items:center;gap:10px;}
+.lt-badge{width:22px;height:22px;object-fit:contain;flex-shrink:0;}
+.lt-club-name{font-size:13px;font-weight:600;color:var(--text);}
+.lt-bar-wrap{display:flex;align-items:center;gap:8px;}
+.lt-bar-track{flex:1;height:5px;background:var(--muted);border-radius:3px;overflow:hidden;min-width:80px;}
+.lt-bar-fill{height:100%;border-radius:3px;background:var(--green);transition:width .5s ease;}
+.lt-bar-val{font-family:'DM Mono',monospace;font-size:11px;color:var(--text);min-width:52px;text-align:right;}
+.lt-neg{color:var(--red);}
+.lt-pos{color:var(--green);}
+.lt-est{font-size:9px;color:var(--subtext);margin-left:1px;vertical-align:super;}
+.h2h-pickers{display:grid;grid-template-columns:1fr auto 1fr;gap:16px;align-items:center;margin-bottom:32px;}
+.h2h-vs{font-family:'Bebas Neue',sans-serif;font-size:28px;color:var(--subtext);text-align:center;letter-spacing:2px;}
+.club-picker{background:var(--surface);border:1px solid var(--border);border-radius:6px;padding:10px 14px;font-family:'DM Sans',sans-serif;font-size:13px;color:var(--text);width:100%;outline:none;cursor:pointer;transition:border-color .15s;}
+.club-picker:focus{border-color:var(--green);}
+.club-picker option{background:#0f0f1a;}
+.h2h-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;}
+.h2h-club-header{display:flex;align-items:center;gap:12px;padding:14px 18px;border-radius:8px;margin-bottom:16px;}
+.h2h-club-badge{width:36px;height:36px;object-fit:contain;}
+.h2h-club-name{font-family:'Bebas Neue',sans-serif;font-size:20px;letter-spacing:1px;}
+.h2h-section-title{font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--subtext);margin-bottom:12px;padding-bottom:8px;border-bottom:1px solid var(--border);}
+.h2h-row{display:grid;grid-template-columns:110px 1fr 56px;align-items:center;gap:8px;margin-bottom:10px;}
+.h2h-label{font-size:11px;color:var(--subtext2);}
+.h2h-bar-track{height:6px;background:var(--muted);border-radius:3px;overflow:hidden;}
+.h2h-bar-fill{height:100%;border-radius:3px;transition:width .6s ease;}
+.h2h-val{font-family:'DM Mono',monospace;font-size:11px;text-align:right;color:var(--text);}
+.h2h-win{color:var(--green) !important;}
+.h2h-placeholder{grid-column:1/-1;text-align:center;padding:60px 20px;color:var(--subtext);font-size:14px;}
+.data-note{margin-top:24px;padding:12px 16px;background:rgba(255,171,0,.04);border:1px solid rgba(255,171,0,.12);border-radius:6px;font-size:11px;color:var(--subtext);line-height:1.6;}
+.data-note strong{color:var(--amber);}
+
+@media(max-width:700px){
+  header,.controls,.legend,main,footer{padding-left:16px;padding-right:16px;}
+  .banner,.rule-notice{padding-left:16px;padding-right:16px;}
+  .rule-notice{margin-left:16px;margin-right:16px;}
+  .logo{font-size:34px;}
+  .clubs-grid{grid-template-columns:1fr;}
+  .rumour-item{grid-template-columns:1fr;}
+  .analytics{padding:32px 16px 48px;}
+  .h2h-grid{grid-template-columns:1fr;}
+  .h2h-pickers{grid-template-columns:1fr;gap:8px;}
+  .h2h-vs{display:none;}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div>
+    <div class="logo">Pitch <span>&</span> Purse</div>
+    <div style="font-size:12px;color:var(--subtext);margin-top:5px;letter-spacing:.5px;">Premier League Transfer Tracker</div>
+  </div>
+  <div class="hright">
+    <span class="season">2025/26 Season</span>
+    <span class="updated">Updated March 2026</span>
+  </div>
+</header>
+
+<div class="banner">
+  <span>⚠</span> All financial figures are estimates derived from public accounts and filings. PSR headroom involves undisclosed permitted deductions — treat all ranges as approximations, not official data.
+</div>
+
+<div class="rule-notice">
+  <span style="font-size:18px">📋</span>
+  <span><strong>Rule change incoming:</strong> PSR is replaced by Squad Cost Ratio (SCR) from 2026/27, capping squad spend at 85% of revenue (70% for UEFA clubs). Current figures reflect PSR rules still in force for 2025/26.</span>
+</div>
+
+<div class="controls">
+  <span class="filter-label">Filter:</span>
+  <button class="filter-btn active" onclick="filterCards('all',this)">All Clubs</button>
+  <button class="filter-btn" onclick="filterCards('green',this)">🟢 Free to Spend</button>
+  <button class="filter-btn" onclick="filterCards('amber',this)">🟡 Limited</button>
+  <button class="filter-btn" onclick="filterCards('red',this)">🔴 Must Sell</button>
+  <input class="search-box" type="text" placeholder="Search club…" oninput="searchCards(this.value)"/>
+</div>
+
+<div class="legend">
+  <div class="legend-item"><div class="ldot" style="background:var(--green)"></div>Free to spend (£50m+ headroom)</div>
+  <div class="legend-item"><div class="ldot" style="background:var(--amber)"></div>Constrained (£10m–£50m)</div>
+  <div class="legend-item"><div class="ldot" style="background:var(--red)"></div>Must generate sales first</div>
+</div>
+
+<main>
+  <div class="results-count"><span id="countNum">20</span> clubs shown</div>
+  <div class="clubs-grid" id="clubsGrid"></div>
+</main>
+
+<!-- ANALYTICS SECTION -->
+<section class="analytics">
+  <div class="analytics-header">
+    <div>
+      <div class="analytics-title">Club <span>Finance</span> Explorer</div>
+      <div class="analytics-sub">Compare revenue streams and cost structures across all 20 clubs. Figures from Companies House filings and Deloitte Football Finance reports. Estimates marked &#7497;.</div>
+    </div>
+    <div class="mode-toggle">
+      <button class="mode-btn active" onclick="setMode('table',this)">&#128202; League Table</button>
+      <button class="mode-btn" onclick="setMode('h2h',this)">&#9876;&#65039; Head to Head</button>
+    </div>
+  </div>
+  <div id="tableMode">
+    <div class="lt-controls">
+      <span class="lt-sort-label">Sort by:</span>
+      <button class="lt-sort-btn active" onclick="sortTable('revenue',this)">Total Revenue</button>
+      <button class="lt-sort-btn" onclick="sortTable('broadcast',this)">Broadcast</button>
+      <button class="lt-sort-btn" onclick="sortTable('matchday',this)">Matchday</button>
+      <button class="lt-sort-btn" onclick="sortTable('commercial',this)">Commercial</button>
+      <button class="lt-sort-btn" onclick="sortTable('wages',this)">Wages</button>
+      <button class="lt-sort-btn" onclick="sortTable('netTransfer',this)">Net Transfer</button>
+      <button class="lt-sort-btn" onclick="sortTable('opProfit',this)">Op. Profit/Loss</button>
+      <button class="lt-sort-btn" onclick="sortTable('debt',this)">Total Debt</button>
+    </div>
+    <div style="overflow-x:auto;">
+      <table class="lt-table">
+        <thead><tr>
+          <th>#</th><th>Club</th>
+          <th>Revenue</th><th>Broadcast</th><th>Matchday</th><th>Commercial</th>
+          <th>Wages</th><th>Net Transfer</th><th>Op. P/L</th><th>Debt</th>
+          <th style="min-width:140px">Bar</th>
+        </tr></thead>
+        <tbody id="leagueTableBody"></tbody>
+      </table>
+    </div>
+    <div class="data-note"><strong>&#7497; Estimated</strong> &mdash; figures marked &#7497; are derived from category ratios where full breakdowns are not publicly available. All figures &pound;m. Latest available financial year (mostly FY2023/24).</div>
+  </div>
+  <div id="h2hMode" style="display:none">
+    <div class="h2h-pickers">
+      <select class="club-picker" id="pickerA" onchange="renderH2H()"><option value="">Select club A&hellip;</option></select>
+      <div class="h2h-vs">VS</div>
+      <select class="club-picker" id="pickerB" onchange="renderH2H()"><option value="">Select club B&hellip;</option></select>
+    </div>
+    <div id="h2hContent"><div class="h2h-placeholder">Select two clubs above to compare their finances side by side.</div></div>
+    <div class="data-note"><strong>&#7497; Estimated</strong> &mdash; some subcategories estimated where clubs do not publish full breakdowns. All figures &pound;m, FY2023/24.</div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-note">Financial data from Companies House filings, Deloitte Football Finance reports, and verified transfer records. Rumours sourced from Sky Sports, ESPN, The Athletic, TEAMtalk, and Fabrizio Romano — all attributed. Data correct as of March 2026.</div>
+  <div class="footer-brand">Pitch <span>&</span> Purse</div>
+</footer>
+
+<script>
+// ══════════════════════════════════════════════════════════════
+// SUPABASE CONFIG
+// Replace these two values with your project's details.
+// Find them in: Supabase Dashboard → Project Settings → API
+// ANON KEY is safe to expose here — it only allows public reads
+// (enforced by the RLS policies in supabase-schema.sql)
+// ══════════════════════════════════════════════════════════════
+const SUPABASE_URL = 'https://mypiidduemhkiumuxahv.supabase.co';
+const SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im15cGlpZGR1ZW1oa2l1bXV4YWh2Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzI5MDg0NDgsImV4cCI6MjA4ODQ4NDQ0OH0.nfgJ8_c5R7pUJyUzq6TXT2yNClmThyHpSxPqft7Qj3g';
+
+// ── SUPABASE REST HELPER ──────────────────────────────────────
+// Thin wrapper around fetch — no SDK needed, saves ~200kb.
+async function sbFetch(table, params = '') {
+  const res = await fetch(`${SUPABASE_URL}/rest/v1/${table}?${params}`, {
+    headers: {
+      'apikey': SUPABASE_ANON_KEY,
+      'Authorization': `Bearer ${SUPABASE_ANON_KEY}`,
+      'Content-Type': 'application/json'
+    }
+  });
+  if (!res.ok) throw new Error(`Supabase error on ${table}: ${res.status}`);
+  return res.json();
+}
+
+// ── LOADING STATE ─────────────────────────────────────────────
+function showLoading() {
+  document.getElementById('clubsGrid').innerHTML = `
+    <div class="empty-state" style="grid-column:1/-1">
+      <div style="font-size:28px;margin-bottom:12px;opacity:.4">⚽</div>
+      <div style="color:var(--subtext2)">Loading live data…</div>
+    </div>`;
+}
+
+function showError(msg) {
+  document.getElementById('clubsGrid').innerHTML = `
+    <div class="empty-state" style="grid-column:1/-1">
+      <div style="font-size:28px;margin-bottom:12px">⚠️</div>
+      <div style="color:var(--red);margin-bottom:8px">Failed to load data</div>
+      <div style="font-size:12px;color:var(--subtext)">${msg}</div>
+    </div>`;
+  document.getElementById('countNum').textContent = '0';
+}
+
+// ── STATIC REFERENCE DATA (never changes) ────────────────────
+const badges = {
+  "Arsenal":           "https://upload.wikimedia.org/wikipedia/en/5/53/Arsenal_FC.svg",
+  "Manchester City":   "https://upload.wikimedia.org/wikipedia/en/e/eb/Manchester_City_FC_badge.svg",
+  "Liverpool":         "https://upload.wikimedia.org/wikipedia/en/0/0c/Liverpool_FC.svg",
+  "Chelsea":           "https://upload.wikimedia.org/wikipedia/en/c/cc/Chelsea_FC.svg",
+  "Tottenham":         "https://upload.wikimedia.org/wikipedia/en/b/b4/Tottenham_Hotspur.svg",
+  "Manchester United": "https://upload.wikimedia.org/wikipedia/en/7/7a/Manchester_United_FC_crest.svg",
+  "Newcastle":         "https://upload.wikimedia.org/wikipedia/en/5/56/Newcastle_United_Logo.svg",
+  "Aston Villa":       "https://upload.wikimedia.org/wikipedia/en/9/9f/Aston_Villa_FC_crest_%282016%29.svg",
+  "Brighton":          "https://upload.wikimedia.org/wikipedia/en/f/fd/Brighton_%26_Hove_Albion_FC_logo.svg",
+  "West Ham":          "https://upload.wikimedia.org/wikipedia/en/c/c2/West_Ham_United_FC_logo.svg",
+  "Crystal Palace":    "https://upload.wikimedia.org/wikipedia/en/0/0c/Crystal_Palace_FC_logo_%282022%29.svg",
+  "Fulham":            "https://upload.wikimedia.org/wikipedia/en/e/eb/Fulham_FC_%28shield%29.svg",
+  "Brentford":         "https://upload.wikimedia.org/wikipedia/en/2/2a/Brentford_FC_crest.svg",
+  "Wolves":            "https://upload.wikimedia.org/wikipedia/en/f/fc/Wolverhampton_Wanderers.svg",
+  "Nottingham Forest": "https://upload.wikimedia.org/wikipedia/en/e/e5/Nottingham_Forest_F.C._logo.svg",
+  "Bournemouth":       "https://upload.wikimedia.org/wikipedia/en/e/e5/AFC_Bournemouth_%282013%29.svg",
+  "Everton":           "https://upload.wikimedia.org/wikipedia/en/7/7c/Everton_FC_logo.svg",
+  "Leicester City":    "https://upload.wikimedia.org/wikipedia/en/2/2d/Leicester_City_crest.svg",
+  "Ipswich Town":      "https://upload.wikimedia.org/wikipedia/en/4/43/Ipswich_Town.svg",
+  "Southampton":       "https://upload.wikimedia.org/wikipedia/en/c/c9/FC_Southampton.svg"
+};
+
+const clubColours = {
+  "Arsenal":           ["#EF0107","#063672"],
+  "Manchester City":   ["#6CABDD","#1C2C5B"],
+  "Liverpool":         ["#C8102E","#00B2A9"],
+  "Chelsea":           ["#034694","#DBA111"],
+  "Tottenham":         ["#132257","#132257"],
+  "Manchester United": ["#DA291C","#FBE122"],
+  "Newcastle":         ["#241F20","#41B6E6"],
+  "Aston Villa":       ["#670E36","#95BFE5"],
+  "Brighton":          ["#0057B8","#FFCD00"],
+  "West Ham":          ["#7A263A","#1BB1E7"],
+  "Crystal Palace":    ["#1B458F","#C4122E"],
+  "Fulham":            ["#CC0000","#1a1a1a"],
+  "Brentford":         ["#E30613","#E8C54A"],
+  "Wolves":            ["#FDB913","#231F20"],
+  "Nottingham Forest": ["#DD0000","#1a1a1a"],
+  "Bournemouth":       ["#DA291C","#1a1a1a"],
+  "Everton":           ["#003399","#1a3a6b"],
+  "Leicester City":    ["#003090","#FDBE11"],
+  "Ipswich Town":      ["#3A64A3","#1a2e52"],
+  "Southampton":       ["#D71920","#130C0E"]
+};
+
+// ── RUNTIME STATE ─────────────────────────────────────────────
+// clubs and finData are populated from Supabase on load.
+// The hardcoded arrays below are removed — data is live.
+let clubs = [];
+let finData = [];
+
+// ── AGE-DECAY RECENCY LABEL ───────────────────────────────────
+// Converts a DB timestamp into a human-readable recency string.
+function recencyLabel(createdAt) {
+  const days = (Date.now() - new Date(createdAt)) / 86400000;
+  if (days < 1)  return 'today';
+  if (days < 2)  return 'yesterday';
+  if (days < 7)  return 'this week';
+  if (days < 14) return 'last week';
+  if (days < 35) return 'last month';
+  return 'older';
+}
+
+// ── DATA LOADER ───────────────────────────────────────────────
+async function loadAllData() {
+  showLoading();
+  try {
+    // Parallel fetch — all three tables at once
+    const [psrRows, rumourRows, analyticsRows, clubRows] = await Promise.all([
+      sbFetch('psr_data',  `season=eq.2025%2F26&select=*`),
+      sbFetch('rumours_with_heat', `select=*&order=created_at.desc`),
+      sbFetch('analytics', `financial_year=eq.FY2023%2F24&select=*`),
+      sbFetch('clubs',     `select=*`)
+    ]);
+
+    // ── Build clubs array ──────────────────────────────────────
+    // Group rumours by club_name
+    const rumoursByClub = {};
+    rumourRows.forEach(r => {
+      if (!rumoursByClub[r.club_name]) rumoursByClub[r.club_name] = [];
+      rumoursByClub[r.club_name].push({
+        player:    r.player,
+        direction: r.direction,
+        detail:    r.detail,
+        source:    r.source,
+        heat:      r.heat,          // already computed by DB view
+        sources:   r.sources_count,
+        recency:   recencyLabel(r.created_at),
+        status:    r.status
+      });
+    });
+
+    clubs = psrRows.map(p => ({
+      name:        p.club_name,
+      status:      p.status,
+      statusLabel: p.status_label,
+      spendRange:  p.spend_range,
+      psrUsed:     p.psr_used,
+      revenue:     p.revenue,
+      wageRatio:   p.wage_ratio,
+      mustSell:    p.must_sell,
+      verdict:     p.verdict,
+      rumours:     rumoursByClub[p.club_name] || []
+    }));
+
+    // ── Build finData array ────────────────────────────────────
+    finData = analyticsRows.map(a => ({
+      name:          a.club_name,
+      revenue:       a.revenue,
+      broadcast:     a.broadcast,
+      matchday:      a.matchday,
+      commercial:    a.commercial,
+      wages:         a.wages,
+      netTransfer:   a.net_transfer,
+      opProfit:      a.op_profit,
+      debt:          a.debt,
+      est: {
+        broadcast:  a.broadcast_est,
+        matchday:   a.matchday_est,
+        commercial: a.commercial_est
+      }
+    }));
+
+    // Update the "last updated" timestamp in the header
+    const latestPsr = psrRows.reduce((latest, r) => {
+      return new Date(r.updated_at) > new Date(latest) ? r.updated_at : latest;
+    }, psrRows[0]?.updated_at);
+    if (latestPsr) {
+      const d = new Date(latestPsr);
+      document.querySelector('.hright .updated').textContent =
+        `Updated ${d.toLocaleDateString('en-GB', {day:'numeric',month:'long',year:'numeric'})}`;
+    }
+
+    // ── Render everything ──────────────────────────────────────
+    applyFilters();
+    renderLeagueTable();
+    populatePickers();
+
+  } catch (err) {
+    console.error(err);
+    showError(err.message);
+  }
+}
+
+// Placeholder so the rest of the code compiles before data loads
+// (renderAll and renderLeagueTable guard against empty arrays)
+const CLUBS_PLACEHOLDER = [];
+
+// ── LEGACY STUB — kept so no inline onclick breaks ────────────
+// The real clubs array is populated by loadAllData() above.
+const _clubs_unused = [
+  {
+    name:"Arsenal", status:"green", statusLabel:"Free to Spend", spendRange:"£80m–£130m",
+    psrUsed:18, revenue:"£617m", wageRatio:"62%", mustSell:false,
+    verdict:"Record revenue and a modest £17.7m reported loss gives Arteta real firepower. A midfield backup for Ødegaard is the priority after injuries. Summer spending likely to focus on one marquee signing plus depth.",
+    rumours:[
+      {player:"Anthony Gordon",direction:"in",detail:"Arsenal leading Liverpool and Man United in the race for the Newcastle winger. A fee around £75m is expected. Gordon is said to be open to a London move.",source:"The Sun / ESPN",heat:3,sources:3,recency:"this week"},
+      {player:"Francesco Pio Esposito",direction:"in",detail:"FootballTransfers report Arsenal have keen interest in the Inter striker. The club would prefer a loan-to-buy structure initially.",source:"FootballTransfers",heat:2,sources:1,recency:"last week"},
+      {player:"Kai Havertz",direction:"out",detail:"Bayern Munich have registered interest with Arsenal reportedly open to a sale if a £65m+ offer arrives. Injury record and tactical fit are cited reasons for a potential exit.",source:"CaughtOffside",heat:2,sources:2,recency:"this week"}
+    ]
+  },
+  {
+    name:"Manchester City", status:"green", statusLabel:"Free to Spend", spendRange:"£100m–£200m+",
+    psrUsed:10, revenue:"£715m", wageRatio:"58%", mustSell:false,
+    verdict:"Highest revenue in the league and consistent profits give City an enormous buffer. Signed Antoine Semenyo from Bournemouth in January. Summer window expected to focus on long-term structural targets.",
+    rumours:[
+      {player:"Omar Marmoush",direction:"out",detail:"Barcelona targeting the City forward and believe he can be signed for under €75m. Signed in January 2025 but has not nailed down a regular starting spot.",source:"CaughtOffside / ESPN",heat:2,sources:2,recency:"this week"},
+      {player:"Antoine Semenyo",direction:"in",detail:"Confirmed January 2026 signing from Bournemouth for £62.5m. Adds direct pace and power to City's attack.",source:"ESPN / Sky Sports",heat:3,sources:4,recency:"confirmed Jan 2026"},
+      {player:"Yan Diomande",direction:"in",detail:"Liverpool lead the race but City are also monitoring the Sporting midfielder. Asking price is at least €100m.",source:"CaughtOffside",heat:1,sources:1,recency:"last week"}
+    ]
+  },
+  {
+    name:"Liverpool", status:"green", statusLabel:"Free to Spend", spendRange:"£80m–£120m",
+    psrUsed:22, revenue:"£594m", wageRatio:"60%", mustSell:false,
+    verdict:"Champions League income confirmed and a lean January keeps Liverpool's summer budget healthy. Slot's squad is largely settled — a striker and defensive cover are understood to be priorities.",
+    rumours:[
+      {player:"Yan Diomande",direction:"in",detail:"Liverpool described as having done 'the most work' on the Sporting midfielder. Long-term midfield target with an asking price of at least €100m.",source:"CaughtOffside",heat:3,sources:2,recency:"this week"},
+      {player:"Anthony Gordon",direction:"in",detail:"Liverpool among the clubs chasing Newcastle's Gordon alongside Arsenal. The Magpies insist he is not for sale but a £75m+ offer may force the issue.",source:"ESPN / TNT Sports",heat:3,sources:3,recency:"this week"},
+      {player:"Giorgi Mamardashvili",direction:"out",detail:"Backup goalkeeper seriously considering requesting a summer loan after failing to displace Alisson. A significant fee paid at signing makes a permanent exit unlikely.",source:"TEAMtalk",heat:2,sources:1,recency:"last week"}
+    ]
+  },
+  {
+    name:"Chelsea", status:"green", statusLabel:"Free to Spend", spendRange:"£50m–£100m",
+    psrUsed:35, revenue:"£545m", wageRatio:"79%", mustSell:false,
+    verdict:"A rare £128m profit transformed Chelsea's balance sheet. January was quiet by design — Maresca confirmed the focus shifts to summer 2026 and 2027. Several fringe players still to be cleared out.",
+    rumours:[
+      {player:"Raheem Sterling",direction:"out",detail:"Sterling remains in the 'bomb squad' seeking a London-based move. Wages are proving a significant obstacle for potential suitors in January and beyond.",source:"Sky Sports / ESPN",heat:2,sources:3,recency:"this week"},
+      {player:"Murillo",direction:"in",detail:"Chelsea leading the race for the Nottingham Forest CB with extensive groundwork over 12 months. A summer bid over £60m is expected. Man United and Arsenal also monitoring.",source:"TEAMtalk / ESPN",heat:3,sources:3,recency:"this week"},
+      {player:"Liam Delap",direction:"out",detail:"Chelsea willing to let Delap leave with Everton among the interested clubs. Injury and competition limiting his development at Stamford Bridge.",source:"Football Insider",heat:2,sources:1,recency:"last week"}
+    ]
+  },
+  {
+    name:"Tottenham", status:"green", statusLabel:"Free to Spend", spendRange:"£80m–£120m",
+    psrUsed:25, revenue:"£480m", wageRatio:"64%", mustSell:false,
+    verdict:"Stadium costs excluded from PSR give Spurs a structural advantage. Frank has stabilised the squad after a turbulent season — summer window expected to focus on quality width and midfield depth.",
+    rumours:[
+      {player:"Serhou Guirassy",direction:"in",detail:"Spurs among clubs tracking the Dortmund striker who is under contract until 2028. A move would require a significant fee but fits Frank's direct style.",source:"CaughtOffside",heat:2,sources:2,recency:"last week"},
+      {player:"Micky van de Ven",direction:"out",detail:"Contract talks on hold with no agreement close. Several European clubs monitoring ahead of a potentially big-money summer exit.",source:"TransferFeed",heat:2,sources:2,recency:"this week"},
+      {player:"Dusan Vlahovic",direction:"in",detail:"Spurs one of several clubs linked with the Juventus striker who is out of contract in summer 2026. A free would suit Spurs' wage structure.",source:"TEAMtalk",heat:1,sources:3,recency:"last week"}
+    ]
+  },
+  {
+    name:"Brighton", status:"green", statusLabel:"Free to Spend", spendRange:"£60m–£100m",
+    psrUsed:15, revenue:"£320m", wageRatio:"67%", mustSell:false,
+    verdict:"One of the cleanest PSR positions in the league. Pascal Gross returned from Dortmund in January. Summer focus on replacing outgoing talent at peak value while maintaining the academy pipeline.",
+    rumours:[
+      {player:"Bart Verbruggen",direction:"out",detail:"Chelsea and Spurs both interested in the Brighton goalkeeper according to TEAMtalk. Brighton will demand a premium fee for a player considered a long-term No.1.",source:"TEAMtalk",heat:3,sources:2,recency:"this week"},
+      {player:"Carl Rushworth",direction:"out",detail:"Manchester United linked with the goalkeeper who has impressed across multiple loan spells. Brighton open to a sale if the right offer arrives.",source:"CaughtOffside",heat:2,sources:1,recency:"last week"}
+    ]
+  },
+  {
+    name:"Aston Villa", status:"amber", statusLabel:"Limited Headroom", spendRange:"£10m–£30m",
+    psrUsed:82, revenue:"£310m", wageRatio:"76%", mustSell:true,
+    verdict:"Fined £9.5m by UEFA for breaching the 80% wages-to-revenue limit. Harvey Elliott frozen out and expected to return to Liverpool. Sales are required before meaningful incomings.",
+    rumours:[
+      {player:"Harvey Elliott",direction:"out",detail:"The Liverpool loanee has been frozen out by Emery and is expected to return to Anfield. Liverpool have no recall option but the situation appears untenable.",source:"ESPN / Sky Sports",heat:3,sources:3,recency:"this week"},
+      {player:"Igor Thiago",direction:"in",detail:"Villa have long-standing interest in the Brentford forward but cannot pursue without a significant departure first. A summer move depends entirely on outgoings.",source:"ESPN",heat:2,sources:1,recency:"last week"},
+      {player:"Ross Barkley",direction:"out",detail:"Barkley's contract expires in 2026 and Villa are not expected to renew. Several clubs monitoring on a pre-contract basis from January 1.",source:"TNT Sports",heat:2,sources:1,recency:"last month"}
+    ]
+  },
+  {
+    name:"Newcastle", status:"amber", statusLabel:"Limited Headroom", spendRange:"£20m–£50m",
+    psrUsed:72, revenue:"£340m", wageRatio:"72%", mustSell:true,
+    verdict:"Sold Anderson and Minteh to scrape the last PSR cycle, then spent heavily again. Anthony Gordon linked with a summer exit — any departure would unlock significant headroom for Howe to reinvest.",
+    rumours:[
+      {player:"Anthony Gordon",direction:"out",detail:"Arsenal leading the race at £75m despite Newcastle insisting he is not for sale. Gordon's attitude amid sustained interest is being closely monitored.",source:"ESPN / TNT Sports",heat:3,sources:4,recency:"this week"},
+      {player:"Hugo Bueno",direction:"in",detail:"Newcastle have been approached about the Wolves left back with his agent making contact. A potential summer move is being evaluated.",source:"Football Insider",heat:1,sources:1,recency:"last week"}
+    ]
+  },
+  {
+    name:"Manchester United", status:"amber", statusLabel:"Limited Headroom", spendRange:"£30m–£60m",
+    psrUsed:68, revenue:"£493m", wageRatio:"82%", mustSell:false,
+    verdict:"INEOS rebuilding the financial structure but an eye-watering wage bill remains. Casemiro targeting an MLS exit in summer. Amorim's high-energy press requires further squad investment to be sustainable.",
+    rumours:[
+      {player:"Casemiro",direction:"out",detail:"Confirmed as targeting an MLS move when he leaves as a free agent in summer. United hold an option to extend but are not expected to use it.",source:"CaughtOffside / ESPN",heat:3,sources:3,recency:"confirmed"},
+      {player:"Ibrahim Sangaré",direction:"in",detail:"Linked as a Casemiro replacement according to GiveMeSport. The Brighton midfielder suits Amorim's pressing system and is valued at around £40m.",source:"GiveMeSport",heat:2,sources:1,recency:"last week"},
+      {player:"Kobbie Mainoo",direction:"out",detail:"Arsenal reportedly interested if they cannot secure adequate cover for Ødegaard on loan. United would only sell if a quality replacement is already secured.",source:"ESPN",heat:1,sources:1,recency:"last week"}
+    ]
+  },
+  {
+    name:"Nottingham Forest", status:"amber", statusLabel:"Limited Headroom", spendRange:"£15m–£35m",
+    psrUsed:74, revenue:"£195m", wageRatio:"78%", mustSell:false,
+    verdict:"Europa Conference League income is welcome but increases squad depth demands. Murillo linked with a big summer exit that would free up significant headroom. Careful wage and amortisation management remains critical.",
+    rumours:[
+      {player:"Murillo",direction:"out",detail:"Chelsea leading with extensive groundwork done over 12 months. Man United and Arsenal also monitoring. A bid over £60m expected to be submitted this summer.",source:"TEAMtalk / ESPN",heat:3,sources:3,recency:"this week"},
+      {player:"Squad depth additions",direction:"in",detail:"Forest need reinforcements across midfield for the demands of conference league football. Nuno's side can no longer rely solely on deep defensive blocks.",source:"Premier League / The Athletic",heat:1,sources:1,recency:"last month"}
+    ]
+  },
+  {
+    name:"West Ham", status:"amber", statusLabel:"Limited Headroom", spendRange:"£25m–£45m",
+    psrUsed:55, revenue:"£298m", wageRatio:"74%", mustSell:false,
+    verdict:"Signed Castellanos and Pablo Felipe in January while selling Luis Guilherme to Sporting. Effectively debt-free after loan repayment. European exit reduces income — summer spending must be targeted.",
+    rumours:[
+      {player:"Axel Disasi",direction:"in",detail:"Arrived on loan from Chelsea in January after being frozen out at Stamford Bridge. West Ham keen to explore a permanent deal if he continues to impress.",source:"ESPN / Sky Sports",heat:2,sources:2,recency:"confirmed Jan 2026"},
+      {player:"Darwin Nunez",direction:"in",detail:"TEAMtalk report Nunez is unhappy at Al-Hilal and preparing to return to England. West Ham among clubs mentioned though Liverpool hold a buy-back option.",source:"TEAMtalk",heat:1,sources:1,recency:"last week"}
+    ]
+  },
+  {
+    name:"Crystal Palace", status:"green", statusLabel:"Free to Spend", spendRange:"£40m–£70m",
+    psrUsed:30, revenue:"£220m", wageRatio:"68%", mustSell:false,
+    verdict:"Eze sold to Arsenal for £60m. Guehi sold to Man City in January for £20m. Palace successfully monetised both assets. Rebuilding the defence is now the clear priority heading into the summer window.",
+    rumours:[
+      {player:"Sacha Boey",direction:"in",detail:"Crystal Palace among clubs showing interest in the Bayern right back who could leave if a suitable offer arrives this summer.",source:"ESPN",heat:1,sources:1,recency:"last week"},
+      {player:"Defensive reinforcements",direction:"in",detail:"Palace need at least two defensive starters after losing Guehi and Andersen in recent windows. Glasner's system demands organised, ball-playing centre backs.",source:"Sky Sports",heat:2,sources:2,recency:"this week"}
+    ]
+  },
+  {
+    name:"Brentford", status:"green", statusLabel:"Free to Spend", spendRange:"£40m–£65m",
+    psrUsed:8, revenue:"£212m", wageRatio:"71%", mustSell:false,
+    verdict:"Among the safest PSR positions in the division. Norgaard sold to Arsenal in the summer. A defensive midfielder is the identified rebuild priority. Smart, data-driven recruitment model remains intact.",
+    rumours:[
+      {player:"Vitaly Janelt",direction:"out",detail:"On course to leave in 2026 when his contract expires. Brentford are actively scouting a long-term replacement and will not stand in his way.",source:"Sky Sports",heat:2,sources:1,recency:"last month"},
+      {player:"Almugera Kabar",direction:"in",detail:"Brentford heavily linked with the Dortmund left back. Fits the profile of young, high-ceiling player the club consistently targets.",source:"ESPN",heat:2,sources:2,recency:"last week"}
+    ]
+  },
+  {
+    name:"Fulham", status:"amber", statusLabel:"Limited Headroom", spendRange:"£20m–£40m",
+    psrUsed:58, revenue:"£200m", wageRatio:"73%", mustSell:false,
+    verdict:"Steady mid-table revenues limit ambition. January saw Adama Traoré arrive from West Ham. Focused, value-driven recruitment expected — pace in wide areas is the identified tactical need.",
+    rumours:[
+      {player:"Ricardo Pepi",direction:"in",detail:"Fulham remain interested in the PSV striker with the Dutch club willing to cooperate on a summer deal. Addresses the pace and directness Silva's system needs.",source:"TransferFeed",heat:2,sources:1,recency:"last week"},
+      {player:"Tyrique George",direction:"in",detail:"George nearly joined Fulham on deadline day in summer 2025 before Chelsea pulled the plug. Renewed interest expected in summer 2026 when the player seeks a permanent move.",source:"Sky Sports / ESPN",heat:2,sources:2,recency:"last month"}
+    ]
+  },
+  {
+    name:"Wolves", status:"amber", statusLabel:"Limited Headroom", spendRange:"£15m–£30m",
+    psrUsed:65, revenue:"£195m", wageRatio:"77%", mustSell:false,
+    verdict:"Over £100m in player sales has offset significant losses. Larsen sold to Crystal Palace in January. Squad depth is thin — another window of careful, targeted trading is required before real ambition is possible.",
+    rumours:[
+      {player:"Hugo Bueno",direction:"out",detail:"Newcastle have been approached about the left back by his agent. A sale would free up wages. Wolves have positional cover making a departure viable.",source:"Football Insider",heat:2,sources:1,recency:"last week"}
+    ]
+  },
+  {
+    name:"Bournemouth", status:"amber", statusLabel:"Limited Headroom", spendRange:"£20m–£40m",
+    psrUsed:48, revenue:"£180m", wageRatio:"70%", mustSell:false,
+    verdict:"Sold Semenyo to Man City for £62.5m and Kerkez to Liverpool in summer. A loan write-off previously helped stabilise finances. Iraola has built impressively — some headroom exists for targeted summer additions.",
+    rumours:[
+      {player:"Antoine Semenyo",direction:"out",detail:"Sold to Manchester City in January 2026 for £62.5m — a significant profit. A key part of Bournemouth's PSR management strategy.",source:"ESPN / Sky Sports",heat:3,sources:4,recency:"confirmed Jan 2026"},
+      {player:"Goalkeeper target",direction:"in",detail:"Bournemouth looking to add competition for No.1 spot after signing Petrovic from Chelsea. An experienced back-up is understood to be on the shortlist.",source:"Sky Sports",heat:1,sources:1,recency:"last month"}
+    ]
+  },
+  {
+    name:"Everton", status:"red", statusLabel:"Must Sell First", spendRange:"£0 (must sell)",
+    psrUsed:90, revenue:"£190m", wageRatio:"84%", mustSell:true,
+    verdict:"Two PSR points deductions. £142m pre-tax losses over two years. Friedkin acquisition helps but operating losses are not exempt. Any summer incomings are entirely dependent on significant confirmed sales first.",
+    rumours:[
+      {player:"Liam Delap",direction:"in",detail:"Chelsea willing to let Delap leave and Everton are interested. A loan-to-buy structure would suit Everton's tight financial constraints this window.",source:"Football Insider",heat:2,sources:1,recency:"last week"},
+      {player:"Ashley Young",direction:"out",detail:"Released at end of contract as Everton restructure their wage bill to meet PSR obligations. One of several senior departures expected.",source:"Premier League",heat:3,sources:3,recency:"confirmed"}
+    ]
+  },
+  {
+    name:"Ipswich Town", status:"amber", statusLabel:"Limited Headroom", spendRange:"£10m–£25m",
+    psrUsed:60, revenue:"£150m", wageRatio:"80%", mustSell:false,
+    verdict:"Spent heavily after promotion to stay competitive. EFL history means a lower PSR cap applied. Survival first — loan deals and smart value recruitment are the only realistic options this window.",
+    rumours:[
+      {player:"Tyrique George",direction:"in",detail:"Arrived on loan from Chelsea in January. Ipswich keen to extend or make permanent if they retain Premier League status. George has impressed since arriving.",source:"NBC Sports",heat:2,sources:1,recency:"confirmed Jan 2026"}
+    ]
+  },
+  {
+    name:"Leicester City", status:"red", statusLabel:"Must Sell First", spendRange:"£0 (must sell)",
+    psrUsed:94, revenue:"£160m", wageRatio:"85%", mustSell:true,
+    verdict:"Avoided a breach only on a technicality post-promotion. EFL history (£83m cap) left almost no headroom. Must reduce the wage bill substantially before any summer incomings can be considered.",
+    rumours:[
+      {player:"Squad restructure",direction:"out",detail:"Leicester undertaking a broad squad rebuild. Several players signed during the Championship promotion campaign are surplus to requirements and must be moved on.",source:"Sky Sports",heat:2,sources:2,recency:"this week"}
+    ]
+  },
+  {
+    name:"Southampton", status:"red", statusLabel:"Must Sell First", spendRange:"£0 (must sell)",
+    psrUsed:88, revenue:"£130m", wageRatio:"86%", mustSell:true,
+    verdict:"Relegated and facing severe PSR constraints. Revenue collapse following relegation makes the squad unaffordable at current wage levels. Wholesale restructuring is a regulatory necessity, not a choice.",
+    rumours:[
+      {player:"Full squad rebuild",direction:"out",detail:"Southampton facing a near-complete squad overhaul following relegation. Premier League wages are incompatible with Championship PSR thresholds — most senior players must leave.",source:"Sky Sports",heat:3,sources:3,recency:"this week"}
+    ]
+  }
+]; // end _clubs_unused (legacy stub — not used at runtime)
+
+// ── HELPERS ──
+function heatData(score) {
+  if (score===3) return {tag:'Hot', cls:'hot', flames:3};
+  if (score===2) return {tag:'Warm',cls:'warm',flames:2};
+  return                {tag:'Cool',cls:'cool',flames:1};
+}
+
+function buildHeat(r) {
+  // Confirmed/denied rumours get a special badge instead of flames
+  if (r.status === 'confirmed') {
+    return `<div class="heat-widget">
+      <div class="heat-tag" style="background:rgba(0,230,118,.12);color:var(--green);font-size:10px;padding:4px 10px;border-radius:100px;font-weight:700;letter-spacing:.5px;text-transform:uppercase;white-space:nowrap;">✓ Confirmed</div>
+      <div class="heat-meta" style="margin-top:5px;">
+        <div class="heat-meta-row">📰 ${r.sources} source${r.sources!==1?'s':''}</div>
+        <div class="heat-meta-row">🕐 ${r.recency}</div>
+      </div>
+    </div>`;
+  }
+  if (r.status === 'denied') {
+    return `<div class="heat-widget">
+      <div class="heat-tag" style="background:rgba(255,61,87,.12);color:var(--red);font-size:10px;padding:4px 10px;border-radius:100px;font-weight:700;letter-spacing:.5px;text-transform:uppercase;white-space:nowrap;">✗ Denied</div>
+      <div class="heat-meta" style="margin-top:5px;">
+        <div class="heat-meta-row">📰 ${r.sources} source${r.sources!==1?'s':''}</div>
+        <div class="heat-meta-row">🕐 ${r.recency}</div>
+      </div>
+    </div>`;
+  }
+  const {tag,cls,flames} = heatData(r.heat);
+  const fl = [1,2,3].map(i=>`<span class="fl${i<=flames?' lit':''}">${'🔥'}</span>`).join('');
+  return `<div class="heat-widget">
+    <div class="heat-lbl-top">Heat</div>
+    <div class="heat-flames">${fl}</div>
+    <div class="heat-tag ${cls}">${tag}</div>
+    <div class="heat-meta">
+      <div class="heat-meta-row">📰 ${r.sources} source${r.sources!==1?'s':''}</div>
+      <div class="heat-meta-row">🕐 ${r.recency}</div>
+    </div>
+  </div>`;
+}
+
+function buildRumoursPanel(club) {
+  if (!club.rumours||!club.rumours.length) return `<div class="no-rumours">No active rumours at this time.</div>`;
+  const items = club.rumours.map((r,i)=>`
+    <div class="rumour-item" style="animation-delay:${i*55}ms">
+      <div>
+        <div class="r-dir ${r.direction==='in'?'in':'out'}">${r.direction==='in'?'▲ Incoming':'▼ Outgoing'}</div>
+        <div class="r-player">${r.player}</div>
+        <div class="r-detail">${r.detail}</div>
+        <span class="r-source">↗ ${r.source}</span>
+      </div>
+      ${buildHeat(r)}
+    </div>`).join('');
+  return `<div class="rumour-list">${items}</div>
+    <div class="rumour-footer">Heat reflects reporting volume and source credibility — not confirmed transfers. Always verify with original sources.</div>`;
+}
+
+function renderCard(club, delay) {
+  const c = club.status;
+  const pct = Math.min(club.psrUsed,100);
+  const rc = club.rumours ? club.rumours.length : 0;
+  const id = club.name.replace(/\s+/g,'_');
+  const badgeUrl = badges[club.name] || '';
+  const colours = clubColours[club.name] || ['#1e1e2e','#0f0f1a'];
+  const grad = `linear-gradient(135deg, ${colours[0]}cc 0%, ${colours[1]}cc 100%)`;
+
+  return `
+  <div class="club-card ${c}" data-status="${c}" data-name="${club.name.toLowerCase()}" style="animation-delay:${delay}ms">
+
+    <div class="card-badge-wrap">
+      <div class="card-badge-bg" style="background:${grad}"></div>
+      <img class="card-badge-img"
+           src="${badgeUrl}"
+           alt="${club.name} badge"
+           onerror="this.classList.add('errored')"
+           loading="lazy" />
+      <div style="position:relative;z-index:2;text-align:right">
+        <div class="card-badge-name">${club.name}</div>
+        <div class="card-badge-sub">Premier League · 2025/26</div>
+      </div>
+    </div>
+
+    <div class="tab-bar">
+      <button class="tab-btn active" onclick="switchTab('${id}','fin',this)">Financials</button>
+      <button class="tab-btn" onclick="switchTab('${id}','rum',this)">Rumours${rc ? `<span class="tab-count">${rc}</span>` : ''}
+      </button>
+    </div>
+
+    <div class="tab-panel active" id="${id}_fin">
+      ${club.mustSell ? '<div class="must-sell-tag">⚡ Sales Required First</div>' : ''}
+      <div class="card-header">
+        <div>
+          <div class="club-name">${club.name}</div>
+          <div class="club-sub">PSR Status · 2025/26</div>
+        </div>
+        <div class="status-badge ${c}"><div class="sdot"></div>${club.statusLabel}</div>
+      </div>
+      <div class="spend-label">Est. Transfer Headroom</div>
+      <div class="spend-range ${c}">${club.spendRange}</div>
+      <div class="psr-row">
+        <div class="psr-head"><div class="psr-lbl">PSR Limit Used</div><div class="psr-val">~${club.psrUsed}%</div></div>
+        <div class="psr-track"><div class="psr-fill ${c}" style="width:${pct}%"></div></div>
+      </div>
+      <div class="metrics-row">
+        <div class="metric-box"><div class="metric-box-lbl">Annual Revenue</div><div class="metric-box-val">${club.revenue}</div></div>
+        <div class="metric-box"><div class="metric-box-lbl">Wage / Revenue</div><div class="metric-box-val">${club.wageRatio}</div></div>
+      </div>
+      <div class="verdict">${club.verdict}</div>
+    </div>
+
+    <div class="tab-panel" id="${id}_rum">
+      ${buildRumoursPanel(club)}
+    </div>
+  </div>`;
+}
+
+function switchTab(id, tab, btn) {
+  const card = btn.closest('.club-card');
+  card.querySelectorAll('.tab-btn').forEach(b=>b.classList.remove('active'));
+  card.querySelectorAll('.tab-panel').forEach(p=>p.classList.remove('active'));
+  btn.classList.add('active');
+  document.getElementById(`${id}_${tab}`).classList.add('active');
+}
+
+function renderAll(filtered) {
+  const grid = document.getElementById('clubsGrid');
+  if (!filtered.length) {
+    grid.innerHTML='<div class="empty-state">No clubs match your filter.</div>';
+    document.getElementById('countNum').textContent='0';
+    return;
+  }
+  grid.innerHTML = filtered.map((c,i)=>renderCard(c,i*35)).join('');
+  document.getElementById('countNum').textContent = filtered.length;
+}
+
+let currentFilter='all', currentSearch='';
+
+function filterCards(status,btn) {
+  currentFilter=status;
+  document.querySelectorAll('.filter-btn').forEach(b=>b.classList.remove('active'));
+  btn.classList.add('active');
+  applyFilters();
+}
+
+function searchCards(query) {
+  currentSearch=query.toLowerCase().trim();
+  applyFilters();
+}
+
+function applyFilters() {
+  let f = clubs;
+  if (currentFilter !== 'all') f = f.filter(c => c.status === currentFilter);
+  if (currentSearch) f = f.filter(c => c.name.toLowerCase().includes(currentSearch));
+  renderAll(f);
+}
+
+// finData is now populated by loadAllData() from Supabase.
+// The hardcoded array has been removed. Analytics renders after data loads.
+
+let currentSortKey = 'revenue';
+
+function fmt(v, decimals=0) {
+  if (v === null || v === undefined) return '—';
+  const abs = Math.abs(v);
+  const str = abs.toFixed(decimals);
+  return (v < 0 ? '-' : '') + '£' + str + 'm';
+}
+
+function fmtPL(v) {
+  if (v === null || v === undefined) return '—';
+  const cls = v >= 0 ? 'lt-pos' : 'lt-neg';
+  return `<span class="${cls}">${v >= 0 ? '+' : ''}${fmt(v)}</span>`;
+}
+
+function fmtNT(v) {
+  if (v === null || v === undefined) return '—';
+  const cls = v >= 0 ? 'lt-pos' : 'lt-neg';
+  const label = v >= 0 ? `+${fmt(v)}` : fmt(v);
+  return `<span class="${cls}">${label}</span>`;
+}
+
+function estMark(d, key) {
+  return d.est && d.est[key] ? '<sup class="lt-est">ᵉ</sup>' : '';
+}
+
+function sortTable(key, btn) {
+  currentSortKey = key;
+  document.querySelectorAll('.lt-sort-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  renderLeagueTable();
+}
+
+function renderLeagueTable() {
+  const key = currentSortKey;
+  const sorted = [...finData].sort((a,b) => {
+    // For profit/loss and net transfer — higher is better
+    return b[key] - a[key];
+  });
+
+  const maxVal = Math.max(...sorted.map(d => Math.abs(d[key])));
+
+  const body = document.getElementById('leagueTableBody');
+  body.innerHTML = sorted.map((d, i) => {
+    const barPct = maxVal > 0 ? Math.round((Math.abs(d[key]) / maxVal) * 100) : 0;
+    const barColor = key === 'opProfit' || key === 'netTransfer'
+      ? (d[key] >= 0 ? 'var(--green)' : 'var(--red)')
+      : key === 'debt' ? 'var(--red)' : 'var(--green)';
+
+    return `<tr>
+      <td>${i+1}</td>
+      <td>
+        <div class="lt-club-cell">
+          <img class="lt-badge" src="${badges[d.name]||''}" alt="" onerror="this.style.display='none'">
+          <span class="lt-club-name">${d.name}</span>
+        </div>
+      </td>
+      <td>${fmt(d.revenue)}</td>
+      <td>${fmt(d.broadcast)}${estMark(d,'broadcast')}</td>
+      <td>${fmt(d.matchday)}${estMark(d,'matchday')}</td>
+      <td>${fmt(d.commercial)}${estMark(d,'commercial')}</td>
+      <td>${fmt(d.wages)}</td>
+      <td>${fmtNT(d.netTransfer)}</td>
+      <td>${fmtPL(d.opProfit)}</td>
+      <td><span class="lt-neg">${fmt(d.debt)}</span></td>
+      <td>
+        <div class="lt-bar-wrap">
+          <div class="lt-bar-track"><div class="lt-bar-fill" style="width:${barPct}%;background:${barColor}"></div></div>
+          <span class="lt-bar-val">${fmt(d[key])}</span>
+        </div>
+      </td>
+    </tr>`;
+  }).join('');
+}
+
+// ── HEAD TO HEAD ────────────────────────────────────────────────
+function populatePickers() {
+  const names = finData.map(d => d.name).sort();
+  ['pickerA','pickerB'].forEach(id => {
+    const sel = document.getElementById(id);
+    names.forEach(n => {
+      const opt = document.createElement('option');
+      opt.value = n; opt.textContent = n;
+      sel.appendChild(opt);
+    });
+  });
+}
+
+const H2H_METRICS = [
+  { key:'broadcast',   label:'Broadcast Revenue',  color:'#448aff', higherBetter:true  },
+  { key:'matchday',    label:'Matchday Revenue',    color:'#00e676', higherBetter:true  },
+  { key:'commercial',  label:'Commercial Revenue',  color:'#ffab00', higherBetter:true  },
+  { key:'wages',       label:'Total Wages',         color:'#ff3d57', higherBetter:false },
+  { key:'netTransfer', label:'Net Transfer Spend',  color:'#7c4dff', higherBetter:true  },
+  { key:'opProfit',    label:'Operating Profit/Loss',color:'#00e676',higherBetter:true  },
+  { key:'debt',        label:'Total Debt',          color:'#ff3d57', higherBetter:false }
+];
+
+function renderH2H() {
+  const aName = document.getElementById('pickerA').value;
+  const bName = document.getElementById('pickerB').value;
+  if (!aName || !bName || aName === bName) {
+    document.getElementById('h2hContent').innerHTML =
+      '<div class="h2h-placeholder">Select two different clubs to compare.</div>';
+    return;
+  }
+  const A = finData.find(d => d.name === aName);
+  const B = finData.find(d => d.name === bName);
+  const coloursA = clubColours[aName] || ['#1e1e2e','#0f0f1a'];
+  const coloursB = clubColours[bName] || ['#1e1e2e','#0f0f1a'];
+
+  function clubHeader(d, cols) {
+    return `<div class="h2h-club-header" style="background:linear-gradient(135deg,${cols[0]}33,${cols[1]}33);border:1px solid ${cols[0]}44">
+      <img class="h2h-club-badge" src="${badges[d.name]||''}" alt="" onerror="this.style.display='none'">
+      <div>
+        <div class="h2h-club-name">${d.name}</div>
+        <div style="font-size:10px;color:rgba(255,255,255,.4);letter-spacing:1px;text-transform:uppercase;margin-top:2px;">Revenue: ${fmt(d.revenue)}</div>
+      </div>
+    </div>`;
+  }
+
+  function metricRows(d, other, isLeft) {
+    return H2H_METRICS.map(m => {
+      const val = d[m.key];
+      const otherVal = other[m.key];
+      const max = Math.max(Math.abs(val), Math.abs(otherVal), 1);
+      const pct = Math.round((Math.abs(val) / max) * 100);
+      const wins = m.higherBetter ? val > otherVal : val < otherVal;
+      const barColor = m.key === 'wages' || m.key === 'debt' ? 'var(--red)' :
+                       m.key === 'opProfit' || m.key === 'netTransfer'
+                         ? (val >= 0 ? 'var(--green)' : 'var(--red)')
+                         : m.color;
+      const valStr = (m.key === 'opProfit' || m.key === 'netTransfer')
+        ? (val >= 0 ? `+${fmt(val)}` : fmt(val))
+        : fmt(val);
+
+      return `<div class="h2h-row">
+        <div class="h2h-label">${m.label}</div>
+        <div class="h2h-bar-track"><div class="h2h-bar-fill" style="width:${pct}%;background:${barColor}"></div></div>
+        <div class="h2h-val${wins ? ' h2h-win' : ''}">${valStr}</div>
+      </div>`;
+    }).join('');
+  }
+
+  document.getElementById('h2hContent').innerHTML = `
+    <div class="h2h-grid">
+      <div>
+        ${clubHeader(A, coloursA)}
+        <div class="h2h-section-title">Financial Breakdown</div>
+        ${metricRows(A, B, true)}
+      </div>
+      <div>
+        ${clubHeader(B, coloursB)}
+        <div class="h2h-section-title">Financial Breakdown</div>
+        ${metricRows(B, A, false)}
+      </div>
+    </div>`;
+}
+
+// ── MODE SWITCHING ───────────────────────────────────────────────
+function setMode(mode, btn) {
+  document.querySelectorAll('.mode-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  document.getElementById('tableMode').style.display = mode === 'table' ? 'block' : 'none';
+  document.getElementById('h2hMode').style.display   = mode === 'h2h'   ? 'block' : 'none';
+}
+
+// ── INIT ─────────────────────────────────────────────────────────
+// Kick off the async data load. Everything else renders inside loadAllData().
+loadAllData();
+
+</script>
+</body>
+</html>
