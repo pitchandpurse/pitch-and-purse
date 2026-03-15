@@ -3,7 +3,7 @@ exports.handler = async function (event) {
   const SUPABASE_SERVICE_KEY = process.env.SUPABASE_SERVICE_KEY;
   const SUPABASE_ANON_KEY = process.env.SUPABASE_ANON_KEY;
 
-  const { table, method, match } = event.queryStringParameters || {};
+  const { table, method, match, prefer } = event.queryStringParameters || {};
 
   if (!table) {
     return { statusCode: 400, body: JSON.stringify({ error: 'Missing table parameter' }) };
@@ -22,8 +22,14 @@ exports.handler = async function (event) {
     'Content-Type': 'application/json',
   };
 
-  if (httpMethod === 'POST') headers['Prefer'] = 'return=representation';
-  if (httpMethod === 'PATCH') headers['Prefer'] = 'return=minimal';
+  // Handle Prefer header
+  if (prefer === 'upsert') {
+    headers['Prefer'] = 'resolution=merge-duplicates,return=minimal';
+  } else if (httpMethod === 'POST') {
+    headers['Prefer'] = 'return=representation';
+  } else if (httpMethod === 'PATCH') {
+    headers['Prefer'] = 'return=minimal';
+  }
 
   const fetchOptions = { method: httpMethod, headers };
   if (event.body) fetchOptions.body = event.body;
