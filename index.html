@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Pitch & Purse — PL Transfer Tracker</title>
+<title>Pitch & Purse — European Football Finance & Rumours</title>
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
 :root {
@@ -258,7 +258,7 @@ footer{position:relative;z-index:10;border-top:1px solid var(--border);padding:2
 <header>
   <div>
     <div class="logo">Pitch <span>&</span> Purse</div>
-    <div style="font-size:12px;color:var(--subtext);margin-top:5px;letter-spacing:.5px;">Premier League Transfer Tracker</div>
+    <div style="font-size:12px;color:var(--subtext);margin-top:5px;letter-spacing:.5px;">European Football Finance & Rumours</div>
   </div>
   <div class="hright">
     <span class="season">2025/26 Season</span>
@@ -393,27 +393,28 @@ function showError(msg) {
 }
 
 // ── STATIC REFERENCE DATA (never changes) ────────────────────
+const BADGE_BASE = 'https://mypiidduemhkiumuxahv.supabase.co/storage/v1/object/public/badges';
 const badges = {
-  "Arsenal":           "https://upload.wikimedia.org/wikipedia/en/5/53/Arsenal_FC.svg",
-  "Manchester City":   "https://upload.wikimedia.org/wikipedia/en/e/eb/Manchester_City_FC_badge.svg",
-  "Liverpool":         "https://upload.wikimedia.org/wikipedia/en/0/0c/Liverpool_FC.svg",
-  "Chelsea":           "https://upload.wikimedia.org/wikipedia/en/c/cc/Chelsea_FC.svg",
-  "Tottenham":         "https://upload.wikimedia.org/wikipedia/en/b/b4/Tottenham_Hotspur.svg",
-  "Manchester United": "https://upload.wikimedia.org/wikipedia/en/7/7a/Manchester_United_FC_crest.svg",
-  "Newcastle":         "https://upload.wikimedia.org/wikipedia/en/5/56/Newcastle_United_Logo.svg",
-  "Aston Villa":       "https://upload.wikimedia.org/wikipedia/en/9/9f/Aston_Villa_FC_crest_%282016%29.svg",
-  "Brighton":          "https://upload.wikimedia.org/wikipedia/en/f/fd/Brighton_%26_Hove_Albion_FC_logo.svg",
-  "West Ham":          "https://upload.wikimedia.org/wikipedia/en/c/c2/West_Ham_United_FC_logo.svg",
-  "Crystal Palace":    "https://upload.wikimedia.org/wikipedia/en/0/0c/Crystal_Palace_FC_logo_%282022%29.svg",
-  "Fulham":            "https://upload.wikimedia.org/wikipedia/en/e/eb/Fulham_FC_%28shield%29.svg",
-  "Brentford":         "https://upload.wikimedia.org/wikipedia/en/2/2a/Brentford_FC_crest.svg",
-  "Wolves":            "https://upload.wikimedia.org/wikipedia/en/f/fc/Wolverhampton_Wanderers.svg",
-  "Nottingham Forest": "https://upload.wikimedia.org/wikipedia/en/e/e5/Nottingham_Forest_F.C._logo.svg",
-  "Bournemouth":       "https://upload.wikimedia.org/wikipedia/en/e/e5/AFC_Bournemouth_%282013%29.svg",
-  "Everton":           "https://upload.wikimedia.org/wikipedia/en/7/7c/Everton_FC_logo.svg",
-  "Leicester City":    "https://upload.wikimedia.org/wikipedia/en/2/2d/Leicester_City_crest.svg",
-  "Ipswich Town":      "https://upload.wikimedia.org/wikipedia/en/4/43/Ipswich_Town.svg",
-  "Southampton":       "https://upload.wikimedia.org/wikipedia/en/c/c9/FC_Southampton.svg"
+  "Arsenal":           `${BADGE_BASE}/premier-league/arsenal.png`,
+  "Manchester City":   `${BADGE_BASE}/premier-league/manchester-city.png`,
+  "Liverpool":         `${BADGE_BASE}/premier-league/liverpool.png`,
+  "Chelsea":           `${BADGE_BASE}/premier-league/chelsea.png`,
+  "Tottenham":         `${BADGE_BASE}/premier-league/tottenham.png`,
+  "Manchester United": `${BADGE_BASE}/premier-league/manchester-united.png`,
+  "Newcastle":         `${BADGE_BASE}/premier-league/newcastle.png`,
+  "Aston Villa":       `${BADGE_BASE}/premier-league/aston-villa.png`,
+  "Brighton":          `${BADGE_BASE}/premier-league/brighton.png`,
+  "West Ham":          `${BADGE_BASE}/premier-league/west-ham.png`,
+  "Crystal Palace":    `${BADGE_BASE}/premier-league/crystal-palace.png`,
+  "Fulham":            `${BADGE_BASE}/premier-league/fulham.png`,
+  "Brentford":         `${BADGE_BASE}/premier-league/brentford.png`,
+  "Wolves":            `${BADGE_BASE}/premier-league/wolves.png`,
+  "Nottingham Forest": `${BADGE_BASE}/premier-league/nottingham-forest.png`,
+  "Bournemouth":       `${BADGE_BASE}/premier-league/bournemouth.png`,
+  "Everton":           `${BADGE_BASE}/premier-league/everton.png`,
+  "Leeds United":      `${BADGE_BASE}/premier-league/leeds-united.png`,
+  "Burnley":           `${BADGE_BASE}/premier-league/burnley.png`,
+  "Sunderland":        `${BADGE_BASE}/premier-league/sunderland.png`
 };
 
 const clubColours = {
@@ -434,9 +435,9 @@ const clubColours = {
   "Nottingham Forest": ["#DD0000","#1a1a1a"],
   "Bournemouth":       ["#DA291C","#1a1a1a"],
   "Everton":           ["#003399","#1a3a6b"],
-  "Leicester City":    ["#003090","#FDBE11"],
-  "Ipswich Town":      ["#3A64A3","#1a2e52"],
-  "Southampton":       ["#D71920","#130C0E"]
+  "Leeds United":      ["#1D428A","#FFCD00"],
+  "Burnley":           ["#6C1D45","#99D6EA"],
+  "Sunderland":        ["#EB172B","#1a1a1a"]
 };
 
 // ── RUNTIME STATE ─────────────────────────────────────────────
@@ -463,7 +464,7 @@ async function loadAllData() {
   try {
     // Parallel fetch — all three tables at once
     const [psrRows, rumourRows, analyticsRows, clubRows] = await Promise.all([
-      sbFetch('compliance_data',  `season=eq.2025%2F26&select=*`),
+      sbFetch('psr_data',  `season=eq.2025%2F26&select=*`),
       sbFetch('rumours_with_heat', `select=*&order=created_at.desc`),
       sbFetch('analytics', `financial_year=eq.FY2023%2F24&select=*`),
       sbFetch('clubs',     `select=*`)
