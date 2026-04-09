@@ -464,7 +464,7 @@ async function loadAllData() {
   try {
     // Parallel fetch — all three tables at once
     const [psrRows, rumourRows, analyticsRows, clubRows] = await Promise.all([
-      sbFetch('psr_data',  `season=eq.2025%2F26&select=*`),
+      sbFetch('compliance_data',  `season=eq.2025%2F26&select=*`),
       sbFetch('rumours_with_heat', `select=*&order=created_at.desc`),
       sbFetch('analytics', `financial_year=eq.FY2023%2F24&select=*`),
       sbFetch('clubs',     `select=*`)
