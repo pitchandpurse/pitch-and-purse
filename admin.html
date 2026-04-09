@@ -355,15 +355,16 @@ body{background:var(--bg);color:var(--text);font-family:'DM Sans',sans-serif;min
 
 <script>
 // ══════════════════════════════════════════════════════════════
-// SUPABASE CONFIG — reads only. Writes go through the Netlify
-// serverless proxy so the service role key never hits the client.
+// SUPABASE CONFIG — must match pl-transfer-tracker.html
 // ══════════════════════════════════════════════════════════════
 const SUPABASE_URL      = 'https://mypiidduemhkiumuxahv.supabase.co';
-const SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im15cGlpZGR1ZW1oa2l1bXV4YWh2Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzI5MDg0NDgsImV4cCI6MjA4ODQ4NDQ4fQ.nfgJ8_c5R7pUJyUzq6TXT2yNClmThyHpSxPqft7Qj3g';
+const SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im15cGlpZGR1ZW1oa2l1bXV4YWh2Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzI5MDg0NDgsImV4cCI6MjA4ODQ4NDQ0OH0.nfgJ8_c5R7pUJyUzq6TXT2yNClmThyHpSxPqft7Qj3g';
 
-// Service role key intentionally removed.
-// All writes are proxied through /.netlify/functions/supabase-proxy.
-const PROXY_URL = '/.netlify/functions/supabase-proxy';
+// !! IMPORTANT !!
+// The SERVICE ROLE KEY allows writes. This page must NEVER be
+// deployed publicly — keep it local or behind basic auth on your
+// hosting provider. Never commit this key to a public repo.
+const SUPABASE_SERVICE_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im15cGlpZGR1ZW1oa2l1bXV4YWh2Iiwicm9sZSI6InNlcnZpY2Vfcm9sZSIsImlhdCI6MTc3MjkwODQ0OCwiZXhwIjoyMDg4NDg0NDQ4fQ.mc3kaYV4vzQXCCg2C2C0t3XGtoN5PWVRyiGWur9dBrw';
 
 // ── SIMPLE LOCAL-ONLY PASSWORD ────────────────────────────────
 // This is a client-side gate only. The real security is:
@@ -403,29 +404,20 @@ async function sbRead(table, params = '') {
   return r.json();
 }
 
-// ── PROXY WRITE HELPER ────────────────────────────────────────
-// Routes all writes through the Netlify serverless function so the
-// Supabase service role key never touches the client.
-//
-// The proxy expects these query params:
-//   table  — Supabase table name                   (required)
-//   method — intended Supabase verb: POST or PATCH  (required)
-//   match  — PostgREST filter string, e.g id=eq.5  (optional)
-//   prefer — pass 'upsert' to trigger
-//             Prefer: resolution=merge-duplicates,return=minimal
-//             on the proxy side (for savePsr / saveAnalytics)
-async function sbWrite(method, table, body, match = '', prefer = '') {
-  let qs = `table=${encodeURIComponent(table)}&method=${encodeURIComponent(method)}`;
-  if (match)  qs += `&match=${encodeURIComponent(match)}`;
-  if (prefer) qs += `&prefer=${encodeURIComponent(prefer)}`;
-  const r = await fetch(`${PROXY_URL}?${qs}`, {
-    method: 'POST',   // always POST to the proxy itself
-    headers: { 'Content-Type': 'application/json' },
+async function sbWrite(method, table, body, match = '') {
+  const url = `${SUPABASE_URL}/rest/v1/${table}${match ? '?' + match : ''}`;
+  const r = await fetch(url, {
+    method,
+    headers: {
+      'apikey': SUPABASE_SERVICE_KEY,
+      'Authorization': `Bearer ${SUPABASE_SERVICE_KEY}`,
+      'Content-Type': 'application/json',
+      'Prefer': method === 'POST' ? 'return=representation' : 'return=minimal'
+    },
     body: JSON.stringify(body)
   });
   if (!r.ok) throw new Error(await r.text());
-  const text = await r.text();
-  return text ? JSON.parse(text) : null;
+  return method === 'POST' ? r.json() : null;
 }
 
 // ── TOAST ─────────────────────────────────────────────────────
@@ -441,7 +433,7 @@ const CLUBS = [
   'Arsenal','Manchester City','Liverpool','Chelsea','Tottenham',
   'Manchester United','Newcastle','Aston Villa','Brighton','West Ham',
   'Crystal Palace','Fulham','Brentford','Wolves','Nottingham Forest',
-  'Bournemouth','Everton','Leicester City','Ipswich Town','Southampton'
+  'Bournemouth','Everton','Leeds United','Burnley','Sunderland'
 ].sort();
 
 function populateClubSelects() {
@@ -621,7 +613,7 @@ async function loadPsrForClub() {
   const club = document.getElementById('psrClubSelect').value;
   if (!club) return;
   try {
-    const rows = await sbRead('psr_data', `club_name=eq.${encodeURIComponent(club)}&season=eq.2025%2F26`);
+    const rows = await sbRead('compliance_data', `club_name=eq.${encodeURIComponent(club)}&season=eq.2025%2F26`);
     const form = document.getElementById('psrForm');
     form.style.display = 'block';
     if (rows.length) {
@@ -655,8 +647,17 @@ async function savePsr() {
     verdict:      document.getElementById('psr-verdict').value.trim()
   };
   try {
-    // Upsert — routed through proxy with prefer=upsert
-    await sbWrite('POST', 'psr_data', payload, '', 'upsert');
+    // Upsert — insert or update on (club_name, season)
+    await fetch(`${SUPABASE_URL}/rest/v1/compliance_data`, {
+      method: 'POST',
+      headers: {
+        'apikey': SUPABASE_SERVICE_KEY,
+        'Authorization': `Bearer ${SUPABASE_SERVICE_KEY}`,
+        'Content-Type': 'application/json',
+        'Prefer': 'resolution=merge-duplicates,return=minimal'
+      },
+      body: JSON.stringify(payload)
+    });
     toast('✓ PSR data saved');
   } catch(e) {
     toast('Error: ' + e.message, 'error');
@@ -709,8 +710,16 @@ async function saveAnalytics() {
     debt:            parseFloat(document.getElementById('an-debt').value)
   };
   try {
-    // Upsert — routed through proxy with prefer=upsert
-    await sbWrite('POST', 'analytics', payload, '', 'upsert');
+    await fetch(`${SUPABASE_URL}/rest/v1/analytics`, {
+      method: 'POST',
+      headers: {
+        'apikey': SUPABASE_SERVICE_KEY,
+        'Authorization': `Bearer ${SUPABASE_SERVICE_KEY}`,
+        'Content-Type': 'application/json',
+        'Prefer': 'resolution=merge-duplicates,return=minimal'
+      },
+      body: JSON.stringify(payload)
+    });
     toast('✓ Analytics saved');
   } catch(e) {
     toast('Error: ' + e.message, 'error');
