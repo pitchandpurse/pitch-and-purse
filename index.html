@@ -392,30 +392,19 @@ function showError(msg) {
   document.getElementById('countNum').textContent = '0';
 }
 
-// ── STATIC REFERENCE DATA (never changes) ────────────────────
+// ── BADGE URL HELPER ─────────────────────────────────────────
+// Builds badge URL dynamically from club name + league.
+// Club name is lowercased and spaces replaced with dashes.
 const BADGE_BASE = 'https://mypiidduemhkiumuxahv.supabase.co/storage/v1/object/public/badges';
-const badges = {
-  "Arsenal":           `${BADGE_BASE}/premier-league/arsenal.png`,
-  "Manchester City":   `${BADGE_BASE}/premier-league/manchester-city.png`,
-  "Liverpool":         `${BADGE_BASE}/premier-league/liverpool.png`,
-  "Chelsea":           `${BADGE_BASE}/premier-league/chelsea.png`,
-  "Tottenham":         `${BADGE_BASE}/premier-league/tottenham.png`,
-  "Manchester United": `${BADGE_BASE}/premier-league/manchester-united.png`,
-  "Newcastle":         `${BADGE_BASE}/premier-league/newcastle.png`,
-  "Aston Villa":       `${BADGE_BASE}/premier-league/aston-villa.png`,
-  "Brighton":          `${BADGE_BASE}/premier-league/brighton.png`,
-  "West Ham":          `${BADGE_BASE}/premier-league/west-ham.png`,
-  "Crystal Palace":    `${BADGE_BASE}/premier-league/crystal-palace.png`,
-  "Fulham":            `${BADGE_BASE}/premier-league/fulham.png`,
-  "Brentford":         `${BADGE_BASE}/premier-league/brentford.png`,
-  "Wolves":            `${BADGE_BASE}/premier-league/wolves.png`,
-  "Nottingham Forest": `${BADGE_BASE}/premier-league/nottingham-forest.png`,
-  "Bournemouth":       `${BADGE_BASE}/premier-league/bournemouth.png`,
-  "Everton":           `${BADGE_BASE}/premier-league/everton.png`,
-  "Leeds United":      `${BADGE_BASE}/premier-league/leeds-united.png`,
-  "Burnley":           `${BADGE_BASE}/premier-league/burnley.png`,
-  "Sunderland":        `${BADGE_BASE}/premier-league/sunderland.png`
-};
+
+function badgeUrl(clubName, league) {
+  if (!clubName || !league) return '';
+  const slug = clubName.toLowerCase().replace(/\s+/g, '-');
+  return `${BADGE_BASE}/${league}/${slug}.png`;
+}
+
+// Legacy lookup kept for any stray references — dynamic function used at render time
+const badges = {};
 
 const clubColours = {
   "Arsenal":           ["#EF0107","#063672"],
@@ -489,6 +478,7 @@ async function loadAllData() {
 
     clubs = psrRows.map(p => ({
       name:        p.club_name,
+      league:      p.league,
       status:      p.status,
       statusLabel: p.status_label,
       spendRange:  p.spend_range,
@@ -792,9 +782,10 @@ function renderCard(club, delay) {
   const pct = Math.min(club.psrUsed,100);
   const rc = club.rumours ? club.rumours.length : 0;
   const id = club.name.replace(/\s+/g,'_');
-  const badgeUrl = badges[club.name] || '';
+  const url = badgeUrl(club.name, club.league);
   const colours = clubColours[club.name] || ['#1e1e2e','#0f0f1a'];
   const grad = `linear-gradient(135deg, ${colours[0]}cc 0%, ${colours[1]}cc 100%)`;
+  const leagueLabel = (club.league || '').replace(/-/g,' ').replace(/\b\w/g, l => l.toUpperCase());
 
   return `
   <div class="club-card ${c}" data-status="${c}" data-name="${club.name.toLowerCase()}" style="animation-delay:${delay}ms">
@@ -802,13 +793,13 @@ function renderCard(club, delay) {
     <div class="card-badge-wrap">
       <div class="card-badge-bg" style="background:${grad}"></div>
       <img class="card-badge-img"
-           src="${badgeUrl}"
+           src="${url}"
            alt="${club.name} badge"
            onerror="this.classList.add('errored')"
            loading="lazy" />
       <div style="position:relative;z-index:2;text-align:right">
         <div class="card-badge-name">${club.name}</div>
-        <div class="card-badge-sub">Premier League · 2025/26</div>
+        <div class="card-badge-sub">${leagueLabel} · 2025/26</div>
       </div>
     </div>
 
@@ -942,7 +933,7 @@ function renderLeagueTable() {
       <td>${i+1}</td>
       <td>
         <div class="lt-club-cell">
-          <img class="lt-badge" src="${badges[d.name]||''}" alt="" onerror="this.style.display='none'">
+          <img class="lt-badge" src="${badgeUrl(d.name, d.league)||''}" alt="" onerror="this.style.display='none'">
           <span class="lt-club-name">${d.name}</span>
         </div>
       </td>
@@ -1002,7 +993,7 @@ function renderH2H() {
 
   function clubHeader(d, cols) {
     return `<div class="h2h-club-header" style="background:linear-gradient(135deg,${cols[0]}33,${cols[1]}33);border:1px solid ${cols[0]}44">
-      <img class="h2h-club-badge" src="${badges[d.name]||''}" alt="" onerror="this.style.display='none'">
+      <img class="h2h-club-badge" src="${badgeUrl(d.name, d.league)||''}" alt="" onerror="this.style.display='none'">
       <div>
         <div class="h2h-club-name">${d.name}</div>
         <div style="font-size:10px;color:rgba(255,255,255,.4);letter-spacing:1px;text-transform:uppercase;margin-top:2px;">Revenue: ${fmt(d.revenue)}</div>
