@@ -117,6 +117,42 @@ main{position:relative;z-index:10;padding:28px 48px 72px;}
 .no-rumours{padding:24px 0;text-align:center;color:var(--subtext);font-size:13px;}
 .rumour-footer{margin-top:12px;padding-top:10px;border-top:1px solid var(--border);font-size:10px;color:var(--subtext);line-height:1.5;font-style:italic;}
 
+/* X POSTS */
+.x-section{margin-top:16px;padding-top:14px;border-top:1px solid var(--border);}
+.x-section-head{font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--subtext);margin-bottom:10px;display:flex;align-items:center;gap:6px;}
+.x-count{display:inline-flex;align-items:center;justify-content:center;min-width:16px;height:16px;border-radius:8px;background:rgba(255,255,255,.06);color:var(--subtext2);font-size:9px;font-weight:700;padding:0 5px;}
+.x-list{display:flex;flex-direction:column;gap:10px;}
+.x-post{display:block;text-decoration:none;color:inherit;background:var(--surface2);border:1px solid var(--border);border-radius:6px;padding:11px 12px;transition:border-color .15s,transform .15s;animation:fadeUp .25s ease both;}
+.x-post:hover{border-color:var(--border2);transform:translateY(-1px);}
+.x-post-head{display:flex;align-items:center;gap:8px;margin-bottom:7px;}
+.x-avatar{width:26px;height:26px;border-radius:50%;flex-shrink:0;background:var(--muted);}
+.x-avatar-fallback{background:linear-gradient(135deg,var(--muted),var(--border2));}
+.x-post-meta{flex:1;min-width:0;}
+.x-user{font-size:12px;font-weight:600;color:var(--text);line-height:1.1;}
+.x-time{font-size:10px;color:var(--subtext);font-family:'DM Mono',monospace;margin-top:2px;}
+.x-logo{font-size:14px;color:var(--subtext);opacity:.6;}
+.x-text{font-size:12px;line-height:1.45;color:var(--text);white-space:pre-wrap;word-break:break-word;margin-bottom:8px;}
+.x-engagement{display:flex;gap:14px;font-size:10px;color:var(--subtext);font-family:'DM Mono',monospace;}
+
+/* RUMOUR WIRE */
+.wire-hidden{display:none !important;}
+.wire-header{padding:24px 48px 6px;position:relative;z-index:10;}
+.wire-title{font-family:'Bebas Neue',sans-serif;font-size:32px;letter-spacing:2px;line-height:1;}
+.wire-title span{color:var(--green);}
+.wire-sub{font-size:12px;color:var(--subtext2);margin-top:6px;letter-spacing:.5px;}
+.wire-count{font-family:'DM Mono',monospace;font-size:11px;color:var(--subtext);padding:20px 48px 0;}
+.wire-count span{color:var(--green);}
+.wire-empty{padding:60px 48px;text-align:center;color:var(--subtext);font-size:13px;}
+.wire-grid{padding:16px 48px 72px;display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:12px;}
+.wire-grid .x-post{background:var(--surface);}
+.wire-league-chip{display:inline-block;font-size:9px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--subtext);border:1px solid var(--border);padding:2px 7px;border-radius:3px;margin-right:6px;margin-top:6px;}
+.wire-club-chip{display:inline-block;font-size:9px;font-weight:700;letter-spacing:1px;color:var(--green);background:rgba(0,230,118,.08);padding:2px 7px;border-radius:3px;margin-right:5px;margin-top:6px;}
+@media (max-width:768px){
+  .wire-header{padding:20px 16px 6px;}
+  .wire-count{padding:16px 16px 0;}
+  .wire-grid{padding:12px 16px 40px;}
+}
+
 /* HEAT WIDGET */
 .heat-widget{display:flex;flex-direction:column;align-items:center;gap:5px;flex-shrink:0;min-width:60px;}
 .heat-lbl-top{font-size:9px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--subtext);}
@@ -262,7 +298,7 @@ footer{position:relative;z-index:10;border-top:1px solid var(--border);padding:2
   </div>
   <div class="hright">
     <span class="season">2025/26 Season</span>
-    <span class="updated">Updated March 2026</span>
+    <span class="updated">Updated May 2026</span>
   </div>
 </header>
 
@@ -281,6 +317,7 @@ footer{position:relative;z-index:10;border-top:1px solid var(--border);padding:2
   <button class="filter-btn" onclick="filterCards('green',this)">🟢 Free to Spend</button>
   <button class="filter-btn" onclick="filterCards('amber',this)">🟡 Limited</button>
   <button class="filter-btn" onclick="filterCards('red',this)">🔴 Must Sell</button>
+  <button class="filter-btn" id="wireBtn" onclick="toggleRumourWire(this)" style="margin-left:auto">𝕏 Rumour Wire</button>
   <input class="search-box" type="text" placeholder="Search club…" oninput="searchCards(this.value)"/>
 </div>
 
@@ -294,6 +331,16 @@ footer{position:relative;z-index:10;border-top:1px solid var(--border);padding:2
   <div class="results-count"><span id="countNum">20</span> clubs shown</div>
   <div class="clubs-grid" id="clubsGrid"></div>
 </main>
+
+<!-- RUMOUR WIRE (hidden until toggled) -->
+<section id="rumourWire" class="wire-hidden">
+  <div class="wire-header">
+    <div class="wire-title">Rumour <span>Wire</span></div>
+    <div class="wire-sub">Automated transfer-rumour ingest from X, filtered to posts mentioning a top-5-league club. Verify with original sources.</div>
+  </div>
+  <div class="wire-count"><span id="wireCountNum">0</span> posts</div>
+  <div class="wire-grid" id="wireGrid"></div>
+</section>
 
 <!-- ANALYTICS SECTION -->
 <section class="analytics">
@@ -434,6 +481,7 @@ const clubColours = {
 // The hardcoded arrays below are removed — data is live.
 let clubs = [];
 let finData = [];
+let xPostRows = [];
 
 // ── AGE-DECAY RECENCY LABEL ───────────────────────────────────
 // Converts a DB timestamp into a human-readable recency string.
@@ -451,13 +499,24 @@ function recencyLabel(createdAt) {
 async function loadAllData() {
   showLoading();
   try {
-    // Parallel fetch — all three tables at once
-    const [psrRows, rumourRows, analyticsRows, clubRows] = await Promise.all([
+    // Parallel fetch — all four tables at once, plus X posts (soft-fails if table missing)
+    const [psrRows, rumourRows, analyticsRows, clubRows, xRows] = await Promise.all([
       sbFetch('compliance_data',  `season=eq.2025%2F26&select=*`),
       sbFetch('rumours_with_heat', `select=*&order=created_at.desc`),
       sbFetch('analytics', `financial_year=eq.FY2023%2F24&select=*`),
-      sbFetch('clubs',     `select=*`)
+      sbFetch('clubs',     `select=*`),
+      sbFetch('x_football_posts', `select=*&is_transfer_rumour=eq.true&order=created_at.desc&limit=500`).catch(() => [])
     ]);
+    xPostRows = Array.isArray(xRows) ? xRows : [];
+
+    // Group X posts by canonical club_name (from clubs_mentioned array)
+    const xPostsByClub = {};
+    xPostRows.forEach(p => {
+      (p.clubs_mentioned || []).forEach(c => {
+        if (!xPostsByClub[c]) xPostsByClub[c] = [];
+        xPostsByClub[c].push(p);
+      });
+    });
 
     // ── Build clubs array ──────────────────────────────────────
     // Group rumours by club_name
@@ -487,7 +546,8 @@ async function loadAllData() {
       wageRatio:   p.wage_ratio,
       mustSell:    p.must_sell,
       verdict:     p.verdict,
-      rumours:     rumoursByClub[p.club_name] || []
+      rumours:     rumoursByClub[p.club_name] || [],
+      xPosts:      xPostsByClub[p.club_name] || []
     }));
 
     // ── Build finData array ────────────────────────────────────
@@ -762,19 +822,75 @@ function buildHeat(r) {
 }
 
 function buildRumoursPanel(club) {
-  if (!club.rumours||!club.rumours.length) return `<div class="no-rumours">No active rumours at this time.</div>`;
-  const items = club.rumours.map((r,i)=>`
-    <div class="rumour-item" style="animation-delay:${i*55}ms">
-      <div>
-        <div class="r-dir ${r.direction==='in'?'in':'out'}">${r.direction==='in'?'▲ Incoming':'▼ Outgoing'}</div>
-        <div class="r-player">${r.player}</div>
-        <div class="r-detail">${r.detail}</div>
-        <span class="r-source">↗ ${r.source}</span>
+  const hasRumours = club.rumours && club.rumours.length;
+  const hasXPosts = club.xPosts && club.xPosts.length;
+
+  if (!hasRumours && !hasXPosts) return `<div class="no-rumours">No active rumours at this time.</div>`;
+
+  let html = '';
+
+  if (hasRumours) {
+    const items = club.rumours.map((r,i)=>`
+      <div class="rumour-item" style="animation-delay:${i*55}ms">
+        <div>
+          <div class="r-dir ${r.direction==='in'?'in':'out'}">${r.direction==='in'?'▲ Incoming':'▼ Outgoing'}</div>
+          <div class="r-player">${r.player}</div>
+          <div class="r-detail">${r.detail}</div>
+          <span class="r-source">↗ ${r.source}</span>
+        </div>
+        ${buildHeat(r)}
+      </div>`).join('');
+    html += `<div class="rumour-list">${items}</div>`;
+  }
+
+  if (hasXPosts) {
+    const xItems = club.xPosts.slice(0, 5).map(p => buildXPostCard(p)).join('');
+    html += `
+      <div class="x-section">
+        <div class="x-section-head">From X <span class="x-count">${club.xPosts.length}</span></div>
+        <div class="x-list">${xItems}</div>
+      </div>`;
+  }
+
+  html += `<div class="rumour-footer">Heat reflects reporting volume and source credibility — not confirmed transfers. X posts are automated ingests, verify with original sources.</div>`;
+  return html;
+}
+
+function buildXPostCard(p) {
+  const eng = p.engagement || {};
+  const likes = eng.likes ?? 0;
+  const retweets = eng.retweets ?? 0;
+  const replies = eng.replies ?? 0;
+  const url = `https://x.com/${p.username}/status/${p.id}`;
+  const rec = recencyLabel(p.created_at);
+  const avatar = p.avatar_url ? `<img class="x-avatar" src="${p.avatar_url}" alt="" loading="lazy" onerror="this.style.display='none'"/>` : `<div class="x-avatar x-avatar-fallback"></div>`;
+  return `
+    <a class="x-post" href="${url}" target="_blank" rel="noopener">
+      <div class="x-post-head">
+        ${avatar}
+        <div class="x-post-meta">
+          <div class="x-user">@${p.username}</div>
+          <div class="x-time">${rec}</div>
+        </div>
+        <div class="x-logo">𝕏</div>
       </div>
-      ${buildHeat(r)}
-    </div>`).join('');
-  return `<div class="rumour-list">${items}</div>
-    <div class="rumour-footer">Heat reflects reporting volume and source credibility — not confirmed transfers. Always verify with original sources.</div>`;
+      <div class="x-text">${escapeHtml(p.text)}</div>
+      <div class="x-engagement">
+        <span>♥ ${formatCount(likes)}</span>
+        <span>↻ ${formatCount(retweets)}</span>
+        <span>💬 ${formatCount(replies)}</span>
+      </div>
+    </a>`;
+}
+
+function escapeHtml(s) {
+  return String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+}
+
+function formatCount(n) {
+  if (n < 1000) return String(n);
+  if (n < 1e6)  return (n / 1000).toFixed(n < 10000 ? 1 : 0) + 'K';
+  return (n / 1e6).toFixed(1) + 'M';
 }
 
 function renderCard(club, delay) {
@@ -825,7 +941,7 @@ function renderCard(club, delay) {
         <div class="psr-track"><div class="psr-fill ${c}" style="width:${pct}%"></div></div>
       </div>
       <div class="metrics-row">
-        <div class="metric-box"><div class="metric-box-lbl">Annual Revenue</div><div class="metric-box-val">${club.revenue}</div></div>
+        <div class="metric-box"><div class="metric-box-lbl">Annual Revenue</div><div class="metric-box-val">${fmtRev(club.revenue)}</div></div>
         <div class="metric-box"><div class="metric-box-lbl">Wage / Revenue</div><div class="metric-box-val">${club.wageRatio}</div></div>
       </div>
       <div class="verdict">${club.verdict}</div>
@@ -857,12 +973,57 @@ function renderAll(filtered) {
 }
 
 let currentFilter='all', currentSearch='';
+let wireActive = false;
 
 function filterCards(status,btn) {
+  if (wireActive) exitRumourWire();
   currentFilter=status;
   document.querySelectorAll('.filter-btn').forEach(b=>b.classList.remove('active'));
   btn.classList.add('active');
   applyFilters();
+}
+
+function toggleRumourWire(btn) {
+  if (wireActive) { exitRumourWire(); return; }
+  wireActive = true;
+  document.querySelectorAll('.filter-btn').forEach(b=>b.classList.remove('active'));
+  btn.classList.add('active');
+  document.getElementById('clubsGrid').classList.add('wire-hidden');
+  document.querySelector('.results-count').classList.add('wire-hidden');
+  document.querySelector('.legend').classList.add('wire-hidden');
+  document.getElementById('rumourWire').classList.remove('wire-hidden');
+  renderRumourWire();
+}
+
+function exitRumourWire() {
+  wireActive = false;
+  document.getElementById('wireBtn').classList.remove('active');
+  document.getElementById('clubsGrid').classList.remove('wire-hidden');
+  document.querySelector('.results-count').classList.remove('wire-hidden');
+  document.querySelector('.legend').classList.remove('wire-hidden');
+  document.getElementById('rumourWire').classList.add('wire-hidden');
+}
+
+function renderRumourWire() {
+  const grid = document.getElementById('wireGrid');
+  const countEl = document.getElementById('wireCountNum');
+  const rows = xPostRows.slice(0, 100);
+  countEl.textContent = rows.length;
+
+  if (!rows.length) {
+    grid.innerHTML = `<div class="wire-empty">No X posts ingested yet. Once the fetch-x-football Edge Function runs on schedule, transfer rumours will appear here.</div>`;
+    return;
+  }
+
+  grid.innerHTML = rows.map(p => {
+    const card = buildXPostCard(p);
+    const clubChips = (p.clubs_mentioned || []).slice(0, 3)
+      .map(c => `<span class="wire-club-chip">${escapeHtml(c)}</span>`).join('');
+    return card.replace(
+      '</div>\n      <div class="x-engagement">',
+      `</div>\n      <div>${clubChips}</div>\n      <div class="x-engagement">`
+    );
+  }).join('');
 }
 
 function searchCards(query) {
@@ -887,6 +1048,11 @@ function fmt(v, decimals=0) {
   const abs = Math.abs(v);
   const str = abs.toFixed(decimals);
   return (v < 0 ? '-' : '') + '£' + str + 'm';
+}
+
+function fmtRev(v) {
+  if (v === null || v === undefined) return '—';
+  return '€' + Math.round(v / 1e6).toLocaleString('en-GB') + 'm';
 }
 
 function fmtPL(v) {
