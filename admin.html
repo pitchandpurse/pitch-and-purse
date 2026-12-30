@@ -360,12 +360,6 @@ body{background:var(--bg);color:var(--text);font-family:'DM Sans',sans-serif;min
 const SUPABASE_URL      = 'https://mypiidduemhkiumuxahv.supabase.co';
 const SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im15cGlpZGR1ZW1oa2l1bXV4YWh2Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzI5MDg0NDgsImV4cCI6MjA4ODQ4NDQ0OH0.nfgJ8_c5R7pUJyUzq6TXT2yNClmThyHpSxPqft7Qj3g';
 
-// !! IMPORTANT !!
-// The SERVICE ROLE KEY allows writes. This page must NEVER be
-// deployed publicly — keep it local or behind basic auth on your
-// hosting provider. Never commit this key to a public repo.
-const SUPABASE_SERVICE_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im15cGlpZGR1ZW1oa2l1bXV4YWh2Iiwicm9sZSI6InNlcnZpY2Vfcm9sZSIsImlhdCI6MTc3MjkwODQ0OCwiZXhwIjoyMDg4NDg0NDQ4fQ.mc3kaYV4vzQXCCg2C2C0t3XGtoN5PWVRyiGWur9dBrw';
-
 // ── SIMPLE LOCAL-ONLY PASSWORD ────────────────────────────────
 // This is a client-side gate only. The real security is:
 //   (a) RLS on Supabase — anon key can only read
@@ -405,19 +399,21 @@ async function sbRead(table, params = '') {
 }
 
 async function sbWrite(method, table, body, match = '') {
-  const url = `${SUPABASE_URL}/rest/v1/${table}${match ? '?' + match : ''}`;
-  const r = await fetch(url, {
-    method,
-    headers: {
-      'apikey': SUPABASE_SERVICE_KEY,
-      'Authorization': `Bearer ${SUPABASE_SERVICE_KEY}`,
-      'Content-Type': 'application/json',
-      'Prefer': method === 'POST' ? 'return=representation' : 'return=minimal'
-    },
+  const params = new URLSearchParams({
+    table,
+    method
+  });
+  if (match) params.set('match', match);
+  if (method === 'POST') params.set('prefer', 'upsert');
+
+  const r = await fetch(`/.netlify/functions/supabase-proxy?${params}`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify(body)
   });
   if (!r.ok) throw new Error(await r.text());
-  return method === 'POST' ? r.json() : null;
+  const text = await r.text();
+  return method === 'POST' && text ? JSON.parse(text) : null;
 }
 
 // ── TOAST ─────────────────────────────────────────────────────
@@ -647,17 +643,7 @@ async function savePsr() {
     verdict:      document.getElementById('psr-verdict').value.trim()
   };
   try {
-    // Upsert — insert or update on (club_name, season)
-    await fetch(`${SUPABASE_URL}/rest/v1/compliance_data`, {
-      method: 'POST',
-      headers: {
-        'apikey': SUPABASE_SERVICE_KEY,
-        'Authorization': `Bearer ${SUPABASE_SERVICE_KEY}`,
-        'Content-Type': 'application/json',
-        'Prefer': 'resolution=merge-duplicates,return=minimal'
-      },
-      body: JSON.stringify(payload)
-    });
+    await sbWrite('POST', 'compliance_data', payload);
     toast('✓ PSR data saved');
   } catch(e) {
     toast('Error: ' + e.message, 'error');
@@ -710,16 +696,7 @@ async function saveAnalytics() {
     debt:            parseFloat(document.getElementById('an-debt').value)
   };
   try {
-    await fetch(`${SUPABASE_URL}/rest/v1/analytics`, {
-      method: 'POST',
-      headers: {
-        'apikey': SUPABASE_SERVICE_KEY,
-        'Authorization': `Bearer ${SUPABASE_SERVICE_KEY}`,
-        'Content-Type': 'application/json',
-        'Prefer': 'resolution=merge-duplicates,return=minimal'
-      },
-      body: JSON.stringify(payload)
-    });
+    await sbWrite('POST', 'analytics', payload);
     toast('✓ Analytics saved');
   } catch(e) {
     toast('Error: ' + e.message, 'error');
