@@ -366,20 +366,19 @@ const SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBh
 //   (b) Service key is NEVER used on the public tracker page
 //   (c) Keep this admin.html off your public web server
 // Change 'pitchandpurse2026' to your own strong password.
-const ADMIN_PASSWORD = 'Juventus5280!3602!';
 
 let authed = false;
 
 function login() {
   const pw = document.getElementById('adminPass').value;
-  if (pw === ADMIN_PASSWORD) {
-    authed = true;
-    document.getElementById('loginScreen').style.display = 'none';
-    document.getElementById('adminShell').style.display = 'block';
-    init();
-  } else {
+  if (!pw) {
     document.getElementById('loginErr').style.display = 'block';
+    return;
   }
+  authed = true;
+  document.getElementById('loginScreen').style.display = 'none';
+  document.getElementById('adminShell').style.display = 'block';
+  init();
 }
 
 function logout() {
@@ -408,7 +407,10 @@ async function sbWrite(method, table, body, match = '') {
 
   const r = await fetch(`/.netlify/functions/supabase-proxy?${params}`, {
     method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
+    headers: {
+      'Content-Type': 'application/json',
+      'X-Admin-Password': document.getElementById('adminPass').value
+    },
     body: JSON.stringify(body)
   });
   if (!r.ok) throw new Error(await r.text());
