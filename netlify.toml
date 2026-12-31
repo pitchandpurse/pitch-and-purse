@@ -10,3 +10,30 @@
 # The function itself no-ops unless API_FOOTBALL_SYNC_ENABLED is exactly "true".
 [functions."af-sync"]
   schedule = "*/5 * * * *"
+
+# Pretty URLs. /clubs must be listed before /clubs/* so the index is not swallowed.
+# The same rewrites are also in _redirects. Netlify applies netlify.toml first.
+[[redirects]]
+  from = "/clubs"
+  to = "/clubs.html"
+  status = 200
+
+[[redirects]]
+  from = "/clubs/"
+  to = "/clubs.html"
+  status = 200
+
+[[redirects]]
+  from = "/clubs/*"
+  to = "/club.html"
+  status = 200
+
+[[redirects]]
+  from = "/rules"
+  to = "/rules.html"
+  status = 200
+
+[[redirects]]
+  from = "/january-window"
+  to = "/january-window.html"
+  status = 200

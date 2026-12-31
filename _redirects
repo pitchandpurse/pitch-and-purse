@@ -1,3 +1,6 @@
-# Club pages: keep the pretty URL and serve the shared template.
-# 200 is a rewrite, so /clubs/liverpool stays in the address bar.
-/clubs/*  /club.html  200
+# Pretty URLs. netlify.toml lists the same rewrites and takes precedence when both exist.
+/clubs            /clubs.html           200
+/clubs/           /clubs.html           200
+/clubs/*          /club.html            200
+/rules            /rules.html           200
+/january-window   /january-window.html  200

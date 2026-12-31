@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Clubs · Pitch &amp; Purse</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/club-page.css">
+<link rel="stylesheet" href="/css/site.css">
+</head>
+<body>
+<header class="topbar"><a class="logo" href="/">Pitch <span>&amp;</span> Purse</a></header>
+<nav class="site-nav" id="siteNav" aria-label="Site"></nav>
+<main class="page-wrap">
+  <h1>Clubs</h1>
+  <p class="page-lead">Clubs grouped by league. European competition is taken from the queued-club status summary where that club was checked. Other site clubs are marked from the 2026/27 UEFA league-phase lists when the name matches, otherwise European status is left unknown.</p>
+  <div class="filter-row" id="europeFilter">
+    <button type="button" data-filter="all" class="active">All</button>
+    <button type="button" data-filter="ucl">Champions League</button>
+    <button type="button" data-filter="uel">Europa League</button>
+    <button type="button" data-filter="uecl">Conference League</button>
+    <button type="button" data-filter="none">No European competition</button>
+    <button type="button" data-filter="unknown">Unknown</button>
+  </div>
+  <div id="clubIndex"><p class="empty">Loading clubs…</p></div>
+</main>
+<script src="/js/site.js"></script>
+<script>mountNav('clubs');</script>
+<script src="/js/clubs-index.js"></script>
+</body>
+</html>

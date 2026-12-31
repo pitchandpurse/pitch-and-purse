@@ -1,7 +1,5 @@
-/* Club page template for /clubs/{slug}. Vanilla JS, public Supabase reads only. */
-const SUPABASE_URL = 'https://mypiidduemhkiumuxahv.supabase.co';
-// Public anon key, same as index.html. It only allows public reads.
-const SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im15cGlpZGR1ZW1oa2l1bXV4YWh2Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzI5MDg0NDgsImV4cCI6MjA4ODQ4NDQ0OH0.nfgJ8_c5R7pUJyUzq6TXT2yNClmThyHpSxPqft7Qj3g';
+/* Club page template for /clubs/{slug}. Vanilla JS, public Supabase reads only.
+   Shared helpers and the public anon key live in /js/site.js, loaded first. */
 const DISPLAY_SEASON = '2025/26';
 const BADGE_BASE = 'https://mypiidduemhkiumuxahv.supabase.co/storage/v1/object/public/badges';
 const VALUATION_DATE = '2026-12-30';
@@ -24,49 +22,12 @@ const state = {
   rumourYears: '4'
 };
 
-function slugify(name) {
-  return String(name || '')
-    .normalize('NFD')
-    .replace(/[\u0300-\u036f]/g, '')
-    .toLowerCase()
-    .replace(/[^a-z0-9]+/g, '-')
-    .replace(/^-|-$/g, '');
-}
-
-function escapeHtml(s) {
-  return String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-}
-
 function currentSlug() {
   const path = location.pathname.replace(/\/+$/, '');
   const m = path.match(/\/clubs\/([^/]+)$/);
   if (m) return decodeURIComponent(m[1]).toLowerCase();
   const q = new URLSearchParams(location.search).get('slug');
   return q ? q.toLowerCase() : '';
-}
-
-async function sbFetch(table, params) {
-  const res = await fetch(`${SUPABASE_URL}/rest/v1/${table}?${params}`, {
-    headers: {
-      apikey: SUPABASE_ANON_KEY,
-      Authorization: `Bearer ${SUPABASE_ANON_KEY}`,
-      'Content-Type': 'application/json'
-    }
-  });
-  if (!res.ok) {
-    const err = new Error(`Supabase ${table} ${res.status}`);
-    err.status = res.status;
-    throw err;
-  }
-  return res.json();
-}
-
-async function sbFetchSoft(table, params) {
-  try {
-    return await sbFetch(table, params);
-  } catch (err) {
-    return null;
-  }
 }
 
 function badgeUrl(clubName, leagueSlug) {
@@ -143,9 +104,13 @@ function resolveDirectoryClub(slug, directory) {
 }
 
 function europeFor(slug, directory, listed) {
-  if (listed && listed.europe) return listed.europe;
+  if (listed && Object.prototype.hasOwnProperty.call(listed, 'europe')) return listed.europe;
   const canonical = (directory.aliases && directory.aliases[slug]) || slug;
-  return (directory.europeBySlug && (directory.europeBySlug[canonical] || directory.europeBySlug[slug])) || null;
+  if (directory.europeBySlug && (directory.europeBySlug[canonical] || directory.europeBySlug[slug])) {
+    return directory.europeBySlug[canonical] || directory.europeBySlug[slug];
+  }
+  if (directory.derivedNone && (directory.derivedNone.includes(canonical) || directory.derivedNone.includes(slug))) return null;
+  return 'unknown';
 }
 
 function wageRows() {
@@ -345,14 +310,61 @@ function renderRumourCost() {
   return live + worked;
 }
 
+function rumourRow(r) {
+  return `<div class="rumour" style="display:grid;grid-template-columns:1fr auto;gap:10px;">
+    <div>
+      <div class="r-dir ${r.direction==='in'?'in':'out'}">${r.direction==='in'?'Incoming':'Outgoing'}</div>
+      <div style="font-weight:600">${escapeHtml(r.player)}</div>
+      <div class="caption">${escapeHtml(r.detail || '')}</div>
+      <div class="caption">Stage: ${escapeHtml(r.stage || 'not stored')} · ${sourceLink(r.source)}${r.created_at ? ' · ' + escapeHtml(String(r.created_at).slice(0,10)) : ''}</div>
+    </div>
+    ${rumourBadge(r)}
+  </div>`;
+}
+
 function rumourColumns() {
   const incoming = state.rumours.filter(r => r.direction === 'in');
   const outgoing = state.rumours.filter(r => r.direction !== 'in');
   const col = (title, rows) => `<div><div class="label" style="margin-bottom:8px">${title}</div>${
-    rows.length ? rows.map(r => `<div class="rumour"><div class="r-dir ${r.direction==='in'?'in':'out'}">${r.direction==='in'?'Incoming':'Outgoing'}</div><div style="font-weight:600">${escapeHtml(r.player)}</div><div class="caption">${escapeHtml(r.detail || '')}</div><div class="caption">${escapeHtml(r.source || '')}${r.created_at ? ' · ' + escapeHtml(String(r.created_at).slice(0,10)) : ''}</div></div>`).join('') : '<p class="empty">None stored.</p>'
+    rows.length ? rows.map(rumourRow).join('') : '<p class="empty">None stored.</p>'
   }</div>`;
   const stale = state.rumours.length && state.rumours.every(r => (Date.now() - new Date(r.created_at).getTime()) > 30 * 86400000);
   return `${stale ? '<div class="notice">These stored reports are more than 30 days old and may no longer be current. The latest stored rumours date from 8 March 2026.</div>' : ''}${state.rumoursFailed ? '<p class="empty">Rumours could not be loaded.</p>' : `<div class="cols">${col('Incoming', incoming)}${col('Outgoing', outgoing)}</div>`}`;
+}
+
+function windowTracker(club) {
+  const confirmed = state.rumours.filter(r => r.status === 'confirmed');
+  const loans = confirmed.filter(r => /loan/i.test(`${r.detail || ''} ${r.stage || ''}`));
+  const ins = confirmed.filter(r => r.direction === 'in' && !loans.includes(r));
+  const outs = confirmed.filter(r => r.direction !== 'in' && !loans.includes(r));
+  const targets = state.rumours.filter(r => r.direction === 'in' && r.status !== 'confirmed' && r.status !== 'denied');
+  const list = (rows, empty) => rows.length ? rows.map(r => `<div class="caption">${escapeHtml(r.player)} · ${escapeHtml(r.stage || 'stage not stored')}</div>`).join('') : `<p class="empty">${empty}</p>`;
+  return `<p class="caption">${escapeHtml(windowCountdown(club.leagueSlug))}</p>
+    <div class="strip">
+      <div class="tile"><div class="label">Confirmed in</div><div class="value">${ins.length}</div>${list(ins, 'No confirmed arrivals stored.')}</div>
+      <div class="tile"><div class="label">Confirmed out</div><div class="value">${outs.length}</div>${list(outs, 'No confirmed departures stored.')}</div>
+      <div class="tile"><div class="label">Confirmed loans</div><div class="value">${loans.length}</div>${list(loans, 'No confirmed loans stored.')}</div>
+      <div class="tile"><div class="label">Net spend</div><div class="value">—</div><div class="detail">Fees are not stored on confirmed rumour rows, so net spend is not calculated.</div></div>
+    </div>
+    <div style="margin-top:12px"><div class="label">Rumoured targets</div>${targets.length ? targets.map(r => `<div class="caption">${escapeHtml(r.player)} · ${escapeHtml(r.stage || 'stage not stored')}</div>`).join('') : '<p class="empty">No open incoming rumours stored.</p>'}</div>`;
+}
+
+function affordBlock() {
+  const targets = state.rumours.filter(r => r.direction === 'in' && r.status !== 'denied');
+  if (!targets.length) return '<p class="empty">No rumoured target is stored for this club, so affordability cannot be assessed.</p>';
+  const selected = targets.find(r => r.player === state.affordPlayer) || targets[0];
+  state.affordPlayer = selected.player;
+  const c = state.compliance;
+  return `<label class="label">Rumoured target
+      <select id="affordPick">${targets.map(r => `<option value="${escapeHtml(r.player)}"${r.player===selected.player?' selected':''}>${escapeHtml(r.player)}</option>`).join('')}</select>
+    </label>
+    <div class="strip" style="margin-top:12px">
+      <div class="tile"><div class="label">Estimated fee</div><div class="value">—</div><div class="detail">Not reported on this rumour</div></div>
+      <div class="tile"><div class="label">Estimated wages</div><div class="value">—</div><div class="detail">Not reported on this rumour</div></div>
+      <div class="tile"><div class="label">Headroom</div><div class="value" style="font-size:18px">${escapeHtml(c && c.spend_range ? c.spend_range : '—')}</div><div class="detail">${c && c.spend_range ? 'From the 2025/26 compliance row' : 'Headroom not stored'}</div></div>
+      <div class="tile"><div class="label">SCR before</div><div class="value">${c && c.domestic_limit_used != null ? '~' + escapeHtml(c.domestic_limit_used) + '%' : '—'}</div><div class="detail">Domestic limit used, where stored</div></div>
+      <div class="tile"><div class="label">SCR after</div><div class="value">—</div><div class="detail">Not calculated: fee and wages are not reported</div></div>
+    </div>`;
 }
 
 function windowDays() {
@@ -376,21 +388,47 @@ function moneyStrip() {
     return '<p class="empty">Compliance figures for this club are not loaded. Unverified fields are left empty.</p>';
   }
   const statusCls = ['green','amber','red'].includes(c.status) ? c.status : '';
+  const confidence = c.confidence || c.confidence_tier || 'Not stored';
   return `<div class="strip">
     <div class="tile"><div class="label">Est. transfer headroom</div><div class="value" style="font-size:18px">${escapeHtml(c.spend_range || '—')}</div><div class="detail">${escapeHtml(DISPLAY_SEASON)} compliance row</div></div>
-    <div class="tile"><div class="label">Domestic limit used</div><div class="value">${c.domestic_limit_used == null ? '—' : '~' + c.domestic_limit_used + '%'}</div><div class="detail">${escapeHtml(c.compliance_framework || 'Domestic league rules')}</div></div>
-    <div class="tile"><div class="label">UEFA limit used</div><div class="value">${c.uefa_limit_used == null ? '—' : '~' + c.uefa_limit_used + '%'}</div><div class="detail">UEFA limit: 70%</div></div>
+    <div class="tile"><div class="label">Domestic limit used</div><div class="value">${c.domestic_limit_used == null ? '—' : '~' + c.domestic_limit_used + '%'}</div><div class="detail">${escapeHtml(c.compliance_framework || 'Domestic league rules')}. Premier League SCR cap is 85% from 2026/27.</div></div>
+    <div class="tile"><div class="label">UEFA limit used</div><div class="value">${c.uefa_limit_used == null ? '—' : '~' + c.uefa_limit_used + '%'}</div><div class="detail">UEFA squad-cost cap: 70%</div></div>
     <div class="tile"><div class="label">Revenue</div><div class="value">${fmtRev(c.revenue)}</div><div class="detail">compliance_data, raw EUR</div></div>
     <div class="tile"><div class="label">Wage / revenue</div><div class="value">${escapeHtml(c.wage_ratio || '—')}</div><div class="detail">${statusCls ? `<span class="spend ${statusCls}">${escapeHtml(c.status_label || '')}</span>` : escapeHtml(c.status_label || '')}</div></div>
+    <div class="tile"><div class="label">Confidence</div><div class="value" style="font-size:18px">${escapeHtml(confidence)}</div><div class="detail">Shown only when the compliance row stores it</div></div>
   </div>`;
 }
 
 function financeBreakdown() {
-  const a = state.analytics;
-  if (!a) return '<p class="empty">No analytics row is stored for this club. Premier League finance detail on the homepage currently covers FY2023/24 only.</p>';
+  const rows = state.analyticsRows || [];
+  if (!rows.length) return '<p class="empty">No analytics row is stored for this club. Premier League finance detail currently covers the years present in the analytics table.</p>';
+  const latest = rows[rows.length - 1];
   const cell = (label, v) => `<div class="tile"><div class="label">${label}</div><div class="value">${v == null ? '—' : '£' + v + 'm'}</div></div>`;
-  return `<div class="strip">${cell('Revenue', a.revenue)}${cell('Wages', a.wages)}${cell('Net transfer', a.net_transfer)}${cell('Op. profit / loss', a.op_profit)}${cell('Debt', a.debt)}</div>
-    <p class="caption">analytics figures are £ millions for ${escapeHtml(a.financial_year || 'FY2023/24')}.</p>`;
+  const trend = rows.length > 1
+    ? `<div class="bars">${rows.map(r => `<div class="bar-col"><span class="money" style="font-size:11px">${r.revenue == null ? '—' : '£' + r.revenue + 'm'}</span><div class="bar" style="height:${Math.max(4, ((r.revenue || 0) / Math.max(...rows.map(x => x.revenue || 0), 1)) * 110)}px"></div><span class="money" style="font-size:11px;color:var(--subtext2)">${escapeHtml(r.financial_year || '')}</span></div>`).join('')}</div><p class="caption">Revenue trend from analytics, £ millions.</p>`
+    : '<p class="empty">Only one analytics year is stored for this club, so a multi-year trend is not available.</p>';
+  const wages = rows.some(r => r.wages != null)
+    ? `<div class="bars">${rows.map(r => `<div class="bar-col"><span class="money" style="font-size:11px">${r.wages == null ? '—' : '£' + r.wages + 'm'}</span><div class="bar" style="height:${Math.max(4, ((r.wages || 0) / Math.max(...rows.map(x => x.wages || 0), 1)) * 110)}px"></div><span class="money" style="font-size:11px;color:var(--subtext2)">${escapeHtml(r.financial_year || '')}</span></div>`).join('')}</div><p class="caption">Wage figures from analytics, £ millions. These are not the Liverpool filed staff-cost series.</p>`
+    : '<p class="empty">No wage figures are stored in analytics for this club.</p>';
+  return `<div class="strip">${cell('Revenue', latest.revenue)}${cell('Broadcast', latest.broadcast)}${cell('Matchday', latest.matchday)}${cell('Commercial', latest.commercial)}${cell('Wages', latest.wages)}${cell('Net transfer', latest.net_transfer)}${cell('Op. profit / loss', latest.op_profit)}${cell('Debt', latest.debt)}</div>
+    <p class="caption">Latest stored analytics year: ${escapeHtml(latest.financial_year || 'not stored')}. Figures are £ millions.</p>
+    <div class="label" style="margin-top:12px">Multi-year revenue</div>${trend}
+    <div class="label" style="margin-top:12px">Wage-bill trend</div>${wages}`;
+}
+
+function fixturesBlock() {
+  const fixtures = state.fixtures || [];
+  const standing = state.standing;
+  if (!fixtures.length && !standing) {
+    return '<p class="empty">No cached API-Football standings or fixtures are available for this club yet.</p>';
+  }
+  const standingHtml = standing
+    ? `<p class="caption">Cached standing: rank ${escapeHtml(standing.rank ?? '—')}, ${escapeHtml(standing.points ?? '—')} points, played ${escapeHtml(standing.played ?? '—')}. API-Football season ${escapeHtml(standing.season ?? '2024')}.</p>`
+    : '<p class="empty">No cached standing row for this club.</p>';
+  const fixtureHtml = fixtures.length
+    ? fixtures.slice(0, 5).map(f => `<div class="caption">${escapeHtml(String(f.kickoff_at || '').slice(0, 10))} · ${escapeHtml(f.home_club_name || f.home_team_name || '')} ${f.goals_home ?? '–'}–${f.goals_away ?? '–'} ${escapeHtml(f.away_club_name || f.away_team_name || '')}</div>`).join('')
+    : '<p class="empty">No cached fixtures for this club.</p>';
+  return standingHtml + fixtureHtml;
 }
 
 function sourcesMethod(club) {
@@ -424,7 +462,7 @@ function headerBlock(club, europe, pageType) {
       <div class="chips">
         <span class="chip">${escapeHtml(club.league || 'League not stored')}</span>
         ${club.country ? `<span class="chip">${escapeHtml(club.country)}</span>` : ''}
-        ${europe ? `<span class="chip">${escapeHtml(europe)} 2026/27</span>` : '<span class="chip">No European competition 2026/27</span>'}
+        ${europe === 'unknown' ? '<span class="chip">European status unknown</span>' : europe ? `<span class="chip">${escapeHtml(europe)} 2026/27</span>` : '<span class="chip">No European competition 2026/27</span>'}
         ${pageType === 'placeholder' ? '<span class="placeholder-flag">Team page coming</span>' : ''}
         ${club.stub ? '<span class="placeholder-flag">Full-page stub</span>' : ''}
         ${status}
@@ -439,16 +477,17 @@ function renderFull(club, europe) {
     <section class="module" id="wages"><h2>Squad and contracts</h2><p class="caption">Market estimates, each labelled by source. Open a row for the source breakdown. Amortisation and book value are Pitch &amp; Purse straight-line estimates.</p><div id="wageTable">${renderWageTable()}</div></section>
     <section class="module" id="charts"><h2>Contracts and wage-bill trend</h2><div class="charts"><div>${renderExpiryChart()}</div><div>${renderWageTrend()}</div></div></section>
   ` : `
-    <section class="module" id="wages"><h2>Squad and contracts</h2><p class="empty">Wage, contract and amortisation data are published for Liverpool only in this release. Unverified fields are left empty.</p></section>
+    <section class="module" id="wages"><h2>Squad and contracts</h2><p class="empty">Wage data coming. Player wages, contracts and amortisation are published for Liverpool only. No figures are estimated for this club.</p></section>
   `;
   return `${headerBlock(club, europe, 'full')}
     <section class="module"><h2>Money strip</h2>${moneyStrip()}</section>
-    <section class="module"><h2>January window tracker</h2><p class="caption">${escapeHtml(windowDays())}. Confirmed ins, outs and loans are shown only when a stored rumour is marked confirmed. Window dates follow the published January 2027 calendar.</p>${rumourColumns()}</section>
+    <section class="module"><h2>January window tracker</h2>${windowTracker(club)}</section>
     <section class="module"><h2>Rumours board</h2>${rumourColumns()}</section>
-    <section class="module"><h2>Can they afford it?</h2><p class="caption">A rumoured signing needs a reported fee, wage and contract length before annual club cost can be set against headroom. Stored rumours do not currently carry those fields.</p><div id="rumourCost">${state.wage ? renderRumourCost() : '<p class="empty">Cost lines are available on the Liverpool page.</p>'}</div></section>
+    <section class="module"><h2>Can they afford it?</h2><p class="caption">Fee and wages are used only when a rumour reports them. Otherwise the page says not reported. SCR after a deal is not calculated without those figures.</p><div id="affordBlock">${affordBlock()}</div>${state.wage ? '<div id="rumourCost" style="margin-top:14px">' + renderRumourCost() + '</div>' : ''}</section>
     ${wageBlock}
     <section class="module"><h2>Finance breakdown</h2>${financeBreakdown()}${state.wage ? '<div style="margin-top:14px">' + renderWageTrend() + '</div>' : ''}</section>
-    <section class="module"><h2>Regulation notes</h2><p class="caption">${state.compliance ? escapeHtml(state.compliance.verdict || 'No verdict stored.') : 'No compliance row is stored for this club.'}</p><p class="caption">${europe ? 'This club is in ' + escapeHtml(europe) + ' in 2026/27, so UEFA’s 70% squad-cost limit applies alongside the domestic framework. ' : ''}Displayed compliance figures are from ${DISPLAY_SEASON}.</p></section>
+    <section class="module"><h2>Fixtures and standing</h2>${fixturesBlock()}</section>
+    <section class="module"><h2>Regulation notes</h2><p class="caption">${state.compliance ? escapeHtml(state.compliance.verdict || 'No verdict stored.') : 'No compliance row is stored for this club.'}</p><p class="caption">${europe && europe !== 'unknown' ? 'This club is in ' + escapeHtml(europe) + ' in 2026/27, so UEFA’s 70% squad-cost limit applies alongside the domestic framework. ' : europe === 'unknown' ? 'European status for this club is unknown, so UEFA applicability is not stated. ' : 'This club is not recorded in a 2026/27 UEFA league phase. '}Displayed compliance figures are from ${DISPLAY_SEASON}. <a href="/rules">SCR and UEFA explainer</a>.</p></section>
     <section class="module"><h2>Sources and method</h2>${sourcesMethod(club)}</section>`;
 }
 
@@ -474,12 +513,11 @@ function renderPlaceholder(club) {
     }</section>
     <section class="module"><h2>Basic facts</h2>
       <div class="strip">
-        <div class="tile"><div class="label">League</div><div class="value" style="font-size:18px">${escapeHtml(club.league || '—')}</div></div>
-        <div class="tile"><div class="label">Tier</div><div class="value">${club.tier || '—'}</div></div>
-        <div class="tile"><div class="label">Country</div><div class="value" style="font-size:18px">${escapeHtml(club.country || '—')}</div></div>
-        <div class="tile"><div class="label">Stadium</div><div class="value" style="font-size:18px">—</div><div class="detail">Not sourced</div></div>
-        <div class="tile"><div class="label">Owner</div><div class="value" style="font-size:18px">—</div><div class="detail">Not sourced</div></div>
+        ${club.league ? `<div class="tile"><div class="label">League</div><div class="value" style="font-size:18px">${escapeHtml(club.league)}</div></div>` : ''}
+        ${club.tier ? `<div class="tile"><div class="label">Tier</div><div class="value">${club.tier}</div></div>` : ''}
+        ${club.country ? `<div class="tile"><div class="label">Country</div><div class="value" style="font-size:18px">${escapeHtml(club.country)}</div></div>` : ''}
       </div>
+      ${club.league || club.country ? '' : '<p class="empty">No sourced basic facts are stored for this club.</p>'}
     </section>`;
 }
 
@@ -504,6 +542,13 @@ function bindWageControls() {
     const years = document.getElementById('rumourYears');
     if (years) years.addEventListener('change', () => { state.rumourYears = years.value; refreshRumourCost(); });
   }
+  const afford = document.getElementById('affordPick');
+  if (afford) afford.addEventListener('change', () => {
+    state.affordPlayer = afford.value;
+    const block = document.getElementById('affordBlock');
+    if (block) block.innerHTML = affordBlock();
+    bindWageControls();
+  });
 }
 
 function refreshWage() {
@@ -642,7 +687,10 @@ async function boot() {
   const clubRow = (clubRows || []).find(r => slugify(r.name) === canonical || slugify(r.name) === slug);
   state.compliance = compliance || null;
   state.clubRow = clubRow || null;
-  state.analytics = (analyticsRows || []).find(r => slugify(r.club_name) === canonical || slugify(r.club_name) === slug) || null;
+  state.analyticsRows = (analyticsRows || [])
+    .filter(r => slugify(r.club_name) === canonical || slugify(r.club_name) === slug)
+    .sort((a, b) => String(a.financial_year || '').localeCompare(String(b.financial_year || '')));
+  state.analytics = state.analyticsRows[state.analyticsRows.length - 1] || null;
 
   const name = (listed && listed.name) || (compliance && compliance.club_name) || (clubRow && clubRow.name);
   if (!name) {
@@ -652,7 +700,7 @@ async function boot() {
   }
 
   const europe = europeFor(canonical, directory, listed);
-  const pageType = listed ? listed.page : (europe ? 'full' : 'placeholder');
+  const pageType = listed ? listed.page : (europe && europe !== 'unknown' ? 'full' : 'placeholder');
   const club = {
     name,
     league: (listed && listed.league) || (compliance && String(compliance.league || '').replace(/-/g, ' ')) || (clubRow && clubRow.league) || '',
@@ -665,7 +713,16 @@ async function boot() {
   };
 
   document.title = `${club.name} · Pitch & Purse`;
+  if (!listed && europe === 'unknown') {
+    club.why = `${club.name} is on the site, but its 2026/27 European status has not been confirmed from the queued-club summary or a matched UEFA league-phase list. The page stays a placeholder until that status is sourced.`;
+  }
   await loadRumours(name);
+  const [standings, fixtures] = await Promise.all([
+    sbFetchSoft('standings_with_clubs', `club_name=eq.${encodeURIComponent(name)}&select=rank,points,played,season,league_id&limit=1`),
+    sbFetchSoft('fixtures_with_clubs', `or=(home_club_name.eq.${encodeURIComponent(name)},away_club_name.eq.${encodeURIComponent(name)})&select=kickoff_at,home_club_name,away_club_name,home_team_name,away_team_name,goals_home,goals_away&order=kickoff_at.desc&limit=5`)
+  ]);
+  state.standing = standings && standings[0] ? standings[0] : null;
+  state.fixtures = Array.isArray(fixtures) ? fixtures : [];
 
   if (canonical === 'liverpool' || slug === 'liverpool') {
     const [wagesDb, contractsDb, billsDb, scrDb] = await Promise.all([

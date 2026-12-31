@@ -6,15 +6,19 @@
 <title>Club · Pitch &amp; Purse</title>
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/css/club-page.css">
+<link rel="stylesheet" href="/css/site.css">
 </head>
 <body>
 <header class="topbar">
   <a class="logo" href="/">Pitch <span>&amp;</span> Purse</a>
-  <a class="back" href="/">← All clubs</a>
+  <a class="back" href="/clubs">← Clubs</a>
 </header>
+<nav class="site-nav" id="siteNav" aria-label="Site"></nav>
 <main class="wrap" id="app">
   <p class="empty">Loading club page…</p>
 </main>
+<script src="/js/site.js"></script>
+<script>mountNav('clubs');</script>
 <script src="/js/club-page.js"></script>
 </body>
 </html>

@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Pitch & Purse — European Football Finance & Rumours</title>
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/site.css">
 <style>
 :root {
   --bg:#080810; --surface:#0f0f1a; --surface2:#161625;
@@ -303,6 +304,7 @@ footer{position:relative;z-index:10;border-top:1px solid var(--border);padding:2
     <span class="updated">Last update unavailable</span>
   </div>
 </header>
+<nav class="site-nav" id="siteNav" aria-label="Site"></nav>
 
 <div class="banner">
   <span>⚠</span> All financial figures are estimates derived from public accounts and filings. PSR headroom involves undisclosed permitted deductions — treat all ranges as approximations, not official data.
@@ -329,7 +331,7 @@ footer{position:relative;z-index:10;border-top:1px solid var(--border);padding:2
   <div class="legend-item"><div class="ldot" style="background:var(--red)"></div>Must generate sales first</div>
 </div>
 
-<main>
+<main id="rumours">
   <div class="results-count"><span id="countNum">20</span> clubs shown</div>
   <div class="clubs-grid" id="clubsGrid"></div>
 </main>
@@ -345,7 +347,7 @@ footer{position:relative;z-index:10;border-top:1px solid var(--border);padding:2
 </section>
 
 <!-- ANALYTICS SECTION -->
-<section class="analytics">
+<section class="analytics" id="finance">
   <div class="analytics-header">
     <div>
       <div class="analytics-title">Club <span>Finance</span> Explorer</div>
@@ -397,7 +399,9 @@ footer{position:relative;z-index:10;border-top:1px solid var(--border);padding:2
   <div class="footer-brand">Pitch <span>&</span> Purse</div>
 </footer>
 
+<script src="/js/site.js"></script>
 <script>
+mountNav('');
 // ══════════════════════════════════════════════════════════════
 // SUPABASE CONFIG
 // Replace these two values with your project's details.
@@ -405,8 +409,7 @@ footer{position:relative;z-index:10;border-top:1px solid var(--border);padding:2
 // ANON KEY is safe to expose here — it only allows public reads
 // (enforced by the RLS policies in supabase-schema.sql)
 // ══════════════════════════════════════════════════════════════
-const SUPABASE_URL = 'https://mypiidduemhkiumuxahv.supabase.co';
-const SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im15cGlpZGR1ZW1oa2l1bXV4YWh2Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzI5MDg0NDgsImV4cCI6MjA4ODQ4NDQ0OH0.nfgJ8_c5R7pUJyUzq6TXT2yNClmThyHpSxPqft7Qj3g';
+// Public Supabase URL and anon key are set by /js/site.js.
 
 // ── SEASON CONFIG ─────────────────────────────────────────────
 // Change this only after compliance_data contains the new season's rows.
@@ -584,6 +587,9 @@ async function loadAllData() {
         detail:    r.detail,
         source:    r.source,
         heat:      r.heat ?? r.heat_override,  // view computes heat; base rumours rows only have heat_override
+        rq_tier:   r.rq_tier,
+        rq_score:  r.rq_score,
+        stage:     r.stage,
         sources:   r.sources_count,
         recency:   recencyLabel(r.created_at),
         stale:     (Date.now() - new Date(r.created_at).getTime()) > 30 * 86400000,
@@ -865,6 +871,8 @@ function heatData(score) {
 }
 
 function buildHeat(r) {
+  // Prefer a Rumor Quality tier when the column exists. Fall back to heat when it is null.
+  if (typeof rumourBadge === 'function') return rumourBadge(r);
   // Confirmed/denied rumours get a special badge instead of flames
   if (r.status === 'confirmed') {
     return `<div class="heat-widget">
