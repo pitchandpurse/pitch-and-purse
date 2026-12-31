@@ -22,23 +22,23 @@
   "feeSources": {},
   "accounts": {
     "season": "2025/26",
-    "staffCostsGbp": 156969450,
-    "staffCostsDisplayM": 157,
-    "revenueGbp": 235495900,
-    "revenueDisplayM": 235.5,
+    "staffCostsGbp": 162101000,
+    "staffCostsDisplayM": 162.1,
+    "revenueGbp": 243194000,
+    "revenueDisplayM": 243.2,
     "wageRevenuePct": 66.7,
-    "amortisationGbp": 49680289,
-    "amortisationDisplayM": 49.7,
+    "amortisationGbp": 51305579,
+    "amortisationDisplayM": 51.3,
     "squadBookValueGbp": null,
     "squadBookValueDisplayM": null,
-    "priorStaffCostsDisplayM": 127.4,
+    "priorStaffCostsDisplayM": 130.6,
     "sources": [
       {
         "label": "Siamo la Roma (citing Calcio e Finanza): AS Roma accounts to 30 June 2026",
         "href": "https://www.siamolaroma.it/2026/12/07/roma-aumentano-costi-e-passivo-i-dettagli-del-bilancio-al-30-giugno-2026/"
       }
     ],
-    "note": "Filed bilancio to 30 Jun 2026: revenue €282.2m (prior €270.2m), total staff costs €188.1m (prior €152.7m; playing/technical staff €163.4m), total amortisation & write-downs €59.53m (€53.24m player registrations), net loss €93.4m. Converted at 1 EUR = £0.8345. Calcio e Finanza 2026/27 estimated gross player wage bill: €92.70m.",
+    "note": "Filed bilancio to 30 Jun 2026: revenue €282.2m (prior €270.2m), total staff costs €188.1m (prior €152.7m; playing/technical staff €163.4m), total amortisation & write-downs €59.53m (€53.24m player registrations), net loss €93.4m. Converted at period-end rate, 30 Jun 2026. Calcio e Finanza 2026/27 estimated gross player wage bill: €92.70m.",
     "entity": "Siamo la Roma (citing Calcio e Finanza): AS Roma accounts to 30 June 2026",
     "period": "2025/26",
     "entityLabel": "Siamo la Roma (citing Calcio e Finanza): AS Roma accounts to 30 June 2026, 2025/26",
@@ -46,35 +46,39 @@
     "figures": [
       {
         "metric": "staffCosts",
-        "displayM": 157,
+        "displayM": 162.1,
         "label": "Siamo la Roma (citing Calcio e Finanza): AS Roma accounts to 30 June 2026, 2025/26",
         "period": "2025/26",
         "kind": "club",
-        "markers": "",
+        "markers": "*",
         "href": "https://www.siamolaroma.it/2026/12/07/roma-aumentano-costi-e-passivo-i-dettagli-del-bilancio-al-30-giugno-2026/",
-        "linkLabel": "Filed accounts"
+        "linkLabel": "Filed accounts",
+        "note": "converted at period-end rate, 30 Jun 2026"
       },
       {
         "metric": "revenue",
-        "displayM": 235.5,
+        "displayM": 243.2,
         "label": "Siamo la Roma (citing Calcio e Finanza): AS Roma accounts to 30 June 2026, 2025/26",
         "period": "2025/26",
         "kind": "club",
-        "markers": "",
+        "markers": "*",
         "href": "https://www.siamolaroma.it/2026/12/07/roma-aumentano-costi-e-passivo-i-dettagli-del-bilancio-al-30-giugno-2026/",
-        "linkLabel": "Filed accounts"
+        "linkLabel": "Filed accounts",
+        "note": "converted at period-end rate, 30 Jun 2026"
       },
       {
         "metric": "amortisation",
-        "displayM": 49.7,
+        "displayM": 51.3,
         "label": "Siamo la Roma (citing Calcio e Finanza): AS Roma accounts to 30 June 2026, 2025/26",
         "period": "2025/26",
         "kind": "club",
         "markers": "",
         "href": "https://www.siamolaroma.it/2026/12/07/roma-aumentano-costi-e-passivo-i-dettagli-del-bilancio-al-30-giugno-2026/",
-        "linkLabel": "Filed accounts"
+        "linkLabel": "Filed accounts",
+        "note": "converted at period-end rate, 30 Jun 2026"
       }
-    ]
+    ],
+    "currencyNote": "Converted at period-end rate, 30 Jun 2026 (ECB 0.86178)."
   },
   "scr": {
     "pct": null,
@@ -89,12 +93,12 @@
     {
       "season": "2024/25",
       "label": "24/25",
-      "staffCostsM": 127.4
+      "staffCostsM": 130.6
     },
     {
       "season": "2025/26",
       "label": "25/26",
-      "staffCostsM": 157
+      "staffCostsM": 162.1
     }
   ],
   "wageTrendSource": {
@@ -112,7 +116,8 @@
       "src": {
         "ss": 122
       },
-      "fee": null
+      "fee": null,
+      "dob": "1999-01-19"
     },
     {
       "name": "Gianluca Mancini",
@@ -122,7 +127,8 @@
       "src": {
         "ss": 107
       },
-      "fee": null
+      "fee": null,
+      "dob": "1996-04-17"
     },
     {
       "name": "Mario Hermoso",
@@ -132,7 +138,9 @@
       "src": {
         "ss": 107
       },
-      "fee": null
+      "fee": null,
+      "dob": "1995-06-18",
+      "endUnverified": true
     },
     {
       "name": "Bryan Cristante",
@@ -142,17 +150,19 @@
       "src": {
         "ss": 95
       },
-      "fee": null
+      "fee": null,
+      "dob": "1995-03-03"
     },
     {
       "name": "Evan N'Dicka",
       "pos": "DEF",
-      "age": 26,
+      "age": 27,
       "end": 2028,
       "src": {
         "ss": 87
       },
-      "fee": null
+      "fee": null,
+      "dob": "1999-08-20"
     },
     {
       "name": "Nahuel Molina",
@@ -162,7 +172,8 @@
       "src": {
         "ss": 85
       },
-      "fee": null
+      "fee": null,
+      "dob": "1998-04-06"
     },
     {
       "name": "Manu Koné",
@@ -172,7 +183,8 @@
       "src": {
         "ss": 85
       },
-      "fee": null
+      "fee": null,
+      "dob": "2001-05-17"
     },
     {
       "name": "Lorenzo Pellegrini",
@@ -182,17 +194,19 @@
       "src": {
         "ss": 76
       },
-      "fee": null
+      "fee": null,
+      "dob": "1996-06-19"
     },
     {
       "name": "Paulo Dybala",
       "pos": "ATT",
-      "age": 32,
+      "age": 33,
       "end": 2027,
       "src": {
         "ss": 75
       },
-      "fee": null
+      "fee": null,
+      "dob": "1993-11-15"
     },
     {
       "name": "Leonardo Balerdi",
@@ -202,27 +216,31 @@
       "src": {
         "ss": 73
       },
-      "fee": null
+      "fee": null,
+      "dob": "1999-01-26",
+      "endUnverified": true
     },
     {
       "name": "Mile Svilar",
       "pos": "GK",
-      "age": 26,
+      "age": 27,
       "end": 2030,
       "src": {
         "ss": 71
       },
-      "fee": null
+      "fee": null,
+      "dob": "1999-08-27"
     },
     {
       "name": "Santiago Castro",
       "pos": "ATT",
-      "age": 21,
+      "age": 22,
       "end": 2031,
       "src": {
         "ss": 65
       },
-      "fee": null
+      "fee": null,
+      "dob": "2004-09-18"
     },
     {
       "name": "Matías Soulé",
@@ -232,17 +250,19 @@
       "src": {
         "ss": 61
       },
-      "fee": null
+      "fee": null,
+      "dob": "2003-04-15"
     },
     {
       "name": "Kostas Koulierakis",
       "pos": "DEF",
-      "age": 22,
+      "age": 23,
       "end": 2031,
       "src": {
         "ss": 61
       },
-      "fee": null
+      "fee": null,
+      "dob": "2003-11-28"
     },
     {
       "name": "Marten de Roon",
@@ -252,27 +272,30 @@
       "src": {
         "ss": 61
       },
-      "fee": null
+      "fee": null,
+      "dob": "1991-03-29"
     },
     {
       "name": "Wesley (Wesley Vinicius França Lima)",
       "pos": "DEF",
-      "age": 22,
+      "age": 23,
       "end": 2030,
       "src": {
         "ss": 58
       },
-      "fee": null
+      "fee": null,
+      "dob": "2003-09-06"
     },
     {
       "name": "Niccolò Pisilli",
       "pos": "MID",
-      "age": 21,
+      "age": 22,
       "end": 2029,
       "src": {
         "ss": 57
       },
-      "fee": null
+      "fee": null,
+      "dob": "2004-09-23"
     },
     {
       "name": "Rodrigo Mora",
@@ -282,7 +305,8 @@
       "src": {
         "ss": 53
       },
-      "fee": null
+      "fee": null,
+      "dob": "2007-05-05"
     },
     {
       "name": "Devyne Rensch",
@@ -292,7 +316,8 @@
       "src": {
         "ss": 39
       },
-      "fee": null
+      "fee": null,
+      "dob": "2003-01-18"
     },
     {
       "name": "Daniele Ghilardi",
@@ -302,7 +327,8 @@
       "src": {
         "ss": 33
       },
-      "fee": null
+      "fee": null,
+      "dob": "2003-01-06"
     },
     {
       "name": "Pierluigi Gollini",
@@ -312,7 +338,8 @@
       "src": {
         "ss": 23
       },
-      "fee": null
+      "fee": null,
+      "dob": "1995-03-18"
     },
     {
       "name": "Devis Vásquez",
@@ -322,7 +349,8 @@
       "src": {
         "ss": 9.6
       },
-      "fee": null
+      "fee": null,
+      "dob": "1998-05-12"
     },
     {
       "name": "Giorgio De Marzi",
@@ -332,7 +360,9 @@
       "src": {
         "ss": 2.7
       },
-      "fee": null
+      "fee": null,
+      "dob": "2007-04-18",
+      "endUnverified": true
     }
   ]
 }

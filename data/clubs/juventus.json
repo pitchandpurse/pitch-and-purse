@@ -22,16 +22,16 @@
   "feeSources": {},
   "accounts": {
     "season": "2025/26",
-    "staffCostsGbp": 175078100,
-    "staffCostsDisplayM": 175.1,
-    "revenueGbp": 396137150,
-    "revenueDisplayM": 396.1,
+    "staffCostsGbp": 180805777,
+    "staffCostsDisplayM": 180.8,
+    "revenueGbp": 409096771,
+    "revenueDisplayM": 409.1,
     "wageRevenuePct": 44.2,
-    "amortisationGbp": 125592250,
-    "amortisationDisplayM": 125.6,
+    "amortisationGbp": 129700998,
+    "amortisationDisplayM": 129.7,
     "squadBookValueGbp": null,
     "squadBookValueDisplayM": null,
-    "priorStaffCostsDisplayM": 183.8,
+    "priorStaffCostsDisplayM": 188.4,
     "sources": [
       {
         "label": "Calcio e Finanza: Juventus consolidated accounts to 30 June 2026 (listed on Borsa Italiana)",
@@ -42,7 +42,7 @@
         "href": "https://www.tuttomercatoweb.com/serie-a/juventus-l-analisi-dei-costi-stipendi-scesi-a-220-3-milioni-di-euro-valore-rosa-a-323-5-milioni-2157636"
       }
     ],
-    "note": "Listed-club consolidated bilancio to 30 Jun 2026: total revenue €474.7m (prior €529.6m; operating €416.9m), playing staff costs €209.8m (down €10.5m from €220.3m in 2024/25), net amortisation & provisions €150.5m, consolidated net loss €66.0m. Converted at 1 EUR = £0.8345. Calcio e Finanza 2026/27 estimated gross player wage bill: €145.52m.",
+    "note": "Listed-club consolidated bilancio to 30 Jun 2026: total revenue €474.7m (prior €529.6m; operating €416.9m), playing staff costs €209.8m (down €10.5m from €220.3m in 2024/25), net amortisation & provisions €150.5m, consolidated net loss €66.0m. Converted at period-end rate, 30 Jun 2026. Calcio e Finanza 2026/27 estimated gross player wage bill: €145.52m.",
     "entity": "Calcio e Finanza: Juventus consolidated accounts to 30 June 2026 (listed on Borsa Italiana)",
     "period": "2025/26",
     "entityLabel": "Calcio e Finanza: Juventus consolidated accounts to 30 June 2026 (listed on Borsa Italiana), 2025/26",
@@ -50,35 +50,39 @@
     "figures": [
       {
         "metric": "staffCosts",
-        "displayM": 175.1,
+        "displayM": 180.8,
         "label": "Calcio e Finanza: Juventus consolidated accounts to 30 June 2026 (listed on Borsa Italiana), 2025/26",
         "period": "2025/26",
         "kind": "club",
         "markers": "",
         "href": "https://www.calcioefinanza.it/2026/09/29/juventus-bilancio-2026-risultato-netto/",
-        "linkLabel": "Filed accounts"
+        "linkLabel": "Filed accounts",
+        "note": "converted at period-end rate, 30 Jun 2026"
       },
       {
         "metric": "revenue",
-        "displayM": 396.1,
+        "displayM": 409.1,
         "label": "Calcio e Finanza: Juventus consolidated accounts to 30 June 2026 (listed on Borsa Italiana), 2025/26",
         "period": "2025/26",
         "kind": "club",
         "markers": "",
         "href": "https://www.calcioefinanza.it/2026/09/29/juventus-bilancio-2026-risultato-netto/",
-        "linkLabel": "Filed accounts"
+        "linkLabel": "Filed accounts",
+        "note": "converted at period-end rate, 30 Jun 2026"
       },
       {
         "metric": "amortisation",
-        "displayM": 125.6,
+        "displayM": 129.7,
         "label": "Calcio e Finanza: Juventus consolidated accounts to 30 June 2026 (listed on Borsa Italiana), 2025/26",
         "period": "2025/26",
         "kind": "club",
         "markers": "",
         "href": "https://www.calcioefinanza.it/2026/09/29/juventus-bilancio-2026-risultato-netto/",
-        "linkLabel": "Filed accounts"
+        "linkLabel": "Filed accounts",
+        "note": "converted at period-end rate, 30 Jun 2026"
       }
-    ]
+    ],
+    "currencyNote": "Converted at period-end rate, 30 Jun 2026 (ECB 0.86178)."
   },
   "scr": {
     "pct": null,
@@ -93,12 +97,12 @@
     {
       "season": "2024/25",
       "label": "24/25",
-      "staffCostsM": 183.8
+      "staffCostsM": 188.4
     },
     {
       "season": "2025/26",
       "label": "25/26",
-      "staffCostsM": 175.1
+      "staffCostsM": 180.8
     }
   ],
   "wageTrendSource": {
@@ -116,17 +120,24 @@
       "src": {
         "ss": 183
       },
-      "fee": null
+      "fee": null,
+      "dob": "2005-05-04",
+      "wageBasis": "Gazzetta/Calcio e Finanza net pay × 1.85, converted to gross",
+      "wageUnverified": true,
+      "wageMarker": "*"
     },
     {
       "name": "Randal Kolo Muani",
       "pos": "ATT",
-      "age": 27,
+      "age": 28,
       "end": 2031,
       "src": {
         "ss": 167
       },
-      "fee": null
+      "fee": null,
+      "dob": "1998-12-05",
+      "wageBasis": "Gazzetta/Calcio e Finanza net pay × 1.85, converted to gross",
+      "wageMarker": "none"
     },
     {
       "name": "Bremer",
@@ -136,7 +147,8 @@
       "src": {
         "ss": 153
       },
-      "fee": null
+      "fee": null,
+      "dob": "1997-03-18"
     },
     {
       "name": "Douglas Luiz",
@@ -146,7 +158,8 @@
       "src": {
         "ss": 138
       },
-      "fee": null
+      "fee": null,
+      "dob": "1998-05-09"
     },
     {
       "name": "Nick Woltemade",
@@ -156,7 +169,9 @@
       "src": {
         "ss": 135
       },
-      "fee": null
+      "fee": null,
+      "dob": "2002-02-14",
+      "endUnverified": true
     },
     {
       "name": "Manuel Locatelli",
@@ -166,17 +181,19 @@
       "src": {
         "ss": 122
       },
-      "fee": null
+      "fee": null,
+      "dob": "1998-01-08"
     },
     {
       "name": "Francisco Conceição",
       "pos": "ATT",
-      "age": 23,
+      "age": 24,
       "end": 2030,
       "src": {
         "ss": 116
       },
-      "fee": null
+      "fee": null,
+      "dob": "2002-12-14"
     },
     {
       "name": "Federico Gatti",
@@ -186,7 +203,8 @@
       "src": {
         "ss": 96
       },
-      "fee": null
+      "fee": null,
+      "dob": "1998-06-24"
     },
     {
       "name": "Teun Koopmeiners",
@@ -196,37 +214,42 @@
       "src": {
         "ss": 93
       },
-      "fee": null
+      "fee": null,
+      "dob": "1998-02-28"
     },
     {
       "name": "Pape Matar Sarr",
       "pos": "MID",
-      "age": 23,
+      "age": 24,
       "end": 2030,
       "src": {
         "ss": 90
       },
-      "fee": null
+      "fee": null,
+      "dob": "2002-09-14",
+      "endUnverified": true
     },
     {
       "name": "Kerim Alajbegović",
       "pos": "ATT",
-      "age": 18,
+      "age": 19,
       "end": 2031,
       "src": {
         "ss": 89
       },
-      "fee": null
+      "fee": null,
+      "dob": "2007-09-21"
     },
     {
       "name": "Weston McKennie",
       "pos": "DEF",
-      "age": 27,
+      "age": 28,
       "end": 2030,
       "src": {
         "ss": 85
       },
-      "fee": null
+      "fee": null,
+      "dob": "1998-08-28"
     },
     {
       "name": "Nicolás González",
@@ -236,7 +259,8 @@
       "src": {
         "ss": 78
       },
-      "fee": null
+      "fee": null,
+      "dob": "1998-04-06"
     },
     {
       "name": "Edon Zhegrova",
@@ -246,17 +270,20 @@
       "src": {
         "ss": 78
       },
-      "fee": null
+      "fee": null,
+      "dob": "1999-03-31"
     },
     {
       "name": "Guglielmo Vicario",
       "pos": "GK",
-      "age": 29,
+      "age": 30,
       "end": 2028,
       "src": {
         "ss": 78
       },
-      "fee": null
+      "fee": null,
+      "dob": "1996-10-07",
+      "endUnverified": true
     },
     {
       "name": "Jérémie Boga",
@@ -266,7 +293,8 @@
       "src": {
         "ss": 77
       },
-      "fee": null
+      "fee": null,
+      "dob": "1997-01-03"
     },
     {
       "name": "Andrea Cambiaso",
@@ -276,17 +304,19 @@
       "src": {
         "ss": 76
       },
-      "fee": null
+      "fee": null,
+      "dob": "2000-02-20"
     },
     {
       "name": "Lloyd Kelly",
       "pos": "DEF",
-      "age": 27,
+      "age": 28,
       "end": 2029,
       "src": {
         "ss": 73
       },
-      "fee": null
+      "fee": null,
+      "dob": "1998-10-06"
     },
     {
       "name": "Zeki Çelik",
@@ -296,7 +326,8 @@
       "src": {
         "ss": 68
       },
-      "fee": null
+      "fee": null,
+      "dob": "1997-02-17"
     },
     {
       "name": "Khephren Thuram",
@@ -306,17 +337,19 @@
       "src": {
         "ss": 61
       },
-      "fee": null
+      "fee": null,
+      "dob": "2001-03-26"
     },
     {
       "name": "Daniele Rugani",
       "pos": "DEF",
-      "age": 31,
+      "age": 32,
       "end": 2028,
       "src": {
         "ss": 57
       },
-      "fee": null
+      "fee": null,
+      "dob": "1994-07-29"
     },
     {
       "name": "Jhon Lucumí",
@@ -326,7 +359,8 @@
       "src": {
         "ss": 54
       },
-      "fee": null
+      "fee": null,
+      "dob": "1998-06-26"
     },
     {
       "name": "Kamil Grabara",
@@ -336,7 +370,9 @@
       "src": {
         "ss": 52
       },
-      "fee": null
+      "fee": null,
+      "dob": "1999-01-08",
+      "endUnverified": true
     },
     {
       "name": "Pierre Kalulu",
@@ -346,7 +382,8 @@
       "src": {
         "ss": 49
       },
-      "fee": null
+      "fee": null,
+      "dob": "2000-06-05"
     },
     {
       "name": "Arkadiusz Milik",
@@ -356,17 +393,19 @@
       "src": {
         "ss": 40
       },
-      "fee": null
+      "fee": null,
+      "dob": "1994-02-28"
     },
     {
       "name": "Jeff Ekhator",
       "pos": "ATT",
-      "age": 19,
+      "age": 20,
       "end": 2031,
       "src": {
         "ss": 40
       },
-      "fee": null
+      "fee": null,
+      "dob": "2006-11-11"
     },
     {
       "name": "Juan David Cabal",
@@ -376,17 +415,19 @@
       "src": {
         "ss": 37
       },
-      "fee": null
+      "fee": null,
+      "dob": "2001-01-08"
     },
     {
       "name": "Neto",
       "pos": "GK",
-      "age": 36,
+      "age": 37,
       "end": 2027,
       "src": {
         "ss": 14
       },
-      "fee": null
+      "fee": null,
+      "dob": "1989-07-19"
     },
     {
       "name": "Carlo Pinsoglio",
@@ -396,7 +437,8 @@
       "src": {
         "ss": 9.7
       },
-      "fee": null
+      "fee": null,
+      "dob": "1990-03-16"
     },
     {
       "name": "Christian Corradi",

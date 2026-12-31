@@ -22,23 +22,23 @@
   "feeSources": {},
   "accounts": {
     "season": "2025/26",
-    "staffCostsGbp": 33213100,
-    "staffCostsDisplayM": 33.2,
-    "revenueGbp": 102309700,
-    "revenueDisplayM": 102.3,
+    "staffCostsGbp": 34299666,
+    "staffCostsDisplayM": 34.3,
+    "revenueGbp": 105656760,
+    "revenueDisplayM": 105.7,
     "wageRevenuePct": 32.5,
-    "amortisationGbp": 25952950,
-    "amortisationDisplayM": 26,
+    "amortisationGbp": 26802000,
+    "amortisationDisplayM": 26.8,
     "squadBookValueGbp": null,
     "squadBookValueDisplayM": null,
-    "priorStaffCostsDisplayM": 37.2,
+    "priorStaffCostsDisplayM": 38.1,
     "sources": [
       {
         "label": "BuonCalcioATutti: Genoa AGM full report on accounts to 30 June 2026",
         "href": "https://www.buoncalcioatutti.it/2026/12/27/genoa-il-resoconto-completo-dellassemblea-che-cosa-e-emerso/"
       }
     ],
-    "note": "AGM report on bilancio to 30 Jun 2026: first-team playing staff costs €39.8m (prior €44.6m), amortisation & write-downs €31.1m, FIGC weighted revenue + player trading base ~€122.6m (FIGC squad-cost ratio 0.54 vs 0.70 cap), net loss €40.1m. Converted at 1 EUR = £0.8345. Calcio e Finanza 2026/27 estimated gross player wage bill: €34.10m.",
+    "note": "AGM report on bilancio to 30 Jun 2026: first-team playing staff costs €39.8m (prior €44.6m), amortisation & write-downs €31.1m, FIGC weighted revenue + player trading base ~€122.6m (FIGC squad-cost ratio 0.54 vs 0.70 cap), net loss €40.1m. Converted at period-end rate, 30 Jun 2026. Calcio e Finanza 2026/27 estimated gross player wage bill: €34.10m.",
     "entity": "BuonCalcioATutti: Genoa AGM full report on accounts to 30 June 2026",
     "period": "2025/26",
     "entityLabel": "BuonCalcioATutti: Genoa AGM full report on accounts to 30 June 2026, 2025/26",
@@ -46,35 +46,39 @@
     "figures": [
       {
         "metric": "staffCosts",
-        "displayM": 33.2,
+        "displayM": 34.3,
         "label": "BuonCalcioATutti: Genoa AGM full report on accounts to 30 June 2026, 2025/26",
         "period": "2025/26",
         "kind": "club",
         "markers": "",
         "href": "https://www.buoncalcioatutti.it/2026/12/27/genoa-il-resoconto-completo-dellassemblea-che-cosa-e-emerso/",
-        "linkLabel": "Filed accounts"
+        "linkLabel": "Filed accounts",
+        "note": "converted at period-end rate, 30 Jun 2026"
       },
       {
         "metric": "revenue",
-        "displayM": 102.3,
+        "displayM": 105.6,
         "label": "BuonCalcioATutti: Genoa AGM full report on accounts to 30 June 2026, 2025/26",
         "period": "2025/26",
         "kind": "club",
         "markers": "",
         "href": "https://www.buoncalcioatutti.it/2026/12/27/genoa-il-resoconto-completo-dellassemblea-che-cosa-e-emerso/",
-        "linkLabel": "Filed accounts"
+        "linkLabel": "Filed accounts",
+        "note": "converted at period-end rate, 30 Jun 2026"
       },
       {
         "metric": "amortisation",
-        "displayM": 26,
+        "displayM": 26.9,
         "label": "BuonCalcioATutti: Genoa AGM full report on accounts to 30 June 2026, 2025/26",
         "period": "2025/26",
         "kind": "club",
         "markers": "",
         "href": "https://www.buoncalcioatutti.it/2026/12/27/genoa-il-resoconto-completo-dellassemblea-che-cosa-e-emerso/",
-        "linkLabel": "Filed accounts"
+        "linkLabel": "Filed accounts",
+        "note": "converted at period-end rate, 30 Jun 2026"
       }
-    ]
+    ],
+    "currencyNote": "Converted at period-end rate, 30 Jun 2026 (ECB 0.86178)."
   },
   "scr": {
     "pct": 54,
@@ -89,12 +93,12 @@
     {
       "season": "2024/25",
       "label": "24/25",
-      "staffCostsM": 37.2
+      "staffCostsM": 38.1
     },
     {
       "season": "2025/26",
       "label": "25/26",
-      "staffCostsM": 33.2
+      "staffCostsM": 34.3
     }
   ],
   "wageTrendSource": {

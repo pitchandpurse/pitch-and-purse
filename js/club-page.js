@@ -52,8 +52,13 @@ function bfmt(m) {
 }
 function feeFmt(fee) {
   if (!fee || fee.amount == null) return '—';
-  if (fee.currency === 'EUR') return '€' + Number(fee.amount).toFixed(2) + 'm';
-  return bfmt(fee.amount);
+  const shown = fee.currency === 'EUR' ? '€' + Number(fee.amount).toFixed(2) + 'm' : bfmt(fee.amount);
+  if (fee.originalCurrency === 'EUR' && fee.originalAmount != null) {
+    const euros = Number(fee.originalAmount);
+    const euroText = Number.isInteger(euros) ? String(euros) : String(euros);
+    return shown + ' (€' + euroText + 'm)';
+  }
+  return shown;
 }
 function dateFmt(d) {
   return new Date(d + 'T00:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
@@ -104,8 +109,16 @@ function wageSourceCount(player) {
 
 function wageFlags(player, figures) {
   const hasWage = figures.length > 0 || (player && player.wageK != null);
-  const fewSources = hasWage && wageSourceCount(player) < 3;
-  const disagree = figures.length >= 2 && Math.min(...figures) > 0 && (Math.max(...figures) / Math.min(...figures) > WAGE_DISAGREE_RATIO);
+  const laLiga = state.leagueSlug === 'la-liga';
+  const verified = player && player.wageMarker === 'none';
+  const fewSources = hasWage && (
+    !!(player && player.wageUnverified)
+    || (laLiga && wageSourceCount(player) < 3)
+    || (!verified && !laLiga && wageSourceCount(player) < 3)
+  );
+  const range = player && player.wageRange;
+  const disagree = !!(range && range.low != null && range.high != null && range.low !== range.high)
+    || (figures.length >= 2 && Math.min(...figures) > 0 && (Math.max(...figures) / Math.min(...figures) > WAGE_DISAGREE_RATIO));
   return { fewSources, disagree, inQuestion: fewSources || disagree };
 }
 
@@ -309,12 +322,36 @@ function contractEndText(p) {
   return 'Gap';
 }
 
+function playerAge(p) {
+  if (p && p.dob) {
+    const parts = String(p.dob).split('-').map(Number);
+    if (parts.length === 3 && parts.every(n => Number.isFinite(n))) {
+      const now = new Date();
+      let age = now.getFullYear() - parts[0];
+      const month = now.getMonth() + 1;
+      const day = now.getDate();
+      if (month < parts[1] || (month === parts[1] && day < parts[2])) age -= 1;
+      return age;
+    }
+  }
+  return p && p.age != null ? p.age : null;
+}
+
+function loanUntilText(value) {
+  if (!value) return '';
+  const parsed = new Date(value + 'T00:00:00Z');
+  if (Number.isNaN(parsed.getTime())) return String(value);
+  return parsed.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
+}
+
 function playerSubtitle(p) {
   const bits = [];
-  if (p.age != null) bits.push('Age ' + p.age);
+  const age = playerAge(p);
+  if (age != null) bits.push('Age ' + age);
   if (p.nationality) bits.push(p.nationality);
   if (p.loanFrom) bits.push('On loan from ' + p.loanFrom);
-  if (p.loanClub) bits.push('On loan at ' + p.loanClub);
+  if (p.loanClub) bits.push('On loan at ' + p.loanClub + (p.loanUntil ? ' until ' + loanUntilText(p.loanUntil) : ''));
+  if (p.parentContractEnd) bits.push('Parent contract to ' + p.parentContractEnd);
   if (p.endLabel) bits.push(p.endLabel);
   const note = playerNote(p);
   if (note) bits.push(note);
@@ -354,7 +391,9 @@ function renderWageTable() {
     const star = markers || '';
     let detail = '';
     const raisePct = reportedRaisePct(p, wage);
-    const rangeText = lo == null ? 'Range not available' : lo === hi ? shownWage(lo) : shownWage(lo) + '–' + shownWage(hi);
+    const rangeLo = p.wageRange && p.wageRange.low != null ? p.wageRange.low : lo;
+    const rangeHi = p.wageRange && p.wageRange.high != null ? p.wageRange.high : hi;
+    const rangeText = rangeLo == null ? 'Range not available' : rangeLo === rangeHi ? shownWage(rangeLo) : shownWage(rangeLo) + '–' + shownWage(rangeHi);
     if (open) {
       const feeSrc = sourceMeta(wage, p.fee && p.fee.source);
       const steps = (p.steps || []).map((s, i) => {
@@ -374,7 +413,7 @@ function renderWageTable() {
         ${raisePct == null ? '' : `<div>+${escapeHtml(raisePct)}% raise · assumption. The wage shown stays the current wage.</div>`}
         ${playerNote(p) ? `<div>${escapeHtml(playerNote(p))}</div>` : ''}
         <div style="margin-top:6px;"><strong>Pitch &amp; Purse estimate</strong> · fee ${p.fee && p.fee.amount != null ? feeFmt(p.fee) : '—'}${feeIsUpfront(p.fee) ? ' · initial fee, excluding add-ons' : ''}${sourceCite(feeSrc, p.fee && p.fee.amount === 0 ? ' source' : ' fee report') ? ' · ' + sourceCite(feeSrc, p.fee && p.fee.amount === 0 ? ' source' : ' fee report') : ''}</div>
-        ${p.fee && p.fee.amount > 0 ? steps + `<div>Book value on 30 Dec 2026 = ${bfmt(p.fee.amount)} − ${bfmt(p.fee.amount - (p.book ?? 0))} accumulated amortisation = ${bfmt(p.book ?? 0)}.</div>` : '<div>No transfer fee is recorded, so amortisation and book value are not estimated.</div>'}
+        ${p.fee && p.fee.amount > 0 ? steps + `<div>Book value on 30 Dec 2026 = ${feeFmt(p.fee)} − ${p.fee.currency === 'EUR' ? '€' + Number(p.fee.amount - (p.book ?? 0)).toFixed(2) + 'm' : bfmt(p.fee.amount - (p.book ?? 0))} accumulated amortisation = ${p.fee.currency === 'EUR' ? '€' + Number(p.book ?? 0).toFixed(2) + 'm' : bfmt(p.book ?? 0)}.</div>` : '<div>No transfer fee is recorded, so amortisation and book value are not estimated.</div>'}
         ${p.fee && p.fee.detail ? `<div>${escapeHtml(p.fee.detail)}</div>` : ''}
         ${extras}
         ${wage.contractEndSource && wage.contractEndSource.label ? `<div>Contract end: ${sourceCite(wage.contractEndSource)}</div>` : ''}
@@ -432,6 +471,7 @@ function renderWageTable() {
     ${rows.some(row => row.disagree && row.cons != null) ? `<p class="caption">† Sources disagree by more than 10%, so we show our best-supported figure, with the full range below.</p>` : ''}
     ${rows.some(row => row.p && row.p.endUnverified) ? `<p class="caption">* Contract end not fully verified; sources differ.</p>` : ''}
     ${wageSourceEntries(wage).filter(s => !['ss','sp','cap'].includes(s.short)).map(s => `<p class="caption">${sourceCite(s)}${s.note ? ' · ' + escapeHtml(s.note) : ''}</p>`).join('')}
+    ${[...new Set(rows.map(row => row.p && row.p.wageBasis).filter(Boolean))].map(note => `<p class="caption">${escapeHtml(note)}.</p>`).join('')}
     ${wage.notes ? `<p class="caption">${escapeHtml(wage.notes)}</p>` : ''}`;
 }
 
@@ -1147,6 +1187,7 @@ async function boot() {
   }
   const directory = await fetch('/data/club-directory.json').then(r => r.json()).catch(() => ({ clubs: [], aliases: {} }));
   state.directory = directory;
+  state.leagueSlug = '';
 
   const canonical = (directory.aliases && directory.aliases[slug]) || slug;
   let listed = resolveDirectoryClub(canonical, directory);
@@ -1191,6 +1232,7 @@ async function boot() {
     stub: listed && listed.stub,
     onHomepage: listed ? listed.onHomepage : true
   };
+  state.leagueSlug = club.leagueSlug;
 
   document.title = `${club.name} · Pitch & Purse`;
   await loadRumours(name);

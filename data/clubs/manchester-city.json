@@ -161,7 +161,8 @@
         "contractSource": "wk2627",
         "extensions": [],
         "detail": ""
-      }
+      },
+      "dob": "2000-07-21"
     },
     {
       "name": "Enzo Fernández",
@@ -180,7 +181,8 @@
         "contractSource": "wk2627",
         "extensions": [],
         "detail": ""
-      }
+      },
+      "dob": "2001-01-17"
     },
     {
       "name": "Phil Foden",
@@ -200,7 +202,8 @@
         "extensions": [],
         "detail": "Academy graduate; no transfer fee.",
         "kind": "Academy player"
-      }
+      },
+      "dob": "2000-05-28"
     },
     {
       "name": "Marc Guéhi",
@@ -219,7 +222,8 @@
         "contractSource": "wk2627",
         "extensions": [],
         "detail": ""
-      }
+      },
+      "dob": "2000-07-13"
     },
     {
       "name": "Gianluigi Donnarumma",
@@ -238,7 +242,8 @@
         "contractSource": "wk2627",
         "extensions": [],
         "detail": ""
-      }
+      },
+      "dob": "1999-02-25"
     },
     {
       "name": "Elliot Anderson",
@@ -257,7 +262,8 @@
         "contractSource": "andersonbbc",
         "extensions": [],
         "detail": "Contract runs until June 2031. Born 6 Nov 2002."
-      }
+      },
+      "dob": "2002-11-06"
     },
     {
       "name": "Joško Gvardiol",
@@ -276,7 +282,8 @@
         "contractSource": "wk2627",
         "extensions": [],
         "detail": ""
-      }
+      },
+      "dob": "2002-01-23"
     },
     {
       "name": "Rúben Dias",
@@ -295,7 +302,8 @@
         "contractSource": "wk2627",
         "extensions": [],
         "detail": ""
-      }
+      },
+      "dob": "1997-05-14"
     },
     {
       "name": "Jérémy Doku",
@@ -314,7 +322,8 @@
         "contractSource": "wk2627",
         "extensions": [],
         "detail": ""
-      }
+      },
+      "dob": "2002-05-27"
     },
     {
       "name": "Iliman Ndiaye",
@@ -332,7 +341,8 @@
         "contractSource": "wk2627",
         "extensions": [],
         "detail": ""
-      }
+      },
+      "dob": "2000-03-06"
     },
     {
       "name": "Antoine Semenyo",
@@ -351,7 +361,8 @@
         "contractSource": "wk2627",
         "extensions": [],
         "detail": ""
-      }
+      },
+      "dob": "2000-01-07"
     },
     {
       "name": "Mateo Kovacic",
@@ -370,7 +381,8 @@
         "contractSource": "wk2627",
         "extensions": [],
         "detail": ""
-      }
+      },
+      "dob": "1994-05-06"
     },
     {
       "name": "Rayan Cherki",
@@ -389,7 +401,8 @@
         "contractSource": "wk2627",
         "extensions": [],
         "detail": ""
-      }
+      },
+      "dob": "2003-08-17"
     },
     {
       "name": "Matheus Nunes",
@@ -408,26 +421,29 @@
         "contractSource": "wk2627",
         "extensions": [],
         "detail": ""
-      }
+      },
+      "dob": "1998-08-27"
     },
     {
       "name": "Ayyoub Bouaddi",
       "pos": "MID",
-      "age": 18,
+      "age": 19,
       "end": 2031,
       "src": {
         "ss": 100,
         "sp": 150
       },
       "fee": {
-        "amount": 85.6,
+        "amount": 81.3,
         "start": "2026-08-26",
         "end": "2031-06-30",
         "source": "wk2627",
         "contractSource": "wk2627",
         "extensions": [],
-        "detail": ""
-      }
+        "detail": "Initial fee, excluding £4.3m add-ons.",
+        "feeLabel": "initial"
+      },
+      "dob": "2007-10-02"
     },
     {
       "name": "Abdukodir Khusanov",
@@ -446,7 +462,8 @@
         "contractSource": "wk2627",
         "extensions": [],
         "detail": ""
-      }
+      },
+      "dob": "2004-02-29"
     },
     {
       "name": "Rayan Aït-Nouri",
@@ -465,7 +482,8 @@
         "contractSource": "wk2627",
         "extensions": [],
         "detail": ""
-      }
+      },
+      "dob": "2001-06-06"
     },
     {
       "name": "Gerónimo Rulli",
@@ -484,12 +502,13 @@
         "contractSource": "wk2627",
         "extensions": [],
         "detail": ""
-      }
+      },
+      "dob": "1992-05-20"
     },
     {
       "name": "Rico Lewis",
       "pos": "DEF",
-      "age": 21,
+      "age": 22,
       "end": 2030,
       "src": {
         "ss": 97,
@@ -504,7 +523,8 @@
         "extensions": [],
         "detail": "Academy graduate; no transfer fee.",
         "kind": "Academy player"
-      }
+      },
+      "dob": "2004-11-21"
     },
     {
       "name": "Nico O&#39;Reilly",
@@ -524,7 +544,8 @@
         "extensions": [],
         "detail": "Academy graduate; no transfer fee.",
         "kind": "Academy player"
-      }
+      },
+      "dob": "2005-03-21"
     },
     {
       "name": "Allan",
@@ -543,7 +564,8 @@
         "contractSource": "wk2627",
         "extensions": [],
         "detail": ""
-      }
+      },
+      "dob": "2004-04-19"
     },
     {
       "name": "Vitor Reis",
@@ -562,7 +584,8 @@
         "contractSource": "wk2627",
         "extensions": [],
         "detail": ""
-      }
+      },
+      "dob": "2006-01-12"
     },
     {
       "name": "Marcus Bettinelli",
@@ -582,7 +605,8 @@
         "extensions": [],
         "detail": "Free transfer; no transfer fee to amortise.",
         "kind": "Free transfer"
-      }
+      },
+      "dob": "1992-05-24"
     },
     {
       "name": "Ryan McAidoo",
@@ -602,7 +626,8 @@
         "extensions": [],
         "detail": "Academy graduate; no transfer fee.",
         "kind": "Academy player"
-      }
+      },
+      "dob": "2008-06-24"
     },
     {
       "name": "Kaden Braithwaite",
@@ -612,7 +637,8 @@
       "src": {},
       "fee": null,
       "note": "Transfermarkt. Wage and fee not available. Contract end not listed.",
-      "endLabel": "not available"
+      "endLabel": "not available",
+      "dob": "2008-02-08"
     },
     {
       "name": "Floyd Samba",
@@ -621,7 +647,8 @@
       "end": 2029,
       "src": {},
       "fee": null,
-      "note": "Transfermarkt. Wage and fee not available."
+      "note": "Transfermarkt. Wage and fee not available.",
+      "dob": "2009-01-15"
     }
   ]
 }

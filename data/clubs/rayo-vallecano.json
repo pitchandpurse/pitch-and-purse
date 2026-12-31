@@ -16,10 +16,10 @@
   "feeSources": {},
   "accounts": {
     "season": "2024/25",
-    "staffCostsGbp": 29473406,
-    "staffCostsDisplayM": 29.5,
-    "revenueGbp": 46745669,
-    "revenueDisplayM": 46.7,
+    "staffCostsGbp": 30215822,
+    "staffCostsDisplayM": 30.2,
+    "revenueGbp": 47923162,
+    "revenueDisplayM": 47.9,
     "wageRevenuePct": 63.1,
     "amortisationGbp": null,
     "amortisationDisplayM": null,
@@ -36,7 +36,7 @@
         "href": "https://www.laligaschedule.com/blog/la-liga-salary-caps-2026-27"
       }
     ],
-    "notes": "Original 2024/25 filed accounts in EUR: revenue €56m, staff costs €35.3m. Converted to GBP at ECB 30 Dec 2026 rate (1 EUR = £0.83448). 2026/27 LaLiga LCPD ceiling (Sep 2026): €62.3m (Primera).",
+    "notes": "Original 2024/25 filed accounts in EUR: revenue €56m, staff costs €35.3m. Converted at period-end rate, 30 Jun 2025. 2026/27 LaLiga LCPD ceiling (Sep 2026): €62.3m (Primera).",
     "entity": "Salary Sport: Rayo Vallecano finances and accounts (2024/25 filed accounts)",
     "period": "2024/25",
     "entityLabel": "Salary Sport: Rayo Vallecano finances and accounts (2024/25 filed accounts), 2024/25",
@@ -44,25 +44,28 @@
     "figures": [
       {
         "metric": "staffCosts",
-        "displayM": 29.5,
+        "displayM": 30.2,
         "label": "Salary Sport: Rayo Vallecano finances and accounts (2024/25 filed accounts), 2024/25",
         "period": "2024/25",
         "kind": "club",
         "markers": "",
         "href": "https://salarysport.com/football/la-liga/vallecano/finances/",
-        "linkLabel": "Filed accounts"
+        "linkLabel": "Filed accounts",
+        "note": "converted at period-end rate, 30 Jun 2025"
       },
       {
         "metric": "revenue",
-        "displayM": 46.7,
+        "displayM": 47.9,
         "label": "Salary Sport: Rayo Vallecano finances and accounts (2024/25 filed accounts), 2024/25",
         "period": "2024/25",
         "kind": "club",
         "markers": "",
         "href": "https://salarysport.com/football/la-liga/vallecano/finances/",
-        "linkLabel": "Filed accounts"
+        "linkLabel": "Filed accounts",
+        "note": "converted at period-end rate, 30 Jun 2025"
       }
-    ]
+    ],
+    "currencyNote": "Converted at period-end rate, 30 Jun 2025 (ECB 0.8555)."
   },
   "scr": {
     "pct": null,
@@ -83,7 +86,7 @@
     {
       "season": "2024/25",
       "label": "24/25",
-      "staffCostsM": 29.5
+      "staffCostsM": 30.2
     }
   ],
   "wageTrendSource": {

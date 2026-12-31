@@ -22,16 +22,16 @@
   "feeSources": {},
   "accounts": {
     "season": "2025/26",
-    "staffCostsGbp": 80946500,
-    "staffCostsDisplayM": 80.9,
-    "revenueGbp": 271546300,
-    "revenueDisplayM": 271.5,
+    "staffCostsGbp": 83594663,
+    "staffCostsDisplayM": 83.6,
+    "revenueGbp": 280429933,
+    "revenueDisplayM": 280.4,
     "wageRevenuePct": 29.8,
-    "amortisationGbp": 66760000,
-    "amortisationDisplayM": 66.8,
+    "amortisationGbp": 68944052,
+    "amortisationDisplayM": 68.9,
     "squadBookValueGbp": null,
     "squadBookValueDisplayM": null,
-    "priorStaffCostsDisplayM": 75,
+    "priorStaffCostsDisplayM": 76.9,
     "sources": [
       {
         "label": "TuttoAtalanta (citing Calcio e Finanza / TMW): Atalanta accounts to 30 June 2026",
@@ -42,7 +42,7 @@
         "href": "https://www.repubblica.it/sport/calcio/serie-a/atalanta/2026/11/14/news/atalanta_ricavi_record_a_325_milioni_e_undicesimo_bilancio_consecutivo_in_utile-425723224/"
       }
     ],
-    "note": "Filed bilancio to 30 Jun 2026: record revenue €325.4m (prior €320.8m; ordinary €208.4m), playing wage bill ~€97.0m (€90m fixed + €6.7m variable; total personnel +€7.1m YoY), amortisation €80.0m (prior €68m), net profit €26.5m. Converted at 1 EUR = £0.8345. Calcio e Finanza 2026/27 estimated gross player wage bill: €73.77m.",
+    "note": "Filed bilancio to 30 Jun 2026: record revenue €325.4m (prior €320.8m; ordinary €208.4m), playing wage bill ~€97.0m (€90m fixed + €6.7m variable; total personnel +€7.1m YoY), amortisation €80.0m (prior €68m), net profit €26.5m. Converted at period-end rate, 30 Jun 2026. Calcio e Finanza 2026/27 estimated gross player wage bill: €73.77m.",
     "entity": "TuttoAtalanta (citing Calcio e Finanza / TMW): Atalanta accounts to 30 June 2026",
     "period": "2025/26",
     "entityLabel": "TuttoAtalanta (citing Calcio e Finanza / TMW): Atalanta accounts to 30 June 2026, 2025/26",
@@ -50,35 +50,39 @@
     "figures": [
       {
         "metric": "staffCosts",
-        "displayM": 80.9,
+        "displayM": 83.5,
         "label": "TuttoAtalanta (citing Calcio e Finanza / TMW): Atalanta accounts to 30 June 2026, 2025/26",
         "period": "2025/26",
         "kind": "club",
         "markers": "",
         "href": "https://www.tuttoatalanta.com/primo-piano/bilancio-atalanta-ricavi-record-addio-juric-costato-7-5-141804",
-        "linkLabel": "Filed accounts"
+        "linkLabel": "Filed accounts",
+        "note": "converted at period-end rate, 30 Jun 2026"
       },
       {
         "metric": "revenue",
-        "displayM": 271.5,
+        "displayM": 280.4,
         "label": "TuttoAtalanta (citing Calcio e Finanza / TMW): Atalanta accounts to 30 June 2026, 2025/26",
         "period": "2025/26",
         "kind": "club",
         "markers": "",
         "href": "https://www.tuttoatalanta.com/primo-piano/bilancio-atalanta-ricavi-record-addio-juric-costato-7-5-141804",
-        "linkLabel": "Filed accounts"
+        "linkLabel": "Filed accounts",
+        "note": "converted at period-end rate, 30 Jun 2026"
       },
       {
         "metric": "amortisation",
-        "displayM": 66.8,
+        "displayM": 69.0,
         "label": "TuttoAtalanta (citing Calcio e Finanza / TMW): Atalanta accounts to 30 June 2026, 2025/26",
         "period": "2025/26",
         "kind": "club",
         "markers": "",
         "href": "https://www.tuttoatalanta.com/primo-piano/bilancio-atalanta-ricavi-record-addio-juric-costato-7-5-141804",
-        "linkLabel": "Filed accounts"
+        "linkLabel": "Filed accounts",
+        "note": "converted at period-end rate, 30 Jun 2026"
       }
-    ]
+    ],
+    "currencyNote": "Converted at period-end rate, 30 Jun 2026 (ECB 0.86178)."
   },
   "scr": {
     "pct": null,
@@ -93,12 +97,12 @@
     {
       "season": "2024/25",
       "label": "24/25",
-      "staffCostsM": 75
+      "staffCostsM": 76.9
     },
     {
       "season": "2025/26",
       "label": "25/26",
-      "staffCostsM": 80.9
+      "staffCostsM": 83.5
     }
   ],
   "wageTrendSource": {
@@ -111,12 +115,13 @@
     {
       "name": "Franck Kessié",
       "pos": "MID",
-      "age": 29,
+      "age": 30,
       "end": 2029,
       "src": {
         "ss": 122
       },
-      "fee": null
+      "fee": null,
+      "dob": "1996-12-19"
     },
     {
       "name": "Giacomo Raspadori",
@@ -126,7 +131,9 @@
       "src": {
         "ss": 107
       },
-      "fee": null
+      "fee": null,
+      "dob": "2000-02-18",
+      "endUnverified": true
     },
     {
       "name": "Gianluca Scamacca",
@@ -136,27 +143,31 @@
       "src": {
         "ss": 99
       },
-      "fee": null
+      "fee": null,
+      "dob": "1999-01-01"
     },
     {
       "name": "Eljif Elmas",
       "pos": "ATT",
-      "age": 26,
+      "age": 27,
       "end": 2028,
       "src": {
         "ss": 94
       },
-      "fee": null
+      "fee": null,
+      "dob": "1999-09-24",
+      "endUnverified": true
     },
     {
       "name": "Giorgio Scalvini",
       "pos": "DEF",
-      "age": 22,
+      "age": 23,
       "end": 2031,
       "src": {
         "ss": 87
       },
-      "fee": null
+      "fee": null,
+      "dob": "2003-12-11"
     },
     {
       "name": "Ederson (Ederson José dos Santos Lourenço da Silva)",
@@ -166,7 +177,8 @@
       "src": {
         "ss": 83
       },
-      "fee": null
+      "fee": null,
+      "dob": "1999-07-07"
     },
     {
       "name": "Mario Pašalic",
@@ -176,7 +188,8 @@
       "src": {
         "ss": 61
       },
-      "fee": null
+      "fee": null,
+      "dob": "1995-02-09"
     },
     {
       "name": "Charles De Ketelaere",
@@ -186,7 +199,9 @@
       "src": {
         "ss": 55
       },
-      "fee": null
+      "fee": null,
+      "dob": "2001-03-10",
+      "endUnverified": true
     },
     {
       "name": "Raoul Bellanova",
@@ -196,7 +211,8 @@
       "src": {
         "ss": 53
       },
-      "fee": null
+      "fee": null,
+      "dob": "2000-05-17"
     },
     {
       "name": "Kamaldeen Sulemana",
@@ -206,7 +222,8 @@
       "src": {
         "ss": 49
       },
-      "fee": null
+      "fee": null,
+      "dob": "2002-02-15"
     },
     {
       "name": "Nicola Zalewski",
@@ -216,7 +233,8 @@
       "src": {
         "ss": 48
       },
-      "fee": null
+      "fee": null,
+      "dob": "2002-01-23"
     },
     {
       "name": "Jonathan Rowe",
@@ -226,7 +244,9 @@
       "src": {
         "ss": 46
       },
-      "fee": null
+      "fee": null,
+      "dob": "2003-04-30",
+      "endUnverified": true
     },
     {
       "name": "Sead Kolašinac",
@@ -236,7 +256,8 @@
       "src": {
         "ss": 40
       },
-      "fee": null
+      "fee": null,
+      "dob": "1993-06-20"
     },
     {
       "name": "Gianluca Gaetano",
@@ -246,7 +267,8 @@
       "src": {
         "ss": 38
       },
-      "fee": null
+      "fee": null,
+      "dob": "2000-05-05"
     },
     {
       "name": "Nikola Krstović",
@@ -256,7 +278,8 @@
       "src": {
         "ss": 35
       },
-      "fee": null
+      "fee": null,
+      "dob": "2000-04-05"
     },
     {
       "name": "Lazar Samardžić",
@@ -266,7 +289,8 @@
       "src": {
         "ss": 31
       },
-      "fee": null
+      "fee": null,
+      "dob": "2002-02-24"
     },
     {
       "name": "Davide Zappacosta",
@@ -276,7 +300,8 @@
       "src": {
         "ss": 30
       },
-      "fee": null
+      "fee": null,
+      "dob": "1992-06-11"
     },
     {
       "name": "Marco Sportiello",
@@ -286,7 +311,8 @@
       "src": {
         "ss": 30
       },
-      "fee": null
+      "fee": null,
+      "dob": "1992-05-10"
     },
     {
       "name": "Odilon Kossounou",
@@ -296,7 +322,8 @@
       "src": {
         "ss": 29
       },
-      "fee": null
+      "fee": null,
+      "dob": "2001-01-04"
     },
     {
       "name": "Isak Hien",
@@ -306,7 +333,8 @@
       "src": {
         "ss": 28
       },
-      "fee": null
+      "fee": null,
+      "dob": "1999-01-13"
     },
     {
       "name": "Marco Carnesecchi",
@@ -316,17 +344,21 @@
       "src": {
         "ss": 24
       },
-      "fee": null
+      "fee": null,
+      "dob": "2000-07-01",
+      "endUnverified": true
     },
     {
       "name": "Lorenzo Bernasconi",
       "pos": "DEF",
-      "age": 22,
+      "age": 23,
       "end": 2030,
       "src": {
         "ss": 10
       },
-      "fee": null
+      "fee": null,
+      "dob": "2003-11-16",
+      "endUnverified": true
     },
     {
       "name": "Thomas Kristensen",
@@ -336,7 +368,9 @@
       "src": {
         "ss": 5.8
       },
-      "fee": null
+      "fee": null,
+      "dob": "2002-01-17",
+      "endUnverified": true
     }
   ]
 }

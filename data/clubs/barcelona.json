@@ -25,10 +25,10 @@
   },
   "accounts": {
     "season": "2024/25",
-    "staffCostsGbp": 425547248,
-    "staffCostsDisplayM": 425.5,
-    "revenueGbp": 804608119,
-    "revenueDisplayM": 804.6,
+    "staffCostsGbp": 436266502,
+    "staffCostsDisplayM": 436.3,
+    "revenueGbp": 824875666,
+    "revenueDisplayM": 824.9,
     "wageRevenuePct": 52.9,
     "amortisationGbp": null,
     "amortisationDisplayM": null,
@@ -49,7 +49,7 @@
         "href": "https://footycap.com/blog/barcelona-real-madrid-salary-cap-la-liga-2026-27/"
       }
     ],
-    "notes": "2025/26 cuentas anuales approved Sep 2026 reported record €1,060m revenue, €1,022m total expenses, €18m net loss, and a 7% rise in sporting wage bill; exact total staff-cost line item not broken out in the press summary, so 2024/25 audited figures (€964.2m revenue / €510.0m staff costs) are shown in the structured fields. Original 2024/25 filed accounts in EUR: revenue €964.2m, staff costs €510m. Converted to GBP at ECB 30 Dec 2026 rate (1 EUR = £0.83448). 2026/27 LaLiga LCPD ceiling (Sep 2026): €582.76m (Primera).",
+    "notes": "2025/26 cuentas anuales approved Sep 2026 reported record €1,060m revenue, €1,022m total expenses, €18m net loss, and a 7% rise in sporting wage bill; exact total staff-cost line item not broken out in the press summary, so 2024/25 audited figures (€964.2m revenue / €510.0m staff costs) are shown in the structured fields. Original 2024/25 filed accounts in EUR: revenue €964.2m, staff costs €510m. Converted at period-end rate, 30 Jun 2025. 2026/27 LaLiga LCPD ceiling (Sep 2026): €582.76m (Primera).",
     "entity": "EFE / Infobae: FC Barcelona 2025/26 accounts (7 Sep 2026)",
     "period": "2024/25",
     "entityLabel": "EFE / Infobae: FC Barcelona 2025/26 accounts (7 Sep 2026), 2024/25",
@@ -57,25 +57,28 @@
     "figures": [
       {
         "metric": "staffCosts",
-        "displayM": 425.5,
+        "displayM": 436.2,
         "label": "EFE / Infobae: FC Barcelona 2025/26 accounts (7 Sep 2026), 2024/25",
         "period": "2024/25",
         "kind": "club",
         "markers": "",
         "href": "https://www.infobae.com/america/agencias/2026/09/07/el-barcelona-cierra-el-ejercicio-economico-con-un-record-de-ingresos-de-1060-millones/",
-        "linkLabel": "Filed accounts"
+        "linkLabel": "Filed accounts",
+        "note": "converted at period-end rate, 30 Jun 2025"
       },
       {
         "metric": "revenue",
-        "displayM": 804.6,
+        "displayM": 824.9,
         "label": "EFE / Infobae: FC Barcelona 2025/26 accounts (7 Sep 2026), 2024/25",
         "period": "2024/25",
         "kind": "club",
         "markers": "",
         "href": "https://www.infobae.com/america/agencias/2026/09/07/el-barcelona-cierra-el-ejercicio-economico-con-un-record-de-ingresos-de-1060-millones/",
-        "linkLabel": "Filed accounts"
+        "linkLabel": "Filed accounts",
+        "note": "converted at period-end rate, 30 Jun 2025"
       }
-    ]
+    ],
+    "currencyNote": "Converted at period-end rate, 30 Jun 2025 (ECB 0.8555)."
   },
   "scr": {
     "pct": null,
@@ -111,7 +114,7 @@
     {
       "season": "2024/25",
       "label": "24/25",
-      "staffCostsM": 425.5
+      "staffCostsM": 436.2
     }
   ],
   "wageTrendSource": {
@@ -130,13 +133,18 @@
       },
       "fee": {
         "amount": 51.4,
-        "start": "2026-07-01",
+        "start": "2026-08-18",
         "end": "2030-06-30",
         "source": "ss_transfers",
         "contractSource": "ss_club",
         "extensions": [],
-        "detail": "Reported £51.4m transfer from Manchester City (2026/27 window, per Salary Sport transfers table). Start date approximated to 1 July of transfer season."
-      }
+        "detail": "Reported £51.4m transfer from Manchester City (2026/27 window, per Salary Sport transfers table). Start date approximated to 1 July of transfer season.",
+        "dealDateFx": {
+          "date": "2026-08-18",
+          "eur_gbp": 0.85585
+        }
+      },
+      "dob": "1996-06-22"
     },
     {
       "name": "Lamine Yamal",
@@ -146,17 +154,19 @@
       "src": {
         "ss": 344
       },
-      "fee": null
+      "fee": null,
+      "dob": "2007-07-13"
     },
     {
       "name": "Raphinha",
       "pos": "MID",
-      "age": 29,
+      "age": 30,
       "end": 2030,
       "src": {
         "ss": 329
       },
-      "fee": null
+      "fee": null,
+      "dob": "1996-12-14"
     },
     {
       "name": "Anthony Gordon",
@@ -167,24 +177,27 @@
         "ss": 230
       },
       "fee": {
-        "amount": 68.6,
+        "amount": 60.2,
         "start": "2026-07-01",
         "end": "2031-06-30",
         "source": "ss_transfers",
         "contractSource": "ss_club",
         "extensions": [],
-        "detail": "Reported £68.6m transfer from Newcastle United (2026/27 window, per Salary Sport transfers table). Start date approximated to 1 July of transfer season."
-      }
+        "detail": "Reported £68.6m transfer from Newcastle United (2026/27 window, per Salary Sport transfers table). Start date approximated to 1 July of transfer season. Initial fee, excluding add-ons.",
+        "feeLabel": "initial"
+      },
+      "dob": "2001-02-24"
     },
     {
       "name": "Jules Koundé",
       "pos": "DEF",
-      "age": 27,
+      "age": 28,
       "end": 2030,
       "src": {
         "ss": 223
       },
-      "fee": null
+      "fee": null,
+      "dob": "1998-11-12"
     },
     {
       "name": "Frenkie de Jong",
@@ -194,7 +207,8 @@
       "src": {
         "ss": 223
       },
-      "fee": null
+      "fee": null,
+      "dob": "1997-05-12"
     },
     {
       "name": "Gabriel Jesus",
@@ -204,7 +218,8 @@
       "src": {
         "ss": 215
       },
-      "fee": null
+      "fee": null,
+      "dob": "1997-04-03"
     },
     {
       "name": "Karim Adeyemi",
@@ -216,23 +231,29 @@
       },
       "fee": {
         "amount": 18.9,
-        "start": "2026-07-01",
+        "start": "2026-07-23",
         "end": "2031-06-30",
         "source": "ss_transfers",
         "contractSource": "ss_club",
         "extensions": [],
-        "detail": "Reported £18.9m transfer from Borussia Dortmund (2026/27 window, per Salary Sport transfers table). Start date approximated to 1 July of transfer season."
-      }
+        "detail": "Reported £18.9m transfer from Borussia Dortmund (2026/27 window, per Salary Sport transfers table). Start date approximated to 1 July of transfer season.",
+        "dealDateFx": {
+          "date": "2026-07-23",
+          "eur_gbp": 0.85318
+        }
+      },
+      "dob": "2002-01-18"
     },
     {
       "name": "Pedri",
       "pos": "MID",
-      "age": 23,
+      "age": 24,
       "end": 2030,
       "src": {
         "ss": 206
       },
-      "fee": null
+      "fee": null,
+      "dob": "2002-11-25"
     },
     {
       "name": "Dani Olmo",
@@ -244,13 +265,18 @@
       },
       "fee": {
         "amount": 52.3,
-        "start": "2024-07-01",
+        "start": "2024-08-09",
         "end": "2030-06-30",
         "source": "ss_transfers",
         "contractSource": "ss_club",
         "extensions": [],
-        "detail": "Reported £52.3m transfer from RB Leipzig (2024/25 window, per Salary Sport transfers table). Start date approximated to 1 July of transfer season."
-      }
+        "detail": "Reported £52.3m transfer from RB Leipzig (2024/25 window, per Salary Sport transfers table). Start date approximated to 1 July of transfer season.",
+        "dealDateFx": {
+          "date": "2024-08-09",
+          "eur_gbp": 0.85708
+        }
+      },
+      "dob": "1998-05-07"
     },
     {
       "name": "João Cancelo",
@@ -260,17 +286,19 @@
       "src": {
         "ss": 163
       },
-      "fee": null
+      "fee": null,
+      "dob": "1994-05-27"
     },
     {
       "name": "Gavi (Pablo Páez)",
       "pos": "MID",
-      "age": 21,
+      "age": 22,
       "end": 2030,
       "src": {
         "ss": 155
       },
-      "fee": null
+      "fee": null,
+      "dob": "2004-08-05"
     },
     {
       "name": "Eric García",
@@ -280,7 +308,8 @@
       "src": {
         "ss": 132
       },
-      "fee": null
+      "fee": null,
+      "dob": "2001-01-09"
     },
     {
       "name": "Fermín",
@@ -290,7 +319,8 @@
       "src": {
         "ss": 124
       },
-      "fee": null
+      "fee": null,
+      "dob": "2003-05-11"
     },
     {
       "name": "Pau Cubarsí",
@@ -300,17 +330,19 @@
       "src": {
         "ss": 112
       },
-      "fee": null
+      "fee": null,
+      "dob": "2007-01-22"
     },
     {
       "name": "Alejandro Balde",
       "pos": "DEF",
-      "age": 22,
+      "age": 23,
       "end": 2028,
       "src": {
         "ss": 110
       },
-      "fee": null
+      "fee": null,
+      "dob": "2003-10-18"
     },
     {
       "name": "Joan García",
@@ -328,7 +360,8 @@
         "contractSource": "ss_club",
         "extensions": [],
         "detail": "Reported £21.4m transfer from Espanyol (2025/26 window, per Salary Sport transfers table). Start date approximated to 1 July of transfer season."
-      }
+      },
+      "dob": "2001-05-04"
     },
     {
       "name": "Andreas Christensen",
@@ -338,7 +371,8 @@
       "src": {
         "ss": 102
       },
-      "fee": null
+      "fee": null,
+      "dob": "1996-04-10"
     },
     {
       "name": "Wojciech Szczesny",
@@ -348,7 +382,8 @@
       "src": {
         "ss": 48
       },
-      "fee": null
+      "fee": null,
+      "dob": "1990-04-18"
     },
     {
       "name": "Dominik Livaković",
@@ -358,7 +393,8 @@
       "src": {
         "ss": 35
       },
-      "fee": null
+      "fee": null,
+      "dob": "1995-01-09"
     },
     {
       "name": "Gerard Martín",
@@ -368,27 +404,31 @@
       "src": {
         "ss": 24
       },
-      "fee": null
+      "fee": null,
+      "dob": "2002-02-26"
     },
     {
       "name": "Marc Bernal",
       "pos": "MID",
       "age": 19,
-      "end": 2029,
+      "end": 2031,
       "src": {
         "ss": 22
       },
-      "fee": null
+      "fee": null,
+      "dob": "2007-05-26",
+      "endUnverified": true
     },
     {
       "name": "Roony Bardghji",
       "pos": "ATT",
-      "age": 20,
+      "age": 21,
       "end": 2029,
       "src": {
         "ss": 21
       },
-      "fee": null
+      "fee": null,
+      "dob": "2005-11-15"
     },
     {
       "name": "Xavi Espart",
@@ -398,7 +438,8 @@
       "src": {
         "ss": 16
       },
-      "fee": null
+      "fee": null,
+      "dob": "2007-05-21"
     },
     {
       "name": "Hamza Abdelkarim",
@@ -408,7 +449,8 @@
       "src": {
         "ss": 12
       },
-      "fee": null
+      "fee": null,
+      "dob": "2008-01-01"
     },
     {
       "name": "Jesse Bisiwu",
@@ -418,7 +460,8 @@
       "src": {
         "ss": 11
       },
-      "fee": null
+      "fee": null,
+      "dob": "2008-01-22"
     },
     {
       "name": "Brian Fariñas",
@@ -428,7 +471,8 @@
       "src": {
         "ss": 8.7
       },
-      "fee": null
+      "fee": null,
+      "dob": "2006-02-09"
     }
   ]
 }

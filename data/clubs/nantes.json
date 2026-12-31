@@ -30,17 +30,17 @@
   },
   "accounts": {
     "season": "2024/25",
-    "staffCostsGbp": 46406267,
-    "staffCostsDisplayM": 46.4,
-    "revenueGbp": 34585858,
-    "revenueDisplayM": 34.6,
+    "staffCostsGbp": 47575210,
+    "staffCostsDisplayM": 47.6,
+    "revenueGbp": 35457053,
+    "revenueDisplayM": 35.5,
     "wageRevenuePct": 134.2,
-    "amortisationGbp": 7182369,
-    "amortisationDisplayM": 7.2,
+    "amortisationGbp": 7363288,
+    "amortisationDisplayM": 7.4,
     "squadBookValueGbp": null,
     "squadBookValueDisplayM": null,
     "priorStaffCostsDisplayM": 47.2,
-    "currencyNote": "Filed in EUR with DNCG (2024/25: revenue €41.4m, staff costs €55.6m, player amortisation €8.6m). Converted to GBP at the ECB 30 Dec 2026 reference rate (1 EUR = 0.83448 GBP).",
+    "currencyNote": "Converted at period-end rate, 30 Jun 2025 (ECB 0.8555).",
     "sources": [
       {
         "label": "Salary Sport: Nantes finances (from DNCG annual filings)",
@@ -58,33 +58,36 @@
     "figures": [
       {
         "metric": "staffCosts",
-        "displayM": 46.4,
+        "displayM": 47.6,
         "label": "Salary Sport: Nantes finances (from DNCG annual filings), 2024/25",
         "period": "2024/25",
         "kind": "club",
         "markers": "",
         "href": "https://salarysport.com/football/ligue-2/fc-nantes/finances/",
-        "linkLabel": "Filed accounts"
+        "linkLabel": "Filed accounts",
+        "note": "converted at period-end rate, 30 Jun 2025"
       },
       {
         "metric": "revenue",
-        "displayM": 34.6,
+        "displayM": 35.5,
         "label": "Salary Sport: Nantes finances (from DNCG annual filings), 2024/25",
         "period": "2024/25",
         "kind": "club",
         "markers": "",
         "href": "https://salarysport.com/football/ligue-2/fc-nantes/finances/",
-        "linkLabel": "Filed accounts"
+        "linkLabel": "Filed accounts",
+        "note": "converted at period-end rate, 30 Jun 2025"
       },
       {
         "metric": "amortisation",
-        "displayM": 7.2,
+        "displayM": 7.4,
         "label": "Salary Sport: Nantes finances (from DNCG annual filings), 2024/25",
         "period": "2024/25",
         "kind": "club",
         "markers": "",
         "href": "https://salarysport.com/football/ligue-2/fc-nantes/finances/",
-        "linkLabel": "Filed accounts"
+        "linkLabel": "Filed accounts",
+        "note": "converted at period-end rate, 30 Jun 2025"
       }
     ]
   },
@@ -121,7 +124,7 @@
     {
       "season": "2024/25",
       "label": "24/25",
-      "staffCostsM": 46.4
+      "staffCostsM": 47.6
     }
   ],
   "wageTrendSource": {

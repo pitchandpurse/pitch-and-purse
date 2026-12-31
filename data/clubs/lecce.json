@@ -22,13 +22,13 @@
   "feeSources": {},
   "accounts": {
     "season": "2024/25",
-    "staffCostsGbp": 35132450,
-    "staffCostsDisplayM": 35.1,
-    "revenueGbp": 90042550,
-    "revenueDisplayM": 90,
+    "staffCostsGbp": 36017413,
+    "staffCostsDisplayM": 36.0,
+    "revenueGbp": 92310662,
+    "revenueDisplayM": 92.3,
     "wageRevenuePct": 39,
-    "amortisationGbp": 12267150,
-    "amortisationDisplayM": 12.3,
+    "amortisationGbp": 12576151,
+    "amortisationDisplayM": 12.6,
     "squadBookValueGbp": null,
     "squadBookValueDisplayM": null,
     "priorStaffCostsDisplayM": 31.3,
@@ -38,7 +38,7 @@
         "href": "https://www.calcioefinanza.it/2026/01/23/lecce-bilancio-2025-fatturato-utile-plusvalenze"
       }
     ],
-    "note": "Latest publicly detailed filed bilancio (to 30 Jun 2025): total revenue €107.9m (prior €85.3m, incl. €52.5m player trading gains), staff costs €42.1m (prior €37.5m), amortisation & write-downs €14.7m (€12.5m players). Converted at 1 EUR = £0.8345. Calcio e Finanza 2026/27 estimated gross player wage bill: €16.18m.",
+    "note": "Latest publicly detailed filed bilancio (to 30 Jun 2025): total revenue €107.9m (prior €85.3m, incl. €52.5m player trading gains), staff costs €42.1m (prior €37.5m), amortisation & write-downs €14.7m (€12.5m players). Converted at period-end rate, 30 Jun 2025. Calcio e Finanza 2026/27 estimated gross player wage bill: €16.18m.",
     "entity": "Calcio e Finanza: Lecce bilancio 2025 (to 30 June 2025)",
     "period": "2024/25",
     "entityLabel": "Calcio e Finanza: Lecce bilancio 2025 (to 30 June 2025), 2024/25",
@@ -46,35 +46,39 @@
     "figures": [
       {
         "metric": "staffCosts",
-        "displayM": 35.1,
+        "displayM": 36.0,
         "label": "Calcio e Finanza: Lecce bilancio 2025 (to 30 June 2025), 2024/25",
         "period": "2024/25",
         "kind": "club",
         "markers": "",
         "href": "https://www.calcioefinanza.it/2026/01/23/lecce-bilancio-2025-fatturato-utile-plusvalenze",
-        "linkLabel": "Filed accounts"
+        "linkLabel": "Filed accounts",
+        "note": "converted at period-end rate, 30 Jun 2025"
       },
       {
         "metric": "revenue",
-        "displayM": 90,
+        "displayM": 92.3,
         "label": "Calcio e Finanza: Lecce bilancio 2025 (to 30 June 2025), 2024/25",
         "period": "2024/25",
         "kind": "club",
         "markers": "",
         "href": "https://www.calcioefinanza.it/2026/01/23/lecce-bilancio-2025-fatturato-utile-plusvalenze",
-        "linkLabel": "Filed accounts"
+        "linkLabel": "Filed accounts",
+        "note": "converted at period-end rate, 30 Jun 2025"
       },
       {
         "metric": "amortisation",
-        "displayM": 12.3,
+        "displayM": 12.6,
         "label": "Calcio e Finanza: Lecce bilancio 2025 (to 30 June 2025), 2024/25",
         "period": "2024/25",
         "kind": "club",
         "markers": "",
         "href": "https://www.calcioefinanza.it/2026/01/23/lecce-bilancio-2025-fatturato-utile-plusvalenze",
-        "linkLabel": "Filed accounts"
+        "linkLabel": "Filed accounts",
+        "note": "converted at period-end rate, 30 Jun 2025"
       }
-    ]
+    ],
+    "currencyNote": "Converted at period-end rate, 30 Jun 2025 (ECB 0.8555)."
   },
   "scr": {
     "pct": null,
@@ -94,7 +98,7 @@
     {
       "season": "2024/25",
       "label": "24/25",
-      "staffCostsM": 35.1
+      "staffCostsM": 36.0
     }
   ],
   "wageTrendSource": {

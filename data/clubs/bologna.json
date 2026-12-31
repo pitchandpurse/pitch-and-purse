@@ -24,14 +24,14 @@
     "season": "2025/26",
     "staffCostsGbp": null,
     "staffCostsDisplayM": null,
-    "revenueGbp": 175245000,
-    "revenueDisplayM": 175.2,
+    "revenueGbp": 180978137,
+    "revenueDisplayM": 181.0,
     "wageRevenuePct": null,
-    "amortisationGbp": 38220100,
-    "amortisationDisplayM": 38.2,
-    "squadBookValueGbp": 83116200,
-    "squadBookValueDisplayM": 83.1,
-    "priorStaffCostsDisplayM": 70.2,
+    "amortisationGbp": 39470470,
+    "amortisationDisplayM": 39.5,
+    "squadBookValueGbp": 85835345,
+    "squadBookValueDisplayM": 85.8,
+    "priorStaffCostsDisplayM": 72.0,
     "sources": [
       {
         "label": "Bologna FC official: Approved accounts to 30 June 2026",
@@ -42,7 +42,7 @@
         "href": "https://www.calcioefinanza.it/2025/10/28/bilancio-bologna-2025-utile-ricavi-costi/"
       }
     ],
-    "note": "Official press release for bilancio to 30 Jun 2026: total revenue >€210m (operating €127.9m), total costs €186.8m, amortisation & write-downs €45.8m, player registration book value €99.6m, net profit >€17m. 2025/26 staff cost line not broken out in the press release (2024/25 filed staff costs were €84.1m on €224m+ revenue). Converted at 1 EUR = £0.8345. Calcio e Finanza 2026/27 estimated gross player wage bill: €65.00m (Money.it cites €46.30m).",
+    "note": "Official press release for bilancio to 30 Jun 2026: total revenue >€210m (operating €127.9m), total costs €186.8m, amortisation & write-downs €45.8m, player registration book value €99.6m, net profit >€17m. 2025/26 staff cost line not broken out in the press release (2024/25 filed staff costs were €84.1m on €224m+ revenue). Converted at period-end rate, 30 Jun 2026. Calcio e Finanza 2026/27 estimated gross player wage bill: €65.00m (Money.it cites €46.30m).",
     "entity": "Bologna FC official: Approved accounts to 30 June 2026",
     "period": "2025/26",
     "entityLabel": "Bologna FC official: Approved accounts to 30 June 2026, 2025/26",
@@ -50,35 +50,39 @@
     "figures": [
       {
         "metric": "revenue",
-        "displayM": 175.2,
+        "displayM": 180.9,
         "label": "Bologna FC official: Approved accounts to 30 June 2026, 2025/26",
         "period": "2025/26",
         "kind": "club",
         "markers": "",
         "href": "https://www.bolognafc.it/approvato-il-bilancio-al-30-giugno-2026/",
-        "linkLabel": "Filed accounts"
+        "linkLabel": "Filed accounts",
+        "note": "converted at period-end rate, 30 Jun 2026"
       },
       {
         "metric": "amortisation",
-        "displayM": 38.2,
+        "displayM": 39.4,
         "label": "Bologna FC official: Approved accounts to 30 June 2026, 2025/26",
         "period": "2025/26",
         "kind": "club",
         "markers": "",
         "href": "https://www.bolognafc.it/approvato-il-bilancio-al-30-giugno-2026/",
-        "linkLabel": "Filed accounts"
+        "linkLabel": "Filed accounts",
+        "note": "converted at period-end rate, 30 Jun 2026"
       },
       {
         "metric": "squadBookValue",
-        "displayM": 83.1,
+        "displayM": 85.8,
         "label": "Bologna FC official: Approved accounts to 30 June 2026, 2025/26",
         "period": "2025/26",
         "kind": "club",
         "markers": "",
         "href": "https://www.bolognafc.it/approvato-il-bilancio-al-30-giugno-2026/",
-        "linkLabel": "Filed accounts"
+        "linkLabel": "Filed accounts",
+        "note": "converted at period-end rate, 30 Jun 2026"
       }
-    ]
+    ],
+    "currencyNote": "Converted at period-end rate, 30 Jun 2026 (ECB 0.86178)."
   },
   "scr": {
     "pct": null,
@@ -93,7 +97,7 @@
     {
       "season": "2024/25",
       "label": "24/25",
-      "staffCostsM": 70.2
+      "staffCostsM": 72.0
     }
   ],
   "wageTrendSource": {

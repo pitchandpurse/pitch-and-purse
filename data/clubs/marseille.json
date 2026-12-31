@@ -27,17 +27,17 @@
   },
   "accounts": {
     "season": "2024/25",
-    "staffCostsGbp": 128220355,
-    "staffCostsDisplayM": 128.2,
-    "revenueGbp": 157485569,
-    "revenueDisplayM": 157.5,
+    "staffCostsGbp": 131450141,
+    "staffCostsDisplayM": 131.5,
+    "revenueGbp": 161452526,
+    "revenueDisplayM": 161.5,
     "wageRevenuePct": 81.4,
-    "amortisationGbp": 35208380,
-    "amortisationDisplayM": 35.2,
+    "amortisationGbp": 36095256,
+    "amortisationDisplayM": 36.1,
     "squadBookValueGbp": null,
     "squadBookValueDisplayM": null,
     "priorStaffCostsDisplayM": 123.7,
-    "currencyNote": "Filed in EUR with DNCG (2024/25: revenue €188.7m, staff costs €153.7m, player amortisation €42.2m). Converted to GBP at the ECB 30 Dec 2026 reference rate (1 EUR = 0.83448 GBP).",
+    "currencyNote": "Converted at period-end rate, 30 Jun 2025 (ECB 0.8555).",
     "sources": [
       {
         "label": "Salary Sport: Marseille finances (from DNCG annual filings)",
@@ -55,33 +55,36 @@
     "figures": [
       {
         "metric": "staffCosts",
-        "displayM": 128.2,
+        "displayM": 131.4,
         "label": "Salary Sport: Marseille finances (from DNCG annual filings), 2024/25",
         "period": "2024/25",
         "kind": "club",
         "markers": "",
         "href": "https://salarysport.com/football/ligue-1/olympique-de-marseille/finances/",
-        "linkLabel": "Filed accounts"
+        "linkLabel": "Filed accounts",
+        "note": "converted at period-end rate, 30 Jun 2025"
       },
       {
         "metric": "revenue",
-        "displayM": 157.5,
+        "displayM": 161.5,
         "label": "Salary Sport: Marseille finances (from DNCG annual filings), 2024/25",
         "period": "2024/25",
         "kind": "club",
         "markers": "",
         "href": "https://salarysport.com/football/ligue-1/olympique-de-marseille/finances/",
-        "linkLabel": "Filed accounts"
+        "linkLabel": "Filed accounts",
+        "note": "converted at period-end rate, 30 Jun 2025"
       },
       {
         "metric": "amortisation",
-        "displayM": 35.2,
+        "displayM": 36.1,
         "label": "Salary Sport: Marseille finances (from DNCG annual filings), 2024/25",
         "period": "2024/25",
         "kind": "club",
         "markers": "",
         "href": "https://salarysport.com/football/ligue-1/olympique-de-marseille/finances/",
-        "linkLabel": "Filed accounts"
+        "linkLabel": "Filed accounts",
+        "note": "converted at period-end rate, 30 Jun 2025"
       }
     ]
   },
@@ -118,7 +121,7 @@
     {
       "season": "2024/25",
       "label": "24/25",
-      "staffCostsM": 128.2
+      "staffCostsM": 131.4
     }
   ],
   "wageTrendSource": {
@@ -131,7 +134,7 @@
     {
       "name": "Pierre-Emile Højbjerg",
       "pos": "MID",
-      "age": 30,
+      "age": 31,
       "end": 2029,
       "src": {
         "ss": 105,
@@ -145,7 +148,14 @@
         "contractSource": "salary_sport",
         "extensions": [],
         "detail": "Signed from Tottenham Hotspur (2025/26 window) for £11.6m per Salary Sport transfers table."
-      }
+      },
+      "dob": "1995-08-05",
+      "endUnverified": true,
+      "wageRange": {
+        "low": 93,
+        "high": 105
+      },
+      "wageBasis": "L'Équipe gross monthly"
     },
     {
       "name": "Geoffrey Kondogbia",
@@ -156,7 +166,10 @@
         "ss": 91,
         "cap": 93
       },
-      "fee": null
+      "fee": null,
+      "dob": "1993-02-15",
+      "wageBasis": "L'Équipe gross monthly",
+      "wageMarker": "none"
     },
     {
       "name": "Igor Paixão",
@@ -175,7 +188,13 @@
         "contractSource": "salary_sport",
         "extensions": [],
         "detail": "Signed from Feyenoord Rotterdam (2025/26 window) for £25.7m per Salary Sport transfers table."
-      }
+      },
+      "dob": "2000-06-28",
+      "wageRange": {
+        "low": 70.4,
+        "high": 86
+      },
+      "wageBasis": "L'Équipe gross monthly"
     },
     {
       "name": "Nayef Aguerd",
@@ -194,7 +213,10 @@
         "contractSource": "salary_sport",
         "extensions": [],
         "detail": "Signed from West Ham United (2025/26 window) for £19.7m per Salary Sport transfers table."
-      }
+      },
+      "dob": "1996-03-30",
+      "wageBasis": "L'Équipe gross monthly",
+      "wageMarker": "none"
     },
     {
       "name": "Amine Gouiri",
@@ -213,7 +235,8 @@
         "contractSource": "salary_sport",
         "extensions": [],
         "detail": "Signed from Stade Rennais FC (2024/25 window) for £16.3m per Salary Sport transfers table."
-      }
+      },
+      "dob": "2000-02-16"
     },
     {
       "name": "Timothy Weah",
@@ -231,30 +254,37 @@
         "source": "ss_l1_tr",
         "contractSource": "salary_sport",
         "extensions": [],
-        "detail": "Signed from Juventus (2026/27 window) for £12.3m per Salary Sport transfers table."
-      }
+        "detail": "Signed from Juventus (2026/27 window) for £12.3m per Salary Sport transfers table.",
+        "dealDateFx": {
+          "date": "2026-07-01",
+          "eur_gbp": 0.85973
+        }
+      },
+      "dob": "2000-02-22"
     },
     {
       "name": "Angel Gomes",
       "pos": "MID",
-      "age": 25,
+      "age": 26,
       "end": 2028,
       "src": {
         "ss": 69,
         "cap": 68
       },
-      "fee": null
+      "fee": null,
+      "dob": "2000-08-31"
     },
     {
       "name": "Emerson",
       "pos": "DEF",
-      "age": 31,
+      "age": 32,
       "end": 2027,
       "src": {
         "ss": 62,
         "cap": 62
       },
-      "fee": null
+      "fee": null,
+      "dob": "1994-08-03"
     },
     {
       "name": "Amine Harit",
@@ -265,18 +295,24 @@
         "ss": 54,
         "cap": 26
       },
-      "fee": null
+      "fee": null,
+      "dob": "1997-06-18",
+      "wageRange": {
+        "low": 26,
+        "high": 54
+      }
     },
     {
       "name": "Neal Maupay",
       "pos": "ATT",
-      "age": 29,
+      "age": 30,
       "end": 2028,
       "src": {
         "ss": 49,
         "cap": 52
       },
-      "fee": null
+      "fee": null,
+      "dob": "1996-08-14"
     },
     {
       "name": "CJ Egan-Riley",
@@ -287,7 +323,8 @@
         "ss": 32,
         "cap": 31
       },
-      "fee": null
+      "fee": null,
+      "dob": "2003-01-02"
     },
     {
       "name": "Ulisses Garcia",
@@ -298,17 +335,19 @@
         "ss": 27,
         "cap": 34
       },
-      "fee": null
+      "fee": null,
+      "dob": "1996-01-11"
     },
     {
       "name": "Bamo Meïté",
       "pos": "DEF",
-      "age": 24,
+      "age": 25,
       "end": 2028,
       "src": {
         "ss": 24
       },
-      "fee": null
+      "fee": null,
+      "dob": "2001-12-03"
     },
     {
       "name": "Faris",
@@ -318,17 +357,19 @@
       "src": {
         "ss": 20
       },
-      "fee": null
+      "fee": null,
+      "dob": "2000-07-01"
     },
     {
       "name": "Himad Abdelli",
       "pos": "ATT",
-      "age": 26,
+      "age": 27,
       "end": 2030,
       "src": {
         "ss": 16
       },
-      "fee": null
+      "fee": null,
+      "dob": "1999-11-17"
     },
     {
       "name": "Jeffrey de Lange",
@@ -339,17 +380,19 @@
         "ss": 15,
         "cap": 15
       },
-      "fee": null
+      "fee": null,
+      "dob": "1998-04-01"
     },
     {
       "name": "Derek Cornelius",
       "pos": "DEF",
-      "age": 28,
+      "age": 29,
       "end": 2028,
       "src": {
         "ss": 14
       },
-      "fee": null
+      "fee": null,
+      "dob": "1997-11-25"
     },
     {
       "name": "Tochukwu Nnadi",
@@ -359,7 +402,8 @@
       "src": {
         "ss": 8.6
       },
-      "fee": null
+      "fee": null,
+      "dob": "2003-06-30"
     },
     {
       "name": "Keyliane Abdallah",
@@ -369,7 +413,8 @@
       "src": {
         "ss": 4.6
       },
-      "fee": null
+      "fee": null,
+      "dob": "2006-04-05"
     },
     {
       "name": "Jelle Van Neck",
@@ -380,7 +425,8 @@
         "ss": 4.5,
         "cap": 4.6
       },
-      "fee": null
+      "fee": null,
+      "dob": "2004-03-07"
     }
   ]
 }

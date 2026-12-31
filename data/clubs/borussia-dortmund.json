@@ -128,13 +128,14 @@
     {
       "name": "Nico Schlotterbeck",
       "pos": "DEF",
-      "age": 26,
+      "age": 27,
       "end": 2031,
       "src": {
         "ss": 198,
         "cap": 80.2
       },
-      "fee": null
+      "fee": null,
+      "dob": "1999-12-01"
     },
     {
       "name": "Serhou Guirassy",
@@ -153,29 +154,32 @@
         "contractSource": "cap_c",
         "extensions": [],
         "detail": "Reported fee from VfB Stuttgart per Salary Sport transfers."
-      }
+      },
+      "dob": "1996-03-12"
     },
     {
       "name": "Felix Nmecha",
       "pos": "MID",
-      "age": 25,
+      "age": 26,
       "end": 2030,
       "src": {
         "ss": 165,
         "cap": 101.9
       },
-      "fee": null
+      "fee": null,
+      "dob": "2000-10-10"
     },
     {
       "name": "Gregor Kobel",
       "pos": "GK",
-      "age": 28,
+      "age": 29,
       "end": 2028,
       "src": {
         "ss": 148,
         "cap": 153.9
       },
-      "fee": null
+      "fee": null,
+      "dob": "1997-12-06"
     },
     {
       "name": "Marcel Sabitzer",
@@ -186,12 +190,13 @@
         "ss": 132,
         "cap": 127.5
       },
-      "fee": null
+      "fee": null,
+      "dob": "1994-03-17"
     },
     {
       "name": "Waldemar Anton",
       "pos": "DEF",
-      "age": 29,
+      "age": 30,
       "end": 2028,
       "src": {
         "ss": 115,
@@ -205,12 +210,14 @@
         "contractSource": "cap_c",
         "extensions": [],
         "detail": "Reported fee from VfB Stuttgart per Salary Sport transfers."
-      }
+      },
+      "dob": "1996-07-20",
+      "endUnverified": true
     },
     {
       "name": "Carney Chukwuemeka",
       "pos": "MID",
-      "age": 22,
+      "age": 23,
       "end": 2030,
       "src": {
         "ss": 101,
@@ -224,7 +231,8 @@
         "contractSource": "cap_c",
         "extensions": [],
         "detail": "Reported fee from Chelsea FC per Salary Sport transfers."
-      }
+      },
+      "dob": "2003-10-20"
     },
     {
       "name": "Emre Can",
@@ -235,12 +243,13 @@
         "ss": 101,
         "cap": 135.9
       },
-      "fee": null
+      "fee": null,
+      "dob": "1994-01-12"
     },
     {
       "name": "Fábio Silva",
       "pos": "MID",
-      "age": 23,
+      "age": 24,
       "end": 2030,
       "src": {
         "ss": 100,
@@ -254,12 +263,13 @@
         "contractSource": "cap_c",
         "extensions": [],
         "detail": "Reported fee from Wolverhampton Wanderers (2025/26 window) per Salary Sport transfers."
-      }
+      },
+      "dob": "2002-07-19"
     },
     {
       "name": "Jobe Bellingham",
       "pos": "MID",
-      "age": 20,
+      "age": 21,
       "end": 2030,
       "src": {
         "ss": 99,
@@ -273,7 +283,8 @@
         "contractSource": "cap_c",
         "extensions": [],
         "detail": "Reported fee from Sunderland (2025/26 window) per Salary Sport transfers."
-      }
+      },
+      "dob": "2005-09-23"
     },
     {
       "name": "Ramy Bensebaïni",
@@ -284,31 +295,37 @@
         "ss": 97,
         "cap": 76.6
       },
-      "fee": null
+      "fee": null,
+      "dob": "1995-04-16"
     },
     {
       "name": "Joey Veerman",
       "pos": "MID",
-      "age": 27,
+      "age": 28,
       "end": 2031,
       "src": {
         "ss": 91
       },
       "fee": {
         "amount": 18.9,
-        "start": "2026-07-01",
+        "start": "2026-08-18",
         "end": "2031-06-30",
         "source": "ss_tr",
         "contractSource": "ss_c",
         "extensions": [],
-        "detail": "Reported fee from PSV Eindhoven per Salary Sport transfers."
+        "detail": "Reported fee from PSV Eindhoven per Salary Sport transfers.",
+        "dealDateFx": {
+          "date": "2026-08-18",
+          "eur_gbp": 0.85585
+        }
       },
-      "note": "Not on Capology's 2025-12-28 archived list"
+      "note": "Not on Capology's 2025-12-28 archived list",
+      "dob": "1998-11-19"
     },
     {
       "name": "Maximilian Beier",
       "pos": "MID",
-      "age": 23,
+      "age": 24,
       "end": 2029,
       "src": {
         "ss": 90,
@@ -322,7 +339,8 @@
         "contractSource": "cap_c",
         "extensions": [],
         "detail": "Reported fee from TSG 1899 Hoffenheim (2024/25 window) per Salary Sport transfers."
-      }
+      },
+      "dob": "2002-10-17"
     },
     {
       "name": "Giannis Konstantelias",
@@ -334,44 +352,55 @@
       },
       "fee": {
         "amount": 22.3,
-        "start": "2026-07-01",
+        "start": "2026-08-17",
         "end": "2031-06-30",
         "source": "ss_tr",
         "contractSource": "ss_c",
         "extensions": [],
-        "detail": "Reported fee from AS PAOK Salonika (2026/27 window) per Salary Sport transfers."
+        "detail": "Reported fee from AS PAOK Salonika (2026/27 window) per Salary Sport transfers.",
+        "dealDateFx": {
+          "date": "2026-08-17",
+          "eur_gbp": 0.855
+        }
       },
-      "note": "Not on Capology's 2025-12-28 archived list"
+      "note": "Not on Capology's 2025-12-28 archived list",
+      "dob": "2003-03-05"
     },
     {
       "name": "Julian Ryerson",
       "pos": "DEF",
-      "age": 28,
+      "age": 29,
       "end": 2028,
       "src": {
         "ss": 83,
         "cap": 84.9
       },
-      "fee": null
+      "fee": null,
+      "dob": "1997-11-17"
     },
     {
       "name": "Konstantinos Karetsas",
       "pos": "MID",
-      "age": 18,
+      "age": 19,
       "end": 2031,
       "src": {
         "ss": 66
       },
       "fee": {
         "amount": 25.7,
-        "start": "2026-07-01",
+        "start": "2026-08-03",
         "end": "2031-06-30",
         "source": "ss_tr",
         "contractSource": "ss_c",
         "extensions": [],
-        "detail": "Reported fee from K Racing Club Genk (2026/27 window) per Salary Sport transfers."
+        "detail": "Reported fee from K Racing Club Genk (2026/27 window) per Salary Sport transfers.",
+        "dealDateFx": {
+          "date": "2026-08-03",
+          "eur_gbp": 0.85633
+        }
       },
-      "note": "Not on Capology's 2025-12-28 archived list"
+      "note": "Not on Capology's 2025-12-28 archived list",
+      "dob": "2007-11-19"
     },
     {
       "name": "Ethan Nwaneri",
@@ -391,7 +420,10 @@
         "detail": "Loan from Arsenal FC per Salary Sport transfers.",
         "kind": "No loan fee"
       },
-      "note": "Not on Capology's 2025-12-28 archived list"
+      "note": "Not on Capology's 2025-12-28 archived list",
+      "dob": "2007-03-21",
+      "loanFrom": "Arsenal",
+      "endUnverified": true
     },
     {
       "name": "Joane Gadou",
@@ -410,7 +442,8 @@
         "extensions": [],
         "detail": "Reported fee from Red Bull Salzburg Austrian per Salary Sport transfers."
       },
-      "note": "Not on Capology's 2025-12-28 archived list"
+      "note": "Not on Capology's 2025-12-28 archived list",
+      "dob": "2007-01-17"
     },
     {
       "name": "Alexander Meyer",
@@ -421,7 +454,8 @@
         "ss": 28,
         "cap": 22.4
       },
-      "fee": null
+      "fee": null,
+      "dob": "1991-04-13"
     },
     {
       "name": "Daniel Svensson",
@@ -440,7 +474,8 @@
         "contractSource": "cap_c",
         "extensions": [],
         "detail": "Reported fee from FC Nordsjaelland Danish Superliga per Salary Sport transfers."
-      }
+      },
+      "dob": "2002-02-12"
     },
     {
       "name": "Justin Lerma",
@@ -459,26 +494,32 @@
         "extensions": [],
         "detail": "Reported fee from Independiente del Valle per Salary Sport transfers."
       },
-      "note": "Not on Capology's 2025-12-28 archived list"
+      "note": "Not on Capology's 2025-12-28 archived list",
+      "dob": "2008-05-05"
     },
     {
       "name": "Kauã Prates",
       "pos": "DEF",
-      "age": 17,
+      "age": 18,
       "end": 2031,
       "src": {
         "ss": 25
       },
       "fee": {
         "amount": 6,
-        "start": "2026-07-01",
+        "start": "2026-08-12",
         "end": "2031-06-30",
         "source": "ss_tr",
         "contractSource": "ss_c",
         "extensions": [],
-        "detail": "Reported fee from Cruzeiro Esporte Clube per Salary Sport transfers."
+        "detail": "Reported fee from Cruzeiro Esporte Clube per Salary Sport transfers.",
+        "dealDateFx": {
+          "date": "2026-08-12",
+          "eur_gbp": 0.85358
+        }
       },
-      "note": "Not on Capology's 2025-12-28 archived list"
+      "note": "Not on Capology's 2025-12-28 archived list",
+      "dob": "2008-08-12"
     },
     {
       "name": "Luca Reggiani",
@@ -489,7 +530,8 @@
         "ss": 13
       },
       "fee": null,
-      "note": "Not on Capology's 2025-12-28 archived list"
+      "note": "Not on Capology's 2025-12-28 archived list",
+      "dob": "2008-01-09"
     },
     {
       "name": "Enzo dos Santos",
@@ -500,7 +542,8 @@
         "ss": 10.2
       },
       "fee": null,
-      "note": "Not on Capology's 2025-12-28 archived list"
+      "note": "Not on Capology's 2025-12-28 archived list",
+      "dob": "2009-01-28"
     },
     {
       "name": "Samuele Inácio",
@@ -511,7 +554,8 @@
         "ss": 9.5
       },
       "fee": null,
-      "note": "Not on Capology's 2025-12-28 archived list"
+      "note": "Not on Capology's 2025-12-28 archived list",
+      "dob": "2008-04-02"
     },
     {
       "name": "Filippo Calixte Mane",
@@ -522,18 +566,21 @@
         "ss": 8.5,
         "cap": 6.5
       },
-      "fee": null
+      "fee": null,
+      "dob": "2005-03-08"
     },
     {
       "name": "Mussa Kaba",
       "pos": "MID",
-      "age": 17,
+      "age": 18,
       "end": 2029,
       "src": {
         "ss": 8.1
       },
       "fee": null,
-      "note": "Not on Capology's 2025-12-28 archived list"
+      "note": "Not on Capology's 2025-12-28 archived list",
+      "dob": "2008-11-17",
+      "endUnverified": true
     },
     {
       "name": "Patrick Drewes",
@@ -552,18 +599,20 @@
         "contractSource": "cap_c",
         "extensions": [],
         "detail": "Reported fee from VfL Bochum per Salary Sport transfers."
-      }
+      },
+      "dob": "1993-02-04"
     },
     {
       "name": "Silas Ostrzinski",
       "pos": "GK",
-      "age": 22,
+      "age": 23,
       "end": 2027,
       "src": {
         "ss": 2.1,
         "cap": 6.5
       },
-      "fee": null
+      "fee": null,
+      "dob": "2003-11-19"
     }
   ]
 }

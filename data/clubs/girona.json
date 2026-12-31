@@ -16,10 +16,10 @@
   "feeSources": {},
   "accounts": {
     "season": "2024/25",
-    "staffCostsGbp": 63939909,
-    "staffCostsDisplayM": 63.9,
-    "revenueGbp": 92555852,
-    "revenueDisplayM": 92.6,
+    "staffCostsGbp": 65550513,
+    "staffCostsDisplayM": 65.6,
+    "revenueGbp": 94887273,
+    "revenueDisplayM": 94.9,
     "wageRevenuePct": 69.1,
     "amortisationGbp": null,
     "amortisationDisplayM": null,
@@ -36,7 +36,7 @@
         "href": "https://as.com/futbol/segunda/segunda-sigue-creciendo-su-limite-salarial-250-millones-f202609-n/"
       }
     ],
-    "notes": "Original 2024/25 filed accounts in EUR: revenue €110.9m, staff costs €76.6m. Converted to GBP at ECB 30 Dec 2026 rate (1 EUR = £0.83448). 2026/27 LaLiga LCPD ceiling (Sep 2026): €35.08m (Segunda).",
+    "notes": "Original 2024/25 filed accounts in EUR: revenue €110.9m, staff costs €76.6m. Converted at period-end rate, 30 Jun 2025. 2026/27 LaLiga LCPD ceiling (Sep 2026): €35.08m (Segunda).",
     "entity": "Salary Sport: Girona finances and accounts (2024/25 filed accounts)",
     "period": "2024/25",
     "entityLabel": "Salary Sport: Girona finances and accounts (2024/25 filed accounts), 2024/25",
@@ -44,25 +44,28 @@
     "figures": [
       {
         "metric": "staffCosts",
-        "displayM": 63.9,
+        "displayM": 65.5,
         "label": "Salary Sport: Girona finances and accounts (2024/25 filed accounts), 2024/25",
         "period": "2024/25",
         "kind": "club",
         "markers": "",
         "href": "https://salarysport.com/football/la-liga-2/girona/finances/",
-        "linkLabel": "Filed accounts"
+        "linkLabel": "Filed accounts",
+        "note": "converted at period-end rate, 30 Jun 2025"
       },
       {
         "metric": "revenue",
-        "displayM": 92.6,
+        "displayM": 94.9,
         "label": "Salary Sport: Girona finances and accounts (2024/25 filed accounts), 2024/25",
         "period": "2024/25",
         "kind": "club",
         "markers": "",
         "href": "https://salarysport.com/football/la-liga-2/girona/finances/",
-        "linkLabel": "Filed accounts"
+        "linkLabel": "Filed accounts",
+        "note": "converted at period-end rate, 30 Jun 2025"
       }
-    ]
+    ],
+    "currencyNote": "Converted at period-end rate, 30 Jun 2025 (ECB 0.8555)."
   },
   "scr": {
     "pct": null,
@@ -88,7 +91,7 @@
     {
       "season": "2024/25",
       "label": "24/25",
-      "staffCostsM": 63.9
+      "staffCostsM": 65.5
     }
   ],
   "wageTrendSource": {

@@ -27,17 +27,17 @@
   },
   "accounts": {
     "season": "2024/25",
-    "staffCostsGbp": 26338692,
-    "staffCostsDisplayM": 26.3,
-    "revenueGbp": 10302490,
-    "revenueDisplayM": 10.3,
+    "staffCostsGbp": 27002146,
+    "staffCostsDisplayM": 27.0,
+    "revenueGbp": 10562003,
+    "revenueDisplayM": 10.6,
     "wageRevenuePct": 255.7,
-    "amortisationGbp": 1397754,
+    "amortisationGbp": 1432962,
     "amortisationDisplayM": 1.4,
     "squadBookValueGbp": null,
     "squadBookValueDisplayM": null,
     "priorStaffCostsDisplayM": 15.6,
-    "currencyNote": "Filed in EUR with DNCG (2024/25: revenue €12.3m, staff costs €31.6m, player amortisation €1.7m). Converted to GBP at the ECB 30 Dec 2026 reference rate (1 EUR = 0.83448 GBP).",
+    "currencyNote": "Converted at period-end rate, 30 Jun 2025 (ECB 0.8555).",
     "sources": [
       {
         "label": "Salary Sport: Paris FC finances (from DNCG annual filings)",
@@ -51,23 +51,25 @@
     "figures": [
       {
         "metric": "staffCosts",
-        "displayM": 26.3,
+        "displayM": 27.0,
         "label": "Salary Sport: Paris FC finances (from DNCG annual filings), 2024/25",
         "period": "2024/25",
         "kind": "club",
         "markers": "",
         "href": "https://salarysport.com/football/ligue-1/paris-fc/finances/",
-        "linkLabel": "Filed accounts"
+        "linkLabel": "Filed accounts",
+        "note": "converted at period-end rate, 30 Jun 2025"
       },
       {
         "metric": "revenue",
-        "displayM": 10.3,
+        "displayM": 10.6,
         "label": "Salary Sport: Paris FC finances (from DNCG annual filings), 2024/25",
         "period": "2024/25",
         "kind": "club",
         "markers": "",
         "href": "https://salarysport.com/football/ligue-1/paris-fc/finances/",
-        "linkLabel": "Filed accounts"
+        "linkLabel": "Filed accounts",
+        "note": "converted at period-end rate, 30 Jun 2025"
       },
       {
         "metric": "amortisation",
@@ -77,7 +79,8 @@
         "kind": "club",
         "markers": "",
         "href": "https://salarysport.com/football/ligue-1/paris-fc/finances/",
-        "linkLabel": "Filed accounts"
+        "linkLabel": "Filed accounts",
+        "note": "converted at period-end rate, 30 Jun 2025"
       }
     ]
   },
@@ -114,7 +117,7 @@
     {
       "season": "2024/25",
       "label": "24/25",
-      "staffCostsM": 26.3
+      "staffCostsM": 27.0
     }
   ],
   "wageTrendSource": {

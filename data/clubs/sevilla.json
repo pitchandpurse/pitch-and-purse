@@ -16,10 +16,10 @@
   "feeSources": {},
   "accounts": {
     "season": "2024/25",
-    "staffCostsGbp": 95094837,
-    "staffCostsDisplayM": 95.1,
-    "revenueGbp": 96119579,
-    "revenueDisplayM": 96.1,
+    "staffCostsGbp": 97490213,
+    "staffCostsDisplayM": 97.5,
+    "revenueGbp": 98540768,
+    "revenueDisplayM": 98.5,
     "wageRevenuePct": 98.9,
     "amortisationGbp": null,
     "amortisationDisplayM": null,
@@ -40,7 +40,7 @@
         "href": "https://www.laligaschedule.com/blog/la-liga-salary-caps-2026-27"
       }
     ],
-    "notes": "2025/26 AGM accounts (10 Dec 2026) approved with €27m net loss (halved vs prior year); full staff-cost breakdown not in press release, so 2024/25 audited figures (€115.2m revenue / €114.0m staff costs) are shown in the structured fields. Original 2024/25 filed accounts in EUR: revenue €115.2m, staff costs €114m. Converted to GBP at ECB 30 Dec 2026 rate (1 EUR = £0.83448). 2026/27 LaLiga LCPD ceiling (Sep 2026): €20.1m (Primera).",
+    "notes": "2025/26 AGM accounts (10 Dec 2026) approved with €27m net loss (halved vs prior year); full staff-cost breakdown not in press release, so 2024/25 audited figures (€115.2m revenue / €114.0m staff costs) are shown in the structured fields. Original 2024/25 filed accounts in EUR: revenue €115.2m, staff costs €114m. Converted at period-end rate, 30 Jun 2025. 2026/27 LaLiga LCPD ceiling (Sep 2026): €20.1m (Primera).",
     "entity": "Sevilla FC: 2025/26 AGM accounts release (10 Dec 2026)",
     "period": "2024/25",
     "entityLabel": "Sevilla FC: 2025/26 AGM accounts release (10 Dec 2026), 2024/25",
@@ -48,25 +48,28 @@
     "figures": [
       {
         "metric": "staffCosts",
-        "displayM": 95.1,
+        "displayM": 97.5,
         "label": "Sevilla FC: 2025/26 AGM accounts release (10 Dec 2026), 2024/25",
         "period": "2024/25",
         "kind": "club",
         "markers": "",
         "href": "https://sevillafc.es/es/actualidad/noticias/aprobadas-cuentas-sevilla-fc-ejercicio-2025-26-junta-accionistas-2026",
-        "linkLabel": "Filed accounts"
+        "linkLabel": "Filed accounts",
+        "note": "converted at period-end rate, 30 Jun 2025"
       },
       {
         "metric": "revenue",
-        "displayM": 96.1,
+        "displayM": 98.5,
         "label": "Sevilla FC: 2025/26 AGM accounts release (10 Dec 2026), 2024/25",
         "period": "2024/25",
         "kind": "club",
         "markers": "",
         "href": "https://sevillafc.es/es/actualidad/noticias/aprobadas-cuentas-sevilla-fc-ejercicio-2025-26-junta-accionistas-2026",
-        "linkLabel": "Filed accounts"
+        "linkLabel": "Filed accounts",
+        "note": "converted at period-end rate, 30 Jun 2025"
       }
-    ]
+    ],
+    "currencyNote": "Converted at period-end rate, 30 Jun 2025 (ECB 0.8555)."
   },
   "scr": {
     "pct": null,
@@ -87,7 +90,7 @@
     {
       "season": "2024/25",
       "label": "24/25",
-      "staffCostsM": 95.1
+      "staffCostsM": 97.5
     }
   ],
   "wageTrendSource": {

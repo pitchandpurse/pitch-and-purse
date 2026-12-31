@@ -133,7 +133,7 @@
     {
       "name": "Christopher Nkunku",
       "pos": "MID",
-      "age": 28,
+      "age": 29,
       "end": 2030,
       "src": {
         "ss": 153
@@ -148,7 +148,10 @@
         "detail": "Loan from AC Milan per Salary Sport transfers.",
         "kind": "No loan fee"
       },
-      "note": "Not on Capology's 2026-01-05 archived list"
+      "note": "Not on Capology's 2026-01-05 archived list",
+      "dob": "1997-11-14",
+      "loanFrom": "Milan",
+      "endUnverified": true
     },
     {
       "name": "Lukas Klostermann",
@@ -159,7 +162,8 @@
         "ss": 107,
         "cap": 96.1
       },
-      "fee": null
+      "fee": null,
+      "dob": "1996-06-03"
     },
     {
       "name": "David Raum",
@@ -170,29 +174,32 @@
         "ss": 101,
         "cap": 128.2
       },
-      "fee": null
+      "fee": null,
+      "dob": "1998-04-22"
     },
     {
       "name": "Castello Lukeba",
       "pos": "DEF",
-      "age": 23,
+      "age": 24,
       "end": 2029,
       "src": {
         "ss": 101,
         "cap": 89.7
       },
-      "fee": null
+      "fee": null,
+      "dob": "2002-12-17"
     },
     {
       "name": "Willi Orbán",
       "pos": "DEF",
-      "age": 33,
+      "age": 34,
       "end": 2027,
       "src": {
         "ss": 95,
         "cap": 96.1
       },
-      "fee": null
+      "fee": null,
+      "dob": "1992-11-03"
     },
     {
       "name": "Benjamin Henrichs",
@@ -203,7 +210,8 @@
         "ss": 93,
         "cap": 128.2
       },
-      "fee": null
+      "fee": null,
+      "dob": "1997-02-23"
     },
     {
       "name": "Johan Bakayoko",
@@ -222,18 +230,20 @@
         "contractSource": "cap_c",
         "extensions": [],
         "detail": "Reported fee from PSV Eindhoven per Salary Sport transfers."
-      }
+      },
+      "dob": "2003-04-20"
     },
     {
       "name": "Christoph Baumgartner",
       "pos": "MID",
-      "age": 26,
+      "age": 27,
       "end": 2028,
       "src": {
         "ss": 77,
         "cap": 73.7
       },
-      "fee": null
+      "fee": null,
+      "dob": "1999-08-01"
     },
     {
       "name": "Maxime Estève",
@@ -245,14 +255,19 @@
       },
       "fee": {
         "amount": 21.4,
-        "start": "2026-07-01",
+        "start": "2026-07-17",
         "end": "2031-06-30",
         "source": "ss_tr",
         "contractSource": "ss_c",
         "extensions": [],
-        "detail": "Reported fee from Burnley (2026/27 window) per Salary Sport transfers."
+        "detail": "Reported fee from Burnley (2026/27 window) per Salary Sport transfers.",
+        "dealDateFx": {
+          "date": "2026-07-17",
+          "eur_gbp": 0.85098
+        }
       },
-      "note": "Not on Capology's 2026-01-05 archived list"
+      "note": "Not on Capology's 2026-01-05 archived list",
+      "dob": "2002-05-26"
     },
     {
       "name": "Rocco Reitz",
@@ -271,7 +286,8 @@
         "extensions": [],
         "detail": "Reported fee from Borussia Mönchengladbach per Salary Sport transfers."
       },
-      "note": "Not on Capology's 2026-01-05 archived list"
+      "note": "Not on Capology's 2026-01-05 archived list",
+      "dob": "2002-05-29"
     },
     {
       "name": "Nicolas Seiwald",
@@ -282,7 +298,8 @@
         "ss": 65,
         "cap": 57.7
       },
-      "fee": null
+      "fee": null,
+      "dob": "2001-05-04"
     },
     {
       "name": "Ridle Baku",
@@ -301,7 +318,8 @@
         "contractSource": "cap_c",
         "extensions": [],
         "detail": "Reported fee from VfL Wolfsburg per Salary Sport transfers."
-      }
+      },
+      "dob": "1998-04-08"
     },
     {
       "name": "Brajan Gruda",
@@ -321,7 +339,9 @@
         "detail": "Loan from Brighton & Hove Albion per Salary Sport transfers.",
         "kind": "No loan fee"
       },
-      "note": "Not on Capology's 2026-01-05 archived list"
+      "note": "Not on Capology's 2026-01-05 archived list",
+      "dob": "2004-05-31",
+      "endUnverified": true
     },
     {
       "name": "Antonio Nusa",
@@ -340,7 +360,8 @@
         "contractSource": "cap_c",
         "extensions": [],
         "detail": "Reported fee from Club Brugge KV (2024/25 window) per Salary Sport transfers."
-      }
+      },
+      "dob": "2005-04-17"
     },
     {
       "name": "Assan Ouédraogo",
@@ -359,7 +380,8 @@
         "contractSource": "cap_c",
         "extensions": [],
         "detail": "Reported fee from FC Schalke 04 per Salary Sport transfers."
-      }
+      },
+      "dob": "2006-05-09"
     },
     {
       "name": "Maarten Vandevoordt",
@@ -378,7 +400,8 @@
         "contractSource": "cap_c",
         "extensions": [],
         "detail": "Reported fee from KRC Genk Belgian Pro League per Salary Sport transfers."
-      }
+      },
+      "dob": "2002-02-26"
     },
     {
       "name": "Rômulo Cardoso",
@@ -389,7 +412,8 @@
         "ss": 47
       },
       "fee": null,
-      "note": "Not on Capology's 2026-01-05 archived list"
+      "note": "Not on Capology's 2026-01-05 archived list",
+      "dob": "2002-02-08"
     },
     {
       "name": "Neil El Aynaoui",
@@ -409,7 +433,9 @@
         "detail": "Loan from AS Roma per Salary Sport transfers.",
         "kind": "No loan fee"
       },
-      "note": "Not on Capology's 2026-01-05 archived list"
+      "note": "Not on Capology's 2026-01-05 archived list",
+      "dob": "2001-07-02",
+      "endUnverified": true
     },
     {
       "name": "Ezechiel Banzuzi",
@@ -428,7 +454,8 @@
         "contractSource": "cap_c",
         "extensions": [],
         "detail": "Reported fee from Oud-Heverlee Leuven Belgian Pro League per Salary Sport transfers."
-      }
+      },
+      "dob": "2005-02-16"
     },
     {
       "name": "Marc Guiu",
@@ -440,19 +467,24 @@
       },
       "fee": {
         "amount": 12.9,
-        "start": "2026-07-01",
+        "start": "2026-09-01",
         "end": "2031-06-30",
         "source": "ss_tr",
         "contractSource": "ss_c",
         "extensions": [],
-        "detail": "Reported fee from Chelsea FC per Salary Sport transfers."
+        "detail": "Reported fee from Chelsea FC per Salary Sport transfers.",
+        "dealDateFx": {
+          "date": "2026-09-01",
+          "eur_gbp": 0.85655
+        }
       },
-      "note": "Not on Capology's 2026-01-05 archived list"
+      "note": "Not on Capology's 2026-01-05 archived list",
+      "dob": "2006-01-04"
     },
     {
       "name": "Ørjan Nyland",
       "pos": "GK",
-      "age": 35,
+      "age": 36,
       "end": 2028,
       "src": {
         "ss": 41
@@ -467,7 +499,8 @@
         "detail": "Free transfer from Sevilla FC per Salary Sport transfers.",
         "kind": "Free transfer"
       },
-      "note": "Not on Capology's 2026-01-05 archived list"
+      "note": "Not on Capology's 2026-01-05 archived list",
+      "dob": "1990-09-10"
     },
     {
       "name": "Abdoul Koné",
@@ -479,14 +512,19 @@
       },
       "fee": {
         "amount": 14.6,
-        "start": "2026-07-01",
+        "start": "2026-01-29",
         "end": "2031-06-30",
         "source": "ss_tr",
         "contractSource": "ss_c",
         "extensions": [],
-        "detail": "Reported fee from Stade Reims Ligue 2 per Salary Sport transfers."
+        "detail": "Reported fee from Stade Reims Ligue 2 per Salary Sport transfers.",
+        "dealDateFx": {
+          "date": "2026-01-29",
+          "eur_gbp": 0.8662
+        }
       },
-      "note": "Not on Capology's 2026-01-05 archived list"
+      "note": "Not on Capology's 2026-01-05 archived list",
+      "dob": "2005-04-22"
     },
     {
       "name": "Andrija Maksimović",
@@ -505,7 +543,8 @@
         "contractSource": "cap_c",
         "extensions": [],
         "detail": "Reported fee from Red Star Belgrade per Salary Sport transfers."
-      }
+      },
+      "dob": "2007-06-05"
     },
     {
       "name": "Max Finkgräfe",
@@ -524,7 +563,8 @@
         "contractSource": "cap_c",
         "extensions": [],
         "detail": "Reported fee from 1.FC Köln per Salary Sport transfers."
-      }
+      },
+      "dob": "2004-03-27"
     },
     {
       "name": "Ota Yamamoto",
@@ -548,7 +588,7 @@
     {
       "name": "Tidiam Gomis",
       "pos": "ATT",
-      "age": 19,
+      "age": 20,
       "end": 2029,
       "src": {
         "ss": 22,
@@ -562,7 +602,8 @@
         "contractSource": "cap_c",
         "extensions": [],
         "detail": "Reported fee from SM Caen Other clubs per Salary Sport transfers."
-      }
+      },
+      "dob": "2006-08-08"
     },
     {
       "name": "Leopold Zingerle",
@@ -573,7 +614,8 @@
         "ss": 7.4,
         "cap": 11.2
       },
-      "fee": null
+      "fee": null,
+      "dob": "1994-04-10"
     },
     {
       "name": "Dino Klapija",
@@ -589,13 +631,15 @@
     {
       "name": "Viggo Gebel",
       "pos": "MID",
-      "age": 18,
+      "age": 19,
       "end": 2027,
       "src": {
         "ss": 2.7,
         "cap": 3.9
       },
-      "fee": null
+      "fee": null,
+      "dob": "2007-11-22",
+      "endUnverified": true
     },
     {
       "name": "Joyeux Masanka Bungi",

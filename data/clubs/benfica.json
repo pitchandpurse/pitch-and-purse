@@ -120,7 +120,8 @@
         "ss": 58,
         "cap": 61.8
       },
-      "fee": null
+      "fee": null,
+      "dob": "2001-08-01"
     },
     {
       "name": "Samuel Soares",
@@ -132,7 +133,8 @@
         "ss": 19,
         "cap": 7.7
       },
-      "fee": null
+      "fee": null,
+      "dob": "2002-06-15"
     },
     {
       "name": "Diogo Ferreira",
@@ -154,7 +156,8 @@
         "ss": 30,
         "cap": 26.2
       },
-      "fee": null
+      "fee": null,
+      "dob": "2002-05-16"
     },
     {
       "name": "Alessandro Circati",
@@ -166,16 +169,23 @@
         "ss": 34
       },
       "fee": {
-        "amount": 18.0,
-        "currency": "EUR",
+        "amount": 15.41,
+        "currency": "GBP",
         "start": "2026-08-19",
         "end": "2031-06-30",
         "source": "wk",
         "contractSource": "wk",
         "extensions": [],
         "detail": "Wikipedia 2026–27 Benfica season lists €18,000,000 from Parma.",
-        "extra": []
-      }
+        "extra": [],
+        "originalAmount": 18.0,
+        "originalCurrency": "EUR",
+        "dealDateFx": {
+          "date": "2026-08-19",
+          "eur_gbp": 0.85608
+        }
+      },
+      "dob": "2003-10-10"
     },
     {
       "name": "Clément Lenglet",
@@ -189,7 +199,12 @@
       },
       "fee": null,
       "loanFrom": "Atlético Madrid",
-      "endLabel": "2027 · loan from Atlético Madrid, Atlético contract to 2028"
+      "endLabel": "2027 · loan from Atlético Madrid, Atlético contract to 2028",
+      "dob": "1995-06-17",
+      "wageRange": {
+        "low": 26,
+        "high": 61.8
+      }
     },
     {
       "name": "Gabriel Índio",
@@ -199,17 +214,24 @@
       "end": 2031,
       "src": {},
       "fee": {
-        "amount": 4.0,
-        "currency": "EUR",
+        "amount": 3.42,
+        "currency": "GBP",
         "start": "2026-07-26",
         "end": "2031-06-30",
         "source": "wk",
         "contractSource": "wk",
         "extensions": [],
         "detail": "Wikipedia 2026–27 Benfica season lists €4,000,000 from Athletic.",
-        "extra": []
+        "extra": [],
+        "originalAmount": 4.0,
+        "originalCurrency": "EUR",
+        "dealDateFx": {
+          "date": "2026-07-28",
+          "eur_gbp": 0.8555
+        }
       },
-      "note": "Wage not available from Salary Sport, Capology or a press figure."
+      "note": "Wage not available from Salary Sport, Capology or a press figure.",
+      "dob": "2008-07-26"
     },
     {
       "name": "Samuel Dahl",
@@ -221,7 +243,8 @@
         "ss": 33,
         "cap": 34.0
       },
-      "fee": null
+      "fee": null,
+      "dob": "2003-03-04"
     },
     {
       "name": "Souffian El Karouani",
@@ -234,7 +257,8 @@
       },
       "fee": null,
       "loanFrom": "Al-Qadsiah",
-      "endLabel": "2027 · loan from Al-Qadsiah, Al-Qadsiah contract to 2029"
+      "endLabel": "2027 · loan from Al-Qadsiah, Al-Qadsiah contract to 2029",
+      "dob": "2000-10-19"
     },
     {
       "name": "José Neto",
@@ -245,7 +269,8 @@
       "src": {
         "cap": 4.5
       },
-      "fee": null
+      "fee": null,
+      "dob": "2008-04-19"
     },
     {
       "name": "Alexander Bah",
@@ -257,7 +282,8 @@
         "ss": 32,
         "cap": 26.2
       },
-      "fee": null
+      "fee": null,
+      "dob": "1997-12-09"
     },
     {
       "name": "Daniel Banjaqui",
@@ -268,7 +294,8 @@
       "src": {
         "ss": 18
       },
-      "fee": null
+      "fee": null,
+      "dob": "2008-03-24"
     },
     {
       "name": "João Palhinha",
@@ -280,17 +307,24 @@
         "ss": 199
       },
       "fee": {
-        "amount": 14.0,
-        "currency": "EUR",
+        "amount": 11.99,
+        "currency": "GBP",
         "start": "2026-08-26",
         "end": "2030-06-30",
         "source": "record",
         "contractSource": "record",
         "extensions": [],
         "detail": "Initial fee, excluding add-ons. Benfica CMVM filing: €14m plus up to €5m in objectives.",
-        "extra": []
+        "extra": [],
+        "originalAmount": 14.0,
+        "originalCurrency": "EUR",
+        "dealDateFx": {
+          "date": "2026-08-26",
+          "eur_gbp": 0.85613
+        }
       },
-      "note": "Record reported a net salary of €2.5m a year. That net figure is not converted into a weekly gross wage."
+      "note": "Record reported a net salary of €2.5m a year. That net figure is not converted into a weekly gross wage.",
+      "dob": "1995-07-09"
     },
     {
       "name": "Enzo Barrenechea",
@@ -303,16 +337,23 @@
         "cap": 34.0
       },
       "fee": {
-        "amount": 12.0,
-        "currency": "EUR",
+        "amount": 10.32,
+        "currency": "GBP",
         "start": "2026-07-01",
         "end": "2030-06-30",
         "source": "wk",
         "contractSource": "wk",
         "extensions": [],
         "detail": "Wikipedia 2026–27 Benfica season lists €12,000,000 from Aston Villa.",
-        "extra": []
-      }
+        "extra": [],
+        "originalAmount": 12.0,
+        "originalCurrency": "EUR",
+        "dealDateFx": {
+          "date": "2026-07-01",
+          "eur_gbp": 0.85973
+        }
+      },
+      "dob": "2001-05-22"
     },
     {
       "name": "Manu Silva",
@@ -324,7 +365,8 @@
         "ss": 23,
         "cap": 23.3
       },
-      "fee": null
+      "fee": null,
+      "dob": "2001-06-12"
     },
     {
       "name": "Leandro Barreiro",
@@ -336,7 +378,8 @@
         "ss": 41,
         "cap": 40.1
       },
-      "fee": null
+      "fee": null,
+      "dob": "2000-01-03"
     },
     {
       "name": "Fredrik Aursnes",
@@ -348,7 +391,8 @@
         "ss": 49,
         "cap": 46.2
       },
-      "fee": null
+      "fee": null,
+      "dob": "1995-12-10"
     },
     {
       "name": "Georgiy Sudakov",
@@ -361,16 +405,23 @@
         "cap": 30.8
       },
       "fee": {
-        "amount": 20.25,
-        "currency": "EUR",
+        "amount": 17.41,
+        "currency": "GBP",
         "start": "2026-07-01",
         "end": "2029-06-30",
         "source": "wk",
         "contractSource": "wk",
         "extensions": [],
         "detail": "Wikipedia 2026–27 Benfica season lists €20,250,000 from Shakhtar Donetsk.",
-        "extra": []
-      }
+        "extra": [],
+        "originalAmount": 20.25,
+        "originalCurrency": "EUR",
+        "dealDateFx": {
+          "date": "2026-07-01",
+          "eur_gbp": 0.85973
+        }
+      },
+      "dob": "2002-09-01"
     },
     {
       "name": "Claudio Echeverri",
@@ -383,7 +434,8 @@
       },
       "fee": null,
       "loanFrom": "Manchester City",
-      "endLabel": "2027 · loan from Manchester City, Manchester City contract to 2028"
+      "endLabel": "2027 · loan from Manchester City, Manchester City contract to 2028",
+      "dob": "2006-01-02"
     },
     {
       "name": "Andreas Schjelderup",
@@ -395,7 +447,8 @@
         "ss": 37,
         "cap": 5.8
       },
-      "fee": null
+      "fee": null,
+      "dob": "2004-06-01"
     },
     {
       "name": "Jakub Kamiński",
@@ -407,16 +460,23 @@
         "ss": 41
       },
       "fee": {
-        "amount": 17.0,
-        "currency": "EUR",
+        "amount": 14.52,
+        "currency": "GBP",
         "start": "2026-07-07",
         "end": "2031-06-30",
         "source": "wk",
         "contractSource": "wk",
         "extensions": [],
         "detail": "Wikipedia 2026–27 Benfica season lists €17,000,000 from 1. FC Köln.",
-        "extra": []
-      }
+        "extra": [],
+        "originalAmount": 17.0,
+        "originalCurrency": "EUR",
+        "dealDateFx": {
+          "date": "2026-07-07",
+          "eur_gbp": 0.85411
+        }
+      },
+      "dob": "2002-06-05"
     },
     {
       "name": "Gianluca Prestianni",
@@ -428,7 +488,8 @@
         "ss": 38,
         "cap": 20.1
       },
-      "fee": null
+      "fee": null,
+      "dob": "2006-01-31"
     },
     {
       "name": "Dodi Lukébakio",
@@ -440,7 +501,8 @@
         "ss": 50,
         "cap": 46.2
       },
-      "fee": null
+      "fee": null,
+      "dob": "1997-09-24"
     },
     {
       "name": "Rafa Silva",
@@ -452,7 +514,12 @@
         "ss": 42,
         "cap": 67.9
       },
-      "fee": null
+      "fee": null,
+      "dob": "1993-05-17",
+      "wageRange": {
+        "low": 42,
+        "high": 67.9
+      }
     },
     {
       "name": "Vangelis Pavlidis",
@@ -464,7 +531,8 @@
         "ss": 44,
         "cap": 46.2
       },
-      "fee": null
+      "fee": null,
+      "dob": "1998-11-21"
     },
     {
       "name": "Jhon Durán",
@@ -479,7 +547,12 @@
       "fee": null,
       "loanFrom": "Al-Nassr",
       "endLabel": "2027 · loan from Al-Nassr, Al-Nassr contract to 2030",
-      "note": "Wikipedia lists a €6,100,000 loan fee."
+      "note": "Wikipedia lists a €6,100,000 loan fee.",
+      "dob": "2003-12-13",
+      "wageRange": {
+        "low": 77.2,
+        "high": 300
+      }
     },
     {
       "name": "Anísio Cabral",
@@ -490,7 +563,8 @@
       "src": {
         "cap": 4.5
       },
-      "fee": null
+      "fee": null,
+      "dob": "2008-02-15"
     },
     {
       "name": "Richard Ríos",

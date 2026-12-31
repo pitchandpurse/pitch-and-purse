@@ -133,7 +133,7 @@
     {
       "name": "Deniz Undav",
       "pos": "MID",
-      "age": 29,
+      "age": 30,
       "end": 2029,
       "src": {
         "ss": 101,
@@ -147,7 +147,8 @@
         "contractSource": "cap_c",
         "extensions": [],
         "detail": "Reported fee from Brighton & Hove Albion (2024/25 window) per Salary Sport transfers."
-      }
+      },
+      "dob": "1996-07-19"
     },
     {
       "name": "Angelo Stiller",
@@ -158,7 +159,8 @@
         "ss": 85,
         "cap": 76.9
       },
-      "fee": null
+      "fee": null,
+      "dob": "2001-04-04"
     },
     {
       "name": "Chris Führich",
@@ -169,7 +171,8 @@
         "ss": 68,
         "cap": 57.7
       },
-      "fee": null
+      "fee": null,
+      "dob": "1998-01-09"
     },
     {
       "name": "Grischa Prömel",
@@ -189,7 +192,8 @@
         "detail": "Free transfer from TSG 1899 Hoffenheim per Salary Sport transfers.",
         "kind": "Free transfer"
       },
-      "note": "Not on Capology's 2026-01-08 archived list"
+      "note": "Not on Capology's 2026-01-08 archived list",
+      "dob": "1995-01-09"
     },
     {
       "name": "Jamie Leweling",
@@ -208,7 +212,8 @@
         "contractSource": "cap_c",
         "extensions": [],
         "detail": "Reported fee from 1.FC Union Berlin per Salary Sport transfers."
-      }
+      },
+      "dob": "2001-02-26"
     },
     {
       "name": "Ermedin Demirovic",
@@ -227,18 +232,20 @@
         "contractSource": "cap_c",
         "extensions": [],
         "detail": "Reported fee from FC Augsburg (2024/25 window) per Salary Sport transfers."
-      }
+      },
+      "dob": "1998-03-25"
     },
     {
       "name": "Atakan Karazor",
       "pos": "MID",
-      "age": 29,
+      "age": 30,
       "end": 2028,
       "src": {
         "ss": 52,
         "cap": 48.1
       },
-      "fee": null
+      "fee": null,
+      "dob": "1996-10-13"
     },
     {
       "name": "Bilal El Khannouss",
@@ -252,12 +259,13 @@
       "fee": {
         "amount": 12.9,
         "start": "2026-07-01",
-        "end": "2026-06-30",
+        "end": "2030-06-30",
         "source": "ss_tr",
         "contractSource": "cap_c",
         "extensions": [],
         "detail": "Reported fee from Leicester City (2026/27 window) per Salary Sport transfers."
-      }
+      },
+      "dob": "2004-05-10"
     },
     {
       "name": "Maximilian Mittelstädt",
@@ -268,7 +276,8 @@
         "ss": 49,
         "cap": 83.4
       },
-      "fee": null
+      "fee": null,
+      "dob": "1997-03-18"
     },
     {
       "name": "Julian Chabot",
@@ -279,7 +288,8 @@
         "ss": 46,
         "cap": 48.1
       },
-      "fee": null
+      "fee": null,
+      "dob": "1998-02-12"
     },
     {
       "name": "Ameen Al-Dakhil",
@@ -298,7 +308,8 @@
         "contractSource": "cap_c",
         "extensions": [],
         "detail": "Reported fee from Burnley FC per Salary Sport transfers."
-      }
+      },
+      "dob": "2002-03-06"
     },
     {
       "name": "Dženan Pejčinović",
@@ -310,25 +321,31 @@
       },
       "fee": {
         "amount": 21.4,
-        "start": "2026-07-01",
+        "start": "2026-08-10",
         "end": "2031-06-30",
         "source": "ss_tr",
         "contractSource": "ss_c",
         "extensions": [],
-        "detail": "Reported fee from VfL Wolfsburg (2026/27 window) per Salary Sport transfers."
+        "detail": "Reported fee from VfL Wolfsburg (2026/27 window) per Salary Sport transfers.",
+        "dealDateFx": {
+          "date": "2026-08-10",
+          "eur_gbp": 0.85565
+        }
       },
-      "note": "Not on Capology's 2026-01-08 archived list"
+      "note": "Not on Capology's 2026-01-08 archived list",
+      "dob": "2005-02-15"
     },
     {
       "name": "Josha Vagnoman",
       "pos": "DEF",
-      "age": 25,
+      "age": 26,
       "end": 2028,
       "src": {
         "ss": 41,
         "cap": 48.1
       },
-      "fee": null
+      "fee": null,
+      "dob": "2000-12-11"
     },
     {
       "name": "Tiago Tomás",
@@ -347,7 +364,8 @@
         "contractSource": "cap_c",
         "extensions": [],
         "detail": "Reported fee from VfL Wolfsburg per Salary Sport transfers."
-      }
+      },
+      "dob": "2002-06-16"
     },
     {
       "name": "Lorenz Assignon",
@@ -366,26 +384,32 @@
         "contractSource": "cap_c",
         "extensions": [],
         "detail": "Reported fee from Stade Rennais FC per Salary Sport transfers."
-      }
+      },
+      "dob": "2000-06-22"
     },
     {
       "name": "Leo Sauer",
       "pos": "MID",
-      "age": 20,
+      "age": 21,
       "end": 2031,
       "src": {
         "ss": 33
       },
       "fee": {
         "amount": 12.9,
-        "start": "2026-07-01",
+        "start": "2026-07-29",
         "end": "2031-06-30",
         "source": "ss_tr",
         "contractSource": "ss_c",
         "extensions": [],
-        "detail": "Reported fee from Feyenoord Rotterdam (2026/27 window) per Salary Sport transfers."
+        "detail": "Reported fee from Feyenoord Rotterdam (2026/27 window) per Salary Sport transfers.",
+        "dealDateFx": {
+          "date": "2026-07-29",
+          "eur_gbp": 0.85635
+        }
       },
-      "note": "Not on Capology's 2026-01-08 archived list"
+      "note": "Not on Capology's 2026-01-08 archived list",
+      "dob": "2005-12-16"
     },
     {
       "name": "Nikolas Nartey",
@@ -396,12 +420,13 @@
         "ss": 32,
         "cap": 11.2
       },
-      "fee": null
+      "fee": null,
+      "dob": "2000-02-22"
     },
     {
       "name": "Finn Jeltsch",
       "pos": "DEF",
-      "age": 19,
+      "age": 20,
       "end": 2030,
       "src": {
         "ss": 26,
@@ -415,12 +440,13 @@
         "contractSource": "cap_c",
         "extensions": [],
         "detail": "Reported fee from 1.FC Nuremberg per Salary Sport transfers."
-      }
+      },
+      "dob": "2006-07-17"
     },
     {
       "name": "Justin Diehl",
       "pos": "MID",
-      "age": 21,
+      "age": 22,
       "end": 2029,
       "src": {
         "ss": 25,
@@ -435,7 +461,8 @@
         "extensions": [],
         "detail": "Free transfer from 1.FC Köln per Salary Sport transfers.",
         "kind": "Free transfer"
-      }
+      },
+      "dob": "2004-11-27"
     },
     {
       "name": "Dan-Axel Zagadou",
@@ -446,7 +473,8 @@
         "ss": 19,
         "cap": 38.4
       },
-      "fee": null
+      "fee": null,
+      "dob": "1999-06-03"
     },
     {
       "name": "Luca Jaquez",
@@ -465,7 +493,8 @@
         "contractSource": "cap_c",
         "extensions": [],
         "detail": "Reported fee from FC Luzern per Salary Sport transfers."
-      }
+      },
+      "dob": "2003-06-02"
     },
     {
       "name": "Leonidas Stergiou",
@@ -484,18 +513,20 @@
         "contractSource": "cap_c",
         "extensions": [],
         "detail": "Reported fee from FC St. Gallen 1879 per Salary Sport transfers."
-      }
+      },
+      "dob": "2002-03-03"
     },
     {
       "name": "Dennis Seimen",
       "pos": "GK",
-      "age": 20,
+      "age": 21,
       "end": 2029,
       "src": {
         "ss": 19
       },
       "fee": null,
-      "note": "Not on Capology's 2026-01-08 archived list"
+      "note": "Not on Capology's 2026-01-08 archived list",
+      "dob": "2005-12-01"
     },
     {
       "name": "Fabian Bredlow",
@@ -506,12 +537,14 @@
         "ss": 16,
         "cap": 19.2
       },
-      "fee": null
+      "fee": null,
+      "dob": "1995-03-02",
+      "endUnverified": true
     },
     {
       "name": "Ramon Hendriks",
       "pos": "DEF",
-      "age": 24,
+      "age": 25,
       "end": 2028,
       "src": {
         "ss": 11,
@@ -525,7 +558,8 @@
         "contractSource": "cap_c",
         "extensions": [],
         "detail": "Reported fee from Feyenoord Rotterdam per Salary Sport transfers."
-      }
+      },
+      "dob": "2001-07-18"
     },
     {
       "name": "Jarzinho Malanga",
@@ -536,7 +570,8 @@
         "ss": 9.9
       },
       "fee": null,
-      "note": "Not on Capology's 2026-01-08 archived list"
+      "note": "Not on Capology's 2026-01-08 archived list",
+      "dob": "2006-07-10"
     },
     {
       "name": "Marius Funk",
@@ -556,7 +591,8 @@
         "detail": "Free transfer from FC Energie Cottbus per Salary Sport transfers.",
         "kind": "Free transfer"
       },
-      "note": "Not on Capology's 2026-01-08 archived list"
+      "note": "Not on Capology's 2026-01-08 archived list",
+      "dob": "1996-01-01"
     },
     {
       "name": "Mirza Ćatović",
@@ -587,7 +623,8 @@
         "extensions": [],
         "detail": "Free transfer from SG Dynamo Dresden per Salary Sport transfers.",
         "kind": "Free transfer"
-      }
+      },
+      "dob": "1999-04-20"
     }
   ]
 }

@@ -138,17 +138,21 @@
         "ss": 130,
         "sp": 90
       },
-      "fee": null
+      "fee": null,
+      "dob": "1991-06-15",
+      "endUnverified": true
     },
     {
       "name": "Ferdi Kadioglu",
       "pos": "DEF",
-      "age": 26,
+      "age": 27,
       "end": 2029,
       "src": {
         "sp": 95
       },
-      "fee": null
+      "fee": null,
+      "dob": "1999-10-07",
+      "endUnverified": true
     },
     {
       "name": "Kaoru Mitoma",
@@ -159,18 +163,21 @@
         "ss": 100,
         "sp": 90
       },
-      "fee": null
+      "fee": null,
+      "dob": "1997-05-20"
     },
     {
       "name": "Lewis Dunk",
       "pos": "DEF",
-      "age": 34,
+      "age": 35,
       "end": 2027,
       "src": {
         "ss": 105,
         "sp": 85
       },
-      "fee": null
+      "fee": null,
+      "dob": "1991-11-21",
+      "endUnverified": true
     },
     {
       "name": "Luka Vušković",
@@ -181,7 +188,9 @@
         "ss": 67,
         "sp": 100
       },
-      "fee": null
+      "fee": null,
+      "dob": "2007-02-24",
+      "endUnverified": true
     },
     {
       "name": "Georginio Rutter",
@@ -192,7 +201,8 @@
         "ss": 76,
         "sp": 85
       },
-      "fee": null
+      "fee": null,
+      "dob": "2002-04-20"
     },
     {
       "name": "Pascal Struijk",
@@ -203,40 +213,44 @@
         "ss": 64,
         "sp": 80
       },
-      "fee": null
+      "fee": null,
+      "dob": "1999-08-11"
     },
     {
       "name": "Mats Wieffer",
       "pos": "DEF",
-      "age": 26,
+      "age": 27,
       "end": 2029,
       "src": {
         "ss": 64,
         "sp": 70
       },
-      "fee": null
+      "fee": null,
+      "dob": "1999-11-16"
     },
     {
       "name": "Matt O&#39;Riley",
       "pos": "MID",
-      "age": 25,
+      "age": 26,
       "end": 2029,
       "src": {
         "ss": 55,
         "sp": 75
       },
-      "fee": null
+      "fee": null,
+      "dob": "2000-11-21"
     },
     {
       "name": "Olivier Boscagli",
       "pos": "DEF",
-      "age": 28,
+      "age": 29,
       "end": 2030,
       "src": {
         "ss": 60,
         "sp": 70
       },
-      "fee": null
+      "fee": null,
+      "dob": "1997-11-18"
     },
     {
       "name": "Diego Gómez",
@@ -247,18 +261,21 @@
         "ss": 65,
         "sp": 60
       },
-      "fee": null
+      "fee": null,
+      "dob": "2003-03-27",
+      "endUnverified": true
     },
     {
       "name": "Maxim De Cuyper",
       "pos": "DEF",
-      "age": 25,
+      "age": 26,
       "end": 2030,
       "src": {
         "ss": 55,
         "sp": 65
       },
-      "fee": null
+      "fee": null,
+      "dob": "2000-12-22"
     },
     {
       "name": "Bart Verbruggen",
@@ -269,7 +286,8 @@
         "ss": 68,
         "sp": 45
       },
-      "fee": null
+      "fee": null,
+      "dob": "2002-08-18"
     },
     {
       "name": "Yankuba Minteh",
@@ -280,18 +298,20 @@
         "ss": 61,
         "sp": 50
       },
-      "fee": null
+      "fee": null,
+      "dob": "2004-07-22"
     },
     {
       "name": "Evan Ferguson",
       "pos": "ATT",
-      "age": 21,
+      "age": 22,
       "end": 2029,
       "src": {
         "ss": 55,
         "sp": 55
       },
-      "fee": null
+      "fee": null,
+      "dob": "2004-10-19"
     },
     {
       "name": "Charalabos Kostoulas",
@@ -302,7 +322,8 @@
         "ss": 43,
         "sp": 50
       },
-      "fee": null
+      "fee": null,
+      "dob": "2007-05-30"
     },
     {
       "name": "Jack Hinshelwood",
@@ -313,7 +334,8 @@
         "ss": 50,
         "sp": 40
       },
-      "fee": null
+      "fee": null,
+      "dob": "2005-04-11"
     },
     {
       "name": "Chema",
@@ -324,7 +346,8 @@
         "ss": 47,
         "sp": 40
       },
-      "fee": null
+      "fee": null,
+      "dob": "2005-04-25"
     },
     {
       "name": "Femi Azeez",
@@ -335,7 +358,8 @@
         "ss": 37,
         "sp": 45
       },
-      "fee": null
+      "fee": null,
+      "dob": "2001-06-05"
     },
     {
       "name": "Costinha",
@@ -346,18 +370,20 @@
         "ss": 35,
         "sp": 35
       },
-      "fee": null
+      "fee": null,
+      "dob": "2000-03-26"
     },
     {
       "name": "Michael Svoboda",
       "pos": "DEF",
-      "age": 27,
+      "age": 28,
       "end": 2030,
       "src": {
         "ss": 34,
         "sp": 30
       },
-      "fee": null
+      "fee": null,
+      "dob": "1998-10-15"
     },
     {
       "name": "Jaouen Hadjam",
@@ -368,7 +394,8 @@
         "ss": 33,
         "sp": 30
       },
-      "fee": null
+      "fee": null,
+      "dob": "2003-03-26"
     },
     {
       "name": "Stefanos Tzimas",
@@ -379,7 +406,8 @@
         "ss": 31,
         "sp": 30
       },
-      "fee": null
+      "fee": null,
+      "dob": "2006-01-06"
     },
     {
       "name": "Zadok Yohanna",
@@ -390,7 +418,8 @@
         "ss": 20,
         "sp": 40
       },
-      "fee": null
+      "fee": null,
+      "dob": "2007-06-29"
     },
     {
       "name": "Jason Steele",
@@ -401,18 +430,20 @@
         "ss": 35,
         "sp": 20
       },
-      "fee": null
+      "fee": null,
+      "dob": "1990-08-18"
     },
     {
       "name": "Ibrahim Osman",
       "pos": "ATT",
-      "age": 21,
+      "age": 22,
       "end": 2029,
       "src": {
         "ss": 16,
         "sp": 30
       },
-      "fee": null
+      "fee": null,
+      "dob": "2004-11-29"
     },
     {
       "name": "Thomas McGill",
@@ -423,29 +454,32 @@
         "ss": 15,
         "sp": 25
       },
-      "fee": null
+      "fee": null,
+      "dob": "2000-03-25"
     },
     {
       "name": "Yasin Ayari",
       "pos": "MID",
-      "age": 22,
+      "age": 23,
       "end": 2027,
       "src": {
         "ss": 18,
         "sp": 20
       },
-      "fee": null
+      "fee": null,
+      "dob": "2003-10-06"
     },
     {
       "name": "Malick Yalcouyé",
       "pos": "MID",
-      "age": 20,
+      "age": 21,
       "end": 2029,
       "src": {
         "ss": 9.5,
         "sp": 25
       },
-      "fee": null
+      "fee": null,
+      "dob": "2005-11-18"
     },
     {
       "name": "Promise David",
@@ -456,7 +490,9 @@
         "ss": 2.8,
         "sp": 15
       },
-      "fee": null
+      "fee": null,
+      "dob": "2001-07-03",
+      "endUnverified": true
     }
   ]
 }

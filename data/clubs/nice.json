@@ -22,17 +22,17 @@
   "feeSources": {},
   "accounts": {
     "season": "2024/25",
-    "staffCostsGbp": 74964676,
-    "staffCostsDisplayM": 75,
-    "revenueGbp": 77935425,
-    "revenueDisplayM": 77.9,
+    "staffCostsGbp": 76852987,
+    "staffCostsDisplayM": 76.9,
+    "revenueGbp": 79898567,
+    "revenueDisplayM": 79.9,
     "wageRevenuePct": 96.2,
-    "amortisationGbp": 35692379,
-    "amortisationDisplayM": 35.7,
+    "amortisationGbp": 36591446,
+    "amortisationDisplayM": 36.6,
     "squadBookValueGbp": null,
     "squadBookValueDisplayM": null,
     "priorStaffCostsDisplayM": 77.6,
-    "currencyNote": "Filed in EUR with DNCG (2024/25: revenue €93.4m, staff costs €89.8m, player amortisation €42.8m). Converted to GBP at the ECB 30 Dec 2026 reference rate (1 EUR = 0.83448 GBP).",
+    "currencyNote": "Converted at period-end rate, 30 Jun 2025 (ECB 0.8555).",
     "sources": [
       {
         "label": "Salary Sport: Nice finances (from DNCG annual filings)",
@@ -50,33 +50,36 @@
     "figures": [
       {
         "metric": "staffCosts",
-        "displayM": 75,
+        "displayM": 76.9,
         "label": "Salary Sport: Nice finances (from DNCG annual filings), 2024/25",
         "period": "2024/25",
         "kind": "club",
         "markers": "",
         "href": "https://salarysport.com/football/ligue-1/ogc-nice/finances/",
-        "linkLabel": "Filed accounts"
+        "linkLabel": "Filed accounts",
+        "note": "converted at period-end rate, 30 Jun 2025"
       },
       {
         "metric": "revenue",
-        "displayM": 77.9,
+        "displayM": 79.9,
         "label": "Salary Sport: Nice finances (from DNCG annual filings), 2024/25",
         "period": "2024/25",
         "kind": "club",
         "markers": "",
         "href": "https://salarysport.com/football/ligue-1/ogc-nice/finances/",
-        "linkLabel": "Filed accounts"
+        "linkLabel": "Filed accounts",
+        "note": "converted at period-end rate, 30 Jun 2025"
       },
       {
         "metric": "amortisation",
-        "displayM": 35.7,
+        "displayM": 36.6,
         "label": "Salary Sport: Nice finances (from DNCG annual filings), 2024/25",
         "period": "2024/25",
         "kind": "club",
         "markers": "",
         "href": "https://salarysport.com/football/ligue-1/ogc-nice/finances/",
-        "linkLabel": "Filed accounts"
+        "linkLabel": "Filed accounts",
+        "note": "converted at period-end rate, 30 Jun 2025"
       }
     ]
   },
@@ -113,7 +116,7 @@
     {
       "season": "2024/25",
       "label": "24/25",
-      "staffCostsM": 75
+      "staffCostsM": 76.9
     }
   ],
   "wageTrendSource": {

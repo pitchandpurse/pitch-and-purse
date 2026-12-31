@@ -27,17 +27,17 @@
   },
   "accounts": {
     "season": "2024/25",
-    "staffCostsGbp": 91298788,
-    "staffCostsDisplayM": 91.3,
-    "revenueGbp": 97549043,
-    "revenueDisplayM": 97.5,
+    "staffCostsGbp": 93598544,
+    "staffCostsDisplayM": 93.6,
+    "revenueGbp": 100006239,
+    "revenueDisplayM": 100.0,
     "wageRevenuePct": 93.6,
-    "amortisationGbp": 51786160,
-    "amortisationDisplayM": 51.8,
+    "amortisationGbp": 53090619,
+    "amortisationDisplayM": 53.1,
     "squadBookValueGbp": null,
     "squadBookValueDisplayM": null,
     "priorStaffCostsDisplayM": 87.5,
-    "currencyNote": "Filed in EUR with DNCG (2024/25: revenue €116.9m, staff costs €109.4m, player amortisation €62.1m). Converted to GBP at the ECB 30 Dec 2026 reference rate (1 EUR = 0.83448 GBP).",
+    "currencyNote": "Converted at period-end rate, 30 Jun 2025 (ECB 0.8555).",
     "sources": [
       {
         "label": "Salary Sport: Monaco finances (from DNCG annual filings)",
@@ -55,33 +55,36 @@
     "figures": [
       {
         "metric": "staffCosts",
-        "displayM": 91.3,
+        "displayM": 93.6,
         "label": "Salary Sport: Monaco finances (from DNCG annual filings), 2024/25",
         "period": "2024/25",
         "kind": "club",
         "markers": "",
         "href": "https://salarysport.com/football/ligue-1/as-monaco/finances/",
-        "linkLabel": "Filed accounts"
+        "linkLabel": "Filed accounts",
+        "note": "converted at period-end rate, 30 Jun 2025"
       },
       {
         "metric": "revenue",
-        "displayM": 97.5,
+        "displayM": 100.0,
         "label": "Salary Sport: Monaco finances (from DNCG annual filings), 2024/25",
         "period": "2024/25",
         "kind": "club",
         "markers": "",
         "href": "https://salarysport.com/football/ligue-1/as-monaco/finances/",
-        "linkLabel": "Filed accounts"
+        "linkLabel": "Filed accounts",
+        "note": "converted at period-end rate, 30 Jun 2025"
       },
       {
         "metric": "amortisation",
-        "displayM": 51.8,
+        "displayM": 53.1,
         "label": "Salary Sport: Monaco finances (from DNCG annual filings), 2024/25",
         "period": "2024/25",
         "kind": "club",
         "markers": "",
         "href": "https://salarysport.com/football/ligue-1/as-monaco/finances/",
-        "linkLabel": "Filed accounts"
+        "linkLabel": "Filed accounts",
+        "note": "converted at period-end rate, 30 Jun 2025"
       }
     ]
   },
@@ -118,7 +121,7 @@
     {
       "season": "2024/25",
       "label": "24/25",
-      "staffCostsM": 91.3
+      "staffCostsM": 93.6
     }
   ],
   "wageTrendSource": {
@@ -131,23 +134,30 @@
     {
       "name": "Ansu Fati",
       "pos": "ATT",
-      "age": 23,
+      "age": 24,
       "end": 2030,
       "src": {
         "ss": 138
       },
-      "fee": null
+      "fee": null,
+      "dob": "2002-10-31"
     },
     {
       "name": "Denis Zakaria",
       "pos": "MID",
-      "age": 29,
+      "age": 30,
       "end": 2028,
       "src": {
         "ss": 78,
         "cap": 65
       },
-      "fee": null
+      "fee": null,
+      "dob": "1996-11-20",
+      "wageRange": {
+        "low": 65,
+        "high": 78
+      },
+      "wageBasis": "L'Équipe gross monthly"
     },
     {
       "name": "Alexandr Golovin",
@@ -158,7 +168,12 @@
         "ss": 75,
         "cap": 65
       },
-      "fee": null
+      "fee": null,
+      "dob": "1996-05-30",
+      "wageRange": {
+        "low": 65,
+        "high": 75
+      }
     },
     {
       "name": "Takumi Minamino",
@@ -169,7 +184,8 @@
         "ss": 69,
         "cap": 65
       },
-      "fee": null
+      "fee": null,
+      "dob": "1995-01-16"
     },
     {
       "name": "Eric Dier",
@@ -179,7 +195,8 @@
       "src": {
         "ss": 66
       },
-      "fee": null
+      "fee": null,
+      "dob": "1994-01-15"
     },
     {
       "name": "Folarin Balogun",
@@ -190,7 +207,12 @@
         "ss": 55,
         "cap": 47
       },
-      "fee": null
+      "fee": null,
+      "dob": "2001-07-03",
+      "wageRange": {
+        "low": 47,
+        "high": 55
+      }
     },
     {
       "name": "Mohammed Salisu",
@@ -201,7 +223,8 @@
         "ss": 53,
         "cap": 51
       },
-      "fee": null
+      "fee": null,
+      "dob": "1999-04-17"
     },
     {
       "name": "Vanderson",
@@ -212,7 +235,8 @@
         "ss": 50,
         "cap": 50
       },
-      "fee": null
+      "fee": null,
+      "dob": "2001-06-21"
     },
     {
       "name": "Mika Biereth",
@@ -231,18 +255,24 @@
         "contractSource": "salary_sport",
         "extensions": [],
         "detail": "Signed from Sportklub Sturm Graz (2024/25 window) for £11.1m per Salary Sport transfers table."
+      },
+      "dob": "2003-02-08",
+      "wageRange": {
+        "low": 19,
+        "high": 47
       }
     },
     {
       "name": "Jordan Teze",
       "pos": "DEF",
-      "age": 26,
+      "age": 27,
       "end": 2029,
       "src": {
         "ss": 36,
         "cap": 32
       },
-      "fee": null
+      "fee": null,
+      "dob": "1999-09-30"
     },
     {
       "name": "Philipp Köhn",
@@ -253,17 +283,19 @@
         "ss": 27,
         "cap": 18
       },
-      "fee": null
+      "fee": null,
+      "dob": "1998-04-02"
     },
     {
       "name": "Lukás Hrádecký",
       "pos": "GK",
-      "age": 36,
+      "age": 37,
       "end": 2027,
       "src": {
         "ss": 24
       },
-      "fee": null
+      "fee": null,
+      "dob": "1989-11-24"
     },
     {
       "name": "Christian Mawissa",
@@ -282,7 +314,8 @@
         "contractSource": "salary_sport",
         "extensions": [],
         "detail": "Signed from Toulouse FC (2024/25 window) for £13.7m per Salary Sport transfers table."
-      }
+      },
+      "dob": "2005-04-18"
     },
     {
       "name": "Lamine Camara",
@@ -301,7 +334,8 @@
         "contractSource": "salary_sport",
         "extensions": [],
         "detail": "Signed from FC Metz (2024/25 window) for £12.9m per Salary Sport transfers table."
-      }
+      },
+      "dob": "2004-01-01"
     },
     {
       "name": "Radoslaw Majecki",
@@ -312,7 +346,9 @@
         "ss": 20,
         "cap": 22
       },
-      "fee": null
+      "fee": null,
+      "loanClub": "Pafos",
+      "loanUntil": "2027-06-30"
     },
     {
       "name": "Matthis Abline",
@@ -324,13 +360,18 @@
       },
       "fee": {
         "amount": 21.4,
-        "start": "2026-07-01",
+        "start": "2026-07-30",
         "end": "2031-06-30",
         "source": "ss_l1_tr",
         "contractSource": "salary_sport",
         "extensions": [],
-        "detail": "Signed from FC Nantes (2026/27 window) for £21.4m per Salary Sport transfers table."
-      }
+        "detail": "Signed from FC Nantes (2026/27 window) for £21.4m per Salary Sport transfers table.",
+        "dealDateFx": {
+          "date": "2026-07-30",
+          "eur_gbp": 0.85715
+        }
+      },
+      "dob": "2003-03-28"
     },
     {
       "name": "Stanis Idumbo Muzambo",
@@ -340,18 +381,20 @@
       "src": {
         "ss": 11
       },
-      "fee": null
+      "fee": null,
+      "dob": "2005-06-29"
     },
     {
       "name": "Edan Diop",
       "pos": "ATT",
-      "age": 21,
+      "age": 22,
       "end": 2028,
       "src": {
         "ss": 9.7,
         "cap": 9.4
       },
-      "fee": null
+      "fee": null,
+      "dob": "2004-08-28"
     },
     {
       "name": "Mamadou Coulibaly",
@@ -361,7 +404,8 @@
       "src": {
         "ss": 9.3
       },
-      "fee": null
+      "fee": null,
+      "dob": "2004-04-21"
     },
     {
       "name": "Mathys Detourbet",
@@ -371,7 +415,9 @@
       "src": {
         "ss": 9
       },
-      "fee": null
+      "fee": null,
+      "dob": "2007-04-29",
+      "endUnverified": true
     },
     {
       "name": "Paris Brunner",
@@ -381,7 +427,9 @@
       "src": {
         "ss": 8.3
       },
-      "fee": null
+      "fee": null,
+      "dob": "2006-02-15",
+      "endUnverified": true
     },
     {
       "name": "Sadibou Sané",
@@ -391,17 +439,19 @@
       "src": {
         "ss": 4.6
       },
-      "fee": null
+      "fee": null,
+      "dob": "2004-06-10"
     },
     {
       "name": "Flávio Nazinho",
       "pos": "DEF",
-      "age": 22,
+      "age": 23,
       "end": 2030,
       "src": {
         "ss": 3.3
       },
-      "fee": null
+      "fee": null,
+      "dob": "2003-07-20"
     }
   ]
 }

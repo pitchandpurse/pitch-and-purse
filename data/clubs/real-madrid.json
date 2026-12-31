@@ -25,16 +25,16 @@
   },
   "accounts": {
     "season": "2025/26",
-    "staffCostsGbp": 468694037,
-    "staffCostsDisplayM": 468.7,
-    "revenueGbp": 1018900080,
-    "revenueDisplayM": 1018.9,
+    "staffCostsGbp": 484027355,
+    "staffCostsDisplayM": 484.0,
+    "revenueGbp": 1052233380,
+    "revenueDisplayM": 1052.2,
     "wageRevenuePct": 46,
     "amortisationGbp": null,
     "amortisationDisplayM": null,
     "squadBookValueGbp": null,
     "squadBookValueDisplayM": null,
-    "priorStaffCostsDisplayM": 422,
+    "priorStaffCostsDisplayM": 432.6,
     "sources": [
       {
         "label": "Real Madrid CF: 2025/26 Annual Accounts release (28 Jul 2026)",
@@ -49,7 +49,7 @@
         "href": "https://footycap.com/blog/barcelona-real-madrid-salary-cap-la-liga-2026-27/"
       }
     ],
-    "notes": "Official 2025/26 cuentas anuales: €1,221m operating revenue (+3.1%), 46% staff-to-revenue ratio (~€561.7m), €618m total sporting squad cost (staff + amortisation, 50.6% of revenue), €287.4m EBITDA, €26m net profit. Exact 2024/25 audited staff costs were €505.7m on €1,159.1m revenue. Converted from EUR to GBP at ECB 30 Dec 2026 rate (1 EUR = £0.83448). 2026/27 LaLiga LCPD ceiling (Sep 2026): €832.78m (Primera).",
+    "notes": "Official 2025/26 cuentas anuales: €1,221m operating revenue (+3.1%), 46% staff-to-revenue ratio (~€561.7m), €618m total sporting squad cost (staff + amortisation, 50.6% of revenue), €287.4m EBITDA, €26m net profit. Exact 2024/25 audited staff costs were €505.7m on €1,159.1m revenue. Converted at period-end rate, 30 Jun 2026. 2026/27 LaLiga LCPD ceiling (Sep 2026): €832.78m (Primera).",
     "entity": "Real Madrid CF: 2025/26 Annual Accounts release (28 Jul 2026)",
     "period": "2025/26",
     "entityLabel": "Real Madrid CF: 2025/26 Annual Accounts release (28 Jul 2026), 2025/26",
@@ -57,25 +57,28 @@
     "figures": [
       {
         "metric": "staffCosts",
-        "displayM": 468.7,
+        "displayM": 484.0,
         "label": "Real Madrid CF: 2025/26 Annual Accounts release (28 Jul 2026), 2025/26",
         "period": "2025/26",
         "kind": "club",
         "markers": "",
         "href": "https://www.realmadrid.com/es-ES/noticias/club/actualidad/el-real-madrid-cierra-la-temporada-2025-2026-con-los-mayores-ingresos-y-el-mayor-ebitda-de-su-historia-28-07-2026",
-        "linkLabel": "Filed accounts"
+        "linkLabel": "Filed accounts",
+        "note": "converted at period-end rate, 30 Jun 2026"
       },
       {
         "metric": "revenue",
-        "displayM": 1018.9,
+        "displayM": 1052.2,
         "label": "Real Madrid CF: 2025/26 Annual Accounts release (28 Jul 2026), 2025/26",
         "period": "2025/26",
         "kind": "club",
         "markers": "",
         "href": "https://www.realmadrid.com/es-ES/noticias/club/actualidad/el-real-madrid-cierra-la-temporada-2025-2026-con-los-mayores-ingresos-y-el-mayor-ebitda-de-su-historia-28-07-2026",
-        "linkLabel": "Filed accounts"
+        "linkLabel": "Filed accounts",
+        "note": "converted at period-end rate, 30 Jun 2026"
       }
-    ]
+    ],
+    "currencyNote": "Converted at period-end rate, 30 Jun 2026 (ECB 0.86178)."
   },
   "scr": {
     "pct": 50.6,
@@ -106,12 +109,12 @@
     {
       "season": "2024/25",
       "label": "24/25",
-      "staffCostsM": 422
+      "staffCostsM": 432.6
     },
     {
       "season": "2025/26",
       "label": "25/26",
-      "staffCostsM": 468.7
+      "staffCostsM": 484.0
     }
   ],
   "wageTrendSource": {
@@ -123,12 +126,13 @@
     {
       "name": "Kylian Mbappé",
       "pos": "ATT",
-      "age": 27,
+      "age": 28,
       "end": 2029,
       "src": {
         "ss": 577
       },
-      "fee": null
+      "fee": null,
+      "dob": "1998-12-20"
     },
     {
       "name": "Vinícius Júnior",
@@ -138,7 +142,8 @@
       "src": {
         "ss": 515
       },
-      "fee": null
+      "fee": null,
+      "dob": "2000-07-12"
     },
     {
       "name": "Jude Bellingham",
@@ -148,17 +153,19 @@
       "src": {
         "ss": 344
       },
-      "fee": null
+      "fee": null,
+      "dob": "2003-06-29"
     },
     {
       "name": "Bernardo Silva",
       "pos": "MID",
-      "age": 31,
+      "age": 32,
       "end": 2028,
       "src": {
         "ss": 330
       },
-      "fee": null
+      "fee": null,
+      "dob": "1994-08-10"
     },
     {
       "name": "Rodrygo",
@@ -168,55 +175,65 @@
       "src": {
         "ss": 275
       },
-      "fee": null
+      "fee": null,
+      "dob": "2001-01-09"
     },
     {
       "name": "Federico Valverde",
       "pos": "MID",
-      "age": 27,
-      "end": 2029,
-      "src": {
-        "ss": 275
-      },
-      "fee": null
-    },
-    {
-      "name": "Trent Alexander-Arnold",
-      "pos": "DEF",
-      "age": 27,
+      "age": 28,
       "end": 2031,
       "src": {
         "ss": 275
       },
-      "fee": null
+      "fee": null,
+      "dob": "1998-07-22"
+    },
+    {
+      "name": "Trent Alexander-Arnold",
+      "pos": "DEF",
+      "age": 28,
+      "end": 2031,
+      "src": {
+        "ss": 275
+      },
+      "fee": null,
+      "dob": "1998-10-07"
     },
     {
       "name": "Yan Diomandé",
       "pos": "ATT",
-      "age": 19,
+      "age": 20,
       "end": 2033,
       "src": {
         "ss": 264
       },
       "fee": {
         "amount": 107.2,
-        "start": "2026-07-01",
+        "start": "2026-08-06",
         "end": "2033-06-30",
         "source": "ss_transfers",
         "contractSource": "ss_club",
         "extensions": [],
-        "detail": "Reported £107.2m transfer from RB Leipzig (2026/27 window, per Salary Sport transfers table). Start date approximated to 1 July of transfer season."
-      }
+        "detail": "Reported £107.2m transfer from RB Leipzig (2026/27 window, per Salary Sport transfers table). Start date approximated to 1 July of transfer season.",
+        "dealDateFx": {
+          "date": "2026-08-06",
+          "eur_gbp": 0.85705
+        }
+      },
+      "dob": "2006-11-14"
     },
     {
       "name": "Thibaut Courtois",
       "pos": "GK",
       "age": 34,
-      "end": 2027,
+      "end": 2028,
       "src": {
         "ss": 254
       },
-      "fee": null
+      "fee": null,
+      "dob": "1992-05-11",
+      "endUnverified": true
     },
     {
       "name": "Éder Militão",
@@ -226,7 +243,8 @@
       "src": {
         "ss": 241
       },
-      "fee": null
+      "fee": null,
+      "dob": "1998-01-18"
     },
     {
       "name": "Antonio Rüdiger",
@@ -236,27 +254,30 @@
       "src": {
         "ss": 239
       },
-      "fee": null
+      "fee": null,
+      "dob": "1993-03-03"
     },
     {
       "name": "Aurélien Tchouaméni",
       "pos": "DEF",
       "age": 26,
-      "end": 2028,
+      "end": 2032,
       "src": {
         "ss": 206
       },
-      "fee": null
+      "fee": null,
+      "dob": "2000-01-27"
     },
     {
       "name": "Eduardo Camavinga",
       "pos": "DEF",
-      "age": 23,
+      "age": 24,
       "end": 2029,
       "src": {
         "ss": 189
       },
-      "fee": null
+      "fee": null,
+      "dob": "2002-11-10"
     },
     {
       "name": "Ferland Mendy",
@@ -266,7 +287,9 @@
       "src": {
         "ss": 171
       },
-      "fee": null
+      "fee": null,
+      "dob": "1995-06-08",
+      "endUnverified": true
     },
     {
       "name": "Dean Huijsen",
@@ -278,13 +301,18 @@
       },
       "fee": {
         "amount": 53.6,
-        "start": "2025-07-01",
+        "start": "2025-06-01",
         "end": "2030-06-30",
         "source": "ss_transfers",
         "contractSource": "ss_club",
         "extensions": [],
-        "detail": "Reported £53.6m transfer from AFC Bournemouth (2025/26 window, per Salary Sport transfers table). Start date approximated to 1 July of transfer season."
-      }
+        "detail": "Reported £53.6m transfer from AFC Bournemouth (2025/26 window, per Salary Sport transfers table). Start date approximated to 1 July of transfer season.",
+        "dealDateFx": {
+          "date": "2025-05-30",
+          "eur_gbp": 0.8412
+        }
+      },
+      "dob": "2005-04-14"
     },
     {
       "name": "Álvaro Carreras",
@@ -296,13 +324,19 @@
       },
       "fee": {
         "amount": 42.9,
-        "start": "2025-07-01",
+        "start": "2025-07-14",
         "end": "2030-06-30",
         "source": "ss_transfers",
         "contractSource": "ss_club",
         "extensions": [],
-        "detail": "Reported £42.9m transfer from Sport Lisboa e Benfica (2025/26 window, per Salary Sport transfers table). Start date approximated to 1 July of transfer season."
-      }
+        "detail": "Reported £42.9m transfer from Sport Lisboa e Benfica (2025/26 window, per Salary Sport transfers table). Start date approximated to 1 July of transfer season.",
+        "dealDateFx": {
+          "date": "2025-07-14",
+          "eur_gbp": 0.8667
+        }
+      },
+      "dob": "2003-03-23",
+      "endUnverified": true
     },
     {
       "name": "Ibrahima Konaté",
@@ -312,22 +346,25 @@
       "src": {
         "ss": 140
       },
-      "fee": null
+      "fee": null,
+      "dob": "1999-05-25"
     },
     {
       "name": "Brahim Díaz",
       "pos": "MID",
-      "age": 26,
-      "end": 2027,
+      "age": 27,
+      "end": 2031,
       "src": {
         "ss": 120
       },
-      "fee": null
+      "fee": null,
+      "dob": "1999-08-03",
+      "endUnverified": true
     },
     {
       "name": "Marc Cucurella",
       "pos": "DEF",
-      "age": 27,
+      "age": 28,
       "end": 2032,
       "src": {
         "ss": 110
@@ -340,27 +377,32 @@
         "contractSource": "ss_club",
         "extensions": [],
         "detail": "Reported £47.1m transfer from Chelsea (2026/27 window, per Salary Sport transfers table). Start date approximated to 1 July of transfer season."
-      }
+      },
+      "dob": "1998-07-22"
     },
     {
       "name": "Raúl Asencio",
       "pos": "DEF",
       "age": 23,
-      "end": 2029,
+      "end": 2031,
       "src": {
         "ss": 103
       },
-      "fee": null
+      "fee": null,
+      "dob": "2003-02-13",
+      "endUnverified": true
     },
     {
       "name": "Arda Güler",
       "pos": "MID",
       "age": 21,
-      "end": 2029,
+      "end": 2032,
       "src": {
         "ss": 92
       },
-      "fee": null
+      "fee": null,
+      "dob": "2005-02-25",
+      "endUnverified": true
     },
     {
       "name": "Denzel Dumfries",
@@ -372,13 +414,18 @@
       },
       "fee": {
         "amount": 17.1,
-        "start": "2026-07-01",
+        "start": "2026-07-05",
         "end": "2030-06-30",
         "source": "ss_transfers",
         "contractSource": "ss_club",
         "extensions": [],
-        "detail": "Reported £17.1m transfer from Inter Milan (2026/27 window, per Salary Sport transfers table). Start date approximated to 1 July of transfer season."
-      }
+        "detail": "Reported £17.1m transfer from Inter Milan (2026/27 window, per Salary Sport transfers table). Start date approximated to 1 July of transfer season.",
+        "dealDateFx": {
+          "date": "2026-07-03",
+          "eur_gbp": 0.8572
+        }
+      },
+      "dob": "1996-04-18"
     },
     {
       "name": "Andriy Lunin",
@@ -388,62 +435,64 @@
       "src": {
         "ss": 79
       },
-      "fee": null
+      "fee": null,
+      "dob": "1999-02-11"
     },
     {
       "name": "Endrick",
       "pos": "ATT",
-      "age": 19,
+      "age": 20,
       "end": 2030,
       "src": {
         "ss": 71
       },
       "fee": {
         "amount": 40.7,
-        "start": "2024-07-01",
+        "start": "2024-07-21",
         "end": "2030-06-30",
         "source": "ss_transfers",
         "contractSource": "ss_club",
         "extensions": [],
-        "detail": "Reported £40.7m transfer from Palmeiras (2024/25 window, per Salary Sport transfers table). Start date approximated to 1 July of transfer season."
-      }
-    },
-    {
-      "name": "Gonzalo",
-      "pos": "ATT",
-      "age": 21,
-      "end": 2030,
-      "src": {
-        "ss": 67
+        "detail": "Reported £40.7m transfer from Palmeiras (2024/25 window, per Salary Sport transfers table). Start date approximated to 1 July of transfer season.",
+        "dealDateFx": {
+          "date": "2024-07-19",
+          "eur_gbp": 0.8428
+        }
       },
-      "fee": null
+      "dob": "2006-07-21"
     },
     {
       "name": "Carlos Espí",
       "pos": "ATT",
-      "age": 20,
+      "age": 21,
       "end": 2031,
       "src": {
         "ss": 67
       },
       "fee": {
         "amount": 21.4,
-        "start": "2026-07-01",
+        "start": "2026-07-30",
         "end": "2031-06-30",
         "source": "ss_transfers",
         "contractSource": "ss_club",
         "extensions": [],
-        "detail": "Reported £21.4m transfer from Levante (2026/27 window, per Salary Sport transfers table). Start date approximated to 1 July of transfer season."
-      }
+        "detail": "Reported £21.4m transfer from Levante (2026/27 window, per Salary Sport transfers table). Start date approximated to 1 July of transfer season.",
+        "dealDateFx": {
+          "date": "2026-07-30",
+          "eur_gbp": 0.85715
+        }
+      },
+      "dob": "2005-07-24"
     },
     {
       "name": "Thiago",
       "pos": "MID",
-      "age": 18,
+      "age": 19,
       "end": 2030,
       "src": {},
       "fee": null,
-      "note": "No weekly wage published on Salary Sport as of 30 Dec 2026."
+      "note": "No weekly wage published on Salary Sport as of 30 Dec 2026.",
+      "dob": "2007-08-03"
     }
   ]
 }

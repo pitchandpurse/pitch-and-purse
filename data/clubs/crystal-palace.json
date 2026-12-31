@@ -144,7 +144,9 @@
         "ss": 150,
         "sp": 100
       },
-      "fee": null
+      "fee": null,
+      "dob": "1997-03-12",
+      "endUnverified": true
     },
     {
       "name": "Jørgen Strand Larsen",
@@ -155,7 +157,8 @@
         "ss": 110,
         "sp": 125
       },
-      "fee": null
+      "fee": null,
+      "dob": "2000-02-06"
     },
     {
       "name": "Daichi Kamada",
@@ -166,7 +169,8 @@
         "ss": 120,
         "sp": 105
       },
-      "fee": null
+      "fee": null,
+      "dob": "1996-08-05"
     },
     {
       "name": "Eddie Nketiah",
@@ -177,18 +181,20 @@
         "ss": 100,
         "sp": 90
       },
-      "fee": null
+      "fee": null,
+      "dob": "1999-05-30"
     },
     {
       "name": "Yeremy Pino",
       "pos": "MID",
-      "age": 23,
+      "age": 24,
       "end": 2030,
       "src": {
         "ss": 120,
         "sp": 65
       },
-      "fee": null
+      "fee": null,
+      "dob": "2002-10-20"
     },
     {
       "name": "Axel Disasi",
@@ -199,7 +205,9 @@
         "ss": 78,
         "sp": 80
       },
-      "fee": null
+      "fee": null,
+      "dob": "1998-03-11",
+      "endUnverified": true
     },
     {
       "name": "Cheick Doucouré",
@@ -210,23 +218,25 @@
         "ss": 82,
         "sp": 75
       },
-      "fee": null
+      "fee": null,
+      "dob": "2000-01-08"
     },
     {
       "name": "Dwight McNeil",
       "pos": "ATT",
-      "age": 26,
+      "age": 27,
       "end": 2030,
       "src": {
         "ss": 82,
         "sp": 70
       },
-      "fee": null
+      "fee": null,
+      "dob": "1999-11-22"
     },
     {
       "name": "Ben Chilwell",
       "pos": "DEF",
-      "age": 29,
+      "age": 30,
       "end": 2027,
       "src": {
         "ss": 68,
@@ -241,7 +251,8 @@
         "extensions": [],
         "detail": "Free transfer; no transfer fee to amortise.",
         "kind": "Free transfer"
-      }
+      },
+      "dob": "1996-12-21"
     },
     {
       "name": "Óscar Mingueza",
@@ -261,18 +272,20 @@
         "extensions": [],
         "detail": "Free transfer; no transfer fee to amortise.",
         "kind": "Free transfer"
-      }
+      },
+      "dob": "1999-05-13"
     },
     {
       "name": "Jefferson Lerma",
       "pos": "DEF",
-      "age": 31,
+      "age": 32,
       "end": 2027,
       "src": {
         "ss": 70,
         "sp": 70
       },
-      "fee": null
+      "fee": null,
+      "dob": "1994-10-25"
     },
     {
       "name": "Quinten Timber",
@@ -283,7 +296,8 @@
         "ss": 58,
         "sp": 80
       },
-      "fee": null
+      "fee": null,
+      "dob": "2001-06-17"
     },
     {
       "name": "Evann Guessand",
@@ -294,7 +308,9 @@
         "ss": 54,
         "sp": 80
       },
-      "fee": null
+      "fee": null,
+      "dob": "2001-07-01",
+      "endUnverified": true
     },
     {
       "name": "Ismaïla Sarr",
@@ -305,7 +321,8 @@
         "ss": 51,
         "sp": 75
       },
-      "fee": null
+      "fee": null,
+      "dob": "1998-02-25"
     },
     {
       "name": "Jean-Philippe Mateta",
@@ -316,7 +333,8 @@
         "ss": 55,
         "sp": 65
       },
-      "fee": null
+      "fee": null,
+      "dob": "1997-06-28"
     },
     {
       "name": "Anan Khalaili",
@@ -326,7 +344,9 @@
       "src": {
         "sp": 60
       },
-      "fee": null
+      "fee": null,
+      "dob": "2004-09-03",
+      "endUnverified": true
     },
     {
       "name": "Will Hughes",
@@ -337,7 +357,8 @@
         "ss": 56,
         "sp": 60
       },
-      "fee": null
+      "fee": null,
+      "dob": "1995-04-17"
     },
     {
       "name": "Chris Richards",
@@ -348,7 +369,8 @@
         "ss": 52,
         "sp": 60
       },
-      "fee": null
+      "fee": null,
+      "dob": "2000-03-28"
     },
     {
       "name": "Tyrick Mitchell",
@@ -359,12 +381,13 @@
         "ss": 57,
         "sp": 50
       },
-      "fee": null
+      "fee": null,
+      "dob": "1999-09-01"
     },
     {
       "name": "Takehiro Tomiyasu",
       "pos": "DEF",
-      "age": 27,
+      "age": 28,
       "end": 2027,
       "src": {
         "ss": 32,
@@ -379,7 +402,8 @@
         "extensions": [],
         "detail": "Free transfer; no transfer fee to amortise.",
         "kind": "Free transfer"
-      }
+      },
+      "dob": "1998-11-05"
     },
     {
       "name": "Walter Benítez",
@@ -390,7 +414,8 @@
         "ss": 66,
         "sp": 35
       },
-      "fee": null
+      "fee": null,
+      "dob": "1993-01-19"
     },
     {
       "name": "Adam Wharton",
@@ -401,7 +426,8 @@
         "ss": 48,
         "sp": 45
       },
-      "fee": null
+      "fee": null,
+      "dob": "2004-02-06"
     },
     {
       "name": "Chadi Riad",
@@ -412,7 +438,8 @@
         "ss": 42,
         "sp": 35
       },
-      "fee": null
+      "fee": null,
+      "dob": "2003-06-17"
     },
     {
       "name": "Jaydee Canvot",
@@ -423,7 +450,8 @@
         "ss": 30,
         "sp": 30
       },
-      "fee": null
+      "fee": null,
+      "dob": "2006-07-29"
     },
     {
       "name": "Zavier Gozo",
@@ -434,7 +462,8 @@
         "ss": 25,
         "sp": 20
       },
-      "fee": null
+      "fee": null,
+      "dob": "2007-03-22"
     },
     {
       "name": "Honest Ahanor",
@@ -445,7 +474,9 @@
         "ss": 16,
         "sp": 20
       },
-      "fee": null
+      "fee": null,
+      "dob": "2008-02-23",
+      "endUnverified": true
     },
     {
       "name": "Darío Osorio",
@@ -456,7 +487,9 @@
         "ss": 7.5,
         "sp": 20
       },
-      "fee": null
+      "fee": null,
+      "dob": "2004-01-24",
+      "endUnverified": true
     },
     {
       "name": "Remi Matthews",
@@ -467,7 +500,8 @@
         "ss": 12.5,
         "sp": 15
       },
-      "fee": null
+      "fee": null,
+      "dob": "1994-02-10"
     },
     {
       "name": "Caleb Kporha",

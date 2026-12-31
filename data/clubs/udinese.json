@@ -22,16 +22,16 @@
   "feeSources": {},
   "accounts": {
     "season": "2025/26",
-    "staffCostsGbp": 30709600,
-    "staffCostsDisplayM": 30.7,
-    "revenueGbp": 107066350,
-    "revenueDisplayM": 107.1,
+    "staffCostsGbp": 31714264,
+    "staffCostsDisplayM": 31.7,
+    "revenueGbp": 110569024,
+    "revenueDisplayM": 110.6,
     "wageRevenuePct": 28.7,
-    "amortisationGbp": 44311950,
-    "amortisationDisplayM": 44.3,
+    "amortisationGbp": 45761615,
+    "amortisationDisplayM": 45.8,
     "squadBookValueGbp": null,
     "squadBookValueDisplayM": null,
-    "priorStaffCostsDisplayM": 32,
+    "priorStaffCostsDisplayM": 32.8,
     "sources": [
       {
         "label": "La Gazzetta dello Sport: Udinese accounts to 30 June 2026",
@@ -42,7 +42,7 @@
         "href": "https://www.calcioefinanza.it/2026/12/02/udinese-bilancio-2026-ricavi-costi-risultato-netto/"
       }
     ],
-    "note": "Filed bilancio to 30 Jun 2026: value of production excl. player trading €78.2m + player trading gains €50.1m = €128.3m total, playing staff costs €36.8m (prior €38.4m), total amortisation & write-downs €53.1m (€41.7m players), net profit €1.48m. Converted at 1 EUR = £0.8345. Calcio e Finanza 2026/27 estimated gross player wage bill: €28.69m.",
+    "note": "Filed bilancio to 30 Jun 2026: value of production excl. player trading €78.2m + player trading gains €50.1m = €128.3m total, playing staff costs €36.8m (prior €38.4m), total amortisation & write-downs €53.1m (€41.7m players), net profit €1.48m. Converted at period-end rate, 30 Jun 2026. Calcio e Finanza 2026/27 estimated gross player wage bill: €28.69m.",
     "entity": "La Gazzetta dello Sport: Udinese accounts to 30 June 2026",
     "period": "2025/26",
     "entityLabel": "La Gazzetta dello Sport: Udinese accounts to 30 June 2026, 2025/26",
@@ -50,35 +50,39 @@
     "figures": [
       {
         "metric": "staffCosts",
-        "displayM": 30.7,
+        "displayM": 31.7,
         "label": "La Gazzetta dello Sport: Udinese accounts to 30 June 2026, 2025/26",
         "period": "2025/26",
         "kind": "club",
         "markers": "",
         "href": "https://www.gazzetta.it/Calcio/Serie-A/Udinese/02-12-2026/udinese-bilancio-2026-conti-utile-43-milioni-plusvalenze-2027.shtml",
-        "linkLabel": "Filed accounts"
+        "linkLabel": "Filed accounts",
+        "note": "converted at period-end rate, 30 Jun 2026"
       },
       {
         "metric": "revenue",
-        "displayM": 107.1,
+        "displayM": 110.6,
         "label": "La Gazzetta dello Sport: Udinese accounts to 30 June 2026, 2025/26",
         "period": "2025/26",
         "kind": "club",
         "markers": "",
         "href": "https://www.gazzetta.it/Calcio/Serie-A/Udinese/02-12-2026/udinese-bilancio-2026-conti-utile-43-milioni-plusvalenze-2027.shtml",
-        "linkLabel": "Filed accounts"
+        "linkLabel": "Filed accounts",
+        "note": "converted at period-end rate, 30 Jun 2026"
       },
       {
         "metric": "amortisation",
-        "displayM": 44.3,
+        "displayM": 45.7,
         "label": "La Gazzetta dello Sport: Udinese accounts to 30 June 2026, 2025/26",
         "period": "2025/26",
         "kind": "club",
         "markers": "",
         "href": "https://www.gazzetta.it/Calcio/Serie-A/Udinese/02-12-2026/udinese-bilancio-2026-conti-utile-43-milioni-plusvalenze-2027.shtml",
-        "linkLabel": "Filed accounts"
+        "linkLabel": "Filed accounts",
+        "note": "converted at period-end rate, 30 Jun 2026"
       }
-    ]
+    ],
+    "currencyNote": "Converted at period-end rate, 30 Jun 2026 (ECB 0.86178)."
   },
   "scr": {
     "pct": null,
@@ -93,12 +97,12 @@
     {
       "season": "2024/25",
       "label": "24/25",
-      "staffCostsM": 32
+      "staffCostsM": 32.8
     },
     {
       "season": "2025/26",
       "label": "25/26",
-      "staffCostsM": 30.7
+      "staffCostsM": 31.7
     }
   ],
   "wageTrendSource": {

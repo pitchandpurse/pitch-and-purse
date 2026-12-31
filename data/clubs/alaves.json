@@ -16,10 +16,10 @@
   "feeSources": {},
   "accounts": {
     "season": "2024/25",
-    "staffCostsGbp": 35186579,
-    "staffCostsDisplayM": 35.2,
-    "revenueGbp": 50988865,
-    "revenueDisplayM": 51,
+    "staffCostsGbp": 36072906,
+    "staffCostsDisplayM": 36.1,
+    "revenueGbp": 52273241,
+    "revenueDisplayM": 52.3,
     "wageRevenuePct": 69,
     "amortisationGbp": null,
     "amortisationDisplayM": null,
@@ -36,7 +36,7 @@
         "href": "https://www.laligaschedule.com/blog/la-liga-salary-caps-2026-27"
       }
     ],
-    "notes": "Original 2024/25 filed accounts in EUR: revenue €61.1m, staff costs €42.2m. Converted to GBP at ECB 30 Dec 2026 rate (1 EUR = £0.83448). 2026/27 LaLiga LCPD ceiling (Sep 2026): €43.2m (Primera).",
+    "notes": "Original 2024/25 filed accounts in EUR: revenue €61.1m, staff costs €42.2m. Converted at period-end rate, 30 Jun 2025. 2026/27 LaLiga LCPD ceiling (Sep 2026): €43.2m (Primera).",
     "entity": "Salary Sport: Alavés finances and accounts (2024/25 filed accounts)",
     "period": "2024/25",
     "entityLabel": "Salary Sport: Alavés finances and accounts (2024/25 filed accounts), 2024/25",
@@ -44,25 +44,28 @@
     "figures": [
       {
         "metric": "staffCosts",
-        "displayM": 35.2,
+        "displayM": 36.1,
         "label": "Salary Sport: Alavés finances and accounts (2024/25 filed accounts), 2024/25",
         "period": "2024/25",
         "kind": "club",
         "markers": "",
         "href": "https://salarysport.com/football/la-liga/alaves/finances/",
-        "linkLabel": "Filed accounts"
+        "linkLabel": "Filed accounts",
+        "note": "converted at period-end rate, 30 Jun 2025"
       },
       {
         "metric": "revenue",
-        "displayM": 51,
+        "displayM": 52.3,
         "label": "Salary Sport: Alavés finances and accounts (2024/25 filed accounts), 2024/25",
         "period": "2024/25",
         "kind": "club",
         "markers": "",
         "href": "https://salarysport.com/football/la-liga/alaves/finances/",
-        "linkLabel": "Filed accounts"
+        "linkLabel": "Filed accounts",
+        "note": "converted at period-end rate, 30 Jun 2025"
       }
-    ]
+    ],
+    "currencyNote": "Converted at period-end rate, 30 Jun 2025 (ECB 0.8555)."
   },
   "scr": {
     "pct": null,
@@ -83,7 +86,7 @@
     {
       "season": "2024/25",
       "label": "24/25",
-      "staffCostsM": 35.2
+      "staffCostsM": 36.1
     }
   ],
   "wageTrendSource": {

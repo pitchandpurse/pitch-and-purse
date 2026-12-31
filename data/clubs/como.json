@@ -22,16 +22,16 @@
   "feeSources": {},
   "accounts": {
     "season": "2025/26",
-    "staffCostsGbp": 109152600,
-    "staffCostsDisplayM": 109.2,
-    "revenueGbp": 72017350,
-    "revenueDisplayM": 72,
+    "staffCostsGbp": 112723526,
+    "staffCostsDisplayM": 112.7,
+    "revenueGbp": 74373396,
+    "revenueDisplayM": 74.4,
     "wageRevenuePct": 151.6,
-    "amortisationGbp": 57163250,
-    "amortisationDisplayM": 57.2,
+    "amortisationGbp": 59033345,
+    "amortisationDisplayM": 59.0,
     "squadBookValueGbp": null,
     "squadBookValueDisplayM": null,
-    "priorStaffCostsDisplayM": 71.5,
+    "priorStaffCostsDisplayM": 73.3,
     "sources": [
       {
         "label": "CalcioComo: Como 2025/26 accounts breakdown",
@@ -42,7 +42,7 @@
         "href": "https://www.calcioefinanza.it/2026/12/07/como-bilancio-2026-ricavi-costo-perdita/"
       }
     ],
-    "note": "Filed bilancio to 30 Jun 2026: revenue €86.3m (prior €55.4m), staff costs €130.8m (prior €85.7m), amortisation & write-downs €68.5m, net loss €174m. Converted at 1 EUR = £0.8345. Calcio e Finanza 2026/27 estimated gross player wage bill: €62.45m.",
+    "note": "Filed bilancio to 30 Jun 2026: revenue €86.3m (prior €55.4m), staff costs €130.8m (prior €85.7m), amortisation & write-downs €68.5m, net loss €174m. Converted at period-end rate, 30 Jun 2026. Calcio e Finanza 2026/27 estimated gross player wage bill: €62.45m.",
     "entity": "CalcioComo: Como 2025/26 accounts breakdown",
     "period": "2025/26",
     "entityLabel": "CalcioComo: Como 2025/26 accounts breakdown, 2025/26",
@@ -50,35 +50,39 @@
     "figures": [
       {
         "metric": "staffCosts",
-        "displayM": 109.2,
+        "displayM": 112.8,
         "label": "CalcioComo: Como 2025/26 accounts breakdown, 2025/26",
         "period": "2025/26",
         "kind": "club",
         "markers": "",
         "href": "https://www.calciocomo.it/como-bilancio-in-rosso-di-174-milioni-gli-hartono-hanno-investito-5509-milioni-dal-2019/",
-        "linkLabel": "Filed accounts"
+        "linkLabel": "Filed accounts",
+        "note": "converted at period-end rate, 30 Jun 2026"
       },
       {
         "metric": "revenue",
-        "displayM": 72,
+        "displayM": 74.4,
         "label": "CalcioComo: Como 2025/26 accounts breakdown, 2025/26",
         "period": "2025/26",
         "kind": "club",
         "markers": "",
         "href": "https://www.calciocomo.it/como-bilancio-in-rosso-di-174-milioni-gli-hartono-hanno-investito-5509-milioni-dal-2019/",
-        "linkLabel": "Filed accounts"
+        "linkLabel": "Filed accounts",
+        "note": "converted at period-end rate, 30 Jun 2026"
       },
       {
         "metric": "amortisation",
-        "displayM": 57.2,
+        "displayM": 59.1,
         "label": "CalcioComo: Como 2025/26 accounts breakdown, 2025/26",
         "period": "2025/26",
         "kind": "club",
         "markers": "",
         "href": "https://www.calciocomo.it/como-bilancio-in-rosso-di-174-milioni-gli-hartono-hanno-investito-5509-milioni-dal-2019/",
-        "linkLabel": "Filed accounts"
+        "linkLabel": "Filed accounts",
+        "note": "converted at period-end rate, 30 Jun 2026"
       }
-    ]
+    ],
+    "currencyNote": "Converted at period-end rate, 30 Jun 2026 (ECB 0.86178)."
   },
   "scr": {
     "pct": null,
@@ -93,12 +97,12 @@
     {
       "season": "2024/25",
       "label": "24/25",
-      "staffCostsM": 71.5
+      "staffCostsM": 73.3
     },
     {
       "season": "2025/26",
       "label": "25/26",
-      "staffCostsM": 109.2
+      "staffCostsM": 112.8
     }
   ],
   "wageTrendSource": {
@@ -111,12 +115,14 @@
     {
       "name": "Nico Paz",
       "pos": "ATT",
-      "age": 21,
+      "age": 22,
       "end": 2029,
       "src": {
         "ss": 122
       },
-      "fee": null
+      "fee": null,
+      "dob": "2004-09-08",
+      "endUnverified": true
     },
     {
       "name": "Trevoh Chalobah",
@@ -126,7 +132,8 @@
       "src": {
         "ss": 110
       },
-      "fee": null
+      "fee": null,
+      "dob": "1999-07-05"
     },
     {
       "name": "Moise Kean",
@@ -136,17 +143,21 @@
       "src": {
         "ss": 106
       },
-      "fee": null
+      "fee": null,
+      "dob": "2000-02-28",
+      "endUnverified": true
     },
     {
       "name": "Samuele Ricci",
       "pos": "MID",
-      "age": 24,
+      "age": 25,
       "end": 2029,
       "src": {
         "ss": 74
       },
-      "fee": null
+      "fee": null,
+      "dob": "2001-08-21",
+      "endUnverified": true
     },
     {
       "name": "Yan Couto",
@@ -156,7 +167,9 @@
       "src": {
         "ss": 72
       },
-      "fee": null
+      "fee": null,
+      "dob": "2002-06-03",
+      "endUnverified": true
     },
     {
       "name": "Robert Sánchez",
@@ -168,7 +181,8 @@
       "src": {
         "ss": 68
       },
-      "fee": null
+      "fee": null,
+      "dob": "1997-11-18"
     },
     {
       "name": "Maxence Caqueret",
@@ -178,17 +192,19 @@
       "src": {
         "ss": 64
       },
-      "fee": null
+      "fee": null,
+      "dob": "2000-02-15"
     },
     {
       "name": "Luis Milla",
       "pos": "MID",
-      "age": 31,
+      "age": 32,
       "end": 2029,
       "src": {
         "ss": 61
       },
-      "fee": null
+      "fee": null,
+      "dob": "1994-10-07"
     },
     {
       "name": "Kaiki",
@@ -198,7 +214,8 @@
       "src": {
         "ss": 43
       },
-      "fee": null
+      "fee": null,
+      "dob": "2003-03-08"
     },
     {
       "name": "Lucas Da Cunha",
@@ -208,7 +225,8 @@
       "src": {
         "ss": 42
       },
-      "fee": null
+      "fee": null,
+      "dob": "2001-06-09"
     },
     {
       "name": "Jean Butez",
@@ -218,17 +236,19 @@
       "src": {
         "ss": 37
       },
-      "fee": null
+      "fee": null,
+      "dob": "1995-06-08"
     },
     {
       "name": "Alberto Dossena",
       "pos": "DEF",
-      "age": 27,
+      "age": 28,
       "end": 2028,
       "src": {
         "ss": 34
       },
-      "fee": null
+      "fee": null,
+      "dob": "1998-10-13"
     },
     {
       "name": "Máximo Perrone",
@@ -238,7 +258,8 @@
       "src": {
         "ss": 30
       },
-      "fee": null
+      "fee": null,
+      "dob": "2003-01-07"
     },
     {
       "name": "Mattia Liberali",
@@ -248,7 +269,8 @@
       "src": {
         "ss": 30
       },
-      "fee": null
+      "fee": null,
+      "dob": "2007-04-06"
     },
     {
       "name": "Marc Oliver Kempf",
@@ -258,67 +280,76 @@
       "src": {
         "ss": 27
       },
-      "fee": null
+      "fee": null,
+      "dob": "1995-01-28"
     },
     {
       "name": "Tasos Douvikas",
       "pos": "ATT",
-      "age": 26,
+      "age": 27,
       "end": 2029,
       "src": {
         "ss": 22
       },
-      "fee": null
+      "fee": null,
+      "dob": "1999-08-02",
+      "endUnverified": true
     },
     {
       "name": "Willy Kambwala",
       "pos": "DEF",
-      "age": 21,
+      "age": 22,
       "end": 2029,
       "src": {
         "ss": 21
       },
-      "fee": null
+      "fee": null,
+      "dob": "2004-08-25",
+      "endUnverified": true
     },
     {
       "name": "Jesús Rodríguez",
       "pos": "ATT",
-      "age": 20,
+      "age": 21,
       "end": 2030,
       "src": {
         "ss": 19
       },
-      "fee": null
+      "fee": null,
+      "dob": "2005-11-21"
     },
     {
       "name": "Assane Diao",
       "pos": "ATT",
-      "age": 20,
+      "age": 21,
       "end": 2029,
       "src": {
         "ss": 18
       },
-      "fee": null
+      "fee": null,
+      "dob": "2005-09-07"
     },
     {
       "name": "Edoardo Goldaniga",
       "pos": "DEF",
-      "age": 32,
+      "age": 33,
       "end": 2028,
       "src": {
         "ss": 17
       },
-      "fee": null
+      "fee": null,
+      "dob": "1993-11-02"
     },
     {
       "name": "Ivan Smolčić",
       "pos": "DEF",
-      "age": 25,
+      "age": 26,
       "end": 2031,
       "src": {
         "ss": 16
       },
-      "fee": null
+      "fee": null,
+      "dob": "2000-08-17"
     },
     {
       "name": "Martin Baturina",
@@ -328,17 +359,19 @@
       "src": {
         "ss": 15
       },
-      "fee": null
+      "fee": null,
+      "dob": "2003-02-16"
     },
     {
       "name": "Jayden Addai",
       "pos": "ATT",
-      "age": 20,
+      "age": 21,
       "end": 2030,
       "src": {
         "ss": 14
       },
-      "fee": null
+      "fee": null,
+      "dob": "2005-08-26"
     },
     {
       "name": "Àlex Valle",
@@ -348,17 +381,19 @@
       "src": {
         "ss": 9.3
       },
-      "fee": null
+      "fee": null,
+      "dob": "2004-04-25"
     },
     {
       "name": "Adrian Lahdo",
       "pos": "ATT",
-      "age": 18,
+      "age": 19,
       "end": 2031,
       "src": {
         "ss": 8.1
       },
-      "fee": null
+      "fee": null,
+      "dob": "2007-12-26"
     },
     {
       "name": "Jacobo Ramón",
@@ -368,7 +403,8 @@
       "src": {
         "ss": 6.8
       },
-      "fee": null
+      "fee": null,
+      "dob": "2005-01-06"
     },
     {
       "name": "Mauro Vigorito",
@@ -378,7 +414,8 @@
       "src": {
         "ss": 6
       },
-      "fee": null
+      "fee": null,
+      "dob": "1990-05-22"
     }
   ]
 }

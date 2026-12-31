@@ -120,7 +120,8 @@
       "src": {
         "ss": 73
       },
-      "fee": null
+      "fee": null,
+      "dob": "1999-09-19"
     },
     {
       "name": "Cláudio Ramos",
@@ -131,7 +132,8 @@
       "src": {
         "ss": 16
       },
-      "fee": null
+      "fee": null,
+      "dob": "1991-11-16"
     },
     {
       "name": "João Costa",
@@ -142,7 +144,8 @@
       "src": {
         "ss": 6.5
       },
-      "fee": null
+      "fee": null,
+      "dob": "1996-02-02"
     },
     {
       "name": "João Afonso",
@@ -152,15 +155,21 @@
       "end": 2031,
       "src": {},
       "fee": {
-        "amount": 1.5,
-        "currency": "EUR",
+        "amount": 1.29,
+        "currency": "GBP",
         "start": "2026-07-01",
         "end": "2031-06-30",
         "source": "fcporto",
         "contractSource": "fcporto",
         "extensions": [],
         "detail": "FC Porto announced João Afonso from Santa Clara; Wikipedia lists €1,500,000.",
-        "extra": []
+        "extra": [],
+        "originalAmount": 1.5,
+        "originalCurrency": "EUR",
+        "dealDateFx": {
+          "date": "2026-07-01",
+          "eur_gbp": 0.85973
+        }
       },
       "note": "Named on the official FC Porto first-team plantel. Transfermarkt currently lists him with FC Porto B."
     },
@@ -173,7 +182,8 @@
       "src": {
         "ss": 48
       },
-      "fee": null
+      "fee": null,
+      "dob": "2000-02-15"
     },
     {
       "name": "Jan Bednarek",
@@ -184,7 +194,8 @@
       "src": {
         "ss": 41
       },
-      "fee": null
+      "fee": null,
+      "dob": "1996-04-12"
     },
     {
       "name": "Nehuén Pérez",
@@ -195,7 +206,8 @@
       "src": {
         "ss": 29
       },
-      "fee": null
+      "fee": null,
+      "dob": "2000-06-24"
     },
     {
       "name": "Dominik Prpić",
@@ -208,7 +220,8 @@
       },
       "fee": null,
       "loanClub": "Levante",
-      "note": "Loan to Levante agreed 27 Dec 2026, effective 2 Jan 2027, with a €7m purchase option."
+      "note": "Loan to Levante agreed 27 Dec 2026, effective 2 Jan 2027, with a €7m purchase option.",
+      "dob": "2004-05-19"
     },
     {
       "name": "Chris Smalling",
@@ -219,7 +232,8 @@
       "src": {
         "ss": 93
       },
-      "fee": null
+      "fee": null,
+      "dob": "1989-11-22"
     },
     {
       "name": "Souza",
@@ -232,7 +246,8 @@
       },
       "fee": null,
       "loanFrom": "Tottenham",
-      "endLabel": "2027 · loan from Tottenham, Tottenham contract to 2031"
+      "endLabel": "2027 · loan from Tottenham, Tottenham contract to 2031",
+      "dob": "2006-06-16"
     },
     {
       "name": "Zaidu",
@@ -243,7 +258,8 @@
       "src": {
         "ss": 15
       },
-      "fee": null
+      "fee": null,
+      "dob": "1997-06-13"
     },
     {
       "name": "Francisco Moura",
@@ -254,7 +270,8 @@
       "src": {
         "ss": 26
       },
-      "fee": null
+      "fee": null,
+      "dob": "1999-08-16"
     },
     {
       "name": "Alberto Costa",
@@ -265,7 +282,8 @@
       "src": {
         "ss": 35
       },
-      "fee": null
+      "fee": null,
+      "dob": "2003-09-29"
     },
     {
       "name": "Martim Fernandes",
@@ -276,7 +294,8 @@
       "src": {
         "ss": 16
       },
-      "fee": null
+      "fee": null,
+      "dob": "2006-01-18"
     },
     {
       "name": "Alan Varela",
@@ -287,7 +306,8 @@
       "src": {
         "ss": 36
       },
-      "fee": null
+      "fee": null,
+      "dob": "2001-07-04"
     },
     {
       "name": "Pablo Rosario",
@@ -298,7 +318,8 @@
       "src": {
         "ss": 30
       },
-      "fee": null
+      "fee": null,
+      "dob": "1997-01-07"
     },
     {
       "name": "Tomás Pérez",
@@ -308,7 +329,8 @@
       "end": 2029,
       "src": {},
       "fee": null,
-      "note": "On the Transfermarkt first-team list; not named on the official FC Porto plantel page."
+      "note": "On the Transfermarkt first-team list; not named on the official FC Porto plantel page.",
+      "dob": "2005-08-26"
     },
     {
       "name": "Victor Froholdt",
@@ -319,7 +341,8 @@
       "src": {
         "ss": 35
       },
-      "fee": null
+      "fee": null,
+      "dob": "2006-02-25"
     },
     {
       "name": "In-beom Hwang",
@@ -331,16 +354,23 @@
         "ss": 32
       },
       "fee": {
-        "amount": 4.5,
-        "currency": "EUR",
+        "amount": 3.82,
+        "currency": "GBP",
         "start": "2026-07-20",
         "end": "2029-06-30",
         "source": "wk",
         "contractSource": "wk",
         "extensions": [],
         "detail": "Wikipedia 2026–27 FC Porto season lists €4,500,000 from Feyenoord.",
-        "extra": []
-      }
+        "extra": [],
+        "originalAmount": 4.5,
+        "originalCurrency": "EUR",
+        "dealDateFx": {
+          "date": "2026-07-20",
+          "eur_gbp": 0.84888
+        }
+      },
+      "dob": "1996-09-20"
     },
     {
       "name": "Seko Fofana",
@@ -353,7 +383,8 @@
       },
       "fee": null,
       "loanFrom": "Rennes",
-      "endLabel": "2027 · loan from Rennes, Rennes contract to 2029"
+      "endLabel": "2027 · loan from Rennes, Rennes contract to 2029",
+      "dob": "1995-05-07"
     },
     {
       "name": "Vasco Sousa",
@@ -364,7 +395,8 @@
       "src": {
         "ss": 7.4
       },
-      "fee": null
+      "fee": null,
+      "dob": "2003-04-03"
     },
     {
       "name": "Gabri Veiga",
@@ -375,7 +407,8 @@
       "src": {
         "ss": 45
       },
-      "fee": null
+      "fee": null,
+      "dob": "2002-05-27"
     },
     {
       "name": "Oskar Pietuszewski",
@@ -386,7 +419,8 @@
       "src": {
         "ss": 30
       },
-      "fee": null
+      "fee": null,
+      "dob": "2008-05-20"
     },
     {
       "name": "Borja Sainz",
@@ -397,7 +431,8 @@
       "src": {
         "ss": 36
       },
-      "fee": null
+      "fee": null,
+      "dob": "2001-02-21"
     },
     {
       "name": "William Gomes",
@@ -408,7 +443,8 @@
       "src": {
         "ss": 34
       },
-      "fee": null
+      "fee": null,
+      "dob": "2006-03-15"
     },
     {
       "name": "Pepê",
@@ -419,7 +455,8 @@
       "src": {
         "ss": 40
       },
-      "fee": null
+      "fee": null,
+      "dob": "1997-02-24"
     },
     {
       "name": "Gabriel Mec",
@@ -431,16 +468,23 @@
         "ss": 30
       },
       "fee": {
-        "amount": 11.0,
-        "currency": "EUR",
+        "amount": 9.45,
+        "currency": "GBP",
         "start": "2026-09-02",
         "end": "2031-06-30",
         "source": "wk",
         "contractSource": "wk",
         "extensions": [],
         "detail": "Wikipedia 2026–27 FC Porto season lists €11,000,000 from Grêmio.",
-        "extra": []
-      }
+        "extra": [],
+        "originalAmount": 11.0,
+        "originalCurrency": "EUR",
+        "dealDateFx": {
+          "date": "2026-09-02",
+          "eur_gbp": 0.8587
+        }
+      },
+      "dob": "2008-04-11"
     },
     {
       "name": "Duarte Cunha",
@@ -450,7 +494,8 @@
       "end": 2031,
       "src": {},
       "fee": null,
-      "note": "On the Transfermarkt first-team list; not named on the official FC Porto plantel page."
+      "note": "On the Transfermarkt first-team list; not named on the official FC Porto plantel page.",
+      "dob": "2008-01-25"
     },
     {
       "name": "Samu Aghehowa",
@@ -461,7 +506,8 @@
       "src": {
         "ss": 33
       },
-      "fee": null
+      "fee": null,
+      "dob": "2004-05-05"
     },
     {
       "name": "Santiago Gimenez",
@@ -474,7 +520,8 @@
       },
       "fee": null,
       "loanFrom": "Milan",
-      "endLabel": "2027 · loan from Milan, Milan contract to 2029"
+      "endLabel": "2027 · loan from Milan, Milan contract to 2029",
+      "dob": "2001-04-18"
     },
     {
       "name": "André Silva",
@@ -485,7 +532,8 @@
       "src": {
         "ss": 37
       },
-      "fee": null
+      "fee": null,
+      "dob": "1995-11-06"
     },
     {
       "name": "Iván Jaime",

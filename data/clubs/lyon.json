@@ -27,17 +27,17 @@
   },
   "accounts": {
     "season": "2024/25",
-    "staffCostsGbp": 129446207,
-    "staffCostsDisplayM": 129.4,
-    "revenueGbp": 132689830,
-    "revenueDisplayM": 132.7,
+    "staffCostsGbp": 132706871,
+    "staffCostsDisplayM": 132.7,
+    "revenueGbp": 136032199,
+    "revenueDisplayM": 136.0,
     "wageRevenuePct": 97.6,
-    "amortisationGbp": 54709343,
-    "amortisationDisplayM": 54.7,
+    "amortisationGbp": 56087435,
+    "amortisationDisplayM": 56.1,
     "squadBookValueGbp": null,
     "squadBookValueDisplayM": null,
     "priorStaffCostsDisplayM": 135.1,
-    "currencyNote": "Filed in EUR with DNCG (2024/25: revenue €159.0m, staff costs €155.1m, player amortisation €65.6m). Converted to GBP at the ECB 30 Dec 2026 reference rate (1 EUR = 0.83448 GBP).",
+    "currencyNote": "Converted at period-end rate, 30 Jun 2025 (ECB 0.8555).",
     "sources": [
       {
         "label": "Salary Sport: Lyon finances (from DNCG annual filings)",
@@ -55,33 +55,36 @@
     "figures": [
       {
         "metric": "staffCosts",
-        "displayM": 129.4,
-        "label": "Salary Sport: Lyon finances (from DNCG annual filings), 2024/25",
-        "period": "2024/25",
-        "kind": "club",
-        "markers": "",
-        "href": "https://salarysport.com/football/ligue-1/olympique-lyonnais/finances/",
-        "linkLabel": "Filed accounts"
-      },
-      {
-        "metric": "revenue",
         "displayM": 132.7,
         "label": "Salary Sport: Lyon finances (from DNCG annual filings), 2024/25",
         "period": "2024/25",
         "kind": "club",
         "markers": "",
         "href": "https://salarysport.com/football/ligue-1/olympique-lyonnais/finances/",
-        "linkLabel": "Filed accounts"
+        "linkLabel": "Filed accounts",
+        "note": "converted at period-end rate, 30 Jun 2025"
       },
       {
-        "metric": "amortisation",
-        "displayM": 54.7,
+        "metric": "revenue",
+        "displayM": 136.0,
         "label": "Salary Sport: Lyon finances (from DNCG annual filings), 2024/25",
         "period": "2024/25",
         "kind": "club",
         "markers": "",
         "href": "https://salarysport.com/football/ligue-1/olympique-lyonnais/finances/",
-        "linkLabel": "Filed accounts"
+        "linkLabel": "Filed accounts",
+        "note": "converted at period-end rate, 30 Jun 2025"
+      },
+      {
+        "metric": "amortisation",
+        "displayM": 56.1,
+        "label": "Salary Sport: Lyon finances (from DNCG annual filings), 2024/25",
+        "period": "2024/25",
+        "kind": "club",
+        "markers": "",
+        "href": "https://salarysport.com/football/ligue-1/olympique-lyonnais/finances/",
+        "linkLabel": "Filed accounts",
+        "note": "converted at period-end rate, 30 Jun 2025"
       }
     ]
   },
@@ -118,7 +121,7 @@
     {
       "season": "2024/25",
       "label": "24/25",
-      "staffCostsM": 129.4
+      "staffCostsM": 132.7
     }
   ],
   "wageTrendSource": {
@@ -136,18 +139,26 @@
       "src": {
         "ss": 122
       },
-      "fee": null
+      "fee": null,
+      "dob": "2000-02-16",
+      "endUnverified": true
     },
     {
       "name": "Corentin Tolisso",
       "pos": "MID",
-      "age": 31,
+      "age": 32,
       "end": 2029,
       "src": {
         "ss": 92,
         "cap": 106
       },
-      "fee": null
+      "fee": null,
+      "dob": "1994-08-03",
+      "wageRange": {
+        "low": 90.5,
+        "high": 106
+      },
+      "wageBasis": "L'Équipe gross monthly"
     },
     {
       "name": "Moussa Niakhaté",
@@ -166,12 +177,13 @@
         "contractSource": "salary_sport",
         "extensions": [],
         "detail": "Signed from Nottingham Forest (2024/25 window) for £27.3m per Salary Sport transfers table."
-      }
+      },
+      "dob": "1996-03-08"
     },
     {
       "name": "Ernest Nuamah",
       "pos": "ATT",
-      "age": 22,
+      "age": 23,
       "end": 2028,
       "src": {
         "ss": 65,
@@ -185,29 +197,32 @@
         "contractSource": "salary_sport",
         "extensions": [],
         "detail": "Signed from RWDM Brussels (2024/25 window) for £24.4m per Salary Sport transfers table."
-      }
+      },
+      "dob": "2003-11-01"
     },
     {
       "name": "Nicolás Tagliafico",
       "pos": "DEF",
-      "age": 33,
+      "age": 34,
       "end": 2027,
       "src": {
         "ss": 53,
         "cap": 54
       },
-      "fee": null
+      "fee": null,
+      "dob": "1992-08-31"
     },
     {
       "name": "Tanner Tessmann",
       "pos": "MID",
-      "age": 24,
+      "age": 25,
       "end": 2029,
       "src": {
         "ss": 45,
         "cap": 48
       },
-      "fee": null
+      "fee": null,
+      "dob": "2001-09-24"
     },
     {
       "name": "Abner Vinicius",
@@ -217,29 +232,32 @@
       "src": {
         "ss": 45
       },
-      "fee": null
+      "fee": null,
+      "dob": "2000-05-27"
     },
     {
       "name": "Pavel Šulc",
       "pos": "ATT",
-      "age": 25,
+      "age": 26,
       "end": 2029,
       "src": {
         "ss": 44,
         "cap": 45
       },
-      "fee": null
+      "fee": null,
+      "dob": "2000-12-29"
     },
     {
       "name": "Clinton Mata",
       "pos": "DEF",
-      "age": 33,
+      "age": 34,
       "end": 2028,
       "src": {
         "ss": 38,
         "cap": 36
       },
-      "fee": null
+      "fee": null,
+      "dob": "1992-11-07"
     },
     {
       "name": "Julien Duranville",
@@ -249,7 +267,8 @@
       "src": {
         "ss": 33
       },
-      "fee": null
+      "fee": null,
+      "dob": "2006-05-05"
     },
     {
       "name": "Dominik Greif",
@@ -260,17 +279,20 @@
         "ss": 32,
         "cap": 30
       },
-      "fee": null
+      "fee": null,
+      "dob": "1997-04-06"
     },
     {
       "name": "Zachary Athekame",
       "pos": "DEF",
-      "age": 21,
+      "age": 22,
       "end": 2030,
       "src": {
         "ss": 31
       },
-      "fee": null
+      "fee": null,
+      "dob": "2004-12-13",
+      "endUnverified": true
     },
     {
       "name": "Rémy Descamps",
@@ -281,7 +303,8 @@
         "ss": 25,
         "cap": 27
       },
-      "fee": null
+      "fee": null,
+      "dob": "1996-06-25"
     },
     {
       "name": "Mads Bidstrup",
@@ -291,18 +314,20 @@
       "src": {
         "ss": 19
       },
-      "fee": null
+      "fee": null,
+      "dob": "2001-02-25"
     },
     {
       "name": "Tyler Morton",
       "pos": "MID",
-      "age": 23,
+      "age": 24,
       "end": 2030,
       "src": {
         "ss": 18,
         "cap": 21
       },
-      "fee": null
+      "fee": null,
+      "dob": "2002-10-31"
     },
     {
       "name": "Ruben Kluivert",
@@ -313,7 +338,8 @@
         "ss": 16,
         "cap": 18
       },
-      "fee": null
+      "fee": null,
+      "dob": "2001-05-21"
     },
     {
       "name": "Khalis Merah",
@@ -324,38 +350,42 @@
         "ss": 15,
         "cap": 15
       },
-      "fee": null
+      "fee": null,
+      "dob": "2007-02-24"
     },
     {
       "name": "Keito Nakamura",
       "pos": "ATT",
-      "age": 25,
+      "age": 26,
       "end": 2030,
       "src": {
         "ss": 15
       },
-      "fee": null
+      "fee": null,
+      "dob": "2000-07-28"
     },
     {
       "name": "Noah Nartey",
       "pos": "MID",
-      "age": 20,
+      "age": 21,
       "end": 2030,
       "src": {
         "ss": 13,
         "cap": 14
       },
-      "fee": null
+      "fee": null,
+      "dob": "2005-10-05"
     },
     {
       "name": "Paul Akouokou",
       "pos": "MID",
-      "age": 28,
+      "age": 29,
       "end": 2027,
       "src": {
         "ss": 11
       },
-      "fee": null
+      "fee": null,
+      "dob": "1997-12-20"
     },
     {
       "name": "Alejandro Gomes Rodríguez",
@@ -365,7 +395,8 @@
       "src": {
         "ss": 6.4
       },
-      "fee": null
+      "fee": null,
+      "dob": "2008-03-11"
     },
     {
       "name": "Noham Kamara",
@@ -376,18 +407,20 @@
         "ss": 5.8,
         "cap": 6
       },
-      "fee": null
+      "fee": null,
+      "dob": "2007-01-22"
     },
     {
       "name": "Lassine Diarra",
       "pos": "GK",
-      "age": 23,
+      "age": 24,
       "end": 2028,
       "src": {
         "ss": 4.4,
         "cap": 4.5
       },
-      "fee": null
+      "fee": null,
+      "dob": "2002-11-11"
     },
     {
       "name": "Rémi Himbert",
@@ -398,17 +431,19 @@
         "ss": 4.1,
         "cap": 4.5
       },
-      "fee": null
+      "fee": null,
+      "dob": "2008-02-29"
     },
     {
       "name": "Felix Bacher",
       "pos": "DEF",
-      "age": 25,
+      "age": 26,
       "end": 2031,
       "src": {
         "ss": 2.3
       },
-      "fee": null
+      "fee": null,
+      "dob": "2000-10-25"
     }
   ]
 }

@@ -25,16 +25,16 @@
   },
   "accounts": {
     "season": "2025/26",
-    "staffCostsGbp": 99303120,
-    "staffCostsDisplayM": 99.3,
-    "revenueGbp": 160971192,
-    "revenueDisplayM": 161,
+    "staffCostsGbp": 102551820,
+    "staffCostsDisplayM": 102.6,
+    "revenueGbp": 166237362,
+    "revenueDisplayM": 166.2,
     "wageRevenuePct": 61.7,
     "amortisationGbp": null,
     "amortisationDisplayM": null,
     "squadBookValueGbp": null,
     "squadBookValueDisplayM": null,
-    "priorStaffCostsDisplayM": 101.9,
+    "priorStaffCostsDisplayM": 104.5,
     "sources": [
       {
         "label": "Athletic Club: 2025/26 Annual Accounts release (27 Sep 2026)",
@@ -49,7 +49,7 @@
         "href": "https://www.laligaschedule.com/blog/la-liga-salary-caps-2026-27"
       }
     ],
-    "notes": "Official 2025/26 cuentas anuales: €192.9m revenue, €38.1m EBITDA, €20.6m net profit. Total staff costs fell €3.1m vs 2024/25 (€122.1m to ~€119.0m), of which €93.0m was sporting squad payroll. Converted from EUR to GBP at ECB 30 Dec 2026 rate (1 EUR = £0.83448). 2026/27 LaLiga LCPD ceiling (Sep 2026): €139.2m (Primera).",
+    "notes": "Official 2025/26 cuentas anuales: €192.9m revenue, €38.1m EBITDA, €20.6m net profit. Total staff costs fell €3.1m vs 2024/25 (€122.1m to ~€119.0m), of which €93.0m was sporting squad payroll. Converted at period-end rate, 30 Jun 2026. 2026/27 LaLiga LCPD ceiling (Sep 2026): €139.2m (Primera).",
     "entity": "Athletic Club: 2025/26 Annual Accounts release (27 Sep 2026)",
     "period": "2025/26",
     "entityLabel": "Athletic Club: 2025/26 Annual Accounts release (27 Sep 2026), 2025/26",
@@ -57,25 +57,28 @@
     "figures": [
       {
         "metric": "staffCosts",
-        "displayM": 99.3,
+        "displayM": 102.5,
         "label": "Athletic Club: 2025/26 Annual Accounts release (27 Sep 2026), 2025/26",
         "period": "2025/26",
         "kind": "club",
         "markers": "",
         "href": "https://www.athletic-club.eus/noticias/2026/09/27/el-athletic-cierra-la-temporada-2025-26-con-un-record-de-ingresos-de-193-millones-y-21-millones-de-beneficio-neto/",
-        "linkLabel": "Filed accounts"
+        "linkLabel": "Filed accounts",
+        "note": "converted at period-end rate, 30 Jun 2026"
       },
       {
         "metric": "revenue",
-        "displayM": 161,
+        "displayM": 166.3,
         "label": "Athletic Club: 2025/26 Annual Accounts release (27 Sep 2026), 2025/26",
         "period": "2025/26",
         "kind": "club",
         "markers": "",
         "href": "https://www.athletic-club.eus/noticias/2026/09/27/el-athletic-cierra-la-temporada-2025-26-con-un-record-de-ingresos-de-193-millones-y-21-millones-de-beneficio-neto/",
-        "linkLabel": "Filed accounts"
+        "linkLabel": "Filed accounts",
+        "note": "converted at period-end rate, 30 Jun 2026"
       }
-    ]
+    ],
+    "currencyNote": "Converted at period-end rate, 30 Jun 2026 (ECB 0.86178)."
   },
   "scr": {
     "pct": null,
@@ -96,12 +99,12 @@
     {
       "season": "2024/25",
       "label": "24/25",
-      "staffCostsM": 101.9
+      "staffCostsM": 104.5
     },
     {
       "season": "2025/26",
       "label": "25/26",
-      "staffCostsM": 99.3
+      "staffCostsM": 102.5
     }
   ],
   "wageTrendSource": {

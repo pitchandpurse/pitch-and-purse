@@ -22,17 +22,17 @@
   "feeSources": {},
   "accounts": {
     "season": "2024/25",
-    "staffCostsGbp": 22667815,
-    "staffCostsDisplayM": 22.7,
-    "revenueGbp": 17181109,
-    "revenueDisplayM": 17.2,
+    "staffCostsGbp": 23238802,
+    "staffCostsDisplayM": 23.2,
+    "revenueGbp": 17613890,
+    "revenueDisplayM": 17.6,
     "wageRevenuePct": 131.9,
-    "amortisationGbp": 1512078,
-    "amortisationDisplayM": 1.5,
+    "amortisationGbp": 1550166,
+    "amortisationDisplayM": 1.6,
     "squadBookValueGbp": null,
     "squadBookValueDisplayM": null,
     "priorStaffCostsDisplayM": 16.5,
-    "currencyNote": "Filed in EUR with DNCG (2024/25: revenue €20.6m, staff costs €27.2m, player amortisation €1.8m). Converted to GBP at the ECB 30 Dec 2026 reference rate (1 EUR = 0.83448 GBP).",
+    "currencyNote": "Converted at period-end rate, 30 Jun 2025 (ECB 0.8555).",
     "sources": [
       {
         "label": "Salary Sport: Angers finances (from DNCG annual filings)",
@@ -50,23 +50,25 @@
     "figures": [
       {
         "metric": "staffCosts",
-        "displayM": 22.7,
+        "displayM": 23.3,
         "label": "Salary Sport: Angers finances (from DNCG annual filings), 2024/25",
         "period": "2024/25",
         "kind": "club",
         "markers": "",
         "href": "https://salarysport.com/football/ligue-1/angers-sco/finances/",
-        "linkLabel": "Filed accounts"
+        "linkLabel": "Filed accounts",
+        "note": "converted at period-end rate, 30 Jun 2025"
       },
       {
         "metric": "revenue",
-        "displayM": 17.2,
+        "displayM": 17.6,
         "label": "Salary Sport: Angers finances (from DNCG annual filings), 2024/25",
         "period": "2024/25",
         "kind": "club",
         "markers": "",
         "href": "https://salarysport.com/football/ligue-1/angers-sco/finances/",
-        "linkLabel": "Filed accounts"
+        "linkLabel": "Filed accounts",
+        "note": "converted at period-end rate, 30 Jun 2025"
       },
       {
         "metric": "amortisation",
@@ -76,7 +78,8 @@
         "kind": "club",
         "markers": "",
         "href": "https://salarysport.com/football/ligue-1/angers-sco/finances/",
-        "linkLabel": "Filed accounts"
+        "linkLabel": "Filed accounts",
+        "note": "converted at period-end rate, 30 Jun 2025"
       }
     ]
   },
@@ -113,7 +116,7 @@
     {
       "season": "2024/25",
       "label": "24/25",
-      "staffCostsM": 22.7
+      "staffCostsM": 23.3
     }
   ],
   "wageTrendSource": {

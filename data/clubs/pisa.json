@@ -16,23 +16,23 @@
   "feeSources": {},
   "accounts": {
     "season": "2025/26",
-    "staffCostsGbp": 36509375,
-    "staffCostsDisplayM": 36.5,
-    "revenueGbp": 39012875,
-    "revenueDisplayM": 39,
+    "staffCostsGbp": 37703779,
+    "staffCostsDisplayM": 37.7,
+    "revenueGbp": 40289181,
+    "revenueDisplayM": 40.3,
     "wageRevenuePct": 93.6,
     "amortisationGbp": null,
     "amortisationDisplayM": null,
     "squadBookValueGbp": null,
     "squadBookValueDisplayM": null,
-    "priorStaffCostsDisplayM": 23.7,
+    "priorStaffCostsDisplayM": 24.3,
     "sources": [
       {
         "label": "SestaPorta News: Pisa Sporting Club accounts to 30 June 2026",
         "href": "https://www.sestaporta.news/in-primo-piano/pisa-ecco-il-bilancio-2026-i-soci-coprono-3725-milioni-di-perdite/"
       }
     ],
-    "note": "Filed bilancio to 30 Jun 2026: value of production €46.75m, staff costs €43.75m (prior €28.39m), total costs €82.93m, net loss €37.25m (covered by shareholders). Relegated to Serie B for 2026/27 (Salary Sport lists squad under /football/serie-b/pisa/). Converted at 1 EUR = £0.8345.",
+    "note": "Filed bilancio to 30 Jun 2026: value of production €46.75m, staff costs €43.75m (prior €28.39m), total costs €82.93m, net loss €37.25m (covered by shareholders). Relegated to Serie B for 2026/27 (Salary Sport lists squad under /football/serie-b/pisa/). Converted at period-end rate, 30 Jun 2026.",
     "entity": "SestaPorta News: Pisa Sporting Club accounts to 30 June 2026",
     "period": "2025/26",
     "entityLabel": "SestaPorta News: Pisa Sporting Club accounts to 30 June 2026, 2025/26",
@@ -40,25 +40,28 @@
     "figures": [
       {
         "metric": "staffCosts",
-        "displayM": 36.5,
+        "displayM": 37.7,
         "label": "SestaPorta News: Pisa Sporting Club accounts to 30 June 2026, 2025/26",
         "period": "2025/26",
         "kind": "club",
         "markers": "",
         "href": "https://www.sestaporta.news/in-primo-piano/pisa-ecco-il-bilancio-2026-i-soci-coprono-3725-milioni-di-perdite/",
-        "linkLabel": "Filed accounts"
+        "linkLabel": "Filed accounts",
+        "note": "converted at period-end rate, 30 Jun 2026"
       },
       {
         "metric": "revenue",
-        "displayM": 39,
+        "displayM": 40.3,
         "label": "SestaPorta News: Pisa Sporting Club accounts to 30 June 2026, 2025/26",
         "period": "2025/26",
         "kind": "club",
         "markers": "",
         "href": "https://www.sestaporta.news/in-primo-piano/pisa-ecco-il-bilancio-2026-i-soci-coprono-3725-milioni-di-perdite/",
-        "linkLabel": "Filed accounts"
+        "linkLabel": "Filed accounts",
+        "note": "converted at period-end rate, 30 Jun 2026"
       }
-    ]
+    ],
+    "currencyNote": "Converted at period-end rate, 30 Jun 2026 (ECB 0.86178)."
   },
   "scr": {
     "pct": null,
@@ -73,12 +76,12 @@
     {
       "season": "2024/25",
       "label": "24/25",
-      "staffCostsM": 23.7
+      "staffCostsM": 24.3
     },
     {
       "season": "2025/26",
       "label": "25/26",
-      "staffCostsM": 36.5
+      "staffCostsM": 37.7
     }
   ],
   "wageTrendSource": {

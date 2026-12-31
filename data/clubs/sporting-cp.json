@@ -132,7 +132,8 @@
       "src": {
         "ss": 17
       },
-      "fee": null
+      "fee": null,
+      "dob": "2003-04-16"
     },
     {
       "name": "Rui Silva",
@@ -143,7 +144,8 @@
       "src": {
         "ss": 23
       },
-      "fee": null
+      "fee": null,
+      "dob": "1994-02-07"
     },
     {
       "name": "Diego Callai",
@@ -154,7 +156,8 @@
       "src": {
         "ss": 7.7
       },
-      "fee": null
+      "fee": null,
+      "dob": "2004-07-18"
     },
     {
       "name": "Gonçalo Inácio",
@@ -165,7 +168,8 @@
       "src": {
         "ss": 33
       },
-      "fee": null
+      "fee": null,
+      "dob": "2001-08-25"
     },
     {
       "name": "Zeno Debast",
@@ -176,7 +180,8 @@
       "src": {
         "ss": 33
       },
-      "fee": null
+      "fee": null,
+      "dob": "2003-10-24"
     },
     {
       "name": "Ibrahima Ba",
@@ -188,16 +193,23 @@
         "ss": 29
       },
       "fee": {
-        "amount": 21.25,
-        "currency": "EUR",
+        "amount": 18.13,
+        "currency": "GBP",
         "start": "2026-07-22",
         "end": "2031-06-30",
         "source": "wk",
         "contractSource": "wk",
         "extensions": [],
         "detail": "Initial fee, excluding add-ons. Wikipedia 2026–27 Sporting CP season lists €21,250,000 from Famalicão.",
-        "extra": []
-      }
+        "extra": [],
+        "originalAmount": 21.25,
+        "originalCurrency": "EUR",
+        "dealDateFx": {
+          "date": "2026-07-22",
+          "eur_gbp": 0.8534
+        }
+      },
+      "dob": "2005-05-26"
     },
     {
       "name": "Eduardo Quaresma",
@@ -208,7 +220,8 @@
       "src": {
         "ss": 27
       },
-      "fee": null
+      "fee": null,
+      "dob": "2002-03-02"
     },
     {
       "name": "Eduardo Felicíssimo",
@@ -218,7 +231,8 @@
       "end": 2030,
       "src": {},
       "fee": null,
-      "note": "Wage not available from Salary Sport, Capology or a press figure."
+      "note": "Wage not available from Salary Sport, Capology or a press figure.",
+      "dob": "2007-01-08"
     },
     {
       "name": "Maxi Araújo",
@@ -229,7 +243,8 @@
       "src": {
         "ss": 38
       },
-      "fee": null
+      "fee": null,
+      "dob": "2000-02-15"
     },
     {
       "name": "Moncef Zekri",
@@ -241,16 +256,23 @@
         "ss": 12
       },
       "fee": {
-        "amount": 3.0,
-        "currency": "EUR",
+        "amount": 2.57,
+        "currency": "GBP",
         "start": "2026-08-25",
         "end": "2031-06-30",
         "source": "wk",
         "contractSource": "wk",
         "extensions": [],
         "detail": "Wikipedia 2026–27 Sporting CP season lists €3,000,000 from KV Mechelen.",
-        "extra": []
-      }
+        "extra": [],
+        "originalAmount": 3.0,
+        "originalCurrency": "EUR",
+        "dealDateFx": {
+          "date": "2026-08-25",
+          "eur_gbp": 0.8555
+        }
+      },
+      "dob": "2008-09-20"
     },
     {
       "name": "Rodrigo Dias",
@@ -260,7 +282,8 @@
       "end": 2028,
       "src": {},
       "fee": null,
-      "note": "Wage not available from Salary Sport, Capology or a press figure."
+      "note": "Wage not available from Salary Sport, Capology or a press figure.",
+      "dob": "2005-07-12"
     },
     {
       "name": "Iván Fresneda",
@@ -271,7 +294,8 @@
       "src": {
         "ss": 26
       },
-      "fee": null
+      "fee": null,
+      "dob": "2004-09-28"
     },
     {
       "name": "Georgios Vagiannidis",
@@ -282,7 +306,8 @@
       "src": {
         "ss": 26
       },
-      "fee": null
+      "fee": null,
+      "dob": "2001-09-12"
     },
     {
       "name": "Salvador Blopa",
@@ -292,7 +317,8 @@
       "end": 2030,
       "src": {},
       "fee": null,
-      "note": "Wage not available from Salary Sport, Capology or a press figure."
+      "note": "Wage not available from Salary Sport, Capology or a press figure.",
+      "dob": "2007-06-13"
     },
     {
       "name": "Sergi Altimira",
@@ -304,16 +330,23 @@
         "ss": 31
       },
       "fee": {
-        "amount": 18.25,
-        "currency": "EUR",
+        "amount": 15.69,
+        "currency": "GBP",
         "start": "2026-06-30",
         "end": "2031-06-30",
         "source": "wk",
         "contractSource": "wk",
         "extensions": [],
         "detail": "Wikipedia 2026–27 Sporting CP season lists €18,250,000 from Real Betis.",
-        "extra": []
-      }
+        "extra": [],
+        "originalAmount": 18.25,
+        "originalCurrency": "EUR",
+        "dealDateFx": {
+          "date": "2026-07-01",
+          "eur_gbp": 0.85973
+        }
+      },
+      "dob": "2001-08-25"
     },
     {
       "name": "Silas Andersen",
@@ -325,16 +358,23 @@
         "ss": 23
       },
       "fee": {
-        "amount": 7.25,
-        "currency": "EUR",
+        "amount": 6.23,
+        "currency": "GBP",
         "start": "2026-07-01",
         "end": "2031-06-30",
         "source": "wk",
         "contractSource": "wk",
         "extensions": [],
         "detail": "Wikipedia 2026–27 Sporting CP season lists €7,250,000 from BK Häcken.",
-        "extra": []
-      }
+        "extra": [],
+        "originalAmount": 7.25,
+        "originalCurrency": "EUR",
+        "dealDateFx": {
+          "date": "2026-07-01",
+          "eur_gbp": 0.85973
+        }
+      },
+      "dob": "2004-06-13"
     },
     {
       "name": "Issa Doumbia",
@@ -346,16 +386,23 @@
         "ss": 32
       },
       "fee": {
-        "amount": 20.53,
-        "currency": "EUR",
+        "amount": 17.65,
+        "currency": "GBP",
         "start": "2026-06-01",
         "end": "2031-06-30",
         "source": "wk",
         "contractSource": "wk",
         "extensions": [],
         "detail": "Wikipedia 2026–27 Sporting CP season lists €20,530,000 from Venezia.",
-        "extra": []
-      }
+        "extra": [],
+        "originalAmount": 20.53,
+        "originalCurrency": "EUR",
+        "dealDateFx": {
+          "date": "2026-07-01",
+          "eur_gbp": 0.85973
+        }
+      },
+      "dob": "2003-10-16"
     },
     {
       "name": "João Simões",
@@ -366,7 +413,8 @@
       "src": {
         "ss": 11
       },
-      "fee": null
+      "fee": null,
+      "dob": "2007-01-06"
     },
     {
       "name": "Pedro Lima",
@@ -378,16 +426,23 @@
         "ss": 15
       },
       "fee": {
-        "amount": 4.0,
-        "currency": "EUR",
+        "amount": 3.44,
+        "currency": "GBP",
         "start": "2026-07-01",
         "end": "2031-06-30",
         "source": "wk",
         "contractSource": "wk",
         "extensions": [],
         "detail": "Wikipedia 2026–27 Sporting CP season lists €4,000,000 from AVS.",
-        "extra": []
-      }
+        "extra": [],
+        "originalAmount": 4.0,
+        "originalCurrency": "EUR",
+        "dealDateFx": {
+          "date": "2026-07-01",
+          "eur_gbp": 0.85973
+        }
+      },
+      "dob": "2003-03-27"
     },
     {
       "name": "Sotiris Alexandropoulos",
@@ -398,7 +453,8 @@
       "src": {
         "ss": 11
       },
-      "fee": null
+      "fee": null,
+      "dob": "2001-11-26"
     },
     {
       "name": "Rodrigo Zalazar",
@@ -410,16 +466,23 @@
         "ss": 33
       },
       "fee": {
-        "amount": 30.0,
-        "currency": "EUR",
+        "amount": 25.79,
+        "currency": "GBP",
         "start": "2026-05-15",
         "end": "2031-06-30",
         "source": "wk",
         "contractSource": "wk",
         "extensions": [],
         "detail": "Wikipedia 2026–27 Sporting CP season lists €30,000,000 from Braga.",
-        "extra": []
-      }
+        "extra": [],
+        "originalAmount": 30.0,
+        "originalCurrency": "EUR",
+        "dealDateFx": {
+          "date": "2026-07-01",
+          "eur_gbp": 0.85973
+        }
+      },
+      "dob": "1999-08-12"
     },
     {
       "name": "Nestory Irankunda",
@@ -431,16 +494,23 @@
         "ss": 12
       },
       "fee": {
-        "amount": 15.0,
-        "currency": "EUR",
+        "amount": 12.82,
+        "currency": "GBP",
         "start": "2026-08-15",
         "end": "2031-06-30",
         "source": "wk",
         "contractSource": "wk",
         "extensions": [],
         "detail": "Wikipedia 2026–27 Sporting CP season lists €15,000,000 from Watford.",
-        "extra": []
-      }
+        "extra": [],
+        "originalAmount": 15.0,
+        "originalCurrency": "EUR",
+        "dealDateFx": {
+          "date": "2026-08-14",
+          "eur_gbp": 0.8545
+        }
+      },
+      "dob": "2006-02-09"
     },
     {
       "name": "Flávio Gonçalves",
@@ -451,7 +521,8 @@
       "src": {
         "ss": 12
       },
-      "fee": null
+      "fee": null,
+      "dob": "2007-05-30"
     },
     {
       "name": "Jesse Derry",
@@ -464,7 +535,8 @@
       },
       "fee": null,
       "loanFrom": "Chelsea",
-      "endLabel": "2027 · loan from Chelsea, Chelsea contract to 2032"
+      "endLabel": "2027 · loan from Chelsea, Chelsea contract to 2032",
+      "dob": "2007-06-30"
     },
     {
       "name": "Geny Catamo",
@@ -475,7 +547,8 @@
       "src": {
         "ss": 28
       },
-      "fee": null
+      "fee": null,
+      "dob": "2001-01-26"
     },
     {
       "name": "Luís Guilherme",
@@ -486,7 +559,8 @@
       "src": {
         "ss": 29
       },
-      "fee": null
+      "fee": null,
+      "dob": "2006-02-09"
     },
     {
       "name": "Luis Suárez",
@@ -497,7 +571,8 @@
       "src": {
         "ss": 41
       },
-      "fee": null
+      "fee": null,
+      "dob": "1997-12-02"
     },
     {
       "name": "Fotis Ioannidis",
@@ -508,7 +583,8 @@
       "src": {
         "ss": 41
       },
-      "fee": null
+      "fee": null,
+      "dob": "2000-01-10"
     },
     {
       "name": "Rafael Nel",
@@ -519,7 +595,8 @@
       "src": {
         "ss": 8.7
       },
-      "fee": null
+      "fee": null,
+      "dob": "2005-04-03"
     },
     {
       "name": "Pedro Gonçalves",
@@ -562,15 +639,21 @@
       "end": 2030,
       "src": {},
       "fee": {
-        "amount": 6.3,
-        "currency": "EUR",
+        "amount": 5.51,
+        "currency": "GBP",
         "start": "2026-01-21",
         "end": "2030-06-30",
         "source": "tm_faye",
         "contractSource": "tm_faye",
         "extensions": [],
         "detail": "Transfermarkt lists €6.30m from Granada CF on 21 Jan 2026.",
-        "extra": []
+        "extra": [],
+        "originalAmount": 6.3,
+        "originalCurrency": "EUR",
+        "dealDateFx": {
+          "date": "2026-01-21",
+          "eur_gbp": 0.8744
+        }
       },
       "loanClub": "Lorient",
       "note": "On loan at Lorient."

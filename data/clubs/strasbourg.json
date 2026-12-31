@@ -27,17 +27,17 @@
   },
   "accounts": {
     "season": "2024/25",
-    "staffCostsGbp": 55835057,
-    "staffCostsDisplayM": 55.8,
-    "revenueGbp": 32345279,
-    "revenueDisplayM": 32.3,
+    "staffCostsGbp": 57241505,
+    "staffCostsDisplayM": 57.2,
+    "revenueGbp": 33160035,
+    "revenueDisplayM": 33.2,
     "wageRevenuePct": 172.6,
-    "amortisationGbp": 22723725,
-    "amortisationDisplayM": 22.7,
+    "amortisationGbp": 23296121,
+    "amortisationDisplayM": 23.3,
     "squadBookValueGbp": null,
     "squadBookValueDisplayM": null,
     "priorStaffCostsDisplayM": 42.7,
-    "currencyNote": "Filed in EUR with DNCG (2024/25: revenue €38.8m, staff costs €66.9m, player amortisation €27.2m). Converted to GBP at the ECB 30 Dec 2026 reference rate (1 EUR = 0.83448 GBP).",
+    "currencyNote": "Converted at period-end rate, 30 Jun 2025 (ECB 0.8555).",
     "sources": [
       {
         "label": "Salary Sport: Strasbourg finances (from DNCG annual filings)",
@@ -55,33 +55,36 @@
     "figures": [
       {
         "metric": "staffCosts",
-        "displayM": 55.8,
+        "displayM": 57.2,
         "label": "Salary Sport: Strasbourg finances (from DNCG annual filings), 2024/25",
         "period": "2024/25",
         "kind": "club",
         "markers": "",
         "href": "https://salarysport.com/football/ligue-1/rc-strasbourg-alsace/finances/",
-        "linkLabel": "Filed accounts"
+        "linkLabel": "Filed accounts",
+        "note": "converted at period-end rate, 30 Jun 2025"
       },
       {
         "metric": "revenue",
-        "displayM": 32.3,
+        "displayM": 33.1,
         "label": "Salary Sport: Strasbourg finances (from DNCG annual filings), 2024/25",
         "period": "2024/25",
         "kind": "club",
         "markers": "",
         "href": "https://salarysport.com/football/ligue-1/rc-strasbourg-alsace/finances/",
-        "linkLabel": "Filed accounts"
+        "linkLabel": "Filed accounts",
+        "note": "converted at period-end rate, 30 Jun 2025"
       },
       {
         "metric": "amortisation",
-        "displayM": 22.7,
+        "displayM": 23.3,
         "label": "Salary Sport: Strasbourg finances (from DNCG annual filings), 2024/25",
         "period": "2024/25",
         "kind": "club",
         "markers": "",
         "href": "https://salarysport.com/football/ligue-1/rc-strasbourg-alsace/finances/",
-        "linkLabel": "Filed accounts"
+        "linkLabel": "Filed accounts",
+        "note": "converted at period-end rate, 30 Jun 2025"
       }
     ]
   },
@@ -118,7 +121,7 @@
     {
       "season": "2024/25",
       "label": "24/25",
-      "staffCostsM": 55.8
+      "staffCostsM": 57.2
     }
   ],
   "wageTrendSource": {

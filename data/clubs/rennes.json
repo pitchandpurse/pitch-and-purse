@@ -27,17 +27,17 @@
   },
   "accounts": {
     "season": "2024/25",
-    "staffCostsGbp": 96909831,
-    "staffCostsDisplayM": 96.9,
-    "revenueGbp": 77922908,
-    "revenueDisplayM": 77.9,
+    "staffCostsGbp": 99350926,
+    "staffCostsDisplayM": 99.4,
+    "revenueGbp": 79885735,
+    "revenueDisplayM": 79.9,
     "wageRevenuePct": 124.4,
-    "amortisationGbp": 51103555,
-    "amortisationDisplayM": 51.1,
+    "amortisationGbp": 52390820,
+    "amortisationDisplayM": 52.4,
     "squadBookValueGbp": null,
     "squadBookValueDisplayM": null,
     "priorStaffCostsDisplayM": 93.2,
-    "currencyNote": "Filed in EUR with DNCG (2024/25: revenue €93.4m, staff costs €116.1m, player amortisation €61.2m). Converted to GBP at the ECB 30 Dec 2026 reference rate (1 EUR = 0.83448 GBP).",
+    "currencyNote": "Converted at period-end rate, 30 Jun 2025 (ECB 0.8555).",
     "sources": [
       {
         "label": "Salary Sport: Rennes finances (from DNCG annual filings)",
@@ -55,33 +55,36 @@
     "figures": [
       {
         "metric": "staffCosts",
-        "displayM": 96.9,
+        "displayM": 99.3,
         "label": "Salary Sport: Rennes finances (from DNCG annual filings), 2024/25",
         "period": "2024/25",
         "kind": "club",
         "markers": "",
         "href": "https://salarysport.com/football/ligue-1/stade-rennais-fc/finances/",
-        "linkLabel": "Filed accounts"
+        "linkLabel": "Filed accounts",
+        "note": "converted at period-end rate, 30 Jun 2025"
       },
       {
         "metric": "revenue",
-        "displayM": 77.9,
+        "displayM": 79.9,
         "label": "Salary Sport: Rennes finances (from DNCG annual filings), 2024/25",
         "period": "2024/25",
         "kind": "club",
         "markers": "",
         "href": "https://salarysport.com/football/ligue-1/stade-rennais-fc/finances/",
-        "linkLabel": "Filed accounts"
+        "linkLabel": "Filed accounts",
+        "note": "converted at period-end rate, 30 Jun 2025"
       },
       {
         "metric": "amortisation",
-        "displayM": 51.1,
+        "displayM": 52.4,
         "label": "Salary Sport: Rennes finances (from DNCG annual filings), 2024/25",
         "period": "2024/25",
         "kind": "club",
         "markers": "",
         "href": "https://salarysport.com/football/ligue-1/stade-rennais-fc/finances/",
-        "linkLabel": "Filed accounts"
+        "linkLabel": "Filed accounts",
+        "note": "converted at period-end rate, 30 Jun 2025"
       }
     ]
   },
@@ -118,7 +121,7 @@
     {
       "season": "2024/25",
       "label": "24/25",
-      "staffCostsM": 96.9
+      "staffCostsM": 99.3
     }
   ],
   "wageTrendSource": {
@@ -145,18 +148,22 @@
         "contractSource": "salary_sport",
         "extensions": [],
         "detail": "Signed from RC Lens (2024/25 window) for £12m per Salary Sport transfers table."
-      }
+      },
+      "dob": "1994-04-25",
+      "wageBasis": "L'Équipe gross monthly",
+      "wageMarker": "none"
     },
     {
       "name": "Ludovic Blas",
       "pos": "ATT",
-      "age": 28,
+      "age": 29,
       "end": 2027,
       "src": {
         "ss": 75,
         "cap": 77
       },
-      "fee": null
+      "fee": null,
+      "dob": "1997-12-31"
     },
     {
       "name": "Sebastian Szymański",
@@ -166,18 +173,20 @@
       "src": {
         "ss": 73
       },
-      "fee": null
+      "fee": null,
+      "dob": "1999-05-10"
     },
     {
       "name": "Valentin Rongier",
       "pos": "MID",
-      "age": 31,
+      "age": 32,
       "end": 2028,
       "src": {
         "ss": 63,
         "cap": 68
       },
-      "fee": null
+      "fee": null,
+      "dob": "1994-12-07"
     },
     {
       "name": "Mahdi Camara",
@@ -188,7 +197,8 @@
         "ss": 47,
         "cap": 49
       },
-      "fee": null
+      "fee": null,
+      "dob": "1998-06-30"
     },
     {
       "name": "Esteban Lepaul",
@@ -207,17 +217,20 @@
         "contractSource": "salary_sport",
         "extensions": [],
         "detail": "Signed from Angers SCO (2025/26 window) for £11.6m per Salary Sport transfers table."
-      }
+      },
+      "dob": "2000-04-18"
     },
     {
       "name": "Boulaye Dia",
       "pos": "ATT",
-      "age": 29,
+      "age": 30,
       "end": 2028,
       "src": {
         "ss": 46
       },
-      "fee": null
+      "fee": null,
+      "dob": "1996-11-16",
+      "endUnverified": true
     },
     {
       "name": "Quentin Merlin",
@@ -236,7 +249,8 @@
         "contractSource": "salary_sport",
         "extensions": [],
         "detail": "Signed from Olympique de Marseille (2025/26 window) for £11.1m per Salary Sport transfers table."
-      }
+      },
+      "dob": "2002-05-16"
     },
     {
       "name": "Eliezer Mayenda",
@@ -248,13 +262,18 @@
       },
       "fee": {
         "amount": 18.9,
-        "start": "2026-07-01",
+        "start": "2026-07-05",
         "end": "2031-06-30",
         "source": "ss_l1_tr",
         "contractSource": "salary_sport",
         "extensions": [],
-        "detail": "Signed from Sunderland (2026/27 window) for £18.9m per Salary Sport transfers table."
-      }
+        "detail": "Signed from Sunderland (2026/27 window) for £18.9m per Salary Sport transfers table.",
+        "dealDateFx": {
+          "date": "2026-07-03",
+          "eur_gbp": 0.8572
+        }
+      },
+      "dob": "2005-05-08"
     },
     {
       "name": "Musa Al-Tamari",
@@ -264,7 +283,8 @@
       "src": {
         "ss": 35
       },
-      "fee": null
+      "fee": null,
+      "dob": "1997-06-10"
     },
     {
       "name": "Przemyslaw Frankowski",
@@ -275,7 +295,13 @@
         "ss": 34,
         "cap": 52
       },
-      "fee": null
+      "fee": null,
+      "dob": "1995-04-12",
+      "endUnverified": true,
+      "wageRange": {
+        "low": 34,
+        "high": 52
+      }
     },
     {
       "name": "Anthony Rouault",
@@ -294,7 +320,8 @@
         "contractSource": "salary_sport",
         "extensions": [],
         "detail": "Signed from VfB Stuttgart (2024/25 window) for £11.1m per Salary Sport transfers table."
-      }
+      },
+      "dob": "2001-05-29"
     },
     {
       "name": "Arnaud Nordin",
@@ -304,27 +331,31 @@
       "src": {
         "ss": 28
       },
-      "fee": null
+      "fee": null,
+      "dob": "1998-06-17"
     },
     {
       "name": "Adrien Thomasson",
       "pos": "MID",
-      "age": 32,
+      "age": 33,
       "end": 2029,
       "src": {
         "ss": 21
       },
-      "fee": null
+      "fee": null,
+      "dob": "1993-12-10"
     },
     {
       "name": "Charlie Cresswell",
       "pos": "DEF",
-      "age": 23,
+      "age": 24,
       "end": 2028,
       "src": {
         "ss": 19
       },
-      "fee": null
+      "fee": null,
+      "dob": "2002-08-17",
+      "endUnverified": true
     },
     {
       "name": "Djaoui Cissé",
@@ -335,7 +366,8 @@
         "ss": 19,
         "cap": 17
       },
-      "fee": null
+      "fee": null,
+      "dob": "2004-01-31"
     },
     {
       "name": "Abdelhamid Ait Boudlal",
@@ -346,7 +378,8 @@
         "ss": 14,
         "cap": 11
       },
-      "fee": null
+      "fee": null,
+      "dob": "2006-04-16"
     },
     {
       "name": "Bryan Reynolds",
@@ -356,7 +389,8 @@
       "src": {
         "ss": 7.5
       },
-      "fee": null
+      "fee": null,
+      "dob": "2001-06-28"
     },
     {
       "name": "Mahamadou Nagida",
@@ -367,7 +401,8 @@
         "ss": 5.8,
         "cap": 6.1
       },
-      "fee": null
+      "fee": null,
+      "dob": "2005-06-28"
     },
     {
       "name": "Nicolas Lemaître",
@@ -377,17 +412,19 @@
       "src": {
         "ss": 4.9
       },
-      "fee": null
+      "fee": null,
+      "dob": "1997-01-12"
     },
     {
       "name": "Issa Soumaré",
       "pos": "ATT",
-      "age": 25,
+      "age": 26,
       "end": 2030,
       "src": {
         "ss": 4.1
       },
-      "fee": null
+      "fee": null,
+      "dob": "2000-10-10"
     },
     {
       "name": "Elías Legendre",
@@ -397,7 +434,8 @@
       "src": {
         "ss": 2.9
       },
-      "fee": null
+      "fee": null,
+      "dob": "2008-04-22"
     },
     {
       "name": "Ayanda Sishuba",
@@ -407,7 +445,8 @@
       "src": {
         "ss": 1.5
       },
-      "fee": null
+      "fee": null,
+      "dob": "2005-02-02"
     }
   ]
 }
