@@ -217,6 +217,16 @@ main{position:relative;z-index:10;padding:28px 48px 72px;}
   color: var(--subtext);
   margin-top: 3px;
 }
+.card-uefa-rank {
+  position: relative;
+  z-index: 2;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--subtext);
+  margin-top: 4px;
+}
 .club-page-link{display:inline-block;margin:0 20px 12px;font-size:11px;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:var(--subtext2);text-decoration:none;}
 .club-page-link:hover{color:var(--green);}
 
@@ -315,6 +325,10 @@ footer{position:relative;z-index:10;border-top:1px solid var(--border);padding:2
   <button class="filter-btn" onclick="filterCards('green',this)">🟢 Free to Spend</button>
   <button class="filter-btn" onclick="filterCards('amber',this)">🟡 Limited</button>
   <button class="filter-btn" onclick="filterCards('red',this)">🔴 Must Sell</button>
+  <span class="filter-label">UEFA rank:</span>
+  <button class="filter-btn uefa-filter-btn" onclick="filterUefaRank('25',this)">Top 25</button>
+  <button class="filter-btn uefa-filter-btn" onclick="filterUefaRank('50',this)">Top 50</button>
+  <button class="filter-btn uefa-filter-btn active" onclick="filterUefaRank('all',this)">All</button>
   <input class="search-box" type="text" placeholder="Search club…" oninput="searchCards(this.value)"/>
 </div>
 
@@ -475,6 +489,42 @@ function badgeUrl(clubName, league) {
 }
 
 let homepageDirectory = null;
+let uefaCoefficients = { clubs: {} };
+const LEAGUE_SORT_ORDER = {
+  'premier-league': 1,
+  'la-liga': 2,
+  'serie-a': 3,
+  'bundesliga': 4,
+  'ligue-1': 5
+};
+
+function uefaEntry(slug) {
+  return (uefaCoefficients.clubs && uefaCoefficients.clubs[slug]) || null;
+}
+
+function clubUefaRank(club) {
+  const rank = Number(club && club.uefaRank);
+  return Number.isFinite(rank) && rank > 0 ? rank : null;
+}
+
+function uefaRankHtml(club) {
+  const rank = clubUefaRank(club);
+  if (!rank) return '';
+  return `<div class="card-uefa-rank">UEFA #${rank}</div>`;
+}
+
+function compareHomepageClubs(a, b) {
+  const ar = clubUefaRank(a);
+  const br = clubUefaRank(b);
+  const aRanked = ar !== null;
+  const bRanked = br !== null;
+  if (aRanked && bRanked && ar !== br) return ar - br;
+  if (aRanked !== bRanked) return aRanked ? -1 : 1;
+  const al = LEAGUE_SORT_ORDER[a.league] || 99;
+  const bl = LEAGUE_SORT_ORDER[b.league] || 99;
+  if (al !== bl) return al - bl;
+  return String(a.name || '').localeCompare(String(b.name || ''));
+}
 
 function clubPageSlug(clubName) {
   const raw = String(clubName || '')
@@ -571,6 +621,7 @@ async function loadAllData() {
   try {
     await loadCrestConfig();
     homepageDirectory = await loadDirectory();
+    uefaCoefficients = await fetch('/data/uefa-club-coefficients.json').then(r => r.ok ? r.json() : { clubs: {} }).catch(() => ({ clubs: {} }));
     // Parallel fetch — all four tables at once, plus X posts (soft-fails if table missing)
     const [psrRows, rumourRows, clubRows, xRows, financeSources] = await Promise.all([
       sbFetch('compliance_data',  `season=eq.${encodeURIComponent(DISPLAY_SEASON)}&select=*`),
@@ -625,6 +676,8 @@ async function loadAllData() {
         name:        listed.name,
         slug:        listed.slug,
         league:      listed.leagueSlug || listed.league || p.league,
+        uefaRank:    (uefaEntry(listed.slug) || {}).rank || null,
+        uefaPoints:  (uefaEntry(listed.slug) || {}).points || null,
         placeholder: !p.club_name,
         status:      p.status,
         statusLabel: p.status_label,
@@ -1009,7 +1062,8 @@ function renderCard(club, delay) {
       ${crestHtml(club.name, 52, club.slug || clubPageSlug(club.name))}
       <div style="position:relative;z-index:2;text-align:right">
         <div class="card-badge-name">${club.name}</div>
-        <div class="card-badge-sub">${leagueLabel} · ${SITE_SEASON}</div>
+        <div class="card-badge-sub">${leagueLabel}</div>
+        ${uefaRankHtml(club)}
       </div>
     </div>
     <a class="club-page-link" href="/clubs/${club.slug || clubPageSlug(club.name)}">Club page →</a>
@@ -1040,7 +1094,8 @@ function renderCard(club, delay) {
       ${crestHtml(club.name, 52, club.slug || clubPageSlug(club.name))}
       <div style="position:relative;z-index:2;text-align:right">
         <div class="card-badge-name">${club.name}</div>
-        <div class="card-badge-sub">${leagueLabel} · ${SITE_SEASON}</div>
+        <div class="card-badge-sub">${leagueLabel}</div>
+        ${uefaRankHtml(club)}
       </div>
     </div>
     <a class="club-page-link" href="/clubs/${club.slug || clubPageSlug(club.name)}">Club page →</a>
@@ -1056,7 +1111,7 @@ function renderCard(club, delay) {
       <div class="card-header">
         <div>
           <div class="club-name">${club.name}</div>
-          <div class="club-sub">Financial compliance figures · ${DISPLAY_SEASON}</div>
+          <div class="club-sub">${DISPLAY_SEASON} financials</div>
         </div>
         <div class="status-badge ${c}"><div class="sdot"></div>${club.statusLabel}</div>
       </div>
@@ -1095,12 +1150,19 @@ function renderAll(filtered) {
   document.getElementById('countNum').textContent = filtered.length;
 }
 
-let currentFilter='all', currentSearch='';
+let currentFilter='all', currentSearch='', currentUefaFilter='all';
 let wireActive = false;
 
 function filterCards(status,btn) {
   currentFilter=status;
-  document.querySelectorAll('.filter-btn').forEach(b=>b.classList.remove('active'));
+  document.querySelectorAll('.controls .filter-btn:not(.uefa-filter-btn)').forEach(b=>b.classList.remove('active'));
+  btn.classList.add('active');
+  applyFilters();
+}
+
+function filterUefaRank(limit, btn) {
+  currentUefaFilter = String(limit || 'all');
+  document.querySelectorAll('.uefa-filter-btn').forEach(b => b.classList.remove('active'));
   btn.classList.add('active');
   applyFilters();
 }
@@ -1153,9 +1215,17 @@ function searchCards(query) {
 }
 
 function applyFilters() {
-  let f = clubs;
+  let f = clubs.slice();
   if (currentFilter !== 'all') f = f.filter(c => c.status === currentFilter);
+  if (currentUefaFilter !== 'all') {
+    const maxRank = Number(currentUefaFilter);
+    f = f.filter(c => {
+      const rank = clubUefaRank(c);
+      return rank !== null && rank <= maxRank;
+    });
+  }
   if (currentSearch) f = f.filter(c => c.name.toLowerCase().includes(currentSearch));
+  f.sort(compareHomepageClubs);
   renderAll(f);
 }
 
