@@ -1,0 +1,177 @@
+{
+  "slug": "sc-freiburg",
+  "sourceFile": "sc-freiburg-2026-12-31.md",
+  "sourceDate": "2026-12-31",
+  "club": "SC Freiburg",
+  "academy": "Freiburger Fußballschule; U19 (U19 DFB-Nachwuchsliga) and SC Freiburg II / U23 (Regionalliga Südwest, fourth tier) (SC Freiburg U19 squad; Transfermarkt II)",
+  "reportDate": "31 December 2026",
+  "methodHref": "/academy-method.html",
+  "prospects": [
+    {
+      "name": "Théodore Pizarro",
+      "position": "GK",
+      "age": "18 (13/06/2008)",
+      "currentLevelText": "Freiburg II / U19",
+      "contract": "Not found",
+      "currentLevel": "2",
+      "ceiling": "2",
+      "readiness": "C",
+      "timeline": "Debut: 2028-29 or later. Squad player: not projected before 2029-30. Starter: not projected.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 2 · Tier C. Debut: 2028-29 or later. Squad player: not projected before 2029-30. Starter: not projected."
+    },
+    {
+      "name": "Emilio Schiertz",
+      "position": "CB",
+      "age": "18 (04/02/2008)",
+      "currentLevelText": "Freiburg II / U19",
+      "contract": "Not found",
+      "currentLevel": "2",
+      "ceiling": "2",
+      "readiness": "C",
+      "timeline": "Debut: 2028-29 or later. Squad player: not projected before 2029-30. Starter: not projected.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 2 · Tier C. Debut: 2028-29 or later. Squad player: not projected before 2029-30. Starter: not projected."
+    },
+    {
+      "name": "Elijah Oguguo",
+      "position": "RB",
+      "age": "19 (13/11/2007)",
+      "currentLevelText": "Freiburg II",
+      "contract": "To 30 June 2028 (Transfermarkt)",
+      "currentLevel": "2",
+      "ceiling": "2",
+      "readiness": "C",
+      "timeline": "Debut: 2028-29 or later. Squad player: not projected before 2029-30. Starter: not projected.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 2 · Tier C. Debut: 2028-29 or later. Squad player: not projected before 2029-30. Starter: not projected."
+    },
+    {
+      "name": "Tammo Schiertz",
+      "position": "DM",
+      "age": "18 (04/02/2008)",
+      "currentLevelText": "Freiburg II / U19",
+      "contract": "Not found",
+      "currentLevel": "2",
+      "ceiling": "2",
+      "readiness": "C",
+      "timeline": "Debut: 2028-29 or later. Squad player: not projected before 2029-30. Starter: not projected.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 2 · Tier C. Debut: 2028-29 or later. Squad player: not projected before 2029-30. Starter: not projected."
+    },
+    {
+      "name": "Rouven Tarnutzer",
+      "position": "CM",
+      "age": "19 (24/07/2007)",
+      "currentLevelText": "First-team squad; plays mostly for Freiburg II; 1 senior app",
+      "contract": "Extended April 2026, length not stated; unresolved: 2029 (Pitch & Purse club data) or 30 June 2027 (Fussball Europa, Transfermarkt)",
+      "currentLevel": "3",
+      "ceiling": "3",
+      "readiness": "B",
+      "timeline": "Debut: made. Regular squad player: 2027-28. Starter: 2029-30 or later.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier B. Debut: made. Regular squad player: 2027-28. Starter: 2029-30 or later."
+    },
+    {
+      "name": "Jannik Veit",
+      "position": "CM",
+      "age": "17 (09/09/2009)",
+      "currentLevelText": "Freiburg II / U19",
+      "contract": "Not found",
+      "currentLevel": "2",
+      "ceiling": "3",
+      "readiness": "C",
+      "timeline": "Debut: 2028-29. Regular squad player: 2029-30. Starter: not projected before 2030-31.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 3 · Tier C. Debut: 2028-29. Regular squad player: 2029-30. Starter: not projected before 2030-31."
+    },
+    {
+      "name": "Chrisdy Dianzenza",
+      "position": "AM",
+      "age": "17 (10/03/2009)",
+      "currentLevelText": "Freiburg II / U19",
+      "contract": "Not found",
+      "currentLevel": "2",
+      "ceiling": "3",
+      "readiness": "C",
+      "timeline": "Debut: 2028-29. Regular squad player: 2029-30 or later. Starter: not projected before 2030-31.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 3 · Tier C. Debut: 2028-29. Regular squad player: 2029-30 or later. Starter: not projected before 2030-31."
+    },
+    {
+      "name": "Mladen Mijajlovic",
+      "position": "AM",
+      "age": "18 (16/03/2008)",
+      "currentLevelText": "Freiburg II / U19",
+      "contract": "Not found",
+      "currentLevel": "2",
+      "ceiling": "2",
+      "readiness": "C",
+      "timeline": "Debut: 2028-29 or later. Squad player: not projected before 2029-30. Starter: not projected.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 2 · Tier C. Debut: 2028-29 or later. Squad player: not projected before 2029-30. Starter: not projected."
+    }
+  ],
+  "groups": [
+    {
+      "position": "Goalkeepers",
+      "prospects": [
+        "Théodore Pizarro"
+      ],
+      "note": null
+    },
+    {
+      "position": "Centre-backs",
+      "prospects": [
+        "Emilio Schiertz"
+      ],
+      "note": null
+    },
+    {
+      "position": "Full-backs",
+      "prospects": [
+        "Elijah Oguguo"
+      ],
+      "note": null
+    },
+    {
+      "position": "Defensive and central midfield",
+      "prospects": [
+        "Tammo Schiertz",
+        "Rouven Tarnutzer",
+        "Jannik Veit"
+      ],
+      "note": null
+    },
+    {
+      "position": "Attacking midfield and wings",
+      "prospects": [
+        "Chrisdy Dianzenza",
+        "Mladen Mijajlovic"
+      ],
+      "note": null
+    },
+    {
+      "position": "Strikers",
+      "prospects": [],
+      "note": "No strong prospect. No academy striker in Freiburg II or the U19 was found with senior exposure or reporting that marks him as a first-team prospect. Freiburg signed Keisuke Gotō (21) from Anderlecht in summer 2026 (90PLUS)."
+    }
+  ],
+  "pathway": [
+    {
+      "title": "Graduates and pathway players",
+      "items": [
+        "Bruno Ogbus (CB, 21, born 17 Dec 2005; joined from Grasshopper, January 2022, age 16). Fussball Europa lists 24 appearances in 2025-26 (18 Bundesliga, 5 Europa League, 1 cup) and 1 Conference League appearance in 2026-27, with most of his 2026-27 minutes for Freiburg II (Fussball Europa). Pathway history under rule 2. ntv reported on 3 December 2026 that he plans a loan in January (ntv). Pitch & Purse club data lists his contract to 2028 (Pitch & Purse).",
+        "Established academy players in the first team include Christian Günter, Matthias Ginter, Max Rosenfelder, Philipp Treu and Yannik Engelhardt. Eight former Fußballschule players were on the pitch in the Europa League final on 20 May 2026 (SC Freiburg, 16 Sep 2026)."
+      ]
+    },
+    {
+      "title": "Promote vs buy",
+      "items": [
+        "Academy record: the club says 73 former Fußballschule players have moved up to its professional squad in the 25 years since the academy opened, and that about ten former pupils a season have been in the squad on average. It ranked third among clubs in the five major European leagues for minutes played by club-trained players at the end of last season, behind only Athletic Bilbao and Real Sociedad. Nine current squad players went through the Fußballschule (SC Freiburg, 16 Sep 2026). The club names Rouven Tarnutzer and Karl Steinmann, now on loan at Hannover, as the latest to move up (same source).",
+        "Spending: 90PLUS, citing Transfermarkt as of 3 September 2026, reports €88.55m received and €43.50m spent, a balance of +€45.05m. Manzambi, a former academy player, was sold to Aston Villa for €60m, and Röhl for €25m. Tarnutzer and Steinmann are listed as internal promotions (90PLUS, 7 Sep 2026). Fussball Europa records a 2026/27 balance of +€43.6m as of 31 December 2026 (Fussball Europa)."
+      ]
+    },
+    {
+      "title": "How the head coach uses youth",
+      "items": [
+        "Tarnutzer was promoted to the first-team squad for 2026-27 (Wikipedia), but 20 Minuten reported on 11 December 2026 that he currently plays for the second team because the first-team squad is strong and everyone is fit (20 Minuten).",
+        "Jannik Veit trained with the first team at the summer camp in Schruns (Schwäbische, 22 Oct 2026).",
+        "Pathway verdict (Pitch & Purse assessment): Freiburg has one of the strongest promotion records in Europe by minutes given to club-trained players, and it sells academy players for large fees. The next wave is mostly in the second team and has had little senior football so far."
+      ]
+    }
+  ],
+  "parseIssues": []
+}

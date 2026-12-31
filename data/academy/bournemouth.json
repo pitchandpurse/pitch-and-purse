@@ -1,0 +1,96 @@
+{
+  "slug": "bournemouth",
+  "sourceFile": "bournemouth-2026-12-31.md",
+  "sourceDate": "2026-12-31",
+  "club": "AFC Bournemouth",
+  "academy": "Category One academy (awarded July 2026); development squad / U21s, first season in Premier League 2",
+  "reportDate": "31 December 2026",
+  "methodHref": "/academy-method.html",
+  "prospects": [
+    {
+      "name": "Harold William (joined from Charlton Athletic, age about 16)",
+      "position": "CB/CM",
+      "age": "19",
+      "currentLevelText": "Development squad; senior debut Dec 2026",
+      "contract": "New long-term deal May 2026; expiry not disclosed",
+      "currentLevel": "3",
+      "ceiling": "3",
+      "readiness": "B",
+      "timeline": "Debut: debuted 10 December 2026. Regular squad player: 2028-29. Starter: 2029-30 or later.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier B."
+    },
+    {
+      "name": "Charlie Stevens",
+      "position": "CM",
+      "age": "19",
+      "currentLevelText": "U21 captain",
+      "contract": "New pro deal Sept 2026; expiry not disclosed",
+      "currentLevel": "2",
+      "ceiling": "3",
+      "readiness": "B",
+      "timeline": "Debut: second half of 2026-27 (cup or Europe) to 2027-28. Regular squad player: 2028-29. Starter: 2029-30 or later.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 3 · Tier B."
+    },
+    {
+      "name": "Zac Christie",
+      "position": "CM",
+      "age": "16 (18/01/2010)",
+      "currentLevelText": "Academy; first-team pre-season",
+      "contract": "Not found",
+      "currentLevel": "1",
+      "ceiling": "3",
+      "readiness": "D",
+      "timeline": "Debut: 2028-29 or later.",
+      "estimate": "Pitch & Purse estimate: CL 1 · CE 3 · Tier D. Debut: 2028-29 or later."
+    }
+  ],
+  "groups": [
+    {
+      "position": "Centre-backs",
+      "prospects": [
+        "Harold William (joined from Charlton Athletic, age about 16)"
+      ],
+      "note": null
+    },
+    {
+      "position": "Defensive and central midfield",
+      "prospects": [
+        "Charlie Stevens",
+        "Zac Christie"
+      ],
+      "note": null
+    },
+    {
+      "position": "Other positions",
+      "prospects": [],
+      "note": "No strong prospect identified at goalkeeper, full-back, attacking midfield/wing or striker in the sources reviewed."
+    }
+  ],
+  "pathway": [
+    {
+      "title": "Graduates and pathway players",
+      "items": [
+        "Jaidon Anthony was described in October 2026 as \"the last homegrown player to break through and play for AFCB's first team\". He joined Brentford in summer 2026 (BUzz, 27 Oct 2026).",
+        "Ben Winterburn (DM, 22). Academy product. 7 senior Bournemouth appearances in total to the end of 2025-26, and 21 League Two appearances on loan at Barnet in 2025-26 (Wikipedia). 2026-27 status not confirmed. Contract to 30 June 2027 (FootballTransfers).",
+        "Remy Rees-Dottin (W, 20) made his debut in January 2025 and left for Čukarički in Serbia on 8 September 2026 (Wikipedia)."
+      ]
+    },
+    {
+      "title": "Promote vs buy",
+      "items": [
+        "Academy status: the academy was awarded Category One status in July 2026, \"just four years on from being in Category Three\" (BBC Sport, 16 Jul 2026). The U21s are playing in PL2 for the first time (BUzz).",
+        "Europe: Bournemouth could only name 21 players in its Europa League squad \"due to a lack of 'club trained' players\". Development squad players, including Remy Rees-Dottin, Harold William, Charlie Stevens and Zac Christie, were expected on the List B squad (Bournemouth Echo).",
+        "Spending: PSRwatch records 4 confirmed summer 2026 signings (£66.8m reported) and 5 sales (£9.6m disclosed), a reported-fee net spend of £57.2m (PSRwatch)."
+      ]
+    },
+    {
+      "title": "How the head coach uses youth",
+      "items": [
+        "Rose handed Harold William a senior debut in the European match against Viktoria Plzeň on 10 December 2026. Charlie Stevens was on the bench (All Football, citing BBC, 10 Dec 2026).",
+        "Stevens joined the first team for the 2026-27 pre-season camp in Austria (afcb.co.uk, 15 Sep 2026).",
+        "Pathway verdict (Pitch & Purse assessment): Bournemouth's academy is newly Category One and has produced few first-team players recently. The club buys in the market (£57.2m net in summer 2026), and its lack of club-trained players cost it four Europa League squad places. The pathway is opening, but it is early: the first academy debut of the season came in December."
+      ]
+    }
+  ],
+  "parseIssues": []
+}

@@ -1,0 +1,180 @@
+{
+  "slug": "manchester-united",
+  "sourceFile": "manchester-united-2026-12-31.md",
+  "sourceDate": "2026-12-31",
+  "club": "Manchester United FC",
+  "academy": "Carrington; U21s and U18s",
+  "reportDate": "31 December 2026",
+  "methodHref": "/academy-method.html",
+  "prospects": [
+    {
+      "name": "Fred Heath",
+      "position": "GK",
+      "age": "19 (25/09/2007)",
+      "currentLevelText": "U21",
+      "contract": "First pro deal Sept 2026; expiry not disclosed",
+      "currentLevel": "2",
+      "ceiling": "2",
+      "readiness": "C",
+      "timeline": "Debut: 2028-29 or later. Squad player: not projected before 2030. Starter: not projected.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 2 · Tier C. Debut: 2028-29 or later. Squad player: not projected before 2030. Starter: not projected."
+    },
+    {
+      "name": "Dan Armer",
+      "position": "CB",
+      "age": "19 (22/10/2007)",
+      "currentLevelText": "U21; senior bench four times",
+      "contract": "Not found",
+      "currentLevel": "2",
+      "ceiling": "3",
+      "readiness": "B",
+      "timeline": "Debut: second half of 2026-27 (cup) or 2027-28. Regular squad player: 2028-29. Starter: 2029-30 or later. Maguire, Martínez and Shaw are all out of contract in 2027 (Football-Contracts).",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 3 · Tier B."
+    },
+    {
+      "name": "Harry Amass (joined from Watford, age 16)",
+      "position": "LB",
+      "age": "19 (16/03/2007)",
+      "currentLevelText": "U21; 2 Champions League apps; January exit reported",
+      "contract": "To 2027 (reported, Football-Contracts)",
+      "currentLevel": "3",
+      "ceiling": "3",
+      "readiness": "B",
+      "timeline": "Debut: already debuted (16 March 2025). Regular squad player: 2027-28, if he stays. Starter: 2028-29 or later. His future at United is uncertain.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier B."
+    },
+    {
+      "name": "Jaydan Kamason",
+      "position": "RB",
+      "age": "20 (08/12/2006)",
+      "currentLevelText": "U21",
+      "contract": "To 30 June 2028 (Transfermarkt)",
+      "currentLevel": "2",
+      "ceiling": "3",
+      "readiness": "B",
+      "timeline": "Debut: 2027. Regular squad player: 2028-29. Starter: 2029-30 or later.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 3 · Tier B."
+    },
+    {
+      "name": "Jim Thwaites",
+      "position": "DM/CM",
+      "age": "19 (20/12/2007)",
+      "currentLevelText": "U21; in a Champions League squad",
+      "contract": "Not found",
+      "currentLevel": "2",
+      "ceiling": "3",
+      "readiness": "B",
+      "timeline": "Debut: 2027. Regular squad player: 2028-29. Starter: 2029-30 or later.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 3 · Tier B."
+    },
+    {
+      "name": "Jack Fletcher (joined from Man City, age 16)",
+      "position": "AM/CM",
+      "age": "19 (19/03/2007)",
+      "currentLevelText": "Senior debutant; 2026-27 status not confirmed",
+      "contract": "To 30 June 2027 (Transfermarkt)",
+      "currentLevel": "3",
+      "ceiling": "3",
+      "readiness": "B",
+      "timeline": "Debut: already debuted. Regular squad player: 2027-28 to 2028-29. Starter: not projected before 2029-30.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier B."
+    },
+    {
+      "name": "Jaume Camacho",
+      "position": "AM",
+      "age": "17",
+      "currentLevelText": "U18",
+      "contract": "Not found",
+      "currentLevel": "1",
+      "ceiling": "4",
+      "readiness": "C",
+      "timeline": "Debut: 2027 (cup) to 2027-28. Regular squad player: 2029-30. Starter: 2030-31 or later.",
+      "estimate": "Pitch & Purse estimate: CL 1 · CE 4 · Tier C."
+    },
+    {
+      "name": "Karim Cassim (joined from Man City, age 16)",
+      "position": "CM",
+      "age": "16",
+      "currentLevelText": "Academy",
+      "contract": "Not found",
+      "currentLevel": "1",
+      "ceiling": "3",
+      "readiness": "D",
+      "timeline": "Debut: 2028-29 or later.",
+      "estimate": "Pitch & Purse estimate: CL 1 · CE 3 · Tier D. Debut: 2028-29 or later."
+    }
+  ],
+  "groups": [
+    {
+      "position": "Goalkeepers",
+      "prospects": [
+        "Fred Heath"
+      ],
+      "note": null
+    },
+    {
+      "position": "Centre-backs",
+      "prospects": [
+        "Dan Armer"
+      ],
+      "note": null
+    },
+    {
+      "position": "Full-backs",
+      "prospects": [
+        "Harry Amass (joined from Watford, age 16)",
+        "Jaydan Kamason"
+      ],
+      "note": null
+    },
+    {
+      "position": "Defensive and central midfield",
+      "prospects": [
+        "Jim Thwaites",
+        "Karim Cassim (joined from Man City, age 16)"
+      ],
+      "note": null
+    },
+    {
+      "position": "Attacking midfield and wings",
+      "prospects": [
+        "Jack Fletcher (joined from Man City, age 16)",
+        "Jaume Camacho"
+      ],
+      "note": null
+    },
+    {
+      "position": "Strikers",
+      "prospects": [],
+      "note": "No strong prospect identified close to the first team in the sources reviewed."
+    }
+  ],
+  "pathway": [
+    {
+      "title": "Graduates and pathway players",
+      "items": [
+        "Kobbie Mainoo (CM). An academy graduate in the first-team squad, contracted to 2031 (Football-Contracts; Pitch & Purse). Pathway history.",
+        "Shea Lacey (W/AM, 19). Born 14 April 2007. He has 17 senior appearances in total, including 13 in 2026-27 (7 league, 1 EFL Cup, 5 Champions League), as of 27 December 2026 (Wikipedia). That is past the 10-appearance threshold, so under rule 2 he is pathway history. He scored on his first senior start, in the Carabao Cup against Brighton on 16 September 2026 (Wikipedia).",
+        "Tyler Fletcher (CM, 19). Born 19 March 2007. Joined from Manchester City in July 2023, aged 16, with his twin brother Jack. He has 4 senior appearances in total as of 30 December 2026 (Wikipedia). United in Focus says he was \"United's only graduate in 2026, becoming the 258th academy player to achieve that milestone\" (United in Focus, 29 Dec 2026). U21 boss Adam Lawrence said Fletcher \"has been with the first team 95 per cent from the start of pre-season to now\" and \"would feel like a first-team player\" (Manchester Evening News, 17 Dec 2026). He is below 10 appearances, but on this reporting he is treated as pathway history under rule 2's \"clearly in the first-team squad\" clause.",
+        "JJ Gabriel (AM, 16) walked out on United in September 2026 and has a verbal agreement to join Real Madrid (BBC Sport, 17 Nov 2026). He is not listed as a prospect."
+      ]
+    },
+    {
+      "title": "Promote vs buy",
+      "items": [
+        "Spending: PSRwatch records 4 confirmed summer 2026 signings (£145m reported) and 5 sales (£47.4m disclosed), a reported-fee net spend of £98.1m (PSRwatch).",
+        "Youth form: United in Focus says that although United are struggling in the league, \"the U21s and U18s have been a silver lining\", and that the youth teams \"have completely outshone the first team\" (United in Focus).",
+        "Contracts: Fred Heath, Will Murdock and Dante Plunkett signed professional contracts in September 2026, announced by the club (Sports Mole, 16 Sep 2026)."
+      ]
+    },
+    {
+      "title": "How the head coach uses youth",
+      "items": [
+        "United in Focus says Pochettino \"trusts youngsters, having done so in the majority of his previous jobs\", and that some academy prospects could debut in 2027 (United in Focus).",
+        "Pochettino invited Jaume Camacho to his first training session as head coach, and selected Jim Thwaites in a Champions League squad against RB Leipzig (United in Focus).",
+        "Pathway verdict (Pitch & Purse assessment): United have a long record of producing first-team players, and Mainoo and Lacey show the route is still open. But only one academy player made a debut in 2026 (Tyler Fletcher), the club spent £98.1m net in summer 2026, and results are poor (15th). The next wave is close to the first team but has not yet broken through."
+      ]
+    }
+  ],
+  "parseIssues": []
+}

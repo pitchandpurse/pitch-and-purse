@@ -1,0 +1,233 @@
+{
+  "slug": "bayer-leverkusen",
+  "sourceFile": "bayer-leverkusen-2026-12-31.md",
+  "sourceDate": "2026-12-31",
+  "club": "Bayer 04 Leverkusen",
+  "academy": "Bayer 04 Nachwuchsleistungszentrum; U19 (U19 DFB-Nachwuchsliga). No II team identified in 2026-27",
+  "reportDate": "31 December 2026",
+  "methodHref": "/academy-method.html",
+  "prospects": [
+    {
+      "name": "Simeon Rapsch (joined from Viktoria Köln, age 16)",
+      "position": "GK",
+      "age": "18 (09/02/2008)",
+      "currentLevelText": "U19",
+      "contract": "To 30 June 2029 (club)",
+      "currentLevel": "2",
+      "ceiling": "2",
+      "readiness": "C",
+      "timeline": "Debut: 2028-29 or later. Squad player: not projected before 2029-30, most likely as a back-up. Starter: not projected.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 2 · Tier C. Debut: 2028-29 or later. Squad player: not projected before 2029-30, most likely as a back-up. Starter: not projected."
+    },
+    {
+      "name": "Noah Probst",
+      "position": "CB",
+      "age": "17 (07/05/2009)",
+      "currentLevelText": "U19",
+      "contract": "To 30 June 2028 (Transfermarkt)",
+      "currentLevel": "2",
+      "ceiling": "2",
+      "readiness": "C",
+      "timeline": "Debut: 2028-29 or later. Squad player: not projected before 2029-30.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 2 · Tier C. Debut: 2028-29 or later. Squad player: not projected before 2029-30."
+    },
+    {
+      "name": "Issa Traoré (joined from Djoliba AC, age 17)",
+      "position": "CB",
+      "age": "18-19",
+      "currentLevelText": "Loan, AS Trenčín; injured until recently",
+      "contract": "To 2029 (Pitch & Purse club data)",
+      "currentLevel": "2",
+      "ceiling": "2",
+      "readiness": "C",
+      "timeline": "Leverkusen debut: 2028-29 or later. Squad player: not projected before 2029-30.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 2 · Tier C. Leverkusen debut: 2028-29 or later. Squad player: not projected before 2029-30."
+    },
+    {
+      "name": "Nebe-Sirak Domnic",
+      "position": "RB",
+      "age": "18 (16/11/2008)",
+      "currentLevelText": "U19",
+      "contract": "Not found",
+      "currentLevel": "2",
+      "ceiling": "2",
+      "readiness": "C",
+      "timeline": "Debut: 2027-28 or later. Squad player: not projected before 2029-30.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 2 · Tier C. Debut: 2027-28 or later. Squad player: not projected before 2029-30."
+    },
+    {
+      "name": "Kennet Eichhorn (joined from Hertha BSC, age 16)",
+      "position": "DM/CM",
+      "age": "17 (27/07/2009)",
+      "currentLevelText": "First-team training; U19 friendlies",
+      "contract": "To 2031 (Kicker)",
+      "currentLevel": "3",
+      "ceiling": "5",
+      "readiness": "B",
+      "timeline": "CL 3 reflects his senior second-tier minutes for Hertha, not Leverkusen minutes. Leverkusen debut: second half of 2026-27, in line with Bild's reported February target. Regular squad player: 2027-28. Starter: 2028-29 to 2029-30.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 5 · Tier B. CL 3 reflects his senior second-tier minutes for Hertha, not Leverkusen minutes."
+    },
+    {
+      "name": "Francis Onyeka",
+      "position": "AM",
+      "age": "19 (29/04/2007)",
+      "currentLevelText": "Loan, SV Elversberg (Bundesliga)",
+      "contract": "To 30 June 2032 (club)",
+      "currentLevel": "4",
+      "ceiling": "4",
+      "readiness": "B",
+      "timeline": "Leverkusen debut: already debuted (29 October 2024). Regular squad player at Leverkusen: 2027-28, if he returns from loan. Starter: 2028-29.",
+      "estimate": "Pitch & Purse estimate: CL 4 · CE 4 · Tier B."
+    },
+    {
+      "name": "Jeremiah Mensah",
+      "position": "AM",
+      "age": "18 (21/02/2008)",
+      "currentLevelText": "Loan, Roda JC (Eerste Divisie)",
+      "contract": "To 30 June 2031 (club)",
+      "currentLevel": "3",
+      "ceiling": "3",
+      "readiness": "B",
+      "timeline": "Leverkusen debut: already debuted (15 August 2025). Regular squad player: 2028-29. Starter: 2029-30 or later.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier B."
+    },
+    {
+      "name": "Gabriel Minutillo",
+      "position": "AM",
+      "age": "16 (13/01/2010)",
+      "currentLevelText": "U19",
+      "contract": "Long-term deal, expiry not stated (club)",
+      "currentLevel": "2",
+      "ceiling": "3",
+      "readiness": "D",
+      "timeline": "Debut: 2028-29 or later. Squad player: not projected before 2029-30.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 3 · Tier D. Debut: 2028-29 or later. Squad player: not projected before 2029-30."
+    },
+    {
+      "name": "Dustin Buck (joined from FC Augsburg, age 17)",
+      "position": "W",
+      "age": "18 (23/04/2008)",
+      "currentLevelText": "U19",
+      "contract": "To 30 June 2028 (Transfermarkt)",
+      "currentLevel": "2",
+      "ceiling": "3",
+      "readiness": "C",
+      "timeline": "Debut: 2027-28 (cup). Squad player: 2029-30 or later.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 3 · Tier C. Debut: 2027-28 (cup). Squad player: 2029-30 or later."
+    },
+    {
+      "name": "Clinton Wilson (joined from Schalke 04, age 18)",
+      "position": "W",
+      "age": "18",
+      "currentLevelText": "U19",
+      "contract": "Not found",
+      "currentLevel": "2",
+      "ceiling": "2",
+      "readiness": "C",
+      "timeline": "Debut: 2028-29 or later.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 2 · Tier C. Debut: 2028-29 or later."
+    },
+    {
+      "name": "Aleksa Damjanović (joined from Red Star Belgrade, age 17)",
+      "position": "ST",
+      "age": "18 (04/12/2008)",
+      "currentLevelText": "U19",
+      "contract": "To 30 June 2029 (Transfermarkt)",
+      "currentLevel": "2",
+      "ceiling": "4",
+      "readiness": "C",
+      "timeline": "His Red Star senior games were in Serbia, before he joined. Leverkusen debut: 2027-28. Regular squad player: 2028-29 to 2029-30. Starter: 2029-30 or later.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 4 · Tier C. His Red Star senior games were in Serbia, before he joined."
+    },
+    {
+      "name": "N'Djicoura Bomba (joined from CS Bamako, age 18)",
+      "position": "ST",
+      "age": "18 (12/03/2008)",
+      "currentLevelText": "Injured (groin)",
+      "contract": "To 2030 (Pitch & Purse club data)",
+      "currentLevel": "2",
+      "ceiling": "3",
+      "readiness": "C",
+      "timeline": "Debut: 2027-28 or later. Squad player: not projected before 2029-30.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 3 · Tier C. Debut: 2027-28 or later. Squad player: not projected before 2029-30."
+    }
+  ],
+  "groups": [
+    {
+      "position": "Goalkeepers",
+      "prospects": [
+        "Simeon Rapsch (joined from Viktoria Köln, age 16)"
+      ],
+      "note": null
+    },
+    {
+      "position": "Centre-backs",
+      "prospects": [
+        "Noah Probst",
+        "Issa Traoré (joined from Djoliba AC, age 17)"
+      ],
+      "note": null
+    },
+    {
+      "position": "Full-backs",
+      "prospects": [
+        "Nebe-Sirak Domnic"
+      ],
+      "note": null
+    },
+    {
+      "position": "Defensive and central midfield",
+      "prospects": [
+        "Kennet Eichhorn (joined from Hertha BSC, age 16)"
+      ],
+      "note": null
+    },
+    {
+      "position": "Attacking midfield and wings",
+      "prospects": [
+        "Francis Onyeka",
+        "Jeremiah Mensah",
+        "Gabriel Minutillo",
+        "Dustin Buck (joined from FC Augsburg, age 17)",
+        "Clinton Wilson (joined from Schalke 04, age 18)"
+      ],
+      "note": null
+    },
+    {
+      "position": "Strikers",
+      "prospects": [
+        "Aleksa Damjanović (joined from Red Star Belgrade, age 17)",
+        "N'Djicoura Bomba (joined from CS Bamako, age 18)"
+      ],
+      "note": null
+    }
+  ],
+  "pathway": [
+    {
+      "title": "Graduates and pathway players",
+      "items": [
+        "Montrell Culbreath (RWB, 19). Born 29 August 2007. Joined the Leverkusen academy from Kaiserslautern in 2023, aged 15. Debuted on 20 December 2025, scoring in a 3-1 win at RB Leipzig. 19 senior appearances in total, including 3 in 2026-27 (1 Bundesliga, 2 Europa League), as of 13 December 2026 (Wikipedia). The club's youth review says he is \"inzwischen längst fester Bestandteil des Lizenzkaders\" (by now long a fixed part of the licensed squad) (Bayer04.de). Pathway history under rule 2, on both the 10-appearance threshold and the first-team-squad clause.",
+        "Francis Onyeka (AM, 19) is an academy product, but he has only 2 senior Leverkusen appearances and is on loan (Wikipedia). He stays on the prospects list."
+      ]
+    },
+    {
+      "title": "Promote vs buy",
+      "items": [
+        "Spending: 90PLUS, citing Transfermarkt data as of 3 September 2026, records €157.00m spent and €119.85m received in summer 2026, a balance of −€37.15m, the highest spend in the Bundesliga (90PLUS, 6 Sep 2026). Fussball Europa records €160.5m spent and €125.0m received for 2026/27 as of 31 December 2026 (Fussball Europa).",
+        "Young signings: summer arrivals included Kennet Eichhorn (16, Hertha BSC, €9.00m), Aleksa Damjanović (Red Star) and Ndjicoura Bomba (CS Bamako) (90PLUS).",
+        "Loans: academy players out on loan in 2026-27 include Francis Onyeka (Elversberg), Jeremiah Mensah (Roda JC), Farid Alfa-Ruprecht (Hertha BSC) and Issa Traoré (Trenčín) (Sportschau, 1 Sep 2026; Bayer04.de).",
+        "U19 form: the U19s finished the preliminary round top of group G with 33 of 36 points and the best defence in the group (13 goals conceded in 12 games). They reached the Youth League knockout phase for the first time in 2025-26, losing 3-2 to Villarreal (Bayer04.de)."
+      ]
+    },
+    {
+      "title": "How the head coach uses youth",
+      "items": [
+        "Culbreath has 3 senior appearances in 2026-27 under Martínez (Wikipedia).",
+        "On Eichhorn, sporting director Simon Rolfes said: \"Wir sehen Kennet auf einem sehr guten Weg\" (we see Kennet on a very good path), and that the youngster should mature over years into a key player rather than be thrown in too soon (Bild, 23 Dec 2026).",
+        "Martínez previously worked in Barcelona's La Masia academy, where he helped develop Gavi, Xavi Simons and Ansu Fati, according to the club (Bayer04.de).",
+        "Pathway verdict (Pitch & Purse assessment): Leverkusen have a productive academy: Culbreath has broken into the first team, Onyeka is playing regularly in the Bundesliga on loan, and the U19s are top of their group. But the club is the league's biggest spender and buys young talent from elsewhere (Eichhorn, Damjanović, Bomba), so academy players mostly develop through loans."
+      ]
+    }
+  ],
+  "parseIssues": []
+}

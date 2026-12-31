@@ -1,0 +1,167 @@
+{
+  "slug": "napoli",
+  "sourceFile": "napoli-2026-12-31.md",
+  "sourceDate": "2026-12-31",
+  "club": "SSC Napoli",
+  "academy": "Napoli youth sector; Primavera, coached by Antonio Nocerino, playing in Primavera 2 and the UEFA Youth League (MondoNapoli, citing SSC Napoli, 7 Dec 2026; SpazioNapoli, 30 Dec 2026)",
+  "reportDate": "31 December 2026",
+  "methodHref": "/academy-method.html",
+  "prospects": [
+    {
+      "name": "Claudio Pugliese",
+      "position": "GK",
+      "age": "18 (15/04/2008)",
+      "currentLevelText": "Primavera; Champions League List B",
+      "contract": "Not found",
+      "currentLevel": "2",
+      "ceiling": "3",
+      "readiness": "B",
+      "timeline": "Debut: 2027-28 or later, most likely in a cup.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 3 · Tier B. Debut: 2027-28 or later, most likely in a cup."
+    },
+    {
+      "name": "David Spinelli",
+      "position": "GK",
+      "age": "18 (28/04/2008)",
+      "currentLevelText": "Primavera; Champions League List B",
+      "contract": "Not found",
+      "currentLevel": "2",
+      "ceiling": "2",
+      "readiness": "C",
+      "timeline": "Debut: 2028-29 or later.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 2 · Tier C. Debut: 2028-29 or later."
+    },
+    {
+      "name": "Claudio Lieto",
+      "position": "CB",
+      "age": "18 (22/01/2008)",
+      "currentLevelText": "Primavera; first-team bench",
+      "contract": "To 30 June 2027 (Transfermarkt); renewal to 2031 reported as talks only",
+      "currentLevel": "2",
+      "ceiling": "3",
+      "readiness": "B",
+      "timeline": "Debut: 2027-28. Squad player: 2028-29 to 2029-30.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 3 · Tier B. Debut: 2027-28. Squad player: 2028-29 to 2029-30."
+    },
+    {
+      "name": "Mykyta Melnyk",
+      "position": "RB",
+      "age": "18 (08/01/2008)",
+      "currentLevelText": "Primavera; called up to first team",
+      "contract": "Not found",
+      "currentLevel": "2",
+      "ceiling": "2",
+      "readiness": "C",
+      "timeline": "Debut: 2028-29 or later.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 2 · Tier C. Debut: 2028-29 or later."
+    },
+    {
+      "name": "Andrea Chiummariello",
+      "position": "CM",
+      "age": "18 (DOB conflict, see below)",
+      "currentLevelText": "Primavera; Champions League List B",
+      "contract": "First pro contract June 2026; expiry not found",
+      "currentLevel": "2",
+      "ceiling": "3",
+      "readiness": "B",
+      "timeline": "Debut: 2027-28. Squad player: 2029-30 or later.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 3 · Tier B. Debut: 2027-28. Squad player: 2029-30 or later."
+    },
+    {
+      "name": "Francisco Baridó (joined from Juventus, age 17)",
+      "position": "AM",
+      "age": "18 (01/01/2008)",
+      "currentLevelText": "Primavera 2 / Youth League; first-team call-up",
+      "contract": "To 30 June 2031 (Transfermarkt)",
+      "currentLevel": "2",
+      "ceiling": "3",
+      "readiness": "B",
+      "timeline": "Debut: 2027-28. Squad player: 2029-30 or later.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 3 · Tier B. Debut: 2027-28. Squad player: 2029-30 or later."
+    },
+    {
+      "name": "Milton Pereyra (joined from Boca Juniors, age 17)",
+      "position": "ST",
+      "age": "18 (13/05/2008)",
+      "currentLevelText": "Primavera 2 / Youth League; Serie A call-ups",
+      "contract": "To 30 June 2028, plus option (DAZN)",
+      "currentLevel": "2",
+      "ceiling": "4",
+      "readiness": "B",
+      "timeline": "Debut: 2026-27 (late season) or 2027-28. Regular squad player: 2028-29. Starter: 2029-30 or later.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 4 · Tier B."
+    }
+  ],
+  "groups": [
+    {
+      "position": "Goalkeepers",
+      "prospects": [
+        "Claudio Pugliese",
+        "David Spinelli"
+      ],
+      "note": null
+    },
+    {
+      "position": "Centre-backs",
+      "prospects": [
+        "Claudio Lieto"
+      ],
+      "note": null
+    },
+    {
+      "position": "Full-backs",
+      "prospects": [
+        "Mykyta Melnyk"
+      ],
+      "note": null
+    },
+    {
+      "position": "Defensive and central midfield",
+      "prospects": [
+        "Andrea Chiummariello"
+      ],
+      "note": null
+    },
+    {
+      "position": "Attacking midfield and wings",
+      "prospects": [
+        "Francisco Baridó (joined from Juventus, age 17)"
+      ],
+      "note": null
+    },
+    {
+      "position": "Strikers",
+      "prospects": [
+        "Milton Pereyra (joined from Boca Juniors, age 17)"
+      ],
+      "note": null
+    }
+  ],
+  "pathway": [
+    {
+      "title": "Graduates and pathway players",
+      "items": [
+        "Antonio Vergara (AM, 23). Napoli academy product from 2014 to 2022 (Wikipedia). 10 senior appearances and 1 goal in 2026-27 (Wikipedia, 2026-27 Napoli season). He has reached 10 senior appearances this season, so he is treated as pathway history rather than a prospect.",
+        "Luca Marianucci (CB, 22) is in the first-team squad, but he is an Empoli academy product, not a Napoli academy graduate (Wikipedia). He is not counted in Napoli's pathway history.",
+        "No current Primavera player has a senior Napoli appearance recorded in the sources reviewed. Several have been called up or named on the bench."
+      ]
+    },
+    {
+      "title": "Promote vs buy",
+      "items": [
+        "Spending: Napoli spent €71.2m in summer 2026, with a net balance of -€17.4m. The figure was inflated by redemption clauses, with only Favasuli and Badiashile actually added in the summer window (All Football, citing TuttoMercatoWeb, 21 Dec 2026).",
+        "Youth contracts: from 1 January 2027 Napoli can offer minors in its youth sector professional contracts of up to five seasons, up from three, with a limit of five such new contracts per season (MondoNapoli, citing SSC Napoli, 30 Dec 2026).",
+        "Recruitment: the club has brought in young players from abroad, including Milton Pereyra from Boca Juniors and Francisco Baridó from Juventus."
+      ]
+    },
+    {
+      "title": "How the head coach uses youth",
+      "items": [
+        "Allegri took six Primavera players to Juventus on 31 October 2026: goalkeeper Pugliese, centre-back Lieto, full-back Melnyk, midfielder Chiummariello, attacking midfielder Baridó and striker Pereyra (TuttoNapoli, 31 Oct 2026).",
+        "Radio Marte reported that Pugliese, Spinelli, Lieto and Chiummariello were added to the Champions League List B squad, and that Lieto was the only defensive substitute available for one match because seven first-team defenders were injured or not listed (Radio Marte, 4 Nov 2026).",
+        "Pathway verdict (Pitch & Purse assessment): Napoli's academy is producing players who reach the first-team bench, but the clearest recent academy graduate in the senior squad is Vergara, who returned after loans. The Primavera group is close to the first team without having debuted."
+      ]
+    }
+  ],
+  "parseIssues": []
+}

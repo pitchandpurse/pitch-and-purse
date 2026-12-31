@@ -1,0 +1,192 @@
+{
+  "slug": "real-sociedad",
+  "sourceFile": "real-sociedad-2026-12-31.md",
+  "sourceDate": "2026-12-31",
+  "club": "Real Sociedad de Fútbol",
+  "academy": "Zubieta; Sanse / Real Sociedad B (Segunda División, per Marca); Real Sociedad C",
+  "reportDate": "31 December 2026",
+  "methodHref": "/academy-method.html",
+  "prospects": [
+    {
+      "name": "Aitor Fraga",
+      "position": "GK",
+      "age": "23 (09/03/2003)",
+      "currentLevelText": "Sanse",
+      "contract": "To 30 June 2029 (Transfermarkt)",
+      "currentLevel": "2",
+      "ceiling": "2",
+      "readiness": "C",
+      "timeline": "Debut: 2027-28 or later. Squad player: not projected. Álex Remiro is out of contract in 2027, but Unai Marrero (contract to 2030) is the other first-team keeper (Pitch & Purse).",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 2 · Tier C. Debut: 2027-28 or later. Squad player: not projected. Álex Remiro is out of contract in 2027, but Unai Marrero (contract to 2030) is the other first-team keeper (Pitch & Purse)."
+    },
+    {
+      "name": "Luken Beitia",
+      "position": "CB",
+      "age": "22",
+      "currentLevelText": "Sanse; senior minutes",
+      "contract": "Not found",
+      "currentLevel": "3",
+      "ceiling": "2",
+      "readiness": "B",
+      "timeline": "Squad player: 2027-28 to 2028-29. Starter: not projected.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 2 · Tier B. Squad player: 2027-28 to 2028-29. Starter: not projected."
+    },
+    {
+      "name": "Jon Garro",
+      "position": "RB",
+      "age": "21 (10/06/2005)",
+      "currentLevelText": "Sanse",
+      "contract": "To 30 June 2028 (Transfermarkt)",
+      "currentLevel": "2",
+      "ceiling": "2",
+      "readiness": "C",
+      "timeline": "Debut: 2027-28 or later. Squad player: not projected before 2029-30.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 2 · Tier C. Debut: 2027-28 or later. Squad player: not projected before 2029-30."
+    },
+    {
+      "name": "Ibai Aguirre",
+      "position": "CM",
+      "age": "19 (10/01/2007)",
+      "currentLevelText": "Sanse; senior debutant",
+      "contract": "To 30 June 2031 (Transfermarkt)",
+      "currentLevel": "3",
+      "ceiling": "3",
+      "readiness": "A",
+      "timeline": "Debut: debuted 4 April 2026. Regular squad player: 2027-28 to 2028-29. Starter: 2029-30 or later.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier A."
+    },
+    {
+      "name": "Gorka Gorosabel",
+      "position": "CM",
+      "age": "20 (13/05/2006)",
+      "currentLevelText": "Sanse",
+      "contract": "To 30 June 2029 (Transfermarkt)",
+      "currentLevel": "2",
+      "ceiling": "2",
+      "readiness": "C",
+      "timeline": "Debut: 2027-28 (cup). Squad player: not projected before 2029-30.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 2 · Tier C. Debut: 2027-28 (cup). Squad player: not projected before 2029-30."
+    },
+    {
+      "name": "Dani Díaz",
+      "position": "W",
+      "age": "20 (22/06/2006)",
+      "currentLevelText": "Sanse; senior minutes",
+      "contract": "To 30 June 2029 (Transfermarkt)",
+      "currentLevel": "3",
+      "ceiling": "3",
+      "readiness": "A",
+      "timeline": "Debut: already debuted (season not confirmed). Regular squad player: 2027-28. Starter: 2028-29 to 2029-30.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier A."
+    },
+    {
+      "name": "Álex Marchal (joined from Txantrea, age 14)",
+      "position": "W",
+      "age": "18",
+      "currentLevelText": "Sanse; senior debutant",
+      "contract": "To end of 2028-29 (club, via AS)",
+      "currentLevel": "3",
+      "ceiling": "3",
+      "readiness": "A",
+      "timeline": "Debut: debuted 21 August 2026. Regular squad player: 2028-29. Starter: 2029-30 or later.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier A."
+    },
+    {
+      "name": "Lander Astiazaran",
+      "position": "W",
+      "age": "20 (07/04/2006)",
+      "currentLevelText": "Sanse; senior debutant",
+      "contract": "To 30 June 2029 (Transfermarkt)",
+      "currentLevel": "3",
+      "ceiling": "3",
+      "readiness": "B",
+      "timeline": "Debut: already debuted in 2025-26. Regular squad player: 2027-28 to 2028-29. Starter: 2029-30 or later.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier B."
+    },
+    {
+      "name": "Gorka Carrera",
+      "position": "ST",
+      "age": "21 (15/05/2005)",
+      "currentLevelText": "Sanse; senior debutant",
+      "contract": "To 30 June 2031 (Transfermarkt)",
+      "currentLevel": "2",
+      "ceiling": "3",
+      "readiness": "C",
+      "timeline": "Debut: already debuted in 2025-26. Regular squad player: 2028-29 to 2029-30. Starter: not projected.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier C. Debut: already debuted in 2025-26. Regular squad player: 2028-29 to 2029-30. Starter: not projected."
+    }
+  ],
+  "groups": [
+    {
+      "position": "Goalkeepers",
+      "prospects": [
+        "Aitor Fraga"
+      ],
+      "note": null
+    },
+    {
+      "position": "Centre-backs",
+      "prospects": [
+        "Luken Beitia"
+      ],
+      "note": null
+    },
+    {
+      "position": "Full-backs",
+      "prospects": [
+        "Jon Garro"
+      ],
+      "note": null
+    },
+    {
+      "position": "Defensive and central midfield",
+      "prospects": [
+        "Ibai Aguirre",
+        "Gorka Gorosabel"
+      ],
+      "note": null
+    },
+    {
+      "position": "Attacking midfield and wings",
+      "prospects": [
+        "Dani Díaz",
+        "Álex Marchal (joined from Txantrea, age 14)",
+        "Lander Astiazaran"
+      ],
+      "note": null
+    },
+    {
+      "position": "Strikers",
+      "prospects": [
+        "Gorka Carrera"
+      ],
+      "note": null
+    }
+  ],
+  "pathway": [
+    {
+      "title": "Graduates and pathway players",
+      "items": [
+        "Mikel Oyarzabal, Igor Zubeldia, Ander Barrenetxea, Jon Pacheco and Beñat Turrientes came through Real Sociedad's youth setup and are in the first-team squad (Pitch & Purse; Wikipedia: Oyarzabal, Zubeldia, Barrenetxea, Pacheco, Turrientes). Jon Gorrotxategi and Unai Marrero also came through the youth setup (Wikipedia: Gorrotxategi; Wikipedia: Marrero). Pathway history.",
+        "Job Ochieng (ST, 23). Debuted on 7 February 2026 against Elche and was promoted to the first team in summer 2026 with number 12 (AS, 26 Dec 2026). Contract verified to 2030: Real Sociedad renewed him on 7 December 2026 (MARCA, 7 Dec 2026; Mundo Deportivo, 7 Dec 2026; AS, 7 Dec 2026; Transfermarkt). Naming note: Pitch & Purse lists him as Job Nguono (Pitch & Purse); his full name is Job Nguono Ochieng, and Nguono is his middle name. Job Ochieng is the name commonly used (Wikipedia; Transfermarkt). Pathway history as a first-team squad member.",
+        "Academy sales: El Diario Vasco reports record income of €204m in 2025-26 excluding European competition money, driven by €82.3m from player sales, especially Zubimendi. Other clubs still owe Real Sociedad €111m for past sales of its players, including Arsenal for Zubimendi (€38.4m) and Merino (€18.6m) (El Diario Vasco, 17 Dec 2026)."
+      ]
+    },
+    {
+      "title": "Promote vs buy",
+      "items": [
+        "Spending: Real Sociedad made only two first-team signings at the end of the summer 2026 window: Mamadou Sarr on loan from Chelsea and Héctor Fort from Barcelona (AS, 24 Dec 2026).",
+        "Budget: spending of €156.7m is budgeted for 2026-27, with staff costs down from €95.6m to €86.9m (El Diario Vasco)."
+      ]
+    },
+    {
+      "title": "How the manager uses youth",
+      "items": [
+        "AS reports that Matarazzo has given official first-team debuts to four Sanse players: Ochieng, Ibai Aguirre (4 April 2026), Álex Marchal (21 August 2026) and Álex Lebarbier (2 December 2026). He has also given minutes to Sanse players who had debuted earlier, such as Dani Díaz and Luken Beitia (AS, 26 Dec 2026).",
+        "Matarazzo is often seen watching the Sanse, and last pre-season he took up to a dozen B-team players (AS).",
+        "Pathway verdict (Pitch & Purse assessment): Real Sociedad has one of La Liga's strongest academy pathways. Many first-team players came through Zubieta, the Sanse play in the second tier, academy sales fund the club, and Matarazzo keeps promoting B-team players. Summer 2026 buying was limited to two signings."
+      ]
+    }
+  ],
+  "parseIssues": []
+}

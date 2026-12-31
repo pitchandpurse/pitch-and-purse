@@ -1,0 +1,165 @@
+{
+  "slug": "lens",
+  "sourceFile": "lens-2026-12-31.md",
+  "sourceDate": "2026-12-31",
+  "club": "Racing Club de Lens",
+  "academy": "Centre de formation de La Gaillette; U19 in Championnat National U19, Group A; the \"groupe Élite\" reserve is not entered in regional leagues and plays the Challenge Espoirs instead (Lensois.com, 24 Dec 2026)",
+  "reportDate": "31 December 2026",
+  "methodHref": "/academy-method.html",
+  "prospects": [
+    {
+      "name": "Ilan Jourdren (joined from Montpellier, age 16)",
+      "position": "GK",
+      "age": "18 (17/07/2008)",
+      "currentLevelText": "U19 / groupe Élite",
+      "contract": "Pro contract to 2029",
+      "currentLevel": "2",
+      "ceiling": "3",
+      "readiness": "C",
+      "timeline": "Debut: 2027-28 (cup). Squad player: 2028-29 as back-up. Starter: not projected while Risser is first choice.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 3 · Tier C. Debut: 2027-28 (cup). Squad player: 2028-29 as back-up. Starter: not projected while Risser is first choice."
+    },
+    {
+      "name": "Souleymane Sagnan",
+      "position": "CB",
+      "age": "21 (06/05/2005)",
+      "currentLevelText": "First-team squad, 4 apps in 2026-27",
+      "contract": "To June 2030 (extended 16 Jul 2026)",
+      "currentLevel": "3",
+      "ceiling": "3",
+      "readiness": "A",
+      "timeline": "Debut: debuted 22 August 2026. Regular squad player: 2027-28. Starter: 2028-29, depending on Ganiou's future.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier A."
+    },
+    {
+      "name": "Mezian Mesloub",
+      "position": "AM",
+      "age": "17 (08/11/2009)",
+      "currentLevelText": "First-team squad, 6 apps in 2026-27 as of 17 Oct",
+      "contract": "First pro deal signed 20 Jul 2026; Transfermarkt lists 30/06/2030",
+      "currentLevel": "3",
+      "ceiling": "4",
+      "readiness": "A",
+      "timeline": "Debut: debuted 8 May 2026. Regular squad player: 2027-28. Starter: 2028-29.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 4 · Tier A."
+    },
+    {
+      "name": "Naël Manoir",
+      "position": "ST",
+      "age": "17 (08/09/2009)",
+      "currentLevelText": "U19",
+      "contract": "Not found",
+      "currentLevel": "2",
+      "ceiling": "3",
+      "readiness": "C",
+      "timeline": "Debut: 2027-28 or later. Squad player: 2029-30 or later.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 3 · Tier C. Debut: 2027-28 or later. Squad player: 2029-30 or later."
+    },
+    {
+      "name": "Ilyes Grini",
+      "position": "ST",
+      "age": "17 (03/08/2009)",
+      "currentLevelText": "U19",
+      "contract": "Not found",
+      "currentLevel": "2",
+      "ceiling": "2",
+      "readiness": "C",
+      "timeline": "for both. Debut: not projected before 2027-28.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 2 · Tier C for both. Debut: not projected before 2027-28."
+    },
+    {
+      "name": "Giovan Errichiello",
+      "position": "ST",
+      "age": "18 (07/03/2008)",
+      "currentLevelText": "U19",
+      "contract": "Not found",
+      "currentLevel": "2",
+      "ceiling": "2",
+      "readiness": "C",
+      "timeline": "for both. Debut: not projected before 2027-28.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 2 · Tier C for both. Debut: not projected before 2027-28."
+    },
+    {
+      "name": "Jaheden Rocolat",
+      "position": "ST",
+      "age": "18 (11/11/2008)",
+      "currentLevelText": "U19",
+      "contract": "To 30/06/2028 (Transfermarkt)",
+      "currentLevel": "2",
+      "ceiling": "2",
+      "readiness": "C",
+      "timeline": "Debut: not projected before 2027-28.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 2 · Tier C. Debut: not projected before 2027-28."
+    }
+  ],
+  "groups": [
+    {
+      "position": "Goalkeepers",
+      "prospects": [
+        "Ilan Jourdren (joined from Montpellier, age 16)"
+      ],
+      "note": null
+    },
+    {
+      "position": "Centre-backs",
+      "prospects": [
+        "Souleymane Sagnan"
+      ],
+      "note": null
+    },
+    {
+      "position": "Full-backs",
+      "prospects": [],
+      "note": "No strong prospect identified. Kyllian Antonio, the academy full-back with senior minutes, has 20 senior appearances and is pathway history (Wikipedia)."
+    },
+    {
+      "position": "Defensive and central midfield",
+      "prospects": [],
+      "note": "No strong prospect identified with reported first-team prospects. Andrija Bulatović is a senior signing from Budućnost, not an academy player."
+    },
+    {
+      "position": "Attacking midfield and wingers",
+      "prospects": [
+        "Mezian Mesloub"
+      ],
+      "note": null
+    },
+    {
+      "position": "Strikers",
+      "prospects": [
+        "Naël Manoir",
+        "Ilyes Grini",
+        "Giovan Errichiello",
+        "Jaheden Rocolat"
+      ],
+      "note": null
+    }
+  ],
+  "pathway": [
+    {
+      "title": "Graduates and pathway players",
+      "items": [
+        "Ismaëlo Ganiou (CB, 21). Academy product, contracted to 2030. He told La Voix des Sports, \"je suis là, je ne pars pas\" (I'm here, I'm not leaving), amid reported interest from Milan (DailyMercato, 28 Dec 2026). Lensois.com names him among the academy players representing Lens in the first team (Lensois.com, 24 Dec 2026). Pathway history.",
+        "Kyllian Antonio (DF, 18). Born 4 January 2008. Joined Lens in June 2023, aged 15, from US Torcy via Clairefontaine. Debuted on 30 March 2025. 20 senior appearances in his Lens career, including 10 in 2026-27 as of 24 October 2026 (Wikipedia). Pathway history under rule 2.",
+        "Robin Risser (GK, 21) is the established goalkeeper, contracted to 2030 according to Pitch & Purse club data. He was signed from Strasbourg, so he is not a Lens academy graduate.",
+        "Nidal Čelik (CB, 20) joined from Sarajevo in February 2025, aged 18, and is a first-team player contracted to June 2029 (Wikipedia). He is a recruit, not an academy prospect."
+      ]
+    },
+    {
+      "title": "Promote vs buy",
+      "items": [
+        "Lensois.com's 2026 academy review says the U19s returned to national level after a season in the regional league, and that Lens played the Youth League for the second time in its history (Lensois.com, 24 Dec 2026).",
+        "Youth results: the U19s are 5th in National U19 with 24 points after 15 games, with 37 goals scored. Top scorers: Naël Manoir (7), Ilyes Grini (6) and Giovan Errichiello (6). The Youth League side finished 9th in the league phase and plays Flora Tallinn in the round of 16 in February (Lensois.com, 29 Dec 2026)."
+      ]
+    },
+    {
+      "title": "How the manager uses youth",
+      "items": [
+        "Lensois.com lists Ganiou, Sagnan, Antonio and Mesloub as academy players who have represented the first team (Lensois.com, 24 Dec 2026).",
+        "Mesloub made his Champions League debut on 10 September 2026 and became, at 16 years and 306 days, the youngest player in Lens history to play in the competition (Wikipedia).",
+        "Pathway verdict (Pitch & Purse assessment): Lens are using academy players in the first team this season. Antonio and Ganiou are established, and Mesloub and Sagnan have senior minutes. The academy has also returned to national U19 level and reached the Youth League knockout phase."
+      ]
+    }
+  ],
+  "parseIssues": []
+}

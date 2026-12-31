@@ -1,0 +1,184 @@
+{
+  "slug": "manchester-city",
+  "sourceFile": "manchester-city-2026-12-31.md",
+  "sourceDate": "2026-12-31",
+  "club": "Manchester City FC",
+  "academy": "City Football Academy; Elite Development Squad (EDS, U21)",
+  "reportDate": "31 December 2026",
+  "methodHref": "/academy-method.html",
+  "prospects": [
+    {
+      "name": "Oliver Whatmuff",
+      "position": "GK",
+      "age": "19 (06/11/2007)",
+      "currentLevelText": "Loan, Stockport County (League One)",
+      "contract": "Pro deal Aug 2025 (Wikipedia); expiry not found",
+      "currentLevel": "3",
+      "ceiling": "3",
+      "readiness": "B",
+      "timeline": "City debut: 2027-28 (cup), after further loans. Regular squad player: 2028-29 to 2029-30, most likely as a back-up. Starter: 2030 or later, if at all. Donnarumma's future is uncertain (Manchester Evening News).",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier B."
+    },
+    {
+      "name": "Kian Noble",
+      "position": "CB",
+      "age": "19 (26/02/2007)",
+      "currentLevelText": "EDS",
+      "contract": "To 30 June 2027 (Transfermarkt)",
+      "currentLevel": "2",
+      "ceiling": "2",
+      "readiness": "C",
+      "timeline": "Debut: 2027-28 or later. Squad player: not projected before 2029-30. Starter: not projected.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 2 · Tier C. Debut: 2027-28 or later. Squad player: not projected before 2029-30. Starter: not projected."
+    },
+    {
+      "name": "Christian McFarlane",
+      "position": "LB",
+      "age": "19",
+      "currentLevelText": "Loan, Leicester City (League One)",
+      "contract": "Not found",
+      "currentLevel": "3",
+      "ceiling": "2",
+      "readiness": "C",
+      "timeline": "City debut: 2027-28 or later. Squad player: not projected before 2029-30.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 2 · Tier C. City debut: 2027-28 or later. Squad player: not projected before 2029-30."
+    },
+    {
+      "name": "Floyd Samba",
+      "position": "CM",
+      "age": "17 (15/01/2009)",
+      "currentLevelText": "First-team squad; cup and Champions League minutes",
+      "contract": "To 30 June 2029 (Transfermarkt)",
+      "currentLevel": "3",
+      "ceiling": "4",
+      "readiness": "A",
+      "timeline": "Debut: debuted 17 September 2026. Regular squad player: 2027-28. Starter: 2028-29 to 2029-30.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 4 · Tier A."
+    },
+    {
+      "name": "Harrison Miles",
+      "position": "CM",
+      "age": "18 (28/07/2008)",
+      "currentLevelText": "EDS",
+      "contract": "Not found",
+      "currentLevel": "2",
+      "ceiling": "2",
+      "readiness": "C",
+      "timeline": "Debut: 2027-28 (cup). Squad player: not projected before 2029-30.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 2 · Tier C. Debut: 2027-28 (cup). Squad player: not projected before 2029-30."
+    },
+    {
+      "name": "Dexter Oliver (joined from Tottenham academy, age 16-17)",
+      "position": "AM",
+      "age": "18",
+      "currentLevelText": "U18/EDS; senior cup debut",
+      "contract": "Not found",
+      "currentLevel": "3",
+      "ceiling": "3",
+      "readiness": "A",
+      "timeline": "Debut: debuted 15 December 2026. Regular squad player: 2028-29. Starter: 2029-30 or later.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier A."
+    },
+    {
+      "name": "Teddie Lamb",
+      "position": "W",
+      "age": "17",
+      "currentLevelText": "EDS / U18",
+      "contract": "Not found",
+      "currentLevel": "2",
+      "ceiling": "3",
+      "readiness": "C",
+      "timeline": "Debut: 2027-28. Squad player: 2029-30 or later.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 3 · Tier C. Debut: 2027-28. Squad player: 2029-30 or later."
+    },
+    {
+      "name": "Divine Mukasa (former West Ham player; age when he joined City not confirmed)",
+      "position": "AM",
+      "age": "19",
+      "currentLevelText": "Loan, West Ham (Championship)",
+      "contract": "Not found",
+      "currentLevel": "4",
+      "ceiling": "3",
+      "readiness": "B",
+      "timeline": "City debut or return: 2027-28. Squad player: 2028-29.",
+      "estimate": "Pitch & Purse estimate: CL 4 · CE 3 · Tier B. City debut or return: 2027-28. Squad player: 2028-29."
+    }
+  ],
+  "groups": [
+    {
+      "position": "Goalkeepers",
+      "prospects": [
+        "Oliver Whatmuff"
+      ],
+      "note": null
+    },
+    {
+      "position": "Centre-backs",
+      "prospects": [
+        "Kian Noble"
+      ],
+      "note": null
+    },
+    {
+      "position": "Full-backs",
+      "prospects": [
+        "Christian McFarlane"
+      ],
+      "note": null
+    },
+    {
+      "position": "Defensive and central midfield",
+      "prospects": [
+        "Floyd Samba",
+        "Harrison Miles"
+      ],
+      "note": null
+    },
+    {
+      "position": "Attacking midfield and wings",
+      "prospects": [
+        "Dexter Oliver (joined from Tottenham academy, age 16-17)",
+        "Teddie Lamb",
+        "Divine Mukasa (former West Ham player; age when he joined City not confirmed)"
+      ],
+      "note": null
+    },
+    {
+      "position": "Strikers",
+      "prospects": [],
+      "note": "No strong prospect identified among the EDS players reviewed. Kylan Midwood (born 7 March 2008) scored in the PL2 win over West Brom (Manchester Evening News). Divin Mubama (21) is on loan at Southampton (mancity.com)."
+    }
+  ],
+  "pathway": [
+    {
+      "title": "Graduates and pathway players",
+      "items": [
+        "Nico O'Reilly (LB/CM, 21). Won the Premier League academy graduate of the year award for 2025-26, having featured 51 times that season and scored nine goals, including a double in the Carabao Cup final against Arsenal. He has three England caps (BBC Sport, 13 May 2026). Contract to 2030 (Football-Contracts). Pathway history.",
+        "Phil Foden (26) and Rico Lewis (21) are established academy graduates in the first-team squad (Pitch & Purse). Pathway history.",
+        "Over the summer, three EDS players moved into Maresca's first team: Kaden Braithwaite, Ryan McAidoo and Floyd Samba. The club says all three \"have all been mainstays in the side\" (mancity.com, 22 Dec 2026).",
+        "McAidoo has 9 senior appearances for City in total: 2 in 2025-26 and 7 in 2026-27, as of 15 December (Wikipedia). He is one short of the 10-appearance threshold, but the club describes him as a first-team mainstay, so under rule 2 he is treated as pathway history.",
+        "Braithwaite (CB, 18). Debuted on 24 September 2024. He has 4 senior appearances in total as of 20 October 2026, including 3 in 2026-27 (1 league, 1 EFL Cup, 1 Champions League) (Wikipedia). He is below the 10-appearance threshold, but the club says he and the other two promoted players \"have all been mainstays in the side\" (mancity.com). On that basis he is treated as pathway history under rule 2's \"clearly in the first-team squad\" clause. This is a judgment call: if later reporting shows he is mostly with the EDS, he should move back to the prospects list.",
+        "Samba debuted on 17 September 2026 and has no league appearances recorded (Wikipedia). He stays in the prospects list, but he is close to the first team."
+      ]
+    },
+    {
+      "title": "Promote vs buy",
+      "items": [
+        "Spending: PSRwatch records 9 confirmed summer 2026 signings (£442m reported) and 10 sales (£283m), a reported-fee net spend of £159m (PSRwatch).",
+        "Loans: 11 academy players were out on loan in 2026-27, including Oliver Whatmuff (Stockport), Divine Mukasa (West Ham), Stephen Mfuni (Coventry), Jaden Heskey (Sheffield Wednesday) and Christian McFarlane (Leicester) (mancity.com, 3 Sep 2026).",
+        "EDS form: the EDS are on a seven-game winning run heading into 2027, with wins over Arsenal, Barcelona and Napoli, and have qualified for the UEFA Youth League knockouts (mancity.com)."
+      ]
+    },
+    {
+      "title": "How the manager uses youth",
+      "items": [
+        "Maresca promoted Samba, McAidoo and Braithwaite into the first team (mancity.com).",
+        "On McAidoo, Maresca said: \"Since day one he is that kind of winger I love… But he is young, and today you have to go slowly with young players.\" The Manchester Evening News says he has been \"drip-feeding McAidoo into matches\" (Manchester Evening News, 28 Nov 2026).",
+        "On Samba, Maresca said: \"we have to go slowly, slowly. Hopefully we can give him more chances.\" (BBC Sport, 17 Sep 2026)",
+        "Dexter Oliver became the latest debutant, in the Carabao Cup on 15 December 2026 (mancity.com).",
+        "Pathway verdict (Pitch & Purse assessment): City produce first-team players (O'Reilly, Foden, Lewis) and are giving teenagers cup and European minutes under Maresca. But the club is a very heavy buyer (£159m net in summer 2026), so most prospects will need loans to play senior football."
+      ]
+    }
+  ],
+  "parseIssues": []
+}

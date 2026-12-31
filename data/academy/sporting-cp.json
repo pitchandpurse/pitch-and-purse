@@ -1,0 +1,236 @@
+{
+  "slug": "sporting-cp",
+  "sourceFile": "sporting-cp-2026-12-31.md",
+  "sourceDate": "2026-12-31",
+  "club": "Sporting Clube de Portugal (Sporting CP)",
+  "academy": "Academia Cristiano Ronaldo, Alcochete; Sporting B (Liga Portugal 2); Sporting U23 (Liga Revelação / Liga Next Gen); U19s (UEFA Youth League)",
+  "reportDate": "31 December 2026",
+  "methodHref": "/academy-method.html",
+  "prospects": [
+    {
+      "name": "Guilherme Pires",
+      "position": "GK",
+      "age": "21 (19/04/2005)",
+      "currentLevelText": "Sporting B / U23",
+      "contract": "To June 2030 (club announcement via A Bola)",
+      "currentLevel": "3",
+      "ceiling": "2",
+      "readiness": "C",
+      "timeline": "Debut: 2027-28 (cup), if at all. Regular squad player: 2028-29 or later, most likely as a back-up. Rui Silva (to 2028), Kaique Pereira and Diego Callai are the senior keepers (Transfermarkt). Starter: not projected.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 2 · Tier C."
+    },
+    {
+      "name": "Rafael Mota",
+      "position": "CB",
+      "age": "19 (07/02/2007)",
+      "currentLevelText": "Sporting B",
+      "contract": "To 30 June 2028 (Transfermarkt)",
+      "currentLevel": "3",
+      "ceiling": "2",
+      "readiness": "C",
+      "timeline": "Debut: 2027-28 or later. Squad player: not projected before 2029-30. Starter: not projected. Felicíssimo's rise at centre-back shows the route, but Mota has no reported first-team exposure.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 2 · Tier C. Debut: 2027-28 or later. Squad player: not projected before 2029-30. Starter: not projected. Felicíssimo's rise at centre-back shows the route, but Mota has no reported first-team exposure."
+    },
+    {
+      "name": "Diego Coxi",
+      "position": "CB",
+      "age": "18 (31/07/2008)",
+      "currentLevelText": "U19 / Youth League; some B games",
+      "contract": "To 30 June 2028 (Transfermarkt)",
+      "currentLevel": "2",
+      "ceiling": "2",
+      "readiness": "C",
+      "timeline": "Debut: 2028-29 or later.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 2 · Tier C. Debut: 2028-29 or later."
+    },
+    {
+      "name": "Rodrigo Dias",
+      "position": "LB",
+      "age": "21 (12/07/2005)",
+      "currentLevelText": "Sporting B; first-team squad",
+      "contract": "To 2028 (A Bola)",
+      "currentLevel": "3",
+      "ceiling": "3",
+      "readiness": "A",
+      "timeline": "Debut: already debuted (started on 8 August 2026). Regular squad player: 2027-28, as back-up left-back. Starter: 2028-29 or later, depending on Maxi Araújo's future.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier A."
+    },
+    {
+      "name": "Salvador Blopa",
+      "position": "RB/LB/W",
+      "age": "19 (13/06/2007)",
+      "currentLevelText": "Sporting B; first-team starts",
+      "contract": "To 2030, €80m clause (club)",
+      "currentLevel": "3",
+      "ceiling": "3",
+      "readiness": "A",
+      "timeline": "Debut: debuted 28 October 2025. Regular squad player: 2027-28. Starter: 2028-29 to 2029-30.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier A."
+    },
+    {
+      "name": "João Rijo (joined from Benfica, age 13)",
+      "position": "LB",
+      "age": "17 (10/02/2009)",
+      "currentLevelText": "U19 / U23 / Youth League",
+      "contract": "To 30 June 2029 (Transfermarkt)",
+      "currentLevel": "2",
+      "ceiling": "3",
+      "readiness": "C",
+      "timeline": "Debut: 2027-28 (cup). Regular squad player: 2028-29 to 2029-30. Starter: 2029-30 or later.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 3 · Tier C."
+    },
+    {
+      "name": "Moncef Zekri (joined from KV Mechelen, age 17)",
+      "position": "LB",
+      "age": "18 (20/09/2008)",
+      "currentLevelText": "First-team squad list; B and U19 games",
+      "contract": "To 2031, €80m clause (A Bola)",
+      "currentLevel": "3",
+      "ceiling": "4",
+      "readiness": "B",
+      "timeline": "Debut: 2026-27 (late season) or 2027-28. Regular squad player: 2027-28 to 2028-29. Starter: 2028-29 or later.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 4 · Tier B."
+    },
+    {
+      "name": "Rafael Camacho",
+      "position": "CM",
+      "age": "19 (28/03/2007)",
+      "currentLevelText": "U23 / Sporting B",
+      "contract": "Unresolved: 30 June 2029 (Transfermarkt Sporting B squad) or June 2027 (zerozero, Transfermarkt player profile)",
+      "currentLevel": "2",
+      "ceiling": "2",
+      "readiness": "C",
+      "timeline": "Debut: 2027-28 or later. Squad player: not projected before 2029-30.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 2 · Tier C. Debut: 2027-28 or later. Squad player: not projected before 2029-30."
+    },
+    {
+      "name": "Rodrigo Rodrigues (joined from Gil Vicente, age 18)",
+      "position": "W",
+      "age": "19 (06/12/2007)",
+      "currentLevelText": "Sporting B",
+      "contract": "To 30 June 2030 (Transfermarkt)",
+      "currentLevel": "3",
+      "ceiling": "3",
+      "readiness": "B",
+      "timeline": "Sporting debut: 2027-28 (cup). Regular squad player: 2028-29. Starter: not projected before 2029-30.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier B."
+    },
+    {
+      "name": "Mauro Couto (joined from Paços de Ferreira, age 18)",
+      "position": "W",
+      "age": "21 (15/11/2005)",
+      "currentLevelText": "Sporting B",
+      "contract": "To 30 June 2029 (Transfermarkt)",
+      "currentLevel": "3",
+      "ceiling": "2",
+      "readiness": "B",
+      "timeline": "Squad player: 2027-28 or later. A loan to a Primeira Liga club is a plausible next step.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 2 · Tier B. Squad player: 2027-28 or later. A loan to a Primeira Liga club is a plausible next step."
+    },
+    {
+      "name": "José Maria Mendes",
+      "position": "ST",
+      "age": "18 (14/01/2008)",
+      "currentLevelText": "U19 / Youth League / U23",
+      "contract": "Ends June 2027 (Leonino.pt); Transfermarkt 30/06/2027",
+      "currentLevel": "2",
+      "ceiling": "3",
+      "readiness": "C",
+      "timeline": "Debut: 2027-28 (cup), if he renews. Regular squad player: 2028-29 to 2029-30. Starter: 2029-30 or later. Contract risk: renewal not yet reported.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 3 · Tier C."
+    },
+    {
+      "name": "Gabriel Silva",
+      "position": "ST",
+      "age": "19 (09/04/2007)",
+      "currentLevelText": "Sporting B",
+      "contract": "To June 2030, €45m clause (zerozero)",
+      "currentLevel": "3",
+      "ceiling": "3",
+      "readiness": "C",
+      "timeline": "Debut: 2027-28 (cup). Squad player: 2028-29 to 2029-30. Starter: not projected before 2030.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier C. Debut: 2027-28 (cup). Squad player: 2028-29 to 2029-30. Starter: not projected before 2030."
+    }
+  ],
+  "groups": [
+    {
+      "position": "Goalkeepers",
+      "prospects": [
+        "Guilherme Pires"
+      ],
+      "note": null
+    },
+    {
+      "position": "Centre-backs",
+      "prospects": [
+        "Rafael Mota",
+        "Diego Coxi"
+      ],
+      "note": null
+    },
+    {
+      "position": "Full-backs",
+      "prospects": [
+        "Rodrigo Dias",
+        "Salvador Blopa",
+        "João Rijo (joined from Benfica, age 13)",
+        "Moncef Zekri (joined from KV Mechelen, age 17)"
+      ],
+      "note": null
+    },
+    {
+      "position": "Defensive and central midfield",
+      "prospects": [
+        "Rafael Camacho"
+      ],
+      "note": null
+    },
+    {
+      "position": "Attacking midfield and wings",
+      "prospects": [
+        "Rodrigo Rodrigues (joined from Gil Vicente, age 18)",
+        "Mauro Couto (joined from Paços de Ferreira, age 18)"
+      ],
+      "note": null
+    },
+    {
+      "position": "Strikers",
+      "prospects": [
+        "José Maria Mendes",
+        "Gabriel Silva"
+      ],
+      "note": null
+    }
+  ],
+  "pathway": [
+    {
+      "title": "Graduates and pathway players",
+      "items": [
+        "Flávio Gonçalves (W/AM, 19). Born 30 May 2007. Joined Sporting in 2019 from Rio Ave. Wikipedia lists 10 Primeira Liga appearances and 3 goals for the first team as of 17 October 2026, and he extended his contract to 2030 in July 2025 (Wikipedia). He started at left wing against Estoril on 22 December 2026 (Maisfutebol). Pathway history under rule 2 (10 senior league appearances).",
+        "Eduardo Felicíssimo (CB/DM, 19). Born 8 January 2007. Debuted for the first team on 23 February 2026 and had seven first-team appearances by the end of 2025-26 (Maisfutebol, 29 Dec 2025). A Bola's ratings of the 3-1 derby defeat at Benfica on 29 December 2026 say that at 19 he \"assume papel principal no centro da defesa leonina\" (takes a leading role in the centre of Sporting's defence), and that Fonseca picked him out as one of Sporting's best (A Bola, 30 Dec 2026). Renewed to 2030 with an €80m release clause (Maisfutebol). Pathway history: clearly in the first-team squad.",
+        "João Simões (CM/AM, 19). Born 6 January 2007. Joined Sporting in 2018 from Portimonense. Debuted in 2024-25 and scored in the Champions League against Bayern Munich in 2025-26. In 2026-27 he has come off the bench against Braga, Marítimo (Taça da Liga), Casa Pia, Shakhtar Donetsk and Porto, and started against Marítimo on 4 December before going off injured (Portuguese Wikipedia). Transfermarkt lists him in the first-team squad, contract to 30 June 2030 (Transfermarkt). Pathway history: clearly in the first-team squad.",
+        "Rafael Nel (ST, 21). Leonino.pt, citing A Bola, says he is third in the first-team striker hierarchy behind Luis Suárez and Ioannidis, played four first-team games in 2026-27 (2 goals, 2 assists) after 11 in 2025-26, and that Sporting will not let him leave in January. Contract to June 2029, €60m release clause (Leonino.pt, 31 Dec 2026). Pathway history: clearly in the first-team squad."
+      ]
+    },
+    {
+      "title": "Promote vs buy",
+      "items": [
+        "Spending and sales: Sporting's own summer 2026 report says the club spent close to €65m on signings and received more than €171m from sales. The biggest sale was captain Morten Hjulmand (€50m, Atlético Madrid), followed by Francisco Trincão (€45m, Al Ahli) and Ousmane Diomande (€40m, Nottingham Forest) (Flashscore.pt).",
+        "Young recruits: the same report lists Catarino Pascoal (from Atlético CP, €0.35m), Moncef Zekri (from KV Mechelen, €1m plus bonuses, contract to June 2031) and Modou Henriques (from Gil Vicente, €0.35m) (Flashscore.pt). Rodrigo Rodrigues (18) joined from Gil Vicente in July 2026 and was assigned to the B team (A Bola, 7 Jul 2026).",
+        "B team: Sporting B beat Benfica B 2-0 on 30 December 2026 and lead Liga Portugal 2 with 32 points after 16 games (Diário do Distrito, 31 Dec 2026).",
+        "Youth League: the U19s finished the Youth League league phase 23rd with 8 points from 6 games (2 wins, 2 draws, 2 defeats) (Wiki Sporting).",
+        "European list: Bola na Rede's indicative List B for Sporting named Rodrigo Dias, João Simões, Flávio Gonçalves and Rafael Nel (Bola na Rede)."
+      ]
+    },
+    {
+      "title": "How the manager uses youth",
+      "items": [
+        "In November 2026 Fonseca called 13 B-team players into first-team training during the international break, among them Rodrigo Dias, Rafael Camacho, Samuel Justo and Paulo Cardoso (Bola na Rede, 12 Nov 2026; O Jogo, 17 Nov 2026).",
+        "Fonseca started Salvador Blopa at left-back against Estoril on 22 December 2026 and said it was \"uma opção minha em função das características do jogo\" (my choice based on the characteristics of the game) (Bola na Rede, 23 Dec 2026; Maisfutebol, 22 Dec 2026).",
+        "Felicíssimo became a regular centre-back under Fonseca (A Bola, 30 Dec 2026).",
+        "Pathway verdict (Pitch & Purse assessment): Sporting have a productive pathway. Four academy graduates (Flávio Gonçalves, Felicíssimo, Simões and Nel) are in the first-team squad this season, and Fonseca has started academy full-backs when senior players were unavailable. The club was a heavy net seller in summer 2026 (about €65m spent against more than €171m received), which helps create room, but it also buys young players from other clubs for the B team. The B team leads Liga Portugal 2."
+      ]
+    }
+  ],
+  "parseIssues": []
+}

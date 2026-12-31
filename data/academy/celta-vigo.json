@@ -1,0 +1,206 @@
+{
+  "slug": "celta-vigo",
+  "sourceFile": "celta-vigo-2026-12-31.md",
+  "sourceDate": "2026-12-31",
+  "club": "Real Club Celta de Vigo",
+  "academy": "A Madroa (Canteira Celeste); Celta Fortuna / Celta B (Segunda División, 20th, per Transfermarkt)",
+  "reportDate": "31 December 2026",
+  "methodHref": "/academy-method.html",
+  "prospects": [
+    {
+      "name": "Anxo Rodríguez",
+      "position": "CB",
+      "age": "19 (10/03/2007)",
+      "currentLevelText": "Celta Fortuna",
+      "contract": "To June 2030 (club)",
+      "currentLevel": "2",
+      "ceiling": "3",
+      "readiness": "C",
+      "timeline": "Debut: 2026-27 (cup) or 2027-28. Regular squad player: 2028-29. Starter: 2029-30 or later. Rationale: a regular in the second tier with a long contract, but no official first-team minutes yet.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 3 · Tier C."
+    },
+    {
+      "name": "David Sueiro",
+      "position": "CB/DEF",
+      "age": "16 (05/08/2010)",
+      "currentLevelText": "Juvenil A; Celta Fortuna minutes",
+      "contract": "To 30 June 2029 (Transfermarkt)",
+      "currentLevel": "2",
+      "ceiling": "3",
+      "readiness": "D",
+      "timeline": "Debut: 2028-29 or later. Regular squad player: 2030 or later. Rationale: very young; the Fortuna coach said he needs to be \"cuidar y mimar\" (La Voz de Galicia).",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 3 · Tier D."
+    },
+    {
+      "name": "Pablo Gavián",
+      "position": "RB",
+      "age": "20 (02/03/2006)",
+      "currentLevelText": "Celta Fortuna",
+      "contract": "To 2029 (club)",
+      "currentLevel": "2",
+      "ceiling": "2",
+      "readiness": "C",
+      "timeline": "Debut: 2027-28 (cup). Squad player: not projected before 2029-30.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 2 · Tier C. Debut: 2027-28 (cup). Squad player: not projected before 2029-30."
+    },
+    {
+      "name": "Germain Milla (joined from Fursan Hispania, age 16)",
+      "position": "RB/W",
+      "age": "20 (24/05/2006)",
+      "currentLevelText": "Celta Fortuna; senior cup debutant",
+      "contract": "To 30 June 2029 (Transfermarkt)",
+      "currentLevel": "3",
+      "ceiling": "3",
+      "readiness": "B",
+      "timeline": "Debut: debuted 13 November 2026. Regular squad player: 2027-28 to 2028-29. Starter: 2029-30 or later.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier B."
+    },
+    {
+      "name": "Mateo Sobral",
+      "position": "CM",
+      "age": "17 (13/01/2009)",
+      "currentLevelText": "Celta Fortuna",
+      "contract": "To 30 June 2027 (Transfermarkt)",
+      "currentLevel": "2",
+      "ceiling": "4",
+      "readiness": "C",
+      "timeline": "Debut: 2027-28 (cup). Regular squad player: 2029-30. Starter: 2030-31 or later. Rationale: regular second-tier minutes at 17, but Burcio and Antañón are ahead of him in central midfield.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 4 · Tier C."
+    },
+    {
+      "name": "Óscar Marcos",
+      "position": "AM",
+      "age": "20 (19/02/2006)",
+      "currentLevelText": "Celta Fortuna; senior cup debutant",
+      "contract": "To 30 June 2028 (Transfermarkt)",
+      "currentLevel": "3",
+      "ceiling": "3",
+      "readiness": "B",
+      "timeline": "Debut: debuted 30 October 2025. Regular squad player: 2027-28 to 2028-29. Starter: not projected before 2029-30.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier B."
+    },
+    {
+      "name": "Ángel Arcos",
+      "position": "W",
+      "age": "20 (18/04/2006)",
+      "currentLevelText": "Celta Fortuna; first-team minutes",
+      "contract": "To 30 June 2027 (Transfermarkt)",
+      "currentLevel": "3",
+      "ceiling": "3",
+      "readiness": "A",
+      "timeline": "Debut: debuted 27 November 2025. Regular squad player: 2027-28. Starter: 2028-29 to 2029-30. Contract risk: Transfermarkt lists his contract to 2027.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier A."
+    },
+    {
+      "name": "Aldrine Kibet (joined from Nastic Sports Academy, age 18)",
+      "position": "W/AM",
+      "age": "19 (13/06/2007)",
+      "currentLevelText": "Celta Fortuna; first-team call-up",
+      "contract": "To 30 June 2029 (Transfermarkt)",
+      "currentLevel": "2",
+      "ceiling": "3",
+      "readiness": "C",
+      "timeline": "Debut: 2026-27 (cup) or 2027. Squad player: 2028-29.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 3 · Tier C. Debut: 2026-27 (cup) or 2027. Squad player: 2028-29."
+    },
+    {
+      "name": "Vlad Silva (joined on loan from Paços de Ferreira, age 17)",
+      "position": "W",
+      "age": "17 (19/03/2009)",
+      "currentLevelText": "Celta Fortuna; senior cup debutant",
+      "contract": "To 30 June 2027 (Transfermarkt; loan)",
+      "currentLevel": "3",
+      "ceiling": "3",
+      "readiness": "B",
+      "timeline": "Debut: debuted 13 November 2026. Regular squad player: 2028-29 to 2029-30. Starter: 2030 or later. Risk: he is on loan, and the option to buy has not been reported as exercised.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier B."
+    },
+    {
+      "name": "Ángel Davila",
+      "position": "ST",
+      "age": "19 (16/03/2007)",
+      "currentLevelText": "Celta Fortuna",
+      "contract": "To 30 June 2030 (Transfermarkt)",
+      "currentLevel": "2",
+      "ceiling": "2",
+      "readiness": "C",
+      "timeline": "Debut: 2027-28 or later. Squad player: not projected before 2029-30.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 2 · Tier C. Debut: 2027-28 or later. Squad player: not projected before 2029-30."
+    }
+  ],
+  "groups": [
+    {
+      "position": "Goalkeepers",
+      "prospects": [],
+      "note": "No strong prospect.* The Fortuna's first-choice keeper is Coke Carrillo (24), and the back-ups Caio Barone (20) and Marcos González (20) have not played in 2026-27 (Transfermarkt stats). In the first team, Bayındır and Iván Villar are out of contract in 2027, with Ionuț Radu contracted to 2029 (Pitch & Purse)."
+    },
+    {
+      "position": "Centre-backs",
+      "prospects": [
+        "Anxo Rodríguez",
+        "David Sueiro"
+      ],
+      "note": null
+    },
+    {
+      "position": "Full-backs",
+      "prospects": [
+        "Pablo Gavián",
+        "Germain Milla (joined from Fursan Hispania, age 16)"
+      ],
+      "note": null
+    },
+    {
+      "position": "Defensive and central midfield",
+      "prospects": [
+        "Mateo Sobral"
+      ],
+      "note": null
+    },
+    {
+      "position": "Attacking midfield and wings",
+      "prospects": [
+        "Óscar Marcos",
+        "Ángel Arcos",
+        "Aldrine Kibet (joined from Nastic Sports Academy, age 18)",
+        "Vlad Silva (joined on loan from Paços de Ferreira, age 17)"
+      ],
+      "note": null
+    },
+    {
+      "position": "Strikers",
+      "prospects": [
+        "Ángel Davila"
+      ],
+      "note": null
+    }
+  ],
+  "pathway": [
+    {
+      "title": "Graduates and pathway players",
+      "items": [
+        "Hugo Burcio (CM, 20). Marca reports he has played 19 first-team games this season, 11 as a starter, for 970 minutes, and has recently moved ahead of Aleix Febas in the holding midfield role (Marca, 26 Dec 2026). Joined Celta in 2020 after spells at Real Madrid and Rayo Vallecano (Wikipedia). Past the 10-appearance threshold, so pathway history.",
+        "Andrés Antañón (CM, 19). Marca reports 11 first-team games, 5 starts, 428 minutes and 1 goal this season (Marca). Joined Celta aged eight (Wikipedia). Past the threshold, so pathway history. Atlántico says both Burcio and Antañón \"se han asentado en la rotación del primer equipo\" (Atlántico, 23 Dec 2026).",
+        "Established graduates: Marca lists Yoel Lago, Javi Rodríguez, Hugo Álvarez, Miguel Román, Pablo Durán, Sergio Carreira and Iván Villar among the Galician players in or around the first team (Marca, 31 Dec 2026). Mundiario describes Javi Rodríguez, Hugo Álvarez and Javi Rueda as players \"que han crecido como profesionales en Vigo\" (Mundiario, 28 Dec 2026)."
+      ]
+    },
+    {
+      "title": "Promote vs buy",
+      "items": [
+        "Spending: last summer Celta spent about €13m on Sebastián Cáceres and Couhaib Driouech without making any sale of economic relevance. Transfer profits fell from €41.9m in 2023-24 to €4.9m in 2025-26 (Mundiario).",
+        "Retention: Celta rejected a €15m offer from Nottingham Forest for Javi Rueda last summer (Mundiario).",
+        "Filial value: Atlántico reports that Transfermarkt's valuation of the Celta Fortuna squad rose from €12.55m to €23.45m between September and December 2026 (Atlántico)."
+      ]
+    },
+    {
+      "title": "How the manager uses youth",
+      "items": [
+        "Marca calls the rise of Burcio, Antañón and Ángel Arcos one of the few positives of Celta's season, and says the injury to Miguel Román increased the minutes of the first two (Marca, 26 Dec 2026).",
+        "Marca attributes the large Galician presence in the squad to \"la apuesta de Claudio Giráldez por la cantera\" (Marca, 31 Dec 2026).",
+        "After Germain Milla and Ángel Arcos started the Copa del Rey tie at Salamanca, Giráldez said: \"La puerta del primer equipo está abierta siempre\" (La Voz de Galicia, 14 Nov 2026).",
+        "Pathway verdict (Pitch & Purse assessment): Celta has one of the strongest academy pathways in La Liga. It promotes graduates into the first team and keeps them, the Fortuna now play in the second tier, and summer 2026 spending was modest. The current first-team struggles have opened minutes for academy midfielders."
+      ]
+    }
+  ],
+  "parseIssues": []
+}

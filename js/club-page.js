@@ -8,6 +8,7 @@ const state = {
   directory: null,
   wage: null,
   financeSources: [],
+  academy: null,
   wageOrigin: 'bundled',
   compliance: null,
   analytics: null,
@@ -985,6 +986,56 @@ function headerBlock(club, europe, pageType) {
   </div>`;
 }
 
+function academyValue(value) {
+  return value == null || value === '' ? 'not assessed' : String(value);
+}
+
+function renderAcademy() {
+  const academy = state.academy;
+  if (!academy) return '';
+  const byName = {};
+  (academy.prospects || []).forEach(prospect => { byName[prospect.name] = prospect; });
+  const groups = (academy.groups || []).map(group => {
+    const cards = (group.prospects || []).map(name => {
+      const prospect = byName[name] || { name };
+      return `<article class="prospect-card">
+        <h4 class="prospect-name">${escapeHtml(prospect.name || 'not assessed')}</h4>
+        <p class="prospect-meta">${escapeHtml(academyValue(prospect.position))} · ${escapeHtml(academyValue(prospect.age))}</p>
+        <dl class="prospect-ratings">
+          <div><dt>Current Level</dt><dd>${escapeHtml(academyValue(prospect.currentLevel))}</dd></div>
+          <div><dt>Ceiling</dt><dd>${escapeHtml(academyValue(prospect.ceiling))}</dd></div>
+          <div><dt>Readiness</dt><dd>${escapeHtml(academyValue(prospect.readiness))}</dd></div>
+        </dl>
+        <p class="prospect-timeline"><span class="label">Expected timeline</span> ${escapeHtml(academyValue(prospect.timeline))}</p>
+        <p class="prospect-level">${escapeHtml(academyValue(prospect.currentLevelText))}</p>
+      </article>`;
+    }).join('');
+    return `<section class="academy-group">
+      <h3>${escapeHtml(group.position || 'Prospects')}</h3>
+      ${group.note ? `<p class="caption">${escapeHtml(group.note)}</p>` : ''}
+      ${cards ? `<div class="prospect-grid">${cards}</div>` : '<p class="empty">not assessed</p>'}
+    </section>`;
+  }).join('');
+  const pathway = (academy.pathway || []).map(section => `<section class="pathway-block">
+      <h3>${escapeHtml(section.title || 'Pathway history')}</h3>
+      <ul class="pathway-list">${(section.items || []).map(item => `<li>${escapeHtml(item)}</li>`).join('')}</ul>
+    </section>`).join('');
+  return `<section class="module academy" id="academy">
+    <h2>Academy</h2>
+    <p class="scout-estimate">Scout estimate</p>
+    <p class="caption academy-method-note">Current Level, Ceiling, Readiness and timelines are Pitch &amp; Purse scout estimates, not reported facts. <a href="${escapeHtml(academy.methodHref || '/academy-method.html')}">Academy method</a>. Report date: ${escapeHtml(academyValue(academy.reportDate))}.</p>
+    <p class="caption">${escapeHtml(academyValue(academy.academy))}</p>
+    <div class="academy-prospects">
+      <h3>Top prospects</h3>
+      ${groups || '<p class="empty">not assessed</p>'}
+    </div>
+    <div class="academy-pathway">
+      <h3>Pathway history</h3>
+      ${pathway || '<p class="empty">not assessed</p>'}
+    </div>
+  </section>`;
+}
+
 function renderFull(club, europe) {
   const hasPlayers = !!(state.wage && Array.isArray(state.wage.players) && state.wage.players.length);
   const wageBlock = `
@@ -998,6 +1049,7 @@ function renderFull(club, europe) {
     <section class="module"><h2>Rumours board</h2>${rumourColumns()}</section>
     <section class="module"><h2>Can they afford it?</h2><p class="caption">Fee and wages are used only when a rumour reports them. Otherwise the page says not reported. SCR after a deal is not calculated without those figures.</p><div id="affordBlock">${affordBlock()}</div>    <div id="rumourCost" style="margin-top:14px">${renderRumourCost()}</div></section>
     ${wageBlock}
+    ${renderAcademy()}
     <section class="module"><h2>Finance breakdown</h2>${financeBreakdown()}${state.wage && state.wage.wageTrend && state.wage.wageTrend.length ? '<div style="margin-top:14px">' + renderWageTrend() + '</div>' : ''}</section>
     <section class="module"><h2>Fixtures and standing</h2>${fixturesBlock()}</section>
     <section class="module"><h2>Regulation notes</h2><p class="caption">${state.compliance ? escapeHtml(state.compliance.verdict || 'No verdict published.') : 'No compliance figures are stored for this club.'}</p><p class="caption">${europe && europe !== 'unknown' ? 'This club is in ' + escapeHtml(europe) + ' in 2026/27, so UEFA’s 70% squad-cost limit applies alongside the domestic framework. ' : europe === 'unknown' ? 'European status for this club is unknown, so UEFA applicability is not stated. ' : 'This club is not recorded in a 2026/27 UEFA league phase. '}Displayed compliance figures are from ${DISPLAY_SEASON}. <a href="/rules">SCR and UEFA explainer</a>.</p></section>
@@ -1256,6 +1308,15 @@ async function boot() {
     }
   } catch (err) {
     clubJson = null;
+  }
+  state.academy = null;
+  if (pageType === 'full') {
+    try {
+      const academyRes = await fetch('/data/academy/' + encodeURIComponent(canonical) + '.json');
+      if (academyRes.ok) state.academy = await academyRes.json();
+    } catch (err) {
+      state.academy = null;
+    }
   }
   const clubNameForWages = name;
   const [wagesDb, contractsDb, billsDb, scrDb] = await Promise.all([

@@ -72,6 +72,20 @@ tr.player-row.open{background:var(--surface2);}
 .method li{margin:0 0 8px 18px;}
 .notice{background:rgba(255,171,0,.05);border:1px solid rgba(255,171,0,.15);border-radius:8px;padding:10px 12px;font-size:12px;color:var(--amber);margin-bottom:14px;}
 .placeholder-flag{display:inline-block;border:1px solid var(--border2);color:var(--blue);border-radius:999px;padding:3px 10px;font-size:11px;letter-spacing:1px;text-transform:uppercase;}
+.academy h3{font-family:'Bebas Neue',sans-serif;font-size:22px;letter-spacing:.5px;margin:16px 0 8px;}
+.scout-estimate{display:inline-block;border:1px solid var(--amber);color:var(--amber);border-radius:999px;padding:3px 10px;font-size:11px;letter-spacing:1px;text-transform:uppercase;margin-bottom:8px;}
+.academy-group{margin-top:8px;}
+.prospect-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;}
+.prospect-card{background:var(--surface2);border:1px solid var(--border);border-radius:10px;padding:12px;}
+.prospect-name{font-size:15px;margin-bottom:4px;}
+.prospect-meta,.prospect-level,.prospect-timeline{font-size:12px;color:var(--subtext2);line-height:1.45;margin-top:6px;}
+.prospect-ratings{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:8px;}
+.prospect-ratings dt{font-size:10px;letter-spacing:1px;text-transform:uppercase;color:var(--subtext2);}
+.prospect-ratings dd{font-family:'DM Mono',monospace;font-size:18px;margin-top:2px;}
+.pathway-list{margin:0 0 8px 18px;}
+.pathway-list li{font-size:13px;line-height:1.5;margin-bottom:8px;color:var(--text);}
+.academy-method h1,.academy-method h2,.academy-method h3{font-family:'Bebas Neue',sans-serif;letter-spacing:1px;margin:16px 0 8px;}
+.academy-method p{font-size:14px;line-height:1.55;color:var(--subtext2);margin-bottom:8px;}
 @media (max-width:800px){
   .charts,.cols{grid-template-columns:1fr;}
   .club-hero h1{font-size:38px;}
@@ -82,4 +96,5 @@ tr.player-row.open{background:var(--surface2);}
   .wage-table .col-amort,
   .wage-table .col-book,
   .wage-table .col-conf{display:none;}
+  .prospect-ratings{grid-template-columns:1fr;}
 }

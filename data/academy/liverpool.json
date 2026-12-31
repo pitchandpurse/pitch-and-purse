@@ -1,0 +1,208 @@
+{
+  "slug": "liverpool",
+  "sourceFile": "liverpool-2026-12-31.md",
+  "sourceDate": "2026-12-31",
+  "club": "Liverpool FC",
+  "academy": "Kirkby (AXA Training Centre)",
+  "reportDate": "31 December 2026",
+  "methodHref": "/academy-method.html",
+  "prospects": [
+    {
+      "name": "Ármin Pécsi",
+      "position": "GK",
+      "age": "21",
+      "currentLevelText": "Loan, TSV Hartberg (Austria)",
+      "contract": "To 2030 (Liverpool.com)",
+      "currentLevel": "4",
+      "ceiling": "3",
+      "readiness": "B",
+      "timeline": "Liverpool debut: 2027-28 to 2028-29, depending on what happens with Alisson (contract to 2027) (Football-Contracts). Regular squad player: 2028-29. Starter: 2029-30 or later. Mamardashvili and Brughmans are also in the succession picture.",
+      "estimate": "Pitch & Purse estimate: CL 4 · CE 3 · Tier B."
+    },
+    {
+      "name": "Mor Talla Ndiaye (joined from Amitie FC, age 18)",
+      "position": "CB",
+      "age": "18 (06/01/2008)",
+      "currentLevelText": "U21; first-team bench",
+      "contract": "To 30 June 2030",
+      "currentLevel": "3",
+      "ceiling": "3",
+      "readiness": "B",
+      "timeline": "Debut: 2026-27 (cup) to 2027-28. Regular squad player: 2028-29. Starter: 2029-30 or later.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier B."
+    },
+    {
+      "name": "Ifeanyi Ndukwe (joined from Austria Vienna, age 18)",
+      "position": "CB",
+      "age": "18",
+      "currentLevelText": "Loan, Levante (La Liga)",
+      "contract": "To 2031 (Liverpool.com)",
+      "currentLevel": "4",
+      "ceiling": "3",
+      "readiness": "B",
+      "timeline": "Liverpool debut: 2027-28. Regular squad player: 2028-29, with van Dijk's contract ending in 2027 (Football-Contracts). Starter: 2029-30 or later.",
+      "estimate": "Pitch & Purse estimate: CL 4 · CE 3 · Tier B."
+    },
+    {
+      "name": "Amara Nallo",
+      "position": "CB",
+      "age": "20 (18/11/2006)",
+      "currentLevelText": "Back from HJK loan, injured",
+      "contract": "To 30 June 2028",
+      "currentLevel": "3",
+      "ceiling": "2",
+      "readiness": "C",
+      "timeline": "Debut: already made (3 senior appearances). Regular squad player: 2028-29 or later, and his contract situation in 2028 matters. Starter: not projected.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 2 · Tier C."
+    },
+    {
+      "name": "Calum Scanlon",
+      "position": "LB",
+      "age": "21",
+      "currentLevelText": "Loan, Cardiff City (Championship)",
+      "contract": "New long-term deal, Aug 2026; expiry not found",
+      "currentLevel": "4",
+      "ceiling": "2",
+      "readiness": "B",
+      "timeline": "Debut: already made. Regular squad player: 2027-28 to 2028-29, helped by Tsimikas's contract ending in 2027 (Football-Contracts). Starter: not projected while Kerkez is first choice.",
+      "estimate": "Pitch & Purse estimate: CL 4 · CE 2 · Tier B."
+    },
+    {
+      "name": "Isaac Mabaya",
+      "position": "RB",
+      "age": "22 (22/09/2004)",
+      "currentLevelText": "U21; in PL squad list",
+      "contract": "Not found",
+      "currentLevel": "2",
+      "ceiling": "2",
+      "readiness": "C",
+      "timeline": "Regular squad player: 2027-28 at the earliest, as emergency cover. Starter: not projected.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 2 · Tier C."
+    },
+    {
+      "name": "Erik Farkas",
+      "position": "AM/CM",
+      "age": "17 (05/09/2009)",
+      "currentLevelText": "U18 / UEFA Youth League",
+      "contract": "First pro deal in 2026; expiry not found",
+      "currentLevel": "1",
+      "ceiling": "3",
+      "readiness": "D",
+      "timeline": "Debut: 2027-28 to 2028-29. Squad and starter timelines: too early to project.",
+      "estimate": "Pitch & Purse estimate: CL 1 · CE 3 · Tier D."
+    },
+    {
+      "name": "Kieran Morrison",
+      "position": "AM/W",
+      "age": "20-21",
+      "currentLevelText": "Loan, Sheffield Wednesday (League One)",
+      "contract": "Not found",
+      "currentLevel": "3",
+      "ceiling": "3",
+      "readiness": "B",
+      "timeline": "Debut: debuted October 2025. Regular squad player: 2028-29. Starter: 2029-30 or later, if at all.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier B."
+    },
+    {
+      "name": "Will Wright (joined from Salford City, age 17)",
+      "position": "ST/W",
+      "age": "18 (03/04/2008)",
+      "currentLevelText": "U21 / U19; named a first-team option",
+      "contract": "To 30 June 2028",
+      "currentLevel": "2",
+      "ceiling": "3",
+      "readiness": "B",
+      "timeline": "Debut: 2026-27 (domestic cup, since Iraola has called him an option) to 2027-28. Regular squad player: 2027-28 to 2028-29. Starter: 2029-30 or later. Isak and Ekitike are contracted to 2031.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 3 · Tier B."
+    },
+    {
+      "name": "Finn Inglethorpe",
+      "position": "ST",
+      "age": "18 (01/10/2008)",
+      "currentLevelText": "U18 captain / Youth League",
+      "contract": "First pro deal March 2026; expiry not found",
+      "currentLevel": "1",
+      "ceiling": "3",
+      "readiness": "C",
+      "timeline": "Debut: 2027-28. Regular squad player: 2028-29 to 2029-30. Starter: not projected before 2030.",
+      "estimate": "Pitch & Purse estimate: CL 1 · CE 3 · Tier C."
+    }
+  ],
+  "groups": [
+    {
+      "position": "Goalkeepers",
+      "prospects": [
+        "Ármin Pécsi"
+      ],
+      "note": null
+    },
+    {
+      "position": "Centre-backs",
+      "prospects": [
+        "Mor Talla Ndiaye (joined from Amitie FC, age 18)",
+        "Ifeanyi Ndukwe (joined from Austria Vienna, age 18)",
+        "Amara Nallo"
+      ],
+      "note": null
+    },
+    {
+      "position": "Full-backs",
+      "prospects": [
+        "Calum Scanlon",
+        "Isaac Mabaya"
+      ],
+      "note": null
+    },
+    {
+      "position": "Defensive and central midfield",
+      "prospects": [],
+      "note": "No strong prospect in central midfield close to a first-team debut (template rule 3). With Nyoni established and McConnell in the squad, we found no Kirkby central midfielder close to a first-team debut. Erik Farkas is listed under attacking midfield."
+    },
+    {
+      "position": "Attacking midfield and wings",
+      "prospects": [
+        "Kieran Morrison",
+        "Erik Farkas"
+      ],
+      "note": null
+    },
+    {
+      "position": "Strikers",
+      "prospects": [
+        "Will Wright (joined from Salford City, age 17)",
+        "Finn Inglethorpe"
+      ],
+      "note": null
+    }
+  ],
+  "pathway": [
+    {
+      "title": "Recent graduates and their 2026-27 roles",
+      "items": [
+        "Trey Nyoni (CM, 19). Joined from Leicester in 2023. Signed a new contract to 2032 on 4 December 2026. By then he had made 17 appearances this season, 8 of them starts (BBC Sport). He has played more than 1,000 first-team minutes this season, compared with 273 under Slot (BBC Sport). BBC Sport reports that, per 90 minutes among Premier League midfielders with at least 450 minutes, he is top for successful passes in the opposing half (41.4) and forward passes (23.5) (BBC Sport). Established, so he is covered here.",
+        "Rio Ngumoha (W, 18). Joined from Chelsea in 2024 (joined from Chelsea, age 15-16) and developed through the academy. In pathway history under rule 2: 44 Liverpool appearances. SportAPI lists 32 matches, 13 starts, 1,167 minutes, 1 goal and 4 assists in 2026-27, a total that includes England games (SportAPI). He has 44 Liverpool appearances in total (Liverpool.com, 11 Nov 2026). Contract to 2028, with talks ongoing. This Is Anfield, citing a German journalist, reports he is close to extending (This Is Anfield; Football-Contracts). A regular first-team player, so he is covered here.",
+        "Lewis Koumas (F, 21). An academy graduate (joined from Tranmere at U11). He has 24 senior appearances this season, 6 of them starts, with 2 goals and 1 assist to 30 December, mostly as a substitute for Isak (Premier League News Now). Contract to 2029 (Liverpool.com). A first-team squad player, so he is covered here.",
+        "James McConnell (M, 21-22). A homegrown squad player who scored his first Liverpool goal against Bournemouth in the Carabao Cup (Liverpool.com). Contract listed as 2030 by Liverpool.com and \"not disclosed\" by Football-Contracts.",
+        "Earlier graduates who left: Trent Alexander-Arnold (Real Madrid), Jarell Quansah (Bayer Leverkusen, sold for £35m), Curtis Jones (Inter, 228 appearances), Caoimhín Kelleher (Brentford) (This Is Anfield)."
+      ]
+    },
+    {
+      "title": "Promote vs buy",
+      "items": [
+        "BBC Sport reports that since 2020 Liverpool have made more than £230m from selling players who represented them at youth level, \"a major part of Fenway Sports Group's self-sustaining business model\" (BBC Sport, 30 Sep 2026).",
+        "Spending context: PSRwatch records 6 confirmed summer 2026 signings (£226m reported) and 5 sales (£26.2m), a reported-fee net spend of £200m, the largest in the Premier League that window. Arrivals included Barcola (£106m reported), Jacquet (£53.4m) and Muñoz (£33.6m) (PSRwatch).",
+        "Youth recruitment: Liverpool also buy teenagers and develop them. Examples: Ndiaye from Senegal for about £1m (BBC Sport), Ndukwe from Austria Vienna (£2.5m reported), and Brughmans from Genk, who joins in July 2027 (PSRwatch)."
+      ]
+    },
+    {
+      "title": "How the head coach uses youth",
+      "items": [
+        "Nyoni says he established himself under Iraola on the pre-season tour of the United States (BBC Sport). Iraola said of Nyoni: \"You want to be careful not to overplay him, but also he's playing so well that it is difficult\" (BBC Sport).",
+        "On 15 December Iraola said of academy strikers: \"I will include also Will Wright… Jayden and Will are both doing well… Will is an option for us, yes.\" (Empire of the Kop)",
+        "Injuries have pushed academy players towards the first team. Ndiaye has been on the bench for four Premier League games but has not debuted (The Standard; LFChistory).",
+        "Pathway verdict (Pitch & Purse assessment): Under Iraola, Kirkby has moved from selling graduates to playing them. Nyoni and Ngumoha are first-team regulars and Koumas is a squad option, even though the club spent heavily in the market (£200m net). The pathway is open, especially in midfield and attack. Defence and goalkeeper prospects are mostly being developed through loans."
+      ]
+    }
+  ],
+  "parseIssues": []
+}

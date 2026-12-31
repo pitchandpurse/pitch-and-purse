@@ -1,0 +1,224 @@
+{
+  "slug": "barcelona",
+  "sourceFile": "barcelona-2026-12-31.md",
+  "sourceDate": "2026-12-31",
+  "club": "FC Barcelona",
+  "academy": "La Masia; Barça Atlètic (B team; Transfermarkt lists it in Segunda Federación, 2nd in Group II after 16 games, Transfermarkt, while Més Gazette describes it as playing in Primera Federación, Més Gazette); Juvenil A (División de Honor and UEFA Youth League)",
+  "reportDate": "31 December 2026",
+  "methodHref": "/academy-method.html",
+  "prospects": [
+    {
+      "name": "Iker Rodríguez",
+      "position": "GK",
+      "age": "18 (22/02/2008)",
+      "currentLevelText": "Barça Atlètic",
+      "contract": "To 30 June 2029 (Transfermarkt; Sport)",
+      "currentLevel": "2",
+      "ceiling": "3",
+      "readiness": "B",
+      "timeline": "Debut: 2027-28 (cup). Regular squad player: 2028-29 to 2029-30, as a back-up. Starter: not projected while Joan García (contract to 2031) is first choice. Szczęsny is out of contract in 2027 (Pitch & Purse).",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 3 · Tier B."
+    },
+    {
+      "name": "Àlex Campos",
+      "position": "CB",
+      "age": "18 (02/02/2008)",
+      "currentLevelText": "Barça Atlètic; senior debut",
+      "contract": "To 30 June 2029 (Transfermarkt)",
+      "currentLevel": "3",
+      "ceiling": "3",
+      "readiness": "A",
+      "timeline": "Debut: debuted 25 November 2026. Regular squad player: 2028-29. Starter: 2029-30 or later.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier A."
+    },
+    {
+      "name": "Hafiz Gariba",
+      "position": "CB",
+      "age": "19 (09/01/2007)",
+      "currentLevelText": "Barça Atlètic, injured since November",
+      "contract": "To 30 June 2027 (Transfermarkt; Més Gazette)",
+      "currentLevel": "2",
+      "ceiling": "3",
+      "readiness": "C",
+      "timeline": "Debut: 2027. Squad player: 2029-30 or later.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 3 · Tier C. Debut: 2027. Squad player: 2029-30 or later."
+    },
+    {
+      "name": "Sergi Mayans",
+      "position": "CB",
+      "age": "17",
+      "currentLevelText": "Juvenil A / Barça Atlètic",
+      "contract": "Not found",
+      "currentLevel": "2",
+      "ceiling": "3",
+      "readiness": "C",
+      "timeline": "Debut: 2027 (cup). Squad player: 2029-30 or later.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 3 · Tier C. Debut: 2027 (cup). Squad player: 2029-30 or later."
+    },
+    {
+      "name": "Jordi Pesquer",
+      "position": "LB",
+      "age": "17 (26/01/2009)",
+      "currentLevelText": "Juvenil A / Barça Atlètic",
+      "contract": "To 30 June 2028 (Transfermarkt; Més Gazette)",
+      "currentLevel": "2",
+      "ceiling": "3",
+      "readiness": "B",
+      "timeline": "Debut: 2027 (cup). Regular squad player: 2028-29 to 2029-30. Starter: 2030 or later.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 3 · Tier B."
+    },
+    {
+      "name": "Landry Farré",
+      "position": "RB",
+      "age": "19 (07/01/2007)",
+      "currentLevelText": "Barça Atlètic",
+      "contract": "To 30 June 2028 (Transfermarkt)",
+      "currentLevel": "2",
+      "ceiling": "2",
+      "readiness": "C",
+      "timeline": "Debut: 2027-28 (cup). Squad player: not projected before 2029-30.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 2 · Tier C. Debut: 2027-28 (cup). Squad player: not projected before 2029-30."
+    },
+    {
+      "name": "Orian Goren",
+      "position": "CM",
+      "age": "17 (15/03/2009)",
+      "currentLevelText": "Barça Atlètic; senior debut",
+      "contract": "To 30 June 2028 (Transfermarkt)",
+      "currentLevel": "3",
+      "ceiling": "4",
+      "readiness": "A",
+      "timeline": "Debut: debuted 15 December 2026. Regular squad player: 2027-28 to 2028-29. Starter: 2029-30 or later.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 4 · Tier A."
+    },
+    {
+      "name": "Ebrima Tunkara",
+      "position": "AM",
+      "age": "16 (10/03/2010)",
+      "currentLevelText": "Barça Atlètic / first-team training",
+      "contract": "To June 2029 (Mundo Deportivo; Transfermarkt)",
+      "currentLevel": "2",
+      "ceiling": "5",
+      "readiness": "B",
+      "timeline": "Debut: 2026-27 or 2027. Regular squad player: 2028-29. Starter: 2029-30 or later.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 5 · Tier B."
+    },
+    {
+      "name": "Jesse Bisiwu (joined from Club Brugge, age 18)",
+      "position": "W",
+      "age": "18 (22/01/2008)",
+      "currentLevelText": "Barça Atlètic; first-team squads",
+      "contract": "To 30 June 2031 (Transfermarkt)",
+      "currentLevel": "2",
+      "ceiling": "3",
+      "readiness": "B",
+      "timeline": "Debut: 2027. Squad player: 2028-29 to 2029-30.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 3 · Tier B. Debut: 2027. Squad player: 2028-29 to 2029-30."
+    },
+    {
+      "name": "Ïu Martínez",
+      "position": "W",
+      "age": "17",
+      "currentLevelText": "Juvenil A",
+      "contract": "To 2028 (Mundo Deportivo)",
+      "currentLevel": "1",
+      "ceiling": "3",
+      "readiness": "D",
+      "timeline": "Debut: 2027-28. Squad player: 2029-30 or later.",
+      "estimate": "Pitch & Purse estimate: CL 1 · CE 3 · Tier D. Debut: 2027-28. Squad player: 2029-30 or later."
+    },
+    {
+      "name": "Òscar Gistau",
+      "position": "ST",
+      "age": "18 (08/03/2008)",
+      "currentLevelText": "Barça Atlètic",
+      "contract": "To 30 June 2028 (Transfermarkt)",
+      "currentLevel": "2",
+      "ceiling": "2",
+      "readiness": "C",
+      "timeline": "Debut: 2027-28 or later. Squad player: not projected.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 2 · Tier C. Debut: 2027-28 or later. Squad player: not projected."
+    }
+  ],
+  "groups": [
+    {
+      "position": "Goalkeepers",
+      "prospects": [
+        "Iker Rodríguez"
+      ],
+      "note": null
+    },
+    {
+      "position": "Centre-backs",
+      "prospects": [
+        "Àlex Campos",
+        "Hafiz Gariba",
+        "Sergi Mayans"
+      ],
+      "note": null
+    },
+    {
+      "position": "Full-backs",
+      "prospects": [
+        "Jordi Pesquer",
+        "Landry Farré"
+      ],
+      "note": null
+    },
+    {
+      "position": "Defensive and central midfield",
+      "prospects": [
+        "Orian Goren"
+      ],
+      "note": null
+    },
+    {
+      "position": "Attacking midfield and wings",
+      "prospects": [
+        "Ebrima Tunkara",
+        "Jesse Bisiwu (joined from Club Brugge, age 18)",
+        "Ïu Martínez"
+      ],
+      "note": null
+    },
+    {
+      "position": "Strikers",
+      "prospects": [
+        "Òscar Gistau"
+      ],
+      "note": null
+    }
+  ],
+  "pathway": [
+    {
+      "title": "Graduates and pathway players",
+      "items": [
+        "Lamine Yamal (RW, 19). 921 minutes, 9 goals and 10 assists in 11 matches as of 18 October 2026. Contract to June 2031 (Més Gazette). Pathway history.",
+        "Pau Cubarsí (CB, 19). 692 minutes in 8 matches. Contract to June 2029 (Més Gazette). Pathway history.",
+        "Xavi Espart (RB, 19). Debuted on 11 March 2026 at Newcastle in the Champions League. 620 minutes in 7 matches, the \"breakout graduate of the autumn\". Contract to June 2030 (Més Gazette). He joined the first team permanently in August 2026 and wears number 12 (Archysport). Pathway history.",
+        "Marc Bernal (DM, 19). Played in ten of 11 matches as of 18 October (Més Gazette). The club announced his extension to 2031 (Archysport). Pathway history.",
+        "Fermín López, Gerard Martín, Gavi, Eric García, Alejandro Balde are established graduates (Més Gazette). Pathway history.",
+        "Brian Fariñas (CM, 20). Debuted on 31 October 2026, starting at right-back against Alavés, and \"has been a member of the first-team squad since this summer\" (FC Barcelona official site, 31 Oct 2026). La Voz Digital lists 3 league appearances and 145 minutes (La Voz Digital). He is under the 10-appearance threshold, but he is a first-team squad member, so under rule 2's \"clearly in the first-team squad\" clause he is treated as pathway history. This is a judgment call.",
+        "Hamza Abdelkarim (ST, 18; joined from Al Ahly on loan, age 18). Made his senior debut on 31 August 2026 against Rayo Vallecano and was promoted to the first-team squad for 2026-27 with number 29. Contract to 30 June 2030 (Wikipedia). He has played 12 minutes in two La Liga appearances, and a January loan is being discussed (Archysport, 30 Dec 2026). He is treated as pathway history because he was promoted to the first-team squad. This is a judgment call: he has very few minutes and has been sent back to play with the youth teams."
+      ]
+    },
+    {
+      "title": "Promote vs buy",
+      "items": [
+        "Spending: footgoal.co compares four published totals for Barcelona's summer 2026 spending, ranging from €172.35m to €184m, with income of €95m to €104m and a net spend of €70m to €80m. Arrivals included Anthony Gordon, Rodri, Karim Adeyemi, Gabriel Jesus, Jesse Bisiwu and Dominik Livaković (footgoal.co, 30 Oct 2026). PSRwatch records 8 signings and €184.0m in stated or reported fees paid (PSRwatch, January 2027 preview).",
+        "Academy income: of the 16 academy players who debuted under Flick, nine have left, and six transfers brought in fixed fees totalling €36.4m (AfricaSoccer, 29 Dec 2026).",
+        "Loans out: ter Stegen (Ajax), Araújo (Liverpool), Casadó (Deportivo), Toni Fernández (Venezia), Diego Kochen (Lyngby) and Áron Yaakobishvili (Almería) (PSRwatch)."
+      ]
+    },
+    {
+      "title": "How the manager uses youth",
+      "items": [
+        "Flick has given 17 La Masia players their debuts (Archysport). This season's debutants are Hamza Abdelkarim, Brian Fariñas, Àlex Campos and Orian Goren (AfricaSoccer).",
+        "On Ebrima Tunkara, Flick said: \"Es un jugador excelente, tiene un talento excelente… tiene un gran futuro aquí, en este club\" (Mundo Deportivo, 10 Dec 2026).",
+        "Mundo Deportivo lists Tunkara, Pesquer, Mayans, Bisiwu, Ïu Martínez, Gariba, Nomoko, Gistau, the younger Moriba brother and Ajay Tavares as young players who could debut in 2027 (Mundo Deportivo, 26 Dec 2026).",
+        "Pathway verdict (Pitch & Purse assessment): Barcelona is the strongest promoter of academy players among the clubs covered so far. Twelve graduates are in the first-team squad, and Flick keeps giving teenagers debuts, including in the Champions League and Copa del Rey. The club also spends heavily (about €70m to €80m net in summer 2026), but academy players still reach the first team."
+      ]
+    }
+  ],
+  "parseIssues": []
+}

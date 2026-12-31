@@ -1,0 +1,190 @@
+{
+  "slug": "monaco",
+  "sourceFile": "monaco-2026-12-31.md",
+  "sourceDate": "2026-12-31",
+  "club": "AS Monaco FC",
+  "academy": "AS Monaco Academy at La Diagonale; \"Groupe Elite\" reserve side; U19 in Championnat National U19, Group D",
+  "reportDate": "31 December 2026",
+  "methodHref": "/academy-method.html",
+  "prospects": [
+    {
+      "name": "Samuel Nibombé (joined from Charleroi, age 15-16)",
+      "position": "CB",
+      "age": "19 (15/08/2007)",
+      "currentLevelText": "First-team squad; 0 apps in 2026-27",
+      "contract": "To 2027 (March 2025)",
+      "currentLevel": "3",
+      "ceiling": "3",
+      "readiness": "B",
+      "timeline": "Debut: debuted 25 February 2026. Regular squad player: 2027-28, if his contract is extended. Starter: 2028-29 or later.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier B."
+    },
+    {
+      "name": "Melvin Gomes Da Veiga",
+      "position": "FB/CB",
+      "age": "18 (26/03/2008)",
+      "currentLevelText": "Groupe Elite; 1 senior app",
+      "contract": "First pro deal to 30 June 2029 (club, 22 Sep 2026)",
+      "currentLevel": "3",
+      "ceiling": "3",
+      "readiness": "B",
+      "timeline": "Debut: debuted in 2026-27. Squad player: 2028-29. Starter: not projected before 2029-30.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier B. Debut: debuted in 2026-27. Squad player: 2028-29. Starter: not projected before 2029-30."
+    },
+    {
+      "name": "Ilane Touré",
+      "position": "RB",
+      "age": "20 (04/08/2006)",
+      "currentLevelText": "First-team squad, 4 apps in 2026-27",
+      "contract": "First pro deal Sept 2025; expiry not found",
+      "currentLevel": "3",
+      "ceiling": "3",
+      "readiness": "B",
+      "timeline": "Debut: debuted 10 May 2026. Regular squad player: 2027-28. Starter: 2028-29 or later. Vanderson (19 apps) is the current right-back.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier B."
+    },
+    {
+      "name": "Pape Cabral",
+      "position": "MF",
+      "age": "19 (20/01/2007)",
+      "currentLevelText": "First-team squad, 1 app in 2026-27",
+      "contract": "To 30 June 2031 (club, 5 Aug 2026)",
+      "currentLevel": "3",
+      "ceiling": "3",
+      "readiness": "B",
+      "timeline": "Debut: debuted 27 September 2025. Regular squad player: 2027-28 to 2028-29. Starter: not projected before 2029-30.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier B."
+    },
+    {
+      "name": "Najd Ajroud",
+      "position": "AM",
+      "age": "18 (16/01/2008)",
+      "currentLevelText": "Groupe Elite",
+      "contract": "First pro deal to 30 June 2029 (club, 22 Sep 2026)",
+      "currentLevel": "2",
+      "ceiling": "3",
+      "readiness": "C",
+      "timeline": "Debut: 2026-27 (cup) or 2027-28. Squad player: 2028-29.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 3 · Tier C. Debut: 2026-27 (cup) or 2027-28. Squad player: 2028-29."
+    },
+    {
+      "name": "Ilies Belmokhtar",
+      "position": "W",
+      "age": "18 (12/05/2008)",
+      "currentLevelText": "First-team squad, 5 apps, 1 goal, 2 assists in 2026-27",
+      "contract": "First pro deal to 2028 (May 2025)",
+      "currentLevel": "3",
+      "ceiling": "4",
+      "readiness": "A",
+      "timeline": "Debut: debuted in 2026-27. Regular squad player: 2027-28. Starter: 2028-29 to 2029-30.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 4 · Tier A."
+    },
+    {
+      "name": "Safouane Benzahra (joined from NAC Breda, age 16)",
+      "position": "AM/W",
+      "age": "18 (18/08/2008)",
+      "currentLevelText": "First-team squad, 5 apps in 2026-27",
+      "contract": "First pro deal to 30 June 2029 (club, 22 Sep 2026)",
+      "currentLevel": "3",
+      "ceiling": "4",
+      "readiness": "A",
+      "timeline": "Debut: debuted 20 August 2026. Regular squad player: 2027-28 to 2028-29. Starter: 2029-30.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 4 · Tier A."
+    },
+    {
+      "name": "Nahël Haddani (joined from Entente Saint-Clément Montferrier, age 16)",
+      "position": "ST",
+      "age": "18 (14/12/2008)",
+      "currentLevelText": "Groupe Elite",
+      "contract": "First pro deal to 30 June 2029 (club, 22 Sep 2026)",
+      "currentLevel": "2",
+      "ceiling": "3",
+      "readiness": "C",
+      "timeline": "Debut: 2027-28. Squad player: 2029-30 or later.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 3 · Tier C. Debut: 2027-28. Squad player: 2029-30 or later."
+    },
+    {
+      "name": "Oumar Konaté (joined from SOL FC, age 18)",
+      "position": "ST",
+      "age": "19 (05/05/2007)",
+      "currentLevelText": "Loan, Laval (Ligue 2)",
+      "contract": "To June 2030 (club)",
+      "currentLevel": "3",
+      "ceiling": "3",
+      "readiness": "B",
+      "timeline": "Debut: debuted 20 August 2026. Regular squad player: 2028-29. Starter: not projected before 2029-30.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier B."
+    }
+  ],
+  "groups": [
+    {
+      "position": "Goalkeepers",
+      "prospects": [],
+      "note": "No strong prospect identified. Jules Stawiecki is the third goalkeeper with 0 appearances in 2026-27 (Wikipedia, 2026-27 Monaco season)."
+    },
+    {
+      "position": "Centre-backs",
+      "prospects": [
+        "Samuel Nibombé (joined from Charleroi, age 15-16)"
+      ],
+      "note": null
+    },
+    {
+      "position": "Full-backs",
+      "prospects": [
+        "Melvin Gomes Da Veiga",
+        "Ilane Touré"
+      ],
+      "note": null
+    },
+    {
+      "position": "Defensive and central midfield",
+      "prospects": [
+        "Pape Cabral"
+      ],
+      "note": null
+    },
+    {
+      "position": "Attacking midfield and wingers",
+      "prospects": [
+        "Ilies Belmokhtar",
+        "Safouane Benzahra (joined from NAC Breda, age 16)",
+        "Najd Ajroud"
+      ],
+      "note": null
+    },
+    {
+      "position": "Strikers",
+      "prospects": [
+        "Nahël Haddani (joined from Entente Saint-Clément Montferrier, age 16)",
+        "Oumar Konaté (joined from SOL FC, age 18)"
+      ],
+      "note": null
+    }
+  ],
+  "pathway": [
+    {
+      "title": "Graduates and pathway players",
+      "items": [
+        "Anis Soubeir (MF, 19). Joined from Metz in June 2025, aged 18. The club says he \"has gradually established himself in the first-team squad\" and has made 13 appearances this season; the season page lists 12 as of 20 December. Extended to 2031 on 18 December 2026 (asmonaco.com, 18 Dec 2026; Wikipedia, 2026-27 Monaco season). Pathway history under rule 2, on both the appearance count and the first-team-squad clause. Judgment call.",
+        "Edan Diop (MF, 21) has 16 appearances and 7 goals in 2026-27 (Wikipedia, 2026-27 Monaco season). He is established, so he is not a prospect."
+      ]
+    },
+    {
+      "title": "Promote vs buy",
+      "items": [
+        "Summer 2026: arrivals included Ansu Fati (Barcelona), Matthis Abline (Nantes), Sadibou Sané (Metz), Flávio Nazinho (Cercle Brugge) and Mathys Detourbet (Manchester City, loan). Departures included Maghnes Akliouche (PSG), Caio Henrique (Ajax, €14m) and Aladji Bamba (Newcastle) (Wikipedia, 2026-27 Monaco season).",
+        "Academy year: the club's 2026 academy review says four players trained at La Diagonale signed first professional contracts: Najd Ajroud, Nahël Haddani, Safouane Benzahra and Melvin Gomes Da Veiga. It lists debuts for Benzahra, Gomes Da Veiga, Nibombé, Touré, Konaté, Soubeir and Belmokhtar, and says the FFF ranked Monaco's academy 5th in Ligue 1 (asmonaco.com, 30 Dec 2026)."
+      ]
+    },
+    {
+      "title": "How the manager uses youth",
+      "items": [
+        "Belmokhtar was named MVP after the last two matches of 2026, against Lincoln Red Imps (6-0) and Riviera FC (0-6), according to the club (asmonaco.com, 30 Dec 2026).",
+        "Soubeir made his competitive debut on 20 August 2026 against Górnik Zabrze (asmonaco.com, 18 Dec 2026).",
+        "Pathway verdict (Pitch & Purse assessment): Monaco's academy is productive and officially well ranked, and several academy players have debuted in 2026-27. Most are used as substitutes so far. Soubeir is the one who has established himself in the squad."
+      ]
+    }
+  ],
+  "parseIssues": []
+}

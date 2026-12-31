@@ -1,0 +1,219 @@
+{
+  "slug": "real-betis",
+  "sourceFile": "real-betis-2026-12-31.md",
+  "sourceDate": "2026-12-31",
+  "club": "Real Betis Balompié",
+  "academy": "Real Betis academy; Betis Deportivo Balompié (B team, Segunda Federación, per Transfermarkt)",
+  "reportDate": "31 December 2026",
+  "methodHref": "/academy-method.html",
+  "prospects": [
+    {
+      "name": "Manu González",
+      "position": "GK",
+      "age": "19 (18/04/2007)",
+      "currentLevelText": "Betis Deportivo; senior cup debut",
+      "contract": "Unresolved: 2028 (Transfermarkt) or 2029 (ABC, ElDesmarque); checker leans to 2029",
+      "currentLevel": "3",
+      "ceiling": "3",
+      "readiness": "A",
+      "timeline": "Debut: debuted 15 December 2026. Regular squad player: 2028-29, as a back-up. Starter: 2030 or later.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier A."
+    },
+    {
+      "name": "Curro Macías",
+      "position": "CB",
+      "age": "18 (08/07/2008)",
+      "currentLevelText": "Betis Deportivo",
+      "contract": "To 30 June 2028 (Transfermarkt)",
+      "currentLevel": "2",
+      "ceiling": "3",
+      "readiness": "C",
+      "timeline": "Debut: 2027-28 (cup). Squad player: 2029-30 or later.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 3 · Tier C. Debut: 2027-28 (cup). Squad player: 2029-30 or later."
+    },
+    {
+      "name": "Emmanuel N'Goran",
+      "position": "CB",
+      "age": "19 (01/01/2007)",
+      "currentLevelText": "Betis Deportivo",
+      "contract": "To 30 June 2030 (Transfermarkt)",
+      "currentLevel": "2",
+      "ceiling": "2",
+      "readiness": "C",
+      "timeline": "Debut: 2027-28 or later. Squad player: not projected before 2029-30.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 2 · Tier C. Debut: 2027-28 or later. Squad player: not projected before 2029-30."
+    },
+    {
+      "name": "Òscar Masqué",
+      "position": "RB",
+      "age": "19 (15/01/2007)",
+      "currentLevelText": "Betis Deportivo",
+      "contract": "To 30 June 2029 (Transfermarkt)",
+      "currentLevel": "2",
+      "ceiling": "2",
+      "readiness": "C",
+      "timeline": "Debut: 2027-28 or later. Squad player: not projected before 2029-30.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 2 · Tier C. Debut: 2027-28 or later. Squad player: not projected before 2029-30."
+    },
+    {
+      "name": "Carlos de Roa",
+      "position": "LB",
+      "age": "19 (10/07/2007)",
+      "currentLevelText": "Betis Deportivo",
+      "contract": "To 30 June 2028 (Transfermarkt)",
+      "currentLevel": "2",
+      "ceiling": "2",
+      "readiness": "C",
+      "timeline": "Debut: 2027-28 or later. Squad player: not projected before 2029-30.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 2 · Tier C. Debut: 2027-28 or later. Squad player: not projected before 2029-30."
+    },
+    {
+      "name": "Enzo Fierro",
+      "position": "CM",
+      "age": "19 (30/11/2007)",
+      "currentLevelText": "Betis Deportivo",
+      "contract": "To 30 June 2029 (Transfermarkt)",
+      "currentLevel": "2",
+      "ceiling": "3",
+      "readiness": "C",
+      "timeline": "Debut: 2027-28 (cup). Squad player: 2029-30 or later.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 3 · Tier C. Debut: 2027-28 (cup). Squad player: 2029-30 or later."
+    },
+    {
+      "name": "Rica Fúnez",
+      "position": "CM",
+      "age": "19 (02/02/2007)",
+      "currentLevelText": "Betis Deportivo",
+      "contract": "To 30 June 2028 (Transfermarkt)",
+      "currentLevel": "2",
+      "ceiling": "2",
+      "readiness": "C",
+      "timeline": "Debut: 2027-28 or later. Squad player: not projected before 2029-30.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 2 · Tier C. Debut: 2027-28 or later. Squad player: not projected before 2029-30."
+    },
+    {
+      "name": "José Antonio Morante (joined from Coria, age 15-16)",
+      "position": "W",
+      "age": "19 (28/06/2007, Transfermarkt)",
+      "currentLevelText": "Betis Deportivo; first-team minutes",
+      "contract": "To 2030 (club, via Wikipedia)",
+      "currentLevel": "3",
+      "ceiling": "4",
+      "readiness": "A",
+      "timeline": "Debut: debuted 22 January 2026. Regular squad player: 2027-28. Starter: 2028-29 to 2029-30.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 4 · Tier A."
+    },
+    {
+      "name": "Iván Corralejo",
+      "position": "AM",
+      "age": "19 (01/05/2007)",
+      "currentLevelText": "Betis Deportivo",
+      "contract": "To 30 June 2028 (Transfermarkt)",
+      "currentLevel": "2",
+      "ceiling": "2",
+      "readiness": "C",
+      "timeline": "Squad player: not projected before 2029-30.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 2 · Tier C. Squad player: not projected before 2029-30."
+    },
+    {
+      "name": "Rubén de Sá",
+      "position": "W",
+      "age": "18 (03/03/2008)",
+      "currentLevelText": "Betis Deportivo",
+      "contract": "To 30 June 2029 (Transfermarkt)",
+      "currentLevel": "2",
+      "ceiling": "2",
+      "readiness": "C",
+      "timeline": "Debut: 2027-28 (cup). Squad player: not projected before 2029-30.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 2 · Tier C. Debut: 2027-28 (cup). Squad player: not projected before 2029-30."
+    },
+    {
+      "name": "Rodrigo Marina",
+      "position": "ST",
+      "age": "20 (28/07/2006)",
+      "currentLevelText": "Betis Deportivo; senior cup debut",
+      "contract": "To 30 June 2028 (Transfermarkt)",
+      "currentLevel": "3",
+      "ceiling": "3",
+      "readiness": "A",
+      "timeline": "Debut: debuted 12 November 2026. Regular squad player: 2028-29. Starter: not projected before 2029-30.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier A."
+    }
+  ],
+  "groups": [
+    {
+      "position": "Goalkeepers",
+      "prospects": [
+        "Manu González"
+      ],
+      "note": null
+    },
+    {
+      "position": "Centre-backs",
+      "prospects": [
+        "Curro Macías",
+        "Emmanuel N'Goran"
+      ],
+      "note": null
+    },
+    {
+      "position": "Full-backs",
+      "prospects": [
+        "Òscar Masqué",
+        "Carlos de Roa"
+      ],
+      "note": null
+    },
+    {
+      "position": "Defensive and central midfield",
+      "prospects": [
+        "Enzo Fierro",
+        "Rica Fúnez"
+      ],
+      "note": null
+    },
+    {
+      "position": "Attacking midfield and wings",
+      "prospects": [
+        "José Antonio Morante (joined from Coria, age 15-16)",
+        "Iván Corralejo",
+        "Rubén de Sá"
+      ],
+      "note": null
+    },
+    {
+      "position": "Strikers",
+      "prospects": [
+        "Rodrigo Marina"
+      ],
+      "note": null
+    }
+  ],
+  "pathway": [
+    {
+      "title": "Graduates and pathway players",
+      "items": [
+        "Ángel Ortiz (RB, 21). Debuted under Pellegrini in 2024-25 and is now a first-team full-back (Muchodeporte; Pitch & Purse). Pathway history.",
+        "Jesús Rodríguez (W). Debuted in 2024-25 and was sold to Como for €25m (Muchodeporte). Pathway history (sold).",
+        "Pablo García (MF). Sold for €5.5m plus bonuses for 50% of his rights (Muchodeporte; PSRwatch lists Racing Santander as the destination, PSRwatch). Pathway history (sold)."
+      ]
+    },
+    {
+      "title": "Promote vs buy",
+      "items": [
+        "Spending: PSRwatch records 5 summer 2026 signings with €29.5m in stated or reported fees paid (Troy Parrott €16m, Facundo Bernal €9.5m, Fran García €4m) and €31.7m received, including Nobel Mendy (€8.18m) and Sergi Altimira (€18m) (PSRwatch).",
+        "Debuts under Pellegrini: Muchodeporte counts 27 academy debuts in his seven seasons, almost four per season, and points to the sale value generated by academy players such as Assane Diao (sold for more than €11m) (Muchodeporte)."
+      ]
+    },
+    {
+      "title": "How the manager uses youth",
+      "items": [
+        "Muchodeporte says Pellegrini is \"no es el 'Ingeniero' un técnico formador que apueste ciegamente\" for young players, but that he gives chances when he sees a player is ready (Muchodeporte).",
+        "This season's academy debuts came in the Copa del Rey: Rodrigo Marina on 12 November 2026 against Navalcarnero, and goalkeeper Manu González on 15 December 2026 against Zamora, Pellegrini's 27th academy debutant (Mundo Deportivo, 13 Nov 2026; Mundo Deportivo, 15 Dec 2026).",
+        "José Antonio Morante started the cup tie in Zamora (Muchodeporte).",
+        "Pathway verdict (Pitch & Purse assessment): Betis gives academy players debuts regularly, mostly in the Copa del Rey, and has sold graduates for useful fees. Few academy players become first-team regulars, and the first team is built mainly through the transfer market, though summer 2026 spending was modest (€29.5m paid)."
+      ]
+    }
+  ],
+  "parseIssues": []
+}

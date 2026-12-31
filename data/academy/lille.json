@@ -1,0 +1,214 @@
+{
+  "slug": "lille",
+  "sourceFile": "lille-2026-12-31.md",
+  "sourceDate": "2026-12-31",
+  "club": "Lille OSC (LOSC)",
+  "academy": "LOSC Academy at the Domaine de Luchin; reserve side (LOSC Lille 2) in Championnat National 2; U19 in Championnat National U19, Group A",
+  "reportDate": "31 December 2026",
+  "methodHref": "/academy-method.html",
+  "prospects": [
+    {
+      "name": "Thomas Sajous",
+      "position": "GK",
+      "age": "18 (15/05/2008)",
+      "currentLevelText": "Reserve (National 2); Youth League",
+      "contract": "Not found",
+      "currentLevel": "2",
+      "ceiling": "2",
+      "readiness": "C",
+      "timeline": "Debut: not projected before 2027-28. Squad player: not projected before 2029-30.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 2 · Tier C. Debut: not projected before 2027-28. Squad player: not projected before 2029-30."
+    },
+    {
+      "name": "Isaac Cossier (joined from Drancy, age 15)",
+      "position": "CB",
+      "age": "20 (30/11/2006)",
+      "currentLevelText": "First-team rotation, 9 apps in 2026-27",
+      "contract": "To 2030 (extended 17 Jul 2026)",
+      "currentLevel": "3",
+      "ceiling": "4",
+      "readiness": "A",
+      "timeline": "Debut: debuted (before 2026-27; exact date not confirmed here). Regular squad player: second half of 2026-27 or 2027-28. Starter: 2027-28 to 2028-29.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 4 · Tier A."
+    },
+    {
+      "name": "Léo Barry",
+      "position": "CB",
+      "age": "17 (19/11/2009)",
+      "currentLevelText": "U19; Youth League",
+      "contract": "First pro deal to 2029 (club, 3 Dec 2026)",
+      "currentLevel": "2",
+      "ceiling": "3",
+      "readiness": "C",
+      "timeline": "Debut: 2027-28 (cup) or later. Squad player: 2029-30. Starter: not projected before 2030-31.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 3 · Tier C. Debut: 2027-28 (cup) or later. Squad player: 2029-30. Starter: not projected before 2030-31."
+    },
+    {
+      "name": "Amaury Charlier",
+      "position": "RB",
+      "age": "18 (27/04/2008)",
+      "currentLevelText": "Reserve; Youth League",
+      "contract": "Not found",
+      "currentLevel": "2",
+      "ceiling": "2",
+      "readiness": "C",
+      "timeline": "not assessed",
+      "estimate": null
+    },
+    {
+      "name": "Kamel Hamidi",
+      "position": "DM",
+      "age": "20 (06/01/2006)",
+      "currentLevelText": "Reserve (National 2)",
+      "contract": "First pro deal; to 2027 (Le Petit Lillois)",
+      "currentLevel": "2",
+      "ceiling": "2",
+      "readiness": "C",
+      "timeline": "Debut: 2027-28 (cup). Squad player: not projected before 2029-30.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 2 · Tier C. Debut: 2027-28 (cup). Squad player: not projected before 2029-30."
+    },
+    {
+      "name": "Ramsès Imbondo",
+      "position": "DM",
+      "age": "19 (16/05/2007)",
+      "currentLevelText": "Reserve (National 2)",
+      "contract": "First pro deal; to 2027",
+      "currentLevel": "2",
+      "ceiling": "2",
+      "readiness": "C",
+      "timeline": "Debut: not projected at Lille if the move goes through.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 2 · Tier C. Debut: not projected at Lille if the move goes through."
+    },
+    {
+      "name": "Saad Boussadia",
+      "position": "AM",
+      "age": "18 (18/03/2008)",
+      "currentLevelText": "Reserve; Youth League; 10 first-team bench places without playing",
+      "contract": "First pro deal to 2029 (L'Équipe, 1 Jul 2026)",
+      "currentLevel": "3",
+      "ceiling": "3",
+      "readiness": "B",
+      "timeline": "Debut: 2026-27 (cup) or 2027-28. Regular squad player: 2028-29. Starter: 2029-30 or later.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier B."
+    },
+    {
+      "name": "Parfait Coulibaly (joined from FC Zurich, age 17)",
+      "position": "W",
+      "age": "17 (17/01/2009)",
+      "currentLevelText": "Pro 2 group / U19",
+      "contract": "Not found",
+      "currentLevel": "2",
+      "ceiling": "3",
+      "readiness": "C",
+      "timeline": "Lille debut: 2027-28. Squad player: 2029-30 or later.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 3 · Tier C. Lille debut: 2027-28. Squad player: 2029-30 or later."
+    },
+    {
+      "name": "Raphaël Coulibaly (joined from FC Zurich, age 16)",
+      "position": "CM",
+      "age": "16 (12/01/2010)",
+      "currentLevelText": "Pro 2 group / U19",
+      "contract": "First pro contract signed at Zurich, summer 2025 (club)",
+      "currentLevel": "2",
+      "ceiling": "3",
+      "readiness": "D",
+      "timeline": "Debut: not projected before 2028-29.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 3 · Tier D. Debut: not projected before 2028-29."
+    },
+    {
+      "name": "Angel Yondjo",
+      "position": "ST",
+      "age": "19 (10/02/2007)",
+      "currentLevelText": "Reserve; 1 senior app",
+      "contract": "To 2030 (Transfermarkt; AfricaSoccer)",
+      "currentLevel": "3",
+      "ceiling": "3",
+      "readiness": "B",
+      "timeline": "Debut: debuted in 2026-27 (date not confirmed here). Regular squad player: 2028-29, likely after a loan. Starter: not projected before 2030.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier B."
+    }
+  ],
+  "groups": [
+    {
+      "position": "Goalkeepers",
+      "prospects": [
+        "Thomas Sajous"
+      ],
+      "note": null
+    },
+    {
+      "position": "Centre-backs",
+      "prospects": [
+        "Isaac Cossier (joined from Drancy, age 15)",
+        "Léo Barry"
+      ],
+      "note": null
+    },
+    {
+      "position": "Full-backs",
+      "prospects": [],
+      "note": "No strong prospect identified with senior exposure. Amaury Charlier (RB, born 27 April 2008) started at centre-back in the Youth League at Stuttgart (L'Équipe); Transfermarkt lists no contract date for him (Transfermarkt, LOSC Lille B). Brahim Mokhtari (RB, born 10 February 2008) also started that match. Neither has a reported first-team route."
+    },
+    {
+      "position": "Defensive and central midfield",
+      "prospects": [
+        "Kamel Hamidi",
+        "Ramsès Imbondo",
+        "Raphaël Coulibaly (joined from FC Zurich, age 16)"
+      ],
+      "note": null
+    },
+    {
+      "position": "Attacking midfield and wingers",
+      "prospects": [
+        "Saad Boussadia",
+        "Parfait Coulibaly (joined from FC Zurich, age 17)"
+      ],
+      "note": null
+    },
+    {
+      "position": "Strikers",
+      "prospects": [
+        "Angel Yondjo"
+      ],
+      "note": null
+    },
+    {
+      "position": "Other prospects",
+      "prospects": [
+        "Amaury Charlier"
+      ],
+      "note": null
+    }
+  ],
+  "pathway": [
+    {
+      "title": "Graduates and pathway players",
+      "items": [
+        "Soriba Diaoune (MF, 20). Academy product who signed his first professional contract in July 2025 (Wikipedia). 12 appearances and 3 goals in 2026-27 as of 20 December, and 23 senior appearances in his Lille career (Wikipedia, 2026-27 Lille season; Wikipedia). Pathway history.",
+        "Maxima Goffi (CB, 18). Born 23 January 2008. Signed his first professional contract in May 2025, to 2028, and debuted on 17 August 2025 (Wikipedia). 11 appearances in 2026-27 as of 20 December, including 3 Champions League starts (Wikipedia, 2026-27 Lille season). Le Petit Lillois notes that Diaoune and Goffi, \"habitués du groupe professionnel\", no longer have youth status (Le Petit Lillois, 3 Dec 2026). Pathway history under rule 2.",
+        "Ethan Mbappé (FW) is in the first-team squad with 15 appearances in 2026-27 (Wikipedia, 2026-27 Lille season). He came through PSG's academy, so he is not a Lille graduate."
+      ]
+    },
+    {
+      "title": "Promote vs buy",
+      "items": [
+        "Spending: the only summer 2026 arrival listed is Ayase Ueda (Feyenoord, €15m); the only listed departure is Ichem Ferrah (Pisa) (Wikipedia, 2026-27 Lille season).",
+        "Club policy: Le Petit Lillois reports that president Olivier Létang \"hopes that one day the Lille squad will be made up of at least a third of players trained at the club\" (Le Petit Lillois, 3 Dec 2026). The same article says the club renewed the objectives and organisation of its academy in summer 2026, and that the number of professional contracts at Luchin fell to 39 in the summer.",
+        "First pro contracts for youth players: Saad Boussadia (to 2029, 1 July 2026) and Léo Barry (to 2029, 3 December 2026) (L'Équipe, 1 Jul 2026; losc.fr, 3 Dec 2026). Kamel Hamidi signed his first pro contract in June 2026 (Sport.fr, 22 Jun 2026).",
+        "Youth results: the reserve side was 2nd in National 2 with 22 points after 10 games, and the U19s were 8th in National U19 Group A with 20 points after 15 games, as listed by Le Petit Lillois (Le Petit Lillois). The Youth League side qualified for the round of 16 after a 2-2 draw at Stuttgart on 9 December 2026 (L'Équipe)."
+      ]
+    },
+    {
+      "title": "How the head coach uses youth",
+      "items": [
+        "After Cossier started in the Champions League against Bodø/Glimt, Ancelotti said: \"I wasn't fair to him until now because I hadn't given him the opportunity he deserved. He's a very good player, intelligent, powerful, technically good, a youngster from the academy\" (L'Équipe, 4 Nov 2026).",
+        "Létang ruled out loaning Cossier again in summer 2026, and Cossier extended to 2030 (L'Équipe, 4 Nov 2026).",
+        "Pathway verdict (Pitch & Purse assessment): Lille are promoting academy players into regular first-team roles this season: Diaoune and Goffi are both past 10 appearances in 2026-27, and Cossier is in the rotation. Spending was modest in summer 2026, and the club states a target of a squad that is at least a third academy-trained. Behind the current group, the pipeline is younger and mostly untested at senior level."
+      ]
+    }
+  ],
+  "parseIssues": [
+    "Amaury Charlier: timeline not assessed"
+  ]
+}

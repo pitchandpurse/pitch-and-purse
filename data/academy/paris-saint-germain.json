@@ -1,0 +1,207 @@
+{
+  "slug": "paris-saint-germain",
+  "sourceFile": "paris-saint-germain-2026-12-31.md",
+  "sourceDate": "2026-12-31",
+  "club": "Paris Saint-Germain FC",
+  "academy": "Centre de formation du PSG (the \"Titis\"); U19 in Championnat National U19; no reserve side in the National divisions was identified (see data gaps)",
+  "reportDate": "31 December 2026",
+  "methodHref": "/academy-method.html",
+  "prospects": [
+    {
+      "name": "Arthur Vignaud",
+      "position": "GK",
+      "age": "18 (21/01/2008)",
+      "currentLevelText": "U19",
+      "contract": "Pro deal to 30 June 2029 (Transfermarkt)",
+      "currentLevel": "2",
+      "ceiling": "2",
+      "readiness": "C",
+      "timeline": "Debut: 2027-28 or later, most likely in a cup tie. Squad player: not projected before 2029-30. Starter: not projected.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 2 · Tier C. Debut: 2027-28 or later, most likely in a cup tie. Squad player: not projected before 2029-30. Starter: not projected."
+    },
+    {
+      "name": "Alessandro Longoni (joined from Milan Futuro, age 18)",
+      "position": "GK",
+      "age": "18 (31/01/2008)",
+      "currentLevelText": "First-team third goalkeeper; injured",
+      "contract": "To 2031 (Wikipedia squad list)",
+      "currentLevel": "2",
+      "ceiling": "3",
+      "readiness": "C",
+      "timeline": "Debut: 2027-28 (cup). Squad player: 2028-29 as back-up. Starter: not projected while Safonov and Chevalier are at the club.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 3 · Tier C. Debut: 2027-28 (cup). Squad player: 2028-29 as back-up. Starter: not projected while Safonov and Chevalier are at the club."
+    },
+    {
+      "name": "Axel Koukaba",
+      "position": "CB",
+      "age": "16 (07/01/2010)",
+      "currentLevelText": "U19; 1 senior cup appearance",
+      "contract": "To 30 June 2028 (Transfermarkt)",
+      "currentLevel": "3",
+      "ceiling": "3",
+      "readiness": "A",
+      "timeline": "Debut: debuted 19 December 2026. Regular squad player: 2029-30. Starter: 2030-31 or later. He is 16, and PSG's centre-backs are contracted long term.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier A."
+    },
+    {
+      "name": "Dimitri Lucea (joined from Lille academy, age 18)",
+      "position": "CB",
+      "age": "19 (20/01/2007)",
+      "currentLevelText": "First-team squad in 2025-26; 2026-27 role not found",
+      "contract": "Not found",
+      "currentLevel": "3",
+      "ceiling": "3",
+      "readiness": "B",
+      "timeline": "Debut: debuted 13 May 2026. Regular squad player: 2028-29, possibly after a loan. Starter: not projected before 2030.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier B."
+    },
+    {
+      "name": "David Boly",
+      "position": "RB",
+      "age": "17 (22/01/2009)",
+      "currentLevelText": "First-team squad, 3 apps in 2026-27",
+      "contract": "Youth contract to 30 June 2027; extension offer reported",
+      "currentLevel": "3",
+      "ceiling": "4",
+      "readiness": "A",
+      "timeline": "Debut: debuted December 2025 (Coupe de France, per ArsenalCore). Regular squad player: 2027-28. Starter: 2028-29 to 2029-30, depending on Hakimi's future. Contract renewal is the main risk.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 4 · Tier A."
+    },
+    {
+      "name": "Lucas Batbedat",
+      "position": "LB",
+      "age": "18 (01/08/2008)",
+      "currentLevelText": "U19 / Youth League",
+      "contract": "To 30 June 2028 (Transfermarkt)",
+      "currentLevel": "2",
+      "ceiling": "2",
+      "readiness": "C",
+      "timeline": "Debut: 2027-28 (cup). Squad player: not projected before 2029-30.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 2 · Tier C. Debut: 2027-28 (cup). Squad player: not projected before 2029-30."
+    },
+    {
+      "name": "Adam Ayari",
+      "position": "W/AM",
+      "age": "18 (30/03/2008)",
+      "currentLevelText": "U19",
+      "contract": "First pro deal to June 2029 (club, via Le Parisien)",
+      "currentLevel": "2",
+      "ceiling": "3",
+      "readiness": "C",
+      "timeline": "Debut: 2026-27 (cup) or 2027-28. Squad player: 2028-29. Starter: not projected before 2030.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 3 · Tier C. Debut: 2026-27 (cup) or 2027-28. Squad player: 2028-29. Starter: not projected before 2030."
+    },
+    {
+      "name": "Younes Idder",
+      "position": "AM",
+      "age": "18 (18/01/2008)",
+      "currentLevelText": "U19; 1 senior cup appearance, 1 goal",
+      "contract": "Stagiaire deal (Wikipedia); Transfermarkt lists 30/06/2028",
+      "currentLevel": "3",
+      "ceiling": "3",
+      "readiness": "A",
+      "timeline": "Debut: debuted 19 December 2026. Regular squad player: 2028-29. Starter: not projected before 2030.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier A."
+    },
+    {
+      "name": "Noha Tiehi",
+      "position": "ST",
+      "age": "17 (30/06/2009)",
+      "currentLevelText": "U19",
+      "contract": "Stagiaire to June 2027; pro offer reported",
+      "currentLevel": "2",
+      "ceiling": "3",
+      "readiness": "C",
+      "timeline": "Debut: 2027-28 (cup). Squad player: 2029-30 or later.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 3 · Tier C. Debut: 2027-28 (cup). Squad player: 2029-30 or later."
+    },
+    {
+      "name": "Lorenzo Kana-Biyik",
+      "position": "W",
+      "age": "17 (30/04/2009)",
+      "currentLevelText": "U19",
+      "contract": "Aspirant; pro offer reported, not yet accepted",
+      "currentLevel": "2",
+      "ceiling": "3",
+      "readiness": "C",
+      "timeline": "Debut: 2027-28. Squad player: 2029-30 or later. Whether he signs the pro offer is the key risk.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 3 · Tier C. Debut: 2027-28. Squad player: 2029-30 or later. Whether he signs the pro offer is the key risk."
+    }
+  ],
+  "groups": [
+    {
+      "position": "Goalkeepers",
+      "prospects": [
+        "Arthur Vignaud",
+        "Alessandro Longoni (joined from Milan Futuro, age 18)"
+      ],
+      "note": null
+    },
+    {
+      "position": "Centre-backs",
+      "prospects": [
+        "Axel Koukaba",
+        "Dimitri Lucea (joined from Lille academy, age 18)"
+      ],
+      "note": null
+    },
+    {
+      "position": "Full-backs",
+      "prospects": [
+        "David Boly",
+        "Lucas Batbedat"
+      ],
+      "note": null
+    },
+    {
+      "position": "Defensive and central midfield",
+      "prospects": [],
+      "note": "No strong prospect identified at academy level. Transfermarkt lists Vainqueur Nzinga (19, contract to 30/06/2027) and Paul Bourdin (17, to 30/06/2027) as defensive midfielders in the U19 squad (Transfermarkt, PSG U19), but no reporting on their first-team prospects was found."
+    },
+    {
+      "position": "Attacking midfield and wingers",
+      "prospects": [
+        "Adam Ayari",
+        "Younes Idder"
+      ],
+      "note": null
+    },
+    {
+      "position": "Strikers",
+      "prospects": [
+        "Noha Tiehi",
+        "Lorenzo Kana-Biyik"
+      ],
+      "note": null
+    }
+  ],
+  "pathway": [
+    {
+      "title": "Graduates and pathway players",
+      "items": [
+        "Warren Zaïre-Emery (CM, 20) and Senny Mayulu (CM, 20) are academy graduates in the first-team squad. Mayulu has 16 appearances and 6 goals in 2026-27 as of 19 December (Wikipedia, 2026-27 PSG season). Pathway history.",
+        "Quentin Ndjantou (LW/CF, 19). 10 appearances and 3 goals in 2026-27 as of 19 December, including a goal in the 2-0 Intercontinental Cup final win over Mamelodi Sundowns (Wikipedia, 2026-27 PSG season). DailyMercato, citing Le Parisien, says PSG are negotiating an extension to 2031; he is currently contracted to June 2028 (DailyMercato, 14 Dec 2026). He has reached the 10-appearance threshold this season alone, so he is pathway history.",
+        "Academy players sold or released in summer 2026: Noham Kamara to Lyon (€4.1m), Pierre Mounguengue to Dynamo Kyiv (free), Mathis Jangéal to Famalicão (free), Noah Nsoki to Dinamo Zagreb (free) and Ibrahim Mbaye to Aston Villa (€55m, reported by Transfermarkt) (Wikipedia, 2026-27 PSG season; FFF, Mounguengue).",
+        "Academy players out on loan: Yoram Zague (Pafos, with an option to buy), Naoufel El Hannach (Montpellier) and Renato Marin (Nacional) (L'Équipe, 25 Dec 2026). L'Équipe says Zague's future in Paris \"appears today improbable\" because of Hakimi and Boly, and that El Hannach's path is blocked by Boly."
+      ]
+    },
+    {
+      "title": "Promote vs buy",
+      "items": [
+        "Spending: summer 2026 arrivals included Maghnes Akliouche (Monaco, €50m), Ferran Torres (Barcelona, €48.5m), Mika Godts (Ajax, €45m) and Lucas Digne (Aston Villa, €7m). Departures included Bradley Barcola (Liverpool, €125m), Gonçalo Ramos (Milan, €74m) and Mbaye (Wikipedia, 2026-27 PSG season).",
+        "Debuts under Luis Enrique: Koukaba and Idder became the 13th and 14th academy players to debut under him, on 19 December 2026 (GOAL via 7msport, 20 Dec 2026).",
+        "Contracts: L'Équipe reports that after \"the failure of its signing campaign last summer\", when only one outfield player, Adam Ayari, signed a pro deal, academy sporting director Yohan Cabaye offered first professional contracts in November to Lorenzo Kana-Biyik and Jarell Paisley, both at the end of aspirant contracts. Neither had accepted by 4 December (L'Équipe, 4 Dec 2026).",
+        "Youth results: the U19s were provisionally 2nd in National U19 Group A with 28 points after beating Racing CFF 3-2 on 18 December (psg.fr). The Youth League side qualified for the round of 16 after a 2-2 draw at Aston Villa on 8 December (L'Équipe)."
+      ]
+    },
+    {
+      "title": "How the manager uses youth",
+      "items": [
+        "Luis Enrique gave cup debuts to Koukaba and Idder in the 6-0 Coupe de France win over Saint-Pierre de Milizac on 19 December 2026. Academy products Ndjantou, Idder and Mayulu were among the scorers (GOAL via 7msport, 20 Dec 2026; Wikipedia, 2026-27 PSG season).",
+        "Boly has been an unused substitute five times since his Champions League goal at Villarreal, and when Hakimi was rested against Troyes on 7 November, Zaïre-Emery played at right-back instead (ArsenalCore, 30 Dec 2026).",
+        "Pathway verdict (Pitch & Purse assessment): PSG give academy players debuts regularly, mostly in cup ties, and several graduates (Zaïre-Emery, Mayulu, Ndjantou) are established. But the club buys heavily at the top of the market and sold several academy players in 2026, so the route from debut to regular minutes is narrow."
+      ]
+    }
+  ],
+  "parseIssues": []
+}

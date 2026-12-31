@@ -1,0 +1,181 @@
+{
+  "slug": "villarreal",
+  "sourceFile": "villarreal-2026-12-31.md",
+  "sourceDate": "2026-12-31",
+  "club": "Villarreal CF",
+  "academy": "Cantera Grogueta (Ciudad Deportiva José Manuel Llaneza); Villarreal B (Primera Federación, per Esportbase); Villarreal C",
+  "reportDate": "31 December 2026",
+  "methodHref": "/academy-method.html",
+  "prospects": [
+    {
+      "name": "Moussa Diallo",
+      "position": "CB",
+      "age": "19 (28/01/2007)",
+      "currentLevelText": "Villarreal B",
+      "contract": "To 30 June 2029 (Transfermarkt)",
+      "currentLevel": "2",
+      "ceiling": "2",
+      "readiness": "C",
+      "timeline": "Debut: not projected before 2028-29. Squad player: not projected.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 2 · Tier C. Debut: not projected before 2028-29. Squad player: not projected."
+    },
+    {
+      "name": "Mauro Roca",
+      "position": "LB",
+      "age": "18 (07/02/2008)",
+      "currentLevelText": "Villarreal C; senior cup debut",
+      "contract": "To 30 June 2029 (Transfermarkt); El Periódico Mediterráneo says to 2030",
+      "currentLevel": "3",
+      "ceiling": "3",
+      "readiness": "A",
+      "timeline": "Debut: debuted October 2026 (Copa del Rey). Regular squad player: 2028-29. Starter: 2029-30 or later.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier A."
+    },
+    {
+      "name": "César Bonafé",
+      "position": "RB/CM",
+      "age": "20 (27/07/2006)",
+      "currentLevelText": "Villarreal B; senior cup debut",
+      "contract": "To 30 June 2030 (Transfermarkt; El Periódico Mediterráneo)",
+      "currentLevel": "3",
+      "ceiling": "3",
+      "readiness": "A",
+      "timeline": "Debut: debuted October 2026 (Copa del Rey). Regular squad player: 2028-29. Starter: not projected before 2029-30.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier A."
+    },
+    {
+      "name": "Cheikh Tidiane Thiam",
+      "position": "CM",
+      "age": "21 (07/11/2005)",
+      "currentLevelText": "Villarreal B",
+      "contract": "To 30 June 2031 (Transfermarkt)",
+      "currentLevel": "2",
+      "ceiling": "3",
+      "readiness": "C",
+      "timeline": "Debut: 2027 (cup). Squad player: 2028-29 to 2029-30.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 3 · Tier C. Debut: 2027 (cup). Squad player: 2028-29 to 2029-30."
+    },
+    {
+      "name": "Álvaro Alcaide",
+      "position": "CM",
+      "age": "18 (22/02/2008)",
+      "currentLevelText": "Villarreal B",
+      "contract": "To 30 June 2030 (Transfermarkt)",
+      "currentLevel": "2",
+      "ceiling": "2",
+      "readiness": "C",
+      "timeline": "Debut: 2027-28 (cup). Squad player: not projected before 2029-30.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 2 · Tier C. Debut: 2027-28 (cup). Squad player: not projected before 2029-30."
+    },
+    {
+      "name": "José (Joselillo) Gaitán",
+      "position": "AM/W",
+      "age": "19 (25/02/2007)",
+      "currentLevelText": "Villarreal B",
+      "contract": "To 30 June 2030 (Transfermarkt; El Periódico Mediterráneo)",
+      "currentLevel": "2",
+      "ceiling": "3",
+      "readiness": "C",
+      "timeline": "Debut: 2027 (cup). Squad player: 2028-29 to 2029-30.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 3 · Tier C. Debut: 2027 (cup). Squad player: 2028-29 to 2029-30."
+    },
+    {
+      "name": "Nico Barattucci",
+      "position": "W/ST",
+      "age": "20 (07/01/2006)",
+      "currentLevelText": "Villarreal B",
+      "contract": "To 30 June 2029 (Transfermarkt; El Periódico Mediterráneo)",
+      "currentLevel": "2",
+      "ceiling": "2",
+      "readiness": "C",
+      "timeline": "Debut: 2027-28 (cup). Squad player: not projected before 2029-30.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 2 · Tier C. Debut: 2027-28 (cup). Squad player: not projected before 2029-30."
+    },
+    {
+      "name": "Albert García",
+      "position": "ST",
+      "age": "22 (31/12/2004)",
+      "currentLevelText": "Villarreal B",
+      "contract": "To 30 June 2028 (Transfermarkt)",
+      "currentLevel": "2",
+      "ceiling": "2",
+      "readiness": "C",
+      "timeline": "Debut: 2027 (cup). Squad player: not projected.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 2 · Tier C. Debut: 2027 (cup). Squad player: not projected."
+    }
+  ],
+  "groups": [
+    {
+      "position": "Goalkeepers",
+      "prospects": [],
+      "note": "No strong prospect identified in the Villarreal B squad reviewed. The B team's goalkeepers are Yakiv Kinareykin (23) and Alex Quevedo (22) (Transfermarkt). Javier Ceballos trained with the first team during the autumn break (Castellón al Día); his details were not checked."
+    },
+    {
+      "position": "Centre-backs",
+      "prospects": [
+        "Moussa Diallo"
+      ],
+      "note": null
+    },
+    {
+      "position": "Full-backs",
+      "prospects": [
+        "Mauro Roca",
+        "César Bonafé"
+      ],
+      "note": null
+    },
+    {
+      "position": "Defensive and central midfield",
+      "prospects": [
+        "Cheikh Tidiane Thiam",
+        "Álvaro Alcaide"
+      ],
+      "note": null
+    },
+    {
+      "position": "Attacking midfield and wings",
+      "prospects": [
+        "José (Joselillo) Gaitán",
+        "Nico Barattucci"
+      ],
+      "note": null
+    },
+    {
+      "position": "Strikers",
+      "prospects": [
+        "Albert García"
+      ],
+      "note": null
+    }
+  ],
+  "pathway": [
+    {
+      "title": "Graduates and pathway players",
+      "items": [
+        "Pau Navarro (CB, 21). Joined the academy at eight and \"ha recorrido todas sus categorías hasta consolidarse en el primer equipo\". Contract extended to June 2031 in July 2026 (El Periódico Mediterráneo, 17 Nov 2026). Pathway history.",
+        "Carlos Romero (LB, 24). Developed at Villarreal from 2019, spent two seasons on loan at Espanyol and was renewed to June 2031 in May 2026 (El Periódico Mediterráneo). Pathway history.",
+        "Carlos Maciá (DM, 18; joined from Elche, age 15). Promoted to the first team in July 2026. Wikipedia lists 25 senior Villarreal appearances in total (6 in 2025-26 and 19 in 2026-27, as of 19 December 2026) (Wikipedia). La Voz Digital lists 13 league appearances, 7 starts and 664 minutes this season (La Voz Digital). Renewed to June 2031 (El Periódico Mediterráneo). Past the 10-appearance threshold, so pathway history.",
+        "Alassane Diatta (CM, 21). Promoted to the first team in July 2026, contract to June 2030 (El Periódico Mediterráneo). Castellón al Día describes him and Maciá as full members of the first team (Castellón al Día). Treated as pathway history under rule 2's \"clearly in the first-team squad\" clause, although Wikipedia lists only 3 senior appearances in total as of 1 September 2026 (Wikipedia). This is a judgment call."
+      ]
+    },
+    {
+      "title": "Promote vs buy",
+      "items": [
+        "Renewals: El Periódico Mediterráneo reports at least 16 contract renewals or new professional deals for academy players in 2026, with contracts running as far as 2031 (El Periódico Mediterráneo).",
+        "Spending: All Football lists 8 summer 2026 arrivals for €16.5m, led by Nathan Saliba (€15m) and Gulácsi (€1.5m), plus five promotions from Villarreal B, and 13 departures for €2.9m (All Football).",
+        "Loans: academy players on loan include Dani Budesca (Córdoba), Jean Ives Valou (Getafe), Hugo López (Andorra) and Dani Requena (Levante) (El Periódico Mediterráneo)."
+      ]
+    },
+    {
+      "title": "How the manager uses youth",
+      "items": [
+        "Iñigo Pérez has given debuts to four academy players: Nízar El Jmili in La Liga at the Bernabéu, and César Bonafé, Sergio Barrera and Mauro Roca in the Copa del Rey against Manacor (Castellón al Día, 28 Oct 2026).",
+        "After the Manacor tie, Pérez said: \"Los jugadores que han estado con el primer equipo tienen la capacidad para jugar cualquier día, aunque con la plantilla que tenemos es complejo y deben tener paciencia… tenemos una cantera buenísima\" (Castellón al Día).",
+        "During the autumn international break he brought eleven academy players into first-team training (Castellón al Día).",
+        "Pathway verdict (Pitch & Purse assessment): Villarreal has a long record of producing first-team players (Baena, Yeremy Pino, Pau Torres, and now Pau Navarro and Maciá) and is locking in its next generation with long contracts. Summer 2026 spending was modest, and academy players are promoted into the first team and sent on loan to gain experience. One of the stronger pathways in La Liga."
+      ]
+    }
+  ],
+  "parseIssues": []
+}

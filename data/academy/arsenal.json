@@ -1,0 +1,210 @@
+{
+  "slug": "arsenal",
+  "sourceFile": "arsenal-2026-12-31.md",
+  "sourceDate": "2026-12-31",
+  "club": "Arsenal FC",
+  "academy": "Hale End",
+  "reportDate": "31 December 2026",
+  "methodHref": "/academy-method.html",
+  "prospects": [
+    {
+      "name": "Tommy Setford (joined from Ajax, age 18)",
+      "position": "GK",
+      "age": "20 (13/03/2006)",
+      "currentLevelText": "Loan, Stevenage (League One)",
+      "contract": "To June 2028 (per Transfermarkt, cited by ArsenalCore)",
+      "currentLevel": "3",
+      "ceiling": "2",
+      "readiness": "B",
+      "timeline": "Debut: debuted October 2024 (Carabao Cup). Regular squad player at Arsenal: 2028-29 at the earliest, most likely as a back-up. Raya, Kepa and Meslier are ahead of him (ArsenalCore). Starter at Arsenal: unlikely before 2029-30, if at all. ArsenalCore's own view is that becoming \"a proper number two at Arsenal\" is a realistic outcome.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 2 · Tier B."
+    },
+    {
+      "name": "Jack Porter",
+      "position": "GK",
+      "age": "18 (15/07/2008)",
+      "currentLevelText": "U21",
+      "contract": "Not found",
+      "currentLevel": "2",
+      "ceiling": "2",
+      "readiness": "C",
+      "timeline": "Debut: debuted 25 September 2024. Regular squad player: 2029-30 or later, if at all. A loan is the likely next step. Starter: not projected.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 2 · Tier C."
+    },
+    {
+      "name": "Marli Salmon",
+      "position": "CB",
+      "age": "17 (29/08/2009)",
+      "currentLevelText": "U21 captain; senior cup appearances",
+      "contract": "First pro deal signed Aug 2026; expiry not disclosed",
+      "currentLevel": "3",
+      "ceiling": "4",
+      "readiness": "B",
+      "timeline": "Debut: debuted 10 December 2025. Regular squad player: 2028-29. He needs senior minutes first, probably through a loan in 2027. Starter: 2029-30 to 2030-31, depending on whether senior centre-backs leave. Saliba, Gabriel, Konsa and Mosquera are all contracted to 2029 or later (Football-Contracts).",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 4 · Tier B."
+    },
+    {
+      "name": "Marcell Washington (joined from Chelsea, age 17)",
+      "position": "LB",
+      "age": "19 (21/08/2007)",
+      "currentLevelText": "U21",
+      "contract": "Not found",
+      "currentLevel": "2",
+      "ceiling": "2",
+      "readiness": "C",
+      "timeline": "Debut: 2026-27 (cup) to 2027-28. Regular squad player: not projected before 2029-30. Calafiori, Hincapié and Lewis-Skelly cover the left side. Starter: not projected.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 2 · Tier C."
+    },
+    {
+      "name": "Ife Ibrahim",
+      "position": "DM",
+      "age": "18 (20/01/2008)",
+      "currentLevelText": "U21; trains with first team; cup cameo",
+      "contract": "First pro deal Jan 2026; expiry not found",
+      "currentLevel": "3",
+      "ceiling": "3",
+      "readiness": "B",
+      "timeline": "Debut: debuted January 2026 (Champions League). Regular squad player: 2028-29, probably after a loan. Starter: 2029-30 or later. Rice, Zubimendi, Lewis-Skelly and Guimarães are all contracted to 2030 or 2031.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier B."
+    },
+    {
+      "name": "Theo Julienne",
+      "position": "CM/DEF",
+      "age": "18 (11/01/2008)",
+      "currentLevelText": "U21; trains with first team",
+      "contract": "Not found",
+      "currentLevel": "2",
+      "ceiling": "2",
+      "readiness": "C",
+      "timeline": "Debut: 2027-28 (cup). Regular squad player: not projected before 2029-30. Starter: not projected.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 2 · Tier C."
+    },
+    {
+      "name": "Ceadach O'Neill",
+      "position": "W/ST",
+      "age": "18 (10/04/2008)",
+      "currentLevelText": "U21; senior cup debut",
+      "contract": "To June 2027 (Transfermarkt)",
+      "currentLevel": "3",
+      "ceiling": "3",
+      "readiness": "B",
+      "timeline": "Debut: debuted 27 October 2026. Regular squad player: 2028-29, after a loan. Starter: 2029-30 or later, if at all.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier B."
+    },
+    {
+      "name": "Brando Bailey-Joseph",
+      "position": "W",
+      "age": "18 (01/10/2008)",
+      "currentLevelText": "Academy; 2026-27 level not confirmed",
+      "contract": "To June 2027 (Transfermarkt)",
+      "currentLevel": "2",
+      "ceiling": "3",
+      "readiness": "C",
+      "timeline": "Debut: debuted January 2026. Regular squad player: 2028-29 or later. Starter: not projected before 2030.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 3 · Tier C."
+    },
+    {
+      "name": "Andre Harriman-Annous",
+      "position": "ST",
+      "age": "19 (28/12/2007)",
+      "currentLevelText": "U21; PL2 top scorer for Arsenal",
+      "contract": "First pro deal Aug 2025; expiry not found",
+      "currentLevel": "2",
+      "ceiling": "3",
+      "readiness": "B",
+      "timeline": "Debut: debuted October 2025. Regular squad player: 2028-29, after one or two loans. Starter: 2029-30 or later, if at all. Gyökeres and Havertz are ahead of him.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 3 · Tier B."
+    },
+    {
+      "name": "Luis Muñoz",
+      "position": "AM",
+      "age": "15 (18/12/2011)",
+      "currentLevelText": "U18/U19, has played for U21s",
+      "contract": "Not found",
+      "currentLevel": "1",
+      "ceiling": "4",
+      "readiness": "D",
+      "timeline": "Debut estimate: 2028-29 at the earliest, because he cannot play senior football before 16 and realistically later. Squad and starter timelines: too early to project.",
+      "estimate": "Pitch & Purse estimate: CL 1 · CE 4 · Tier D. Debut estimate: 2028-29 at the earliest, because he cannot play senior football before 16 and realistically later. Squad and starter timelines: too early to project."
+    }
+  ],
+  "groups": [
+    {
+      "position": "Goalkeepers",
+      "prospects": [
+        "Tommy Setford (joined from Ajax, age 18)",
+        "Jack Porter"
+      ],
+      "note": null
+    },
+    {
+      "position": "Centre-backs",
+      "prospects": [
+        "Marli Salmon"
+      ],
+      "note": null
+    },
+    {
+      "position": "Full-backs",
+      "prospects": [
+        "Marcell Washington (joined from Chelsea, age 17)"
+      ],
+      "note": "We found no Arsenal academy full-back with first-team minutes in 2026-27. Under template rule 3, full-back could be marked \"no strong prospect\"; Washington is kept as the best available name, with limited evidence."
+    },
+    {
+      "position": "Defensive and central midfield",
+      "prospects": [
+        "Ife Ibrahim",
+        "Theo Julienne"
+      ],
+      "note": null
+    },
+    {
+      "position": "Attacking midfield and wings",
+      "prospects": [
+        "Ceadach O'Neill",
+        "Brando Bailey-Joseph",
+        "Luis Muñoz"
+      ],
+      "note": null
+    },
+    {
+      "position": "Strikers",
+      "prospects": [
+        "Andre Harriman-Annous"
+      ],
+      "note": null
+    }
+  ],
+  "pathway": [
+    {
+      "title": "Recent graduates and their 2026-27 roles",
+      "items": [
+        "Bukayo Saka (RW). The benchmark graduate. He signed a new contract in February 2026, having reached 296 appearances and 77 goals for the club (Arsenal Mania, 17 Oct 2026). He has been out for more than two months with a thigh injury and is back in training (The Guardian, 31 Dec 2026). Statsbench lists 598 Premier League minutes for him this season (Statsbench).",
+        "Myles Lewis-Skelly (now a midfielder). He started each of Arsenal's first four league games alongside Declan Rice, \"a run no English teenager had managed at the club since Tony Adams and David Rocastle in 1986-87\" (Arsenal Mania). Statsbench lists 12 league appearances, 11 of them starts, and 505 minutes (Statsbench). Contract to 2030 (Pitch & Purse). Established, so he is covered here and not in the prospects list.",
+        "Ethan Nwaneri (AM/W). On a season-long loan at Borussia Dortmund, confirmed on 1 September 2026. It is his second loan in nine months after Marseille in January 2026 (Arsenal Mania). By 25 November he had no goals or assists and his role had shrunk to brief cameos (Planet Football). An X news summary from 24 December says Arsenal plan to recall him in January and possibly loan him to West Ham; this is unconfirmed (X news). Contract to 2030 (Football-Contracts). A former first-team squad player, so he is covered here.",
+        "Max Dowman (AM/RW, 17). Moved here from the prospects list under template rule 2. He has 12 first-team appearances in all competitions this season (BBC Sport, 31 Dec 2026), plus 13 in 2025-26 (ArsenalCore), which is well past the 10-appearance threshold. He signed his first professional contract on 31 December 2026, to June 2029 with an option for two more years (BBC Sport; The Guardian). He has started twice in the league in his career, so he is a squad player rather than an established starter. Pitch & Purse estimate: starter 2027-28 to 2028-29."
+      ]
+    },
+    {
+      "title": "Promote vs buy",
+      "items": [
+        "Arsenal Mania says the champions start the season \"with five academy products in or around Mikel Arteta's squad\" (Arsenal Mania).",
+        "Academy sales: the three academy exits in the club's all-time top ten (Balogun to Monaco in 2023, Smith Rowe to Fulham and Nketiah to Crystal Palace in 2024) each brought in roughly €30m. Eight academy contracts expired on 30 June 2026 (Arsenal Mania).",
+        "Peer comparison: Arsenal Mania reports that Chelsea have topped TGG's academy productivity rankings for three editions running, with Arsenal second in 2024-25. It also reports that Chelsea's graduates logged the most Premier League minutes of any academy in 2025-26 (5,673 by early April 2026) (Arsenal Mania).",
+        "Spending context: PSRwatch records 5 confirmed summer 2026 signings (£191m in reported fees) and 8 sales (£114m), a reported-fee net spend of £77.2m. The main arrivals were Bruno Guimarães (£75m reported), Ezri Konsa (£50.1m), Piero Hincapié (£33.6m) and Christos Tzolis (£33.6m) (PSRwatch). The Pitch & Purse page shows a third-party SCR estimate of 59.9% for 2026/27 (Pitch & Purse).",
+        "Loans: Arsenal sent only five players out on loan in 2026-27 (Planet Football). An X post by journalist Isaan Khan refers to \"the rethink under new academy director after small number of Arsenal loans in 2026\" (X). We have not independently confirmed the change of academy director."
+      ]
+    },
+    {
+      "title": "How the manager uses youth",
+      "items": [
+        "Arteta gives teenagers cup starts and European cameos. Examples: Dowman's start against Ipswich in the Carabao Cup, where he scored twice (Arsenal Mania); Harriman-Annous starting against Brighton in October 2025 (ArsenalCore); and O'Neill starting against Fleetwood on 27 October 2026 (Khel Now).",
+        "On Dowman, Arteta said after the recent draw with Crystal Palace that he \"has a special talent, and we need to use it\" (BBC Sport). Asked about a possible loan for Dowman, Arteta said: \"There is no plan to do that, no.\" (ArsenalCore)",
+        "Academy players regularly train with the first team. On 29 December, Ife Ibrahim, Maalik Hashi and Theo Julienne trained with the senior squad (Arsenal Youth).",
+        "Pathway verdict (Pitch & Purse assessment): Hale End has a proven route to the top for exceptional talents (Saka, Lewis-Skelly, Dowman), but the club is a heavy buyer in the market (£77.2m net spend in summer 2026). The realistic opening for most prospects is cup minutes and loans, not a league place. The Sun reports that January loans are being considered for Salmon, Harriman-Annous and Ibrahim (The Sun, 29 Dec 2026)."
+      ]
+    }
+  ],
+  "parseIssues": []
+}

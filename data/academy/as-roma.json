@@ -1,0 +1,128 @@
+{
+  "slug": "as-roma",
+  "sourceFile": "as-roma-2026-12-31.md",
+  "sourceDate": "2026-12-31",
+  "club": "AS Roma",
+  "academy": "Roma youth sector at Trigoria; Primavera, coached by Mattia Scala, top of Primavera 1 and qualified for the UEFA Youth League round of 32 (Gazzetta dello Sport, 27 Dec 2026)",
+  "reportDate": "31 December 2026",
+  "methodHref": "/academy-method.html",
+  "prospects": [
+    {
+      "name": "Giorgio De Marzi",
+      "position": "GK",
+      "age": "19 (18/04/2007)",
+      "currentLevelText": "First-team third goalkeeper; 0 apps in 2026-27",
+      "contract": "To 2027 (season squad list)",
+      "currentLevel": "3",
+      "ceiling": "3",
+      "readiness": "B",
+      "timeline": "Senior debut: 2027-28, possibly after a loan. Squad role as back-up: 2028-29.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier B. Senior debut: 2027-28, possibly after a loan. Squad role as back-up: 2028-29."
+    },
+    {
+      "name": "Alessandro Di Nunzio",
+      "position": "CM",
+      "age": "19 (21/04/2007)",
+      "currentLevelText": "Primavera; 1 senior app",
+      "contract": "To 2027, with a Roma option (Forzaroma)",
+      "currentLevel": "3",
+      "ceiling": "3",
+      "readiness": "A",
+      "timeline": "Debut: debuted 17 October 2026. Regular squad player: 2028-29. Starter: 2029-30 or later.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier A."
+    },
+    {
+      "name": "Antonio Arena (joined from Pescara, age 16)",
+      "position": "ST",
+      "age": "17 (10/02/2009)",
+      "currentLevelText": "Primavera 1 / Youth League; 3 senior apps in 2025-26",
+      "contract": "To 2028 (season squad list)",
+      "currentLevel": "3",
+      "ceiling": "4",
+      "readiness": "B",
+      "timeline": "Debut: debuted 13 January 2026. Regular squad player: 2027-28 to 2028-29. Starter: 2029-30 or later.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 4 · Tier B."
+    },
+    {
+      "name": "Lorenzo Paratici (joined from Sampdoria, age 16, on loan)",
+      "position": "ST",
+      "age": "18 (21/10/2008)",
+      "currentLevelText": "Primavera 1 / Youth League; first-team call-ups",
+      "contract": "Sampdoria contract to 2028; Roma loan with option to buy",
+      "currentLevel": "2",
+      "ceiling": "4",
+      "readiness": "B",
+      "timeline": "Debut: 2026-27 (late season) or 2027-28. Regular squad player: 2028-29, if Roma exercises the option. Starter: 2029-30 or later.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 4 · Tier B."
+    }
+  ],
+  "groups": [
+    {
+      "position": "Goalkeepers",
+      "prospects": [
+        "Giorgio De Marzi"
+      ],
+      "note": null
+    },
+    {
+      "position": "Centre-backs",
+      "prospects": [],
+      "note": "No strong prospect identified."
+    },
+    {
+      "position": "Full-backs",
+      "prospects": [],
+      "note": "No strong prospect identified beyond Lulli, who is now in pathway history."
+    },
+    {
+      "position": "Defensive and central midfield",
+      "prospects": [
+        "Alessandro Di Nunzio"
+      ],
+      "note": null
+    },
+    {
+      "position": "Attacking midfield and wings",
+      "prospects": [],
+      "note": "No strong prospect identified apart from Paratici, listed under strikers."
+    },
+    {
+      "position": "Strikers",
+      "prospects": [
+        "Antonio Arena (joined from Pescara, age 16)",
+        "Lorenzo Paratici (joined from Sampdoria, age 16, on loan)"
+      ],
+      "note": null
+    }
+  ],
+  "pathway": [
+    {
+      "title": "Graduates and pathway players",
+      "items": [
+        "Niccolò Pisilli (CM/AM, 22). Joined Roma at eight. 18 appearances and 4 goals in 2026-27; 99 senior appearances and 12 goals in total on the season squad list (Wikipedia; Wikipedia, 2026-27 Roma season). Pathway history.",
+        "Emanuele Lulli (RWB, 19). Youth-sector product. 13 appearances and 2 goals in 2026-27 as of the season stats table; the squad list shows 15 appearances (Wikipedia, 2026-27 Roma season). Either count is over 10, so he moves to pathway history. Contract to 2031 (same source).",
+        "Antonio Arena (ST, 17). 3 senior appearances in 2025-26 and 0 in 2026-27 (Wikipedia; Wikipedia, 2026-27 Roma season). Stays on the prospects list.",
+        "Alessandro Di Nunzio (CM, 19). Debuted against Genoa on 17 October 2026; 1 senior appearance (Forzaroma.info, 17 Oct 2026; Wikipedia, 2026-27 Roma season). Stays on the prospects list.",
+        "Giorgio De Marzi (GK, 19). Third goalkeeper; 0 appearances in 2026-27 (Wikipedia, 2026-27 Roma season). Stays on the prospects list."
+      ]
+    },
+    {
+      "title": "Promote vs buy",
+      "items": [
+        "Spending: Roma spent €126m in summer 2026, with a net balance of -€109.2m (All Football, citing TuttoMercatoWeb, 21 Dec 2026).",
+        "Primavera: top of Primavera 1 on 33 points, and qualified for the Youth League round of 32 with a game to spare (Gazzetta dello Sport).",
+        "Youth-sector aim: Gazzetta says \"the work of the new youth sector aims precisely to bring players to the first team who are already ready, as happened with Lulli\" (Gazzetta dello Sport)."
+      ]
+    },
+    {
+      "title": "How the head coach uses youth",
+      "items": [
+        "Gasperini started Lulli, and for Roma-Genoa on 17 October 2026 he called up four Primavera players: Paratici, Di Nunzio, Mandjou Camara and Arena (Gazzetta dello Sport, 17 Oct 2026).",
+        "Gazzetta notes that Gasperini \"always develops young players from the academy, as shown by the results achieved at Atalanta\" (Gazzetta dello Sport, 27 Dec 2026).",
+        "Roma turned down several loan offers for Arena in the summer (Gazzetta dello Sport).",
+        "Pathway verdict (Pitch & Purse assessment): Roma both buys heavily and promotes. Lulli has become a regular this season, and Pisilli is an established graduate. The Primavera is the strongest in its league at the end of 2026, and Gasperini is using academy players in the first team."
+      ]
+    }
+  ],
+  "parseIssues": []
+}
