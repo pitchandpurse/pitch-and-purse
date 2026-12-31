@@ -1,0 +1,391 @@
+{
+  "clubName": "Fulham",
+  "slug": "fulham",
+  "valuationDate": "2026-12-30",
+  "contractEndSource": {
+    "label": "Spotrac, 30 Dec 2026",
+    "href": "https://www.spotrac.com/epl/fulham-fc/payroll/"
+  },
+  "wageSources": {
+    "salary_sport": {
+      "label": "Salary Sport",
+      "href": "https://salarysport.com/football/premier-league/fulham/",
+      "asOf": "2026-12-30"
+    },
+    "spotrac": {
+      "label": "Spotrac",
+      "href": "https://www.spotrac.com/epl/fulham-fc/payroll/",
+      "asOf": "2026-12-30"
+    }
+  },
+  "feeSources": {},
+  "accounts": {
+    "season": "2024/25",
+    "staffCostsGbp": 167000000,
+    "staffCostsDisplayM": 167,
+    "revenueGbp": 195000000,
+    "revenueDisplayM": 195,
+    "wageRevenuePct": 85.6,
+    "amortisationGbp": 62000000,
+    "amortisationDisplayM": 62,
+    "squadBookValueGbp": null,
+    "squadBookValueDisplayM": null,
+    "priorStaffCostsDisplayM": 90.4,
+    "sources": [
+      {
+        "label": "Companies House: Fulham Full accounts made up to 30 June 2025",
+        "href": "https://find-and-update.company-information.service.gov.uk/company/02114486/filing-history/MzU1OTI0NjQ3MmFkaXF6a2N4/document?format=pdf&download=0"
+      },
+      {
+        "label": "Salary Sport: Fulham finances and accounts",
+        "href": "https://salarysport.com/football/premier-league/fulham/finances/"
+      },
+      {
+        "label": "Dragon Football: Fulham finances 2024/25",
+        "href": "https://dragonfootball.co.uk/football-finance/club/fulham/"
+      }
+    ]
+  },
+  "scr": {
+    "pct": 99.8,
+    "season": "2026/27",
+    "asOf": "2026-12-28",
+    "label": "Orange Ledger estimate, not official",
+    "href": "https://theorangeledger.com/clubs/premier-league/",
+    "domesticCap": 85,
+    "uefaCap": 70
+  },
+  "wageTrend": [
+    {
+      "season": "2015/16",
+      "label": "15/16",
+      "staffCostsM": 36.1
+    },
+    {
+      "season": "2016/17",
+      "label": "16/17",
+      "staffCostsM": 37.1
+    },
+    {
+      "season": "2017/18",
+      "label": "17/18",
+      "staffCostsM": 54.3
+    },
+    {
+      "season": "2019/20",
+      "label": "19/20",
+      "staffCostsM": 72.6
+    },
+    {
+      "season": "2020/21",
+      "label": "20/21",
+      "staffCostsM": 113.9
+    },
+    {
+      "season": "2021/22",
+      "label": "21/22",
+      "staffCostsM": 90.4
+    },
+    {
+      "season": "2022/23",
+      "label": "22/23",
+      "staffCostsM": 139.1
+    },
+    {
+      "season": "2024/25",
+      "label": "24/25",
+      "staffCostsM": 167
+    }
+  ],
+  "wageTrendSource": {
+    "label": "Salary Sport finances page & Dragon Football, from Companies House filings",
+    "href": "https://salarysport.com/football/premier-league/fulham/finances/"
+  },
+  "workedRumourExample": null,
+  "players": [
+    {
+      "name": "Joachim Andersen",
+      "pos": "DEF",
+      "age": 30,
+      "end": 2030,
+      "src": {
+        "ss": 140,
+        "sp": 110
+      },
+      "fee": null
+    },
+    {
+      "name": "Bernd Leno",
+      "pos": "GK",
+      "age": 34,
+      "end": 2027,
+      "src": {
+        "ss": 93,
+        "sp": 130
+      },
+      "fee": null
+    },
+    {
+      "name": "Alex Iwobi",
+      "pos": "MID",
+      "age": 30,
+      "end": 2028,
+      "src": {
+        "ss": 100,
+        "sp": 110
+      },
+      "fee": null
+    },
+    {
+      "name": "Emile Smith Rowe",
+      "pos": "MID",
+      "age": 26,
+      "end": 2030,
+      "src": {
+        "ss": 110,
+        "sp": 90
+      },
+      "fee": null
+    },
+    {
+      "name": "Sander Berge",
+      "pos": "MID",
+      "age": 28,
+      "end": 2030,
+      "src": {
+        "ss": 63,
+        "sp": 120
+      },
+      "fee": null
+    },
+    {
+      "name": "Antonee Robinson",
+      "pos": "DEF",
+      "age": 29,
+      "end": 2028,
+      "src": {
+        "ss": 78,
+        "sp": 85
+      },
+      "fee": null
+    },
+    {
+      "name": "Timothy Castagne",
+      "pos": "DEF",
+      "age": 30,
+      "end": 2027,
+      "src": {
+        "ss": 87,
+        "sp": 70
+      },
+      "fee": null
+    },
+    {
+      "name": "Kevin",
+      "pos": "ATT",
+      "age": 23,
+      "end": 2030,
+      "src": {
+        "ss": 70,
+        "sp": 80
+      },
+      "fee": null
+    },
+    {
+      "name": "Gonzalo García",
+      "pos": "ATT",
+      "age": 22,
+      "end": 2032,
+      "src": {
+        "sp": 75
+      },
+      "fee": null
+    },
+    {
+      "name": "Kenny Tete",
+      "pos": "DEF",
+      "age": 30,
+      "end": 2028,
+      "src": {
+        "ss": 75,
+        "sp": 65
+      },
+      "fee": null
+    },
+    {
+      "name": "Oscar Bobb",
+      "pos": "MID",
+      "age": 23,
+      "end": 2031,
+      "src": {
+        "ss": 64,
+        "sp": 75
+      },
+      "fee": null
+    },
+    {
+      "name": "Ryan Sessegnon",
+      "pos": "DEF",
+      "age": 26,
+      "end": 2027,
+      "src": {
+        "ss": 63,
+        "sp": 75
+      },
+      "fee": null
+    },
+    {
+      "name": "Rodrigo Muniz",
+      "pos": "ATT",
+      "age": 25,
+      "end": 2030,
+      "src": {
+        "ss": 73,
+        "sp": 65
+      },
+      "fee": null
+    },
+    {
+      "name": "Calvin Bassey",
+      "pos": "DEF",
+      "age": 26,
+      "end": 2026,
+      "src": {
+        "ss": 72,
+        "sp": 60
+      },
+      "fee": null
+    },
+    {
+      "name": "David Affengruber",
+      "pos": "DEF",
+      "age": 25,
+      "end": 2030,
+      "src": {
+        "ss": 62,
+        "sp": 65
+      },
+      "fee": null
+    },
+    {
+      "name": "Shea Charles",
+      "pos": "DEF",
+      "age": 22,
+      "end": 2031,
+      "src": {
+        "ss": 58,
+        "sp": 60
+      },
+      "fee": null
+    },
+    {
+      "name": "Hugo Larsson",
+      "pos": "MID",
+      "age": 22,
+      "end": 2029,
+      "src": {
+        "ss": 42,
+        "sp": 70
+      },
+      "fee": null
+    },
+    {
+      "name": "Harrison Reed",
+      "pos": "MID",
+      "age": 31,
+      "end": 2027,
+      "src": {
+        "ss": 56,
+        "sp": 50
+      },
+      "fee": null
+    },
+    {
+      "name": "Jorge Cuenca",
+      "pos": "DEF",
+      "age": 26,
+      "end": 2029,
+      "src": {
+        "ss": 60,
+        "sp": 30
+      },
+      "fee": null
+    },
+    {
+      "name": "Tom Cairney",
+      "pos": "MID",
+      "age": 35,
+      "end": 2027,
+      "src": {
+        "ss": 52,
+        "sp": 35
+      },
+      "fee": null
+    },
+    {
+      "name": "Benjamin Lecomte",
+      "pos": "GK",
+      "age": 35,
+      "end": 2027,
+      "src": {
+        "ss": 38,
+        "sp": 35
+      },
+      "fee": null
+    },
+    {
+      "name": "Josh King",
+      "pos": "MID",
+      "age": 19,
+      "end": 2029,
+      "src": {
+        "ss": 20,
+        "sp": 45
+      },
+      "fee": null
+    },
+    {
+      "name": "César Palacios",
+      "pos": "MID",
+      "age": 21,
+      "end": 2032,
+      "src": {
+        "ss": 27,
+        "sp": 30
+      },
+      "fee": null
+    },
+    {
+      "name": "Manuel Ángel",
+      "pos": "MID",
+      "age": 22,
+      "end": 2029,
+      "src": {
+        "ss": 21,
+        "sp": 20
+      },
+      "fee": null
+    },
+    {
+      "name": "Jonah Kusi-Asare",
+      "pos": "ATT",
+      "age": 19,
+      "end": 2032,
+      "src": {
+        "ss": 20,
+        "sp": 20
+      },
+      "fee": null
+    },
+    {
+      "name": "Luke Harris",
+      "pos": "MID",
+      "age": 21,
+      "end": 2027,
+      "src": {
+        "sp": 10
+      },
+      "fee": null
+    }
+  ]
+}

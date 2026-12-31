@@ -1,0 +1,372 @@
+{
+  "clubName": "Newcastle",
+  "slug": "newcastle",
+  "valuationDate": "2026-12-30",
+  "contractEndSource": {
+    "label": "Spotrac, 30 Dec 2026",
+    "href": "https://www.spotrac.com/epl/newcastle-united-fc/payroll/"
+  },
+  "wageSources": {
+    "salary_sport": {
+      "label": "Salary Sport",
+      "href": "https://salarysport.com/football/premier-league/newcastle-united-f.c./",
+      "asOf": "2026-12-30"
+    },
+    "spotrac": {
+      "label": "Spotrac",
+      "href": "https://www.spotrac.com/epl/newcastle-united-fc/payroll/",
+      "asOf": "2026-12-30"
+    }
+  },
+  "feeSources": {},
+  "accounts": {
+    "season": "2024/25",
+    "staffCostsGbp": 241000000,
+    "staffCostsDisplayM": 241,
+    "revenueGbp": 323000000,
+    "revenueDisplayM": 323,
+    "wageRevenuePct": 74.6,
+    "amortisationGbp": 99000000,
+    "amortisationDisplayM": 99,
+    "squadBookValueGbp": null,
+    "squadBookValueDisplayM": null,
+    "priorStaffCostsDisplayM": 218.7,
+    "sources": [
+      {
+        "label": "Companies House: Newcastle Full accounts made up to 30 June 2025",
+        "href": "https://find-and-update.company-information.service.gov.uk/company/00031014/filing-history/MzU2MDQyOTIyMmFkaXF6a2N4/document?format=pdf&download=0"
+      },
+      {
+        "label": "Salary Sport: Newcastle finances and accounts",
+        "href": "https://salarysport.com/football/premier-league/newcastle-united-f.c./finances/"
+      },
+      {
+        "label": "Dragon Football: Newcastle finances 2024/25",
+        "href": "https://dragonfootball.co.uk/football-finance/club/newcastle-united/"
+      }
+    ]
+  },
+  "scr": {
+    "pct": 88.2,
+    "season": "2026/27",
+    "asOf": "2026-12-28",
+    "label": "Orange Ledger estimate, not official",
+    "href": "https://theorangeledger.com/clubs/premier-league/",
+    "domesticCap": 85,
+    "uefaCap": 70
+  },
+  "wageTrend": [
+    {
+      "season": "2015/16",
+      "label": "15/16",
+      "staffCostsM": 74.7
+    },
+    {
+      "season": "2016/17",
+      "label": "16/17",
+      "staffCostsM": 112.2
+    },
+    {
+      "season": "2021/22",
+      "label": "21/22",
+      "staffCostsM": 170.2
+    },
+    {
+      "season": "2022/23",
+      "label": "22/23",
+      "staffCostsM": 185.1
+    },
+    {
+      "season": "2023/24",
+      "label": "23/24",
+      "staffCostsM": 218.7
+    },
+    {
+      "season": "2024/25",
+      "label": "24/25",
+      "staffCostsM": 241
+    }
+  ],
+  "wageTrendSource": {
+    "label": "Salary Sport finances page & Dragon Football, from Companies House filings",
+    "href": "https://salarysport.com/football/premier-league/newcastle-united-f.c./finances/"
+  },
+  "workedRumourExample": null,
+  "players": [
+    {
+      "name": "Joelinton",
+      "pos": "MID",
+      "age": 30,
+      "end": 2028,
+      "src": {
+        "ss": 120,
+        "sp": 190
+      },
+      "fee": null
+    },
+    {
+      "name": "Nico González",
+      "pos": "MID",
+      "age": 24,
+      "end": 2027,
+      "src": {
+        "ss": 150,
+        "sp": 140
+      },
+      "fee": null
+    },
+    {
+      "name": "Sven Botman",
+      "pos": "DEF",
+      "age": 26,
+      "end": 2030,
+      "src": {
+        "ss": 125,
+        "sp": 160
+      },
+      "fee": null
+    },
+    {
+      "name": "Yoane Wissa",
+      "pos": "ATT",
+      "age": 30,
+      "end": 2029,
+      "src": {
+        "ss": 100,
+        "sp": 170
+      },
+      "fee": null
+    },
+    {
+      "name": "Harvey Barnes",
+      "pos": "MID",
+      "age": 28,
+      "end": 2028,
+      "src": {
+        "ss": 130,
+        "sp": 125
+      },
+      "fee": null
+    },
+    {
+      "name": "Jacob Ramsey",
+      "pos": "MID",
+      "age": 25,
+      "end": 2030,
+      "src": {
+        "ss": 100,
+        "sp": 150
+      },
+      "fee": null
+    },
+    {
+      "name": "Matias Fernandez-Pardo",
+      "pos": "ATT",
+      "age": 21,
+      "end": 2031,
+      "src": {
+        "ss": 150,
+        "sp": 100
+      },
+      "fee": null
+    },
+    {
+      "name": "Anthony Elanga",
+      "pos": "ATT",
+      "age": 24,
+      "end": 2030,
+      "src": {
+        "ss": 98,
+        "sp": 150
+      },
+      "fee": null
+    },
+    {
+      "name": "Bazoumana Touré",
+      "pos": "MID",
+      "age": 20,
+      "end": 2031,
+      "src": {
+        "ss": 120,
+        "sp": 75
+      },
+      "fee": null
+    },
+    {
+      "name": "Malick Thiaw",
+      "pos": "DEF",
+      "age": 25,
+      "end": 2029,
+      "src": {
+        "ss": 94,
+        "sp": 90
+      },
+      "fee": null
+    },
+    {
+      "name": "Amar Dedić",
+      "pos": "DEF",
+      "age": 24,
+      "end": 2031,
+      "src": {
+        "ss": 93,
+        "sp": 90
+      },
+      "fee": null
+    },
+    {
+      "name": "Fabian Schär",
+      "pos": "DEF",
+      "age": 34,
+      "end": 2027,
+      "src": {
+        "ss": 110,
+        "sp": 70
+      },
+      "fee": null
+    },
+    {
+      "name": "Nick Pope",
+      "pos": "GK",
+      "age": 34,
+      "end": 2027,
+      "src": {
+        "ss": 120,
+        "sp": 60
+      },
+      "fee": null
+    },
+    {
+      "name": "Lewis Hall",
+      "pos": "DEF",
+      "age": 22,
+      "end": 2029,
+      "src": {
+        "ss": 110,
+        "sp": 65
+      },
+      "fee": null
+    },
+    {
+      "name": "Dan Burn",
+      "pos": "DEF",
+      "age": 34,
+      "end": 2027,
+      "src": {
+        "ss": 97,
+        "sp": 75
+      },
+      "fee": null
+    },
+    {
+      "name": "Joe Willock",
+      "pos": "MID",
+      "age": 27,
+      "end": 2027,
+      "src": {
+        "ss": 80,
+        "sp": 90
+      },
+      "fee": null
+    },
+    {
+      "name": "Tino Livramento",
+      "pos": "DEF",
+      "age": 23,
+      "end": 2028,
+      "src": {
+        "ss": 92,
+        "sp": 75
+      },
+      "fee": null
+    },
+    {
+      "name": "Lukas Hornicek",
+      "pos": "GK",
+      "age": 24,
+      "end": 2031,
+      "src": {
+        "ss": 80,
+        "sp": 80
+      },
+      "fee": null
+    },
+    {
+      "name": "Lewis Miley",
+      "pos": "DEF",
+      "age": 20,
+      "end": 2032,
+      "src": {
+        "ss": 65,
+        "sp": 45
+      },
+      "fee": null
+    },
+    {
+      "name": "Jacob Murphy",
+      "pos": "ATT",
+      "age": 31,
+      "end": 2027,
+      "src": {
+        "ss": 65,
+        "sp": 40
+      },
+      "fee": null
+    },
+    {
+      "name": "Aladji Bamba",
+      "pos": "MID",
+      "age": 20,
+      "end": 2031,
+      "src": {
+        "ss": 53,
+        "sp": 50
+      },
+      "fee": null
+    },
+    {
+      "name": "Ewen Jaouen",
+      "pos": "GK",
+      "age": 20,
+      "end": 2030,
+      "src": {
+        "ss": 52,
+        "sp": 40
+      },
+      "fee": null
+    },
+    {
+      "name": "Sean Steur",
+      "pos": "MID",
+      "age": 18,
+      "end": 2031,
+      "src": {
+        "ss": 48,
+        "sp": 35
+      },
+      "fee": null
+    },
+    {
+      "name": "William Osula",
+      "pos": "ATT",
+      "age": 23,
+      "end": 2029,
+      "src": {
+        "ss": 41,
+        "sp": 35
+      },
+      "fee": null
+    },
+    {
+      "name": "Mark Gillespie",
+      "pos": "GK",
+      "age": 34,
+      "end": 2027,
+      "src": {
+        "ss": 15,
+        "sp": 15
+      },
+      "fee": null
+    }
+  ]
+}

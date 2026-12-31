@@ -1,0 +1,320 @@
+{
+  "clubName": "Celta Vigo",
+  "slug": "celta-vigo",
+  "valuationDate": "2026-12-30",
+  "contractEndSource": {
+    "label": "Salary Sport (Celta Vigo)",
+    "href": "https://salarysport.com/football/la-liga/celta-vigo/"
+  },
+  "wageSources": {
+    "salary_sport": {
+      "label": "Salary Sport",
+      "href": "https://salarysport.com/football/la-liga/celta-vigo/",
+      "asOf": "2026-12-30"
+    }
+  },
+  "feeSources": {},
+  "accounts": {
+    "season": "2024/25",
+    "staffCostsGbp": 52029466,
+    "staffCostsDisplayM": 52,
+    "revenueGbp": 60859079,
+    "revenueDisplayM": 60.9,
+    "wageRevenuePct": 85.5,
+    "amortisationGbp": null,
+    "amortisationDisplayM": null,
+    "squadBookValueGbp": null,
+    "squadBookValueDisplayM": null,
+    "priorStaffCostsDisplayM": 58.5,
+    "sources": [
+      {
+        "label": "Salary Sport: Celta Vigo finances and accounts (2024/25 filed accounts)",
+        "href": "https://salarysport.com/football/la-liga/celta-vigo/finances/"
+      },
+      {
+        "label": "LaLiga 2026/27 Squad Cost Limit (LCPD): €88m (Primera, Sep 2026)",
+        "href": "https://www.laligaschedule.com/blog/la-liga-salary-caps-2026-27"
+      }
+    ],
+    "notes": "Original 2024/25 filed accounts in EUR: revenue €72.9m, staff costs €62.3m. Converted to GBP at ECB 30 Dec 2026 rate (1 EUR = £0.83448). 2026/27 LaLiga LCPD ceiling (Sep 2026): €88m (Primera)."
+  },
+  "scr": {
+    "pct": null,
+    "season": "2026/27",
+    "asOf": "2026-12-30",
+    "label": "LaLiga 2026/27 LCPD ceiling: €88m (Primera, Sep 2026); actual SCR % not published",
+    "href": "https://www.laligaschedule.com/blog/la-liga-salary-caps-2026-27",
+    "domesticCap": null,
+    "uefaCap": 70,
+    "note": "LaLiga enforces a club-specific Squad Cost Limit (LCPD) rather than a fixed % cap and does not publish actual squad cost usage. Celta Vigo's Sep 2026 LCPD ceiling is €88m (Primera)."
+  },
+  "wageTrend": [
+    {
+      "season": "2023/24",
+      "label": "23/24",
+      "staffCostsM": 58.5
+    },
+    {
+      "season": "2024/25",
+      "label": "24/25",
+      "staffCostsM": 52
+    }
+  ],
+  "wageTrendSource": {
+    "label": "Salary Sport finances page (EUR converted to GBP at ECB 30 Dec 2026 rate 0.83448)",
+    "href": "https://salarysport.com/football/la-liga/celta-vigo/finances/"
+  },
+  "workedRumourExample": null,
+  "players": [
+    {
+      "name": "Altay Bayındır",
+      "pos": "GK",
+      "age": 28,
+      "end": 2027,
+      "src": {
+        "ss": 43
+      },
+      "fee": null
+    },
+    {
+      "name": "Ilaix Moriba",
+      "pos": "MID",
+      "age": 23,
+      "end": 2029,
+      "src": {
+        "ss": 34
+      },
+      "fee": null
+    },
+    {
+      "name": "Abdoulaye Faye",
+      "pos": "DEF",
+      "age": 21,
+      "end": 2031,
+      "src": {
+        "ss": 28
+      },
+      "fee": null
+    },
+    {
+      "name": "Javi Galán",
+      "pos": "DEF",
+      "age": 31,
+      "end": 2028,
+      "src": {
+        "ss": 23
+      },
+      "fee": null
+    },
+    {
+      "name": "Carl Starfelt",
+      "pos": "DEF",
+      "age": 31,
+      "end": 2027,
+      "src": {
+        "ss": 22
+      },
+      "fee": null
+    },
+    {
+      "name": "Ionut Radu",
+      "pos": "GK",
+      "age": 29,
+      "end": 2029,
+      "src": {
+        "ss": 19
+      },
+      "fee": null
+    },
+    {
+      "name": "Hugo Álvarez",
+      "pos": "DEF",
+      "age": 23,
+      "end": 2028,
+      "src": {
+        "ss": 18
+      },
+      "fee": null
+    },
+    {
+      "name": "Marcos Alonso",
+      "pos": "DEF",
+      "age": 35,
+      "end": 2028,
+      "src": {
+        "ss": 17
+      },
+      "fee": null
+    },
+    {
+      "name": "Iago Aspas",
+      "pos": "MID",
+      "age": 38,
+      "end": 2029,
+      "src": {
+        "ss": 15
+      },
+      "fee": null
+    },
+    {
+      "name": "Iván Villar",
+      "pos": "GK",
+      "age": 29,
+      "end": 2027,
+      "src": {
+        "ss": 15
+      },
+      "fee": null
+    },
+    {
+      "name": "Borja Iglesias",
+      "pos": "ATT",
+      "age": 33,
+      "end": 2028,
+      "src": {
+        "ss": 14
+      },
+      "fee": null
+    },
+    {
+      "name": "Aleix Febas",
+      "pos": "MID",
+      "age": 30,
+      "end": 2029,
+      "src": {
+        "ss": 13
+      },
+      "fee": null
+    },
+    {
+      "name": "Couhaib Driouech",
+      "pos": "ATT",
+      "age": 24,
+      "end": 2030,
+      "src": {
+        "ss": 13
+      },
+      "fee": null
+    },
+    {
+      "name": "Sebastián Cáceres",
+      "pos": "DEF",
+      "age": 26,
+      "end": 2030,
+      "src": {
+        "ss": 11
+      },
+      "fee": null
+    },
+    {
+      "name": "Sergio Carreira",
+      "pos": "DEF",
+      "age": 25,
+      "end": 2029,
+      "src": {
+        "ss": 8.6
+      },
+      "fee": null
+    },
+    {
+      "name": "Javi Rodríguez",
+      "pos": "DEF",
+      "age": 23,
+      "end": 2030,
+      "src": {
+        "ss": 7.1
+      },
+      "fee": null
+    },
+    {
+      "name": "Ferran Jutglà",
+      "pos": "ATT",
+      "age": 27,
+      "end": 2029,
+      "src": {
+        "ss": 3.3
+      },
+      "fee": null
+    },
+    {
+      "name": "Javi Rueda",
+      "pos": "DEF",
+      "age": 24,
+      "end": 2029,
+      "src": {
+        "ss": 3.1
+      },
+      "fee": null
+    },
+    {
+      "name": "Álvaro Núñez",
+      "pos": "DEF",
+      "age": 26,
+      "end": 2030,
+      "src": {
+        "ss": 3
+      },
+      "fee": null
+    },
+    {
+      "name": "Miguel Román",
+      "pos": "MID",
+      "age": 23,
+      "end": 2028,
+      "src": {
+        "ss": 2.9
+      },
+      "fee": null
+    },
+    {
+      "name": "Williot Swedberg",
+      "pos": "MID",
+      "age": 22,
+      "end": 2029,
+      "src": {
+        "ss": 2.4
+      },
+      "fee": null
+    },
+    {
+      "name": "Yoel Lago",
+      "pos": "DEF",
+      "age": 22,
+      "end": 2029,
+      "src": {
+        "ss": 2.3
+      },
+      "fee": null
+    },
+    {
+      "name": "Hugo González",
+      "pos": "MID",
+      "age": 23,
+      "end": 2028,
+      "src": {
+        "ss": 2.2
+      },
+      "fee": null
+    },
+    {
+      "name": "Jones El-Abdellaoui",
+      "pos": "ATT",
+      "age": 20,
+      "end": 2029,
+      "src": {
+        "ss": 2.1
+      },
+      "fee": null
+    },
+    {
+      "name": "Pablo Durán",
+      "pos": "MID",
+      "age": 25,
+      "end": 2028,
+      "src": {
+        "ss": 0.6
+      },
+      "fee": null
+    }
+  ]
+}

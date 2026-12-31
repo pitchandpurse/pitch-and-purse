@@ -1,0 +1,350 @@
+{
+  "clubName": "Marseille",
+  "slug": "marseille",
+  "valuationDate": "2026-12-30",
+  "contractEndSource": {
+    "label": "Salary Sport (as of 30 Dec 2026)",
+    "href": "https://salarysport.com/football/ligue-1/olympique-de-marseille/"
+  },
+  "wageSources": {
+    "salary_sport": {
+      "label": "Salary Sport",
+      "href": "https://salarysport.com/football/ligue-1/olympique-de-marseille/",
+      "asOf": "2026-12-30"
+    },
+    "capology": {
+      "label": "Capology",
+      "href": "https://web.archive.org/web/20251121113625/https://www.capology.com/club/marseille/salaries/",
+      "asOf": "2025-11-21",
+      "note": "Archived copy dated 2025-11-21; later arrivals or contract renewals are missing."
+    }
+  },
+  "feeSources": {
+    "ss_l1_tr": {
+      "label": "Salary Sport: Ligue 1 transfers",
+      "href": "https://salarysport.com/football/ligue-1/transfers/"
+    }
+  },
+  "accounts": {
+    "season": "2024/25",
+    "staffCostsGbp": 128220355,
+    "staffCostsDisplayM": 128.2,
+    "revenueGbp": 157485569,
+    "revenueDisplayM": 157.5,
+    "wageRevenuePct": 81.4,
+    "amortisationGbp": 35208380,
+    "amortisationDisplayM": 35.2,
+    "squadBookValueGbp": null,
+    "squadBookValueDisplayM": null,
+    "priorStaffCostsDisplayM": 123.7,
+    "currencyNote": "Filed in EUR with DNCG (2024/25: revenue €188.7m, staff costs €153.7m, player amortisation €42.2m). Converted to GBP at the ECB 30 Dec 2026 reference rate (1 EUR = 0.83448 GBP).",
+    "sources": [
+      {
+        "label": "Salary Sport: Marseille finances (from DNCG annual filings)",
+        "href": "https://salarysport.com/football/ligue-1/olympique-de-marseille/finances/"
+      },
+      {
+        "label": "Statarena: DNCG 2024/25 Ligue 1 club accounts",
+        "href": "https://statarena.fr/comptes/"
+      }
+    ]
+  },
+  "scr": {
+    "pct": null,
+    "season": "2026/27",
+    "asOf": "2026-12-30",
+    "label": "Not published (DNCG monitors club budgets and net equity individually)",
+    "href": null,
+    "domesticCap": null,
+    "uefaCap": 70
+  },
+  "wageTrend": [
+    {
+      "season": "2020/21",
+      "label": "20/21",
+      "staffCostsM": 101.9
+    },
+    {
+      "season": "2021/22",
+      "label": "21/22",
+      "staffCostsM": 113.1
+    },
+    {
+      "season": "2022/23",
+      "label": "22/23",
+      "staffCostsM": 123
+    },
+    {
+      "season": "2023/24",
+      "label": "23/24",
+      "staffCostsM": 123.7
+    },
+    {
+      "season": "2024/25",
+      "label": "24/25",
+      "staffCostsM": 128.2
+    }
+  ],
+  "wageTrendSource": {
+    "label": "Salary Sport finances page, from DNCG filings (EUR converted to GBP at 0.83448)",
+    "href": "https://salarysport.com/football/ligue-1/olympique-de-marseille/finances/"
+  },
+  "workedRumourExample": null,
+  "notes": "Spotrac does not cover French Ligue 1; omitted. Sportune/Capology (27 Dec 2026) estimates Marseille's 2026/27 average gross annual squad salary at 2,44 M€ (https://sportune.20minutes.fr/sport-business/football/ligue-1-le-salaire-moyen-de-chaque-club-le-psg-15-fois-devant-le-mans-420031). L'Équipe's annual Ligue 1 salary list (March 2026, https://www.lequipe.fr/Football/Actualites/Les-salaires-de-la-ligue-1-2026-qui-sont-les-30-joueurs-les-mieux-payes/1664346) is paywalled; cited for context alongside Salary Sport and archived Capology.",
+  "players": [
+    {
+      "name": "Pierre-Emile Højbjerg",
+      "pos": "MID",
+      "age": 30,
+      "end": 2029,
+      "src": {
+        "ss": 105,
+        "cap": 93
+      },
+      "fee": {
+        "amount": 11.6,
+        "start": "2025-07-01",
+        "end": "2029-06-30",
+        "source": "ss_l1_tr",
+        "contractSource": "salary_sport",
+        "extensions": [],
+        "detail": "Signed from Tottenham Hotspur (2025/26 window) for £11.6m per Salary Sport transfers table."
+      }
+    },
+    {
+      "name": "Geoffrey Kondogbia",
+      "pos": "DEF",
+      "age": 33,
+      "end": 2027,
+      "src": {
+        "ss": 91,
+        "cap": 93
+      },
+      "fee": null
+    },
+    {
+      "name": "Igor Paixão",
+      "pos": "ATT",
+      "age": 26,
+      "end": 2030,
+      "src": {
+        "ss": 85,
+        "cap": 86
+      },
+      "fee": {
+        "amount": 25.7,
+        "start": "2025-08-01",
+        "end": "2030-06-30",
+        "source": "ss_l1_tr",
+        "contractSource": "salary_sport",
+        "extensions": [],
+        "detail": "Signed from Feyenoord Rotterdam (2025/26 window) for £25.7m per Salary Sport transfers table."
+      }
+    },
+    {
+      "name": "Nayef Aguerd",
+      "pos": "DEF",
+      "age": 30,
+      "end": 2030,
+      "src": {
+        "ss": 80,
+        "cap": 83
+      },
+      "fee": {
+        "amount": 19.7,
+        "start": "2025-09-01",
+        "end": "2030-06-30",
+        "source": "ss_l1_tr",
+        "contractSource": "salary_sport",
+        "extensions": [],
+        "detail": "Signed from West Ham United (2025/26 window) for £19.7m per Salary Sport transfers table."
+      }
+    },
+    {
+      "name": "Amine Gouiri",
+      "pos": "ATT",
+      "age": 26,
+      "end": 2029,
+      "src": {
+        "ss": 78,
+        "cap": 77
+      },
+      "fee": {
+        "amount": 16.3,
+        "start": "2025-01-31",
+        "end": "2029-06-30",
+        "source": "ss_l1_tr",
+        "contractSource": "salary_sport",
+        "extensions": [],
+        "detail": "Signed from Stade Rennais FC (2024/25 window) for £16.3m per Salary Sport transfers table."
+      }
+    },
+    {
+      "name": "Timothy Weah",
+      "pos": "DEF",
+      "age": 26,
+      "end": 2030,
+      "src": {
+        "ss": 72,
+        "cap": 77
+      },
+      "fee": {
+        "amount": 12.3,
+        "start": "2025-08-06",
+        "end": "2030-06-30",
+        "source": "ss_l1_tr",
+        "contractSource": "salary_sport",
+        "extensions": [],
+        "detail": "Signed from Juventus (2026/27 window) for £12.3m per Salary Sport transfers table."
+      }
+    },
+    {
+      "name": "Angel Gomes",
+      "pos": "MID",
+      "age": 25,
+      "end": 2028,
+      "src": {
+        "ss": 69,
+        "cap": 68
+      },
+      "fee": null
+    },
+    {
+      "name": "Emerson",
+      "pos": "DEF",
+      "age": 31,
+      "end": 2027,
+      "src": {
+        "ss": 62,
+        "cap": 62
+      },
+      "fee": null
+    },
+    {
+      "name": "Amine Harit",
+      "pos": "ATT",
+      "age": 29,
+      "end": 2027,
+      "src": {
+        "ss": 54,
+        "cap": 26
+      },
+      "fee": null
+    },
+    {
+      "name": "Neal Maupay",
+      "pos": "ATT",
+      "age": 29,
+      "end": 2028,
+      "src": {
+        "ss": 49,
+        "cap": 52
+      },
+      "fee": null
+    },
+    {
+      "name": "CJ Egan-Riley",
+      "pos": "DEF",
+      "age": 23,
+      "end": 2029,
+      "src": {
+        "ss": 32,
+        "cap": 31
+      },
+      "fee": null
+    },
+    {
+      "name": "Ulisses Garcia",
+      "pos": "DEF",
+      "age": 30,
+      "end": 2028,
+      "src": {
+        "ss": 27,
+        "cap": 34
+      },
+      "fee": null
+    },
+    {
+      "name": "Bamo Meïté",
+      "pos": "DEF",
+      "age": 24,
+      "end": 2028,
+      "src": {
+        "ss": 24
+      },
+      "fee": null
+    },
+    {
+      "name": "Faris",
+      "pos": "ATT",
+      "age": 26,
+      "end": 2028,
+      "src": {
+        "ss": 20
+      },
+      "fee": null
+    },
+    {
+      "name": "Himad Abdelli",
+      "pos": "ATT",
+      "age": 26,
+      "end": 2030,
+      "src": {
+        "ss": 16
+      },
+      "fee": null
+    },
+    {
+      "name": "Jeffrey de Lange",
+      "pos": "GK",
+      "age": 28,
+      "end": 2027,
+      "src": {
+        "ss": 15,
+        "cap": 15
+      },
+      "fee": null
+    },
+    {
+      "name": "Derek Cornelius",
+      "pos": "DEF",
+      "age": 28,
+      "end": 2028,
+      "src": {
+        "ss": 14
+      },
+      "fee": null
+    },
+    {
+      "name": "Tochukwu Nnadi",
+      "pos": "MID",
+      "age": 23,
+      "end": 2030,
+      "src": {
+        "ss": 8.6
+      },
+      "fee": null
+    },
+    {
+      "name": "Keyliane Abdallah",
+      "pos": "ATT",
+      "age": 20,
+      "end": 2028,
+      "src": {
+        "ss": 4.6
+      },
+      "fee": null
+    },
+    {
+      "name": "Jelle Van Neck",
+      "pos": "GK",
+      "age": 22,
+      "end": 2027,
+      "src": {
+        "ss": 4.5,
+        "cap": 4.6
+      },
+      "fee": null
+    }
+  ]
+}

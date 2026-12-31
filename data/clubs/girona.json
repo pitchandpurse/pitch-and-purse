@@ -1,0 +1,374 @@
+{
+  "clubName": "Girona",
+  "slug": "girona",
+  "valuationDate": "2026-12-30",
+  "contractEndSource": {
+    "label": "Salary Sport (Girona)",
+    "href": "https://salarysport.com/football/la-liga-2/girona/"
+  },
+  "wageSources": {
+    "salary_sport": {
+      "label": "Salary Sport",
+      "href": "https://salarysport.com/football/la-liga-2/girona/",
+      "asOf": "2026-12-30"
+    }
+  },
+  "feeSources": {},
+  "accounts": {
+    "season": "2024/25",
+    "staffCostsGbp": 63939909,
+    "staffCostsDisplayM": 63.9,
+    "revenueGbp": 92555852,
+    "revenueDisplayM": 92.6,
+    "wageRevenuePct": 69.1,
+    "amortisationGbp": null,
+    "amortisationDisplayM": null,
+    "squadBookValueGbp": null,
+    "squadBookValueDisplayM": null,
+    "priorStaffCostsDisplayM": 40.9,
+    "sources": [
+      {
+        "label": "Salary Sport: Girona finances and accounts (2024/25 filed accounts)",
+        "href": "https://salarysport.com/football/la-liga-2/girona/finances/"
+      },
+      {
+        "label": "LaLiga 2026/27 Squad Cost Limit (LCPD): €35.08m (Segunda, Sep 2026)",
+        "href": "https://as.com/futbol/segunda/segunda-sigue-creciendo-su-limite-salarial-250-millones-f202609-n/"
+      }
+    ],
+    "notes": "Original 2024/25 filed accounts in EUR: revenue €110.9m, staff costs €76.6m. Converted to GBP at ECB 30 Dec 2026 rate (1 EUR = £0.83448). 2026/27 LaLiga LCPD ceiling (Sep 2026): €35.08m (Segunda)."
+  },
+  "scr": {
+    "pct": null,
+    "season": "2026/27",
+    "asOf": "2026-12-30",
+    "label": "LaLiga 2026/27 LCPD ceiling: €35.08m (Segunda, Sep 2026); actual SCR % not published",
+    "href": "https://as.com/futbol/segunda/segunda-sigue-creciendo-su-limite-salarial-250-millones-f202609-n/",
+    "domesticCap": null,
+    "uefaCap": 70,
+    "note": "LaLiga enforces a club-specific Squad Cost Limit (LCPD) rather than a fixed % cap and does not publish actual squad cost usage. Girona's Sep 2026 LCPD ceiling is €35.08m (Segunda)."
+  },
+  "wageTrend": [
+    {
+      "season": "2020/21",
+      "label": "20/21",
+      "staffCostsM": 12
+    },
+    {
+      "season": "2023/24",
+      "label": "23/24",
+      "staffCostsM": 40.9
+    },
+    {
+      "season": "2024/25",
+      "label": "24/25",
+      "staffCostsM": 63.9
+    }
+  ],
+  "wageTrendSource": {
+    "label": "Salary Sport finances page (EUR converted to GBP at ECB 30 Dec 2026 rate 0.83448)",
+    "href": "https://salarysport.com/football/la-liga-2/girona/finances/"
+  },
+  "workedRumourExample": null,
+  "players": [
+    {
+      "name": "Bryan Gil",
+      "pos": "ATT",
+      "age": 25,
+      "end": 2030,
+      "src": {
+        "ss": 54
+      },
+      "fee": null
+    },
+    {
+      "name": "Donny van de Beek",
+      "pos": "MID",
+      "age": 29,
+      "end": 2028,
+      "src": {
+        "ss": 43
+      },
+      "fee": null
+    },
+    {
+      "name": "Yaser Asprilla",
+      "pos": "MID",
+      "age": 22,
+      "end": 2030,
+      "src": {
+        "ss": 37
+      },
+      "fee": null
+    },
+    {
+      "name": "Unai Hernández",
+      "pos": "MID",
+      "age": 21,
+      "end": 2028,
+      "src": {
+        "ss": 30
+      },
+      "fee": null
+    },
+    {
+      "name": "David López",
+      "pos": "DEF",
+      "age": 36,
+      "end": 2027,
+      "src": {
+        "ss": 28
+      },
+      "fee": null
+    },
+    {
+      "name": "Carles Pérez",
+      "pos": "MID",
+      "age": 28,
+      "end": 2027,
+      "src": {
+        "ss": 27
+      },
+      "fee": null
+    },
+    {
+      "name": "Fran Beltrán",
+      "pos": "MID",
+      "age": 27,
+      "end": 2030,
+      "src": {
+        "ss": 27
+      },
+      "fee": null
+    },
+    {
+      "name": "Àlex Moreno",
+      "pos": "DEF",
+      "age": 33,
+      "end": 2027,
+      "src": {
+        "ss": 26
+      },
+      "fee": null
+    },
+    {
+      "name": "Abel Ruiz",
+      "pos": "MID",
+      "age": 26,
+      "end": 2029,
+      "src": {
+        "ss": 24
+      },
+      "fee": null
+    },
+    {
+      "name": "Paulo Gazzaniga",
+      "pos": "GK",
+      "age": 34,
+      "end": 2027,
+      "src": {
+        "ss": 23
+      },
+      "fee": null
+    },
+    {
+      "name": "Cristhian Stuani",
+      "pos": "ATT",
+      "age": 39,
+      "end": 2027,
+      "src": {
+        "ss": 20
+      },
+      "fee": null
+    },
+    {
+      "name": "Portu",
+      "pos": "MID",
+      "age": 34,
+      "end": 2027,
+      "src": {
+        "ss": 19
+      },
+      "fee": null
+    },
+    {
+      "name": "Mateu Morey",
+      "pos": "DEF",
+      "age": 26,
+      "end": 2029,
+      "src": {
+        "ss": 17
+      },
+      "fee": null
+    },
+    {
+      "name": "Vladyslav Vanat",
+      "pos": "ATT",
+      "age": 24,
+      "end": 2030,
+      "src": {
+        "ss": 16
+      },
+      "fee": null
+    },
+    {
+      "name": "Abdul Mumin",
+      "pos": "DEF",
+      "age": 28,
+      "end": 2030,
+      "src": {
+        "ss": 10.4
+      },
+      "fee": null
+    },
+    {
+      "name": "Alejandro Francés",
+      "pos": "DEF",
+      "age": 23,
+      "end": 2029,
+      "src": {
+        "ss": 8.7
+      },
+      "fee": null
+    },
+    {
+      "name": "Gabriël Misehouy",
+      "pos": "MID",
+      "age": 20,
+      "end": 2029,
+      "src": {
+        "ss": 8.4
+      },
+      "fee": null
+    },
+    {
+      "name": "Iván Morante",
+      "pos": "MID",
+      "age": 25,
+      "end": 2029,
+      "src": {
+        "ss": 7.5
+      },
+      "fee": null
+    },
+    {
+      "name": "Holmes Júnior",
+      "pos": "DEF",
+      "age": 17,
+      "end": 2029,
+      "src": {
+        "ss": 4.3
+      },
+      "fee": null
+    },
+    {
+      "name": "Izan González",
+      "pos": "MID",
+      "age": 21,
+      "end": 2029,
+      "src": {
+        "ss": 4.2
+      },
+      "fee": null
+    },
+    {
+      "name": "Antal Yaakobishvili",
+      "pos": "DEF",
+      "age": 22,
+      "end": 2028,
+      "src": {
+        "ss": 3.9
+      },
+      "fee": null
+    },
+    {
+      "name": "Ricard Artero",
+      "pos": "MID",
+      "age": 23,
+      "end": 2027,
+      "src": {
+        "ss": 3.1
+      },
+      "fee": null
+    },
+    {
+      "name": "Jastin",
+      "pos": "MID",
+      "age": 22,
+      "end": 2027,
+      "src": {
+        "ss": 2.8
+      },
+      "fee": null
+    },
+    {
+      "name": "Vladyslav Krapyvtsov",
+      "pos": "GK",
+      "age": 21,
+      "end": 2029,
+      "src": {
+        "ss": 2.2
+      },
+      "fee": null
+    },
+    {
+      "name": "Javier Boñar",
+      "pos": "DEF",
+      "age": 21,
+      "end": 2030,
+      "src": {
+        "ss": 1.6
+      },
+      "fee": null
+    },
+    {
+      "name": "Mauro Furtado",
+      "pos": "DEF",
+      "age": 17,
+      "end": 2031,
+      "src": {
+        "ss": 1.5
+      },
+      "fee": null
+    },
+    {
+      "name": "Lass Kourouma",
+      "pos": "MID",
+      "age": 22,
+      "end": 2028,
+      "src": {
+        "ss": 1.5
+      },
+      "fee": null
+    },
+    {
+      "name": "Oleksandr Pyshchur",
+      "pos": "ATT",
+      "age": 21,
+      "end": 2031,
+      "src": {
+        "ss": 1.4
+      },
+      "fee": null
+    },
+    {
+      "name": "Sergi Puig",
+      "pos": "GK",
+      "age": 27,
+      "end": 2027,
+      "src": {
+        "ss": 1.2
+      },
+      "fee": null
+    },
+    {
+      "name": "Dani Fernández",
+      "pos": "MID",
+      "age": 18,
+      "end": 2028,
+      "src": {},
+      "fee": null,
+      "note": "No weekly wage published on Salary Sport as of 30 Dec 2026."
+    }
+  ]
+}

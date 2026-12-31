@@ -1,0 +1,353 @@
+{
+  "clubName": "Athletic Bilbao",
+  "slug": "athletic-bilbao",
+  "valuationDate": "2026-12-30",
+  "contractEndSource": {
+    "label": "Salary Sport (Athletic Bilbao)",
+    "href": "https://salarysport.com/football/la-liga/athletic-bilbao/"
+  },
+  "wageSources": {
+    "salary_sport": {
+      "label": "Salary Sport",
+      "href": "https://salarysport.com/football/la-liga/athletic-bilbao/",
+      "asOf": "2026-12-30"
+    }
+  },
+  "feeSources": {
+    "ss_transfers": {
+      "label": "Salary Sport La Liga Transfers",
+      "href": "https://salarysport.com/football/la-liga/transfers/"
+    },
+    "ss_club": {
+      "label": "Salary Sport: Athletic Bilbao",
+      "href": "https://salarysport.com/football/la-liga/athletic-bilbao/"
+    }
+  },
+  "accounts": {
+    "season": "2025/26",
+    "staffCostsGbp": 99303120,
+    "staffCostsDisplayM": 99.3,
+    "revenueGbp": 160971192,
+    "revenueDisplayM": 161,
+    "wageRevenuePct": 61.7,
+    "amortisationGbp": null,
+    "amortisationDisplayM": null,
+    "squadBookValueGbp": null,
+    "squadBookValueDisplayM": null,
+    "priorStaffCostsDisplayM": 101.9,
+    "sources": [
+      {
+        "label": "Athletic Club: 2025/26 Annual Accounts release (27 Sep 2026)",
+        "href": "https://www.athletic-club.eus/noticias/2026/09/27/el-athletic-cierra-la-temporada-2025-26-con-un-record-de-ingresos-de-193-millones-y-21-millones-de-beneficio-neto/"
+      },
+      {
+        "label": "Salary Sport: Athletic Bilbao finances and accounts",
+        "href": "https://salarysport.com/football/la-liga/athletic-bilbao/finances/"
+      },
+      {
+        "label": "LaLiga 2026/27 Squad Cost Limit (LCPD): €139.2m (Primera, Sep 2026)",
+        "href": "https://www.laligaschedule.com/blog/la-liga-salary-caps-2026-27"
+      }
+    ],
+    "notes": "Official 2025/26 cuentas anuales: €192.9m revenue, €38.1m EBITDA, €20.6m net profit. Total staff costs fell €3.1m vs 2024/25 (€122.1m to ~€119.0m), of which €93.0m was sporting squad payroll. Converted from EUR to GBP at ECB 30 Dec 2026 rate (1 EUR = £0.83448). 2026/27 LaLiga LCPD ceiling (Sep 2026): €139.2m (Primera)."
+  },
+  "scr": {
+    "pct": null,
+    "season": "2026/27",
+    "asOf": "2026-12-30",
+    "label": "LaLiga 2026/27 LCPD ceiling: €139.2m (Primera, Sep 2026); actual SCR % not published",
+    "href": "https://www.laligaschedule.com/blog/la-liga-salary-caps-2026-27",
+    "domesticCap": null,
+    "uefaCap": 70,
+    "note": "LaLiga enforces a club-specific Squad Cost Limit (LCPD) rather than a fixed % cap and does not publish actual squad cost usage. Athletic Bilbao's Sep 2026 LCPD ceiling is €139.2m (Primera)."
+  },
+  "wageTrend": [
+    {
+      "season": "2023/24",
+      "label": "23/24",
+      "staffCostsM": 94.1
+    },
+    {
+      "season": "2024/25",
+      "label": "24/25",
+      "staffCostsM": 101.9
+    },
+    {
+      "season": "2025/26",
+      "label": "25/26",
+      "staffCostsM": 99.3
+    }
+  ],
+  "wageTrendSource": {
+    "label": "Salary Sport finances page (EUR converted to GBP at ECB 30 Dec 2026 rate 0.83448)",
+    "href": "https://salarysport.com/football/la-liga/athletic-bilbao/finances/"
+  },
+  "workedRumourExample": null,
+  "players": [
+    {
+      "name": "Nico Williams",
+      "pos": "ATT",
+      "age": 24,
+      "end": 2035,
+      "src": {
+        "ss": 283
+      },
+      "fee": null
+    },
+    {
+      "name": "Iñaki Williams",
+      "pos": "MID",
+      "age": 32,
+      "end": 2028,
+      "src": {
+        "ss": 189
+      },
+      "fee": null
+    },
+    {
+      "name": "Aymeric Laporte",
+      "pos": "DEF",
+      "age": 32,
+      "end": 2028,
+      "src": {
+        "ss": 172
+      },
+      "fee": null
+    },
+    {
+      "name": "Unai Simón",
+      "pos": "GK",
+      "age": 29,
+      "end": 2029,
+      "src": {
+        "ss": 137
+      },
+      "fee": null
+    },
+    {
+      "name": "Oihan Sancet",
+      "pos": "MID",
+      "age": 26,
+      "end": 2032,
+      "src": {
+        "ss": 68
+      },
+      "fee": null
+    },
+    {
+      "name": "Yuri",
+      "pos": "DEF",
+      "age": 36,
+      "end": 2027,
+      "src": {
+        "ss": 67
+      },
+      "fee": null
+    },
+    {
+      "name": "Dani Vivian",
+      "pos": "DEF",
+      "age": 27,
+      "end": 2032,
+      "src": {
+        "ss": 62
+      },
+      "fee": null
+    },
+    {
+      "name": "Álex Berenguer",
+      "pos": "DEF",
+      "age": 31,
+      "end": 2027,
+      "src": {
+        "ss": 52
+      },
+      "fee": null
+    },
+    {
+      "name": "Yeray",
+      "pos": "DEF",
+      "age": 31,
+      "end": 2028,
+      "src": {
+        "ss": 47
+      },
+      "fee": null
+    },
+    {
+      "name": "Aitor Paredes",
+      "pos": "DEF",
+      "age": 26,
+      "end": 2029,
+      "src": {
+        "ss": 37
+      },
+      "fee": null
+    },
+    {
+      "name": "Gorka Guruzeta",
+      "pos": "ATT",
+      "age": 29,
+      "end": 2028,
+      "src": {
+        "ss": 36
+      },
+      "fee": null
+    },
+    {
+      "name": "Jesús Areso",
+      "pos": "DEF",
+      "age": 27,
+      "end": 2031,
+      "src": {
+        "ss": 35
+      },
+      "fee": {
+        "amount": 10.3,
+        "start": "2025-07-01",
+        "end": "2031-06-30",
+        "source": "ss_transfers",
+        "contractSource": "ss_club",
+        "extensions": [],
+        "detail": "Reported £10.3m transfer from Osasuna (2025/26 window, per Salary Sport transfers table). Start date approximated to 1 July of transfer season."
+      }
+    },
+    {
+      "name": "Mikel Jauregizar",
+      "pos": "MID",
+      "age": 22,
+      "end": 2031,
+      "src": {
+        "ss": 34
+      },
+      "fee": null
+    },
+    {
+      "name": "Beñat Prados",
+      "pos": "DEF",
+      "age": 25,
+      "end": 2031,
+      "src": {
+        "ss": 27
+      },
+      "fee": null
+    },
+    {
+      "name": "Íñigo Ruiz de Galarreta",
+      "pos": "MID",
+      "age": 32,
+      "end": 2027,
+      "src": {
+        "ss": 24
+      },
+      "fee": null
+    },
+    {
+      "name": "Robert Navarro",
+      "pos": "MID",
+      "age": 24,
+      "end": 2030,
+      "src": {
+        "ss": 15
+      },
+      "fee": null
+    },
+    {
+      "name": "Alejandro Rego",
+      "pos": "MID",
+      "age": 23,
+      "end": 2030,
+      "src": {
+        "ss": 13
+      },
+      "fee": null
+    },
+    {
+      "name": "Maroan Sannadi",
+      "pos": "ATT",
+      "age": 25,
+      "end": 2029,
+      "src": {
+        "ss": 8.9
+      },
+      "fee": null
+    },
+    {
+      "name": "Hugo Rincón",
+      "pos": "DEF",
+      "age": 23,
+      "end": 2028,
+      "src": {
+        "ss": 8.7
+      },
+      "fee": null
+    },
+    {
+      "name": "Álex Padilla",
+      "pos": "GK",
+      "age": 22,
+      "end": 2029,
+      "src": {
+        "ss": 8.6
+      },
+      "fee": null
+    },
+    {
+      "name": "Unai Eguíluz",
+      "pos": "DEF",
+      "age": 24,
+      "end": 2028,
+      "src": {
+        "ss": 7.5
+      },
+      "fee": null
+    },
+    {
+      "name": "Nico Serrano",
+      "pos": "MID",
+      "age": 23,
+      "end": 2028,
+      "src": {
+        "ss": 2.9
+      },
+      "fee": null
+    },
+    {
+      "name": "Peio Canales",
+      "pos": "MID",
+      "age": 21,
+      "end": 2027,
+      "src": {
+        "ss": 2.8
+      },
+      "fee": null
+    },
+    {
+      "name": "Beñat Gerenabarrena",
+      "pos": "MID",
+      "age": 23,
+      "end": 2027,
+      "src": {
+        "ss": 2.5
+      },
+      "fee": null
+    },
+    {
+      "name": "Álvaro Djálo",
+      "pos": "ATT",
+      "age": 26,
+      "end": 2029,
+      "src": {},
+      "fee": {
+        "amount": 12.9,
+        "start": "2024-07-01",
+        "end": "2029-06-30",
+        "source": "ss_transfers",
+        "contractSource": "ss_club",
+        "extensions": [],
+        "detail": "Reported £12.9m transfer from SC Braga (2024/25 window, per Salary Sport transfers table). Start date approximated to 1 July of transfer season."
+      },
+      "note": "No weekly wage published on Salary Sport as of 30 Dec 2026."
+    }
+  ]
+}

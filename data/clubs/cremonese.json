@@ -1,0 +1,296 @@
+{
+  "clubName": "Cremonese",
+  "slug": "cremonese",
+  "valuationDate": "2026-12-30",
+  "contractEndSource": {
+    "label": "Salary Sport squad table, 30 Dec 2026",
+    "href": "https://salarysport.com/football/serie-b/cremonese/"
+  },
+  "wageSources": {
+    "salary_sport": {
+      "label": "Salary Sport",
+      "href": "https://salarysport.com/football/serie-b/cremonese/",
+      "asOf": "2026-12-30"
+    }
+  },
+  "feeSources": {},
+  "accounts": {
+    "season": "2025/26",
+    "staffCostsGbp": null,
+    "staffCostsDisplayM": null,
+    "revenueGbp": 85953500,
+    "revenueDisplayM": 86,
+    "wageRevenuePct": null,
+    "amortisationGbp": null,
+    "amortisationDisplayM": null,
+    "squadBookValueGbp": null,
+    "squadBookValueDisplayM": null,
+    "priorStaffCostsDisplayM": null,
+    "sources": [
+      {
+        "label": "Il Foglio: Cremonese 2025/26 revenue (~€103m, ~53% Arvedi group sponsorships)",
+        "href": "https://www.ilfoglio.it/sport/2026/11/22/news/quanto-incassa-la-cremonese--414324"
+      },
+      {
+        "label": "Calcio e Finanza: Cremonese bilancio 2025",
+        "href": "https://www.calcioefinanza.it/2025/11/26/bilancio-cremonese-2025-quanto-paga-arvedi-sponsor/"
+      }
+    ],
+    "note": "2025/26 total revenue reported at ~€103m (~53% Finarvedi group sponsorships). Full staff cost and amortisation line items from the 2025/26 bilancio are not publicly broken out in accessible reports. Relegated to Serie B for 2026/27 (Salary Sport lists squad under /football/serie-b/cremonese/). Converted at 1 EUR = £0.8345."
+  },
+  "scr": {
+    "pct": null,
+    "season": "2026/27",
+    "asOf": "2026-12-30",
+    "label": "Not publicly disclosed; FIGC domestic cap lowered to 70% from 2026/27",
+    "href": "https://www.buoncalcioatutti.it/2026/12/27/genoa-il-resoconto-completo-dellassemblea-che-cosa-e-emerso/",
+    "domesticCap": 70,
+    "uefaCap": 70
+  },
+  "wageTrend": [],
+  "wageTrendSource": null,
+  "workedRumourExample": null,
+  "notes": "Per-player wages from Salary Sport (GBP £k/wk). Spotrac does not cover Serie A (403); Capology returned 403 directly and Wayback Machine returned 429 rate-limit. Individual transfer fees left null pending per-player transfer sourcing; amortisation and book value are not estimated without verified fee reports.",
+  "players": [
+    {
+      "name": "Federico Bonazzoli",
+      "pos": "ATT",
+      "age": 29,
+      "end": 2028,
+      "src": {
+        "ss": 35
+      },
+      "fee": null
+    },
+    {
+      "name": "Federico Baschirotto",
+      "pos": "DEF",
+      "age": 29,
+      "end": 2028,
+      "src": {
+        "ss": 35
+      },
+      "fee": null
+    },
+    {
+      "name": "Alberto Grassi",
+      "pos": "MID",
+      "age": 31,
+      "end": 2028,
+      "src": {
+        "ss": 28
+      },
+      "fee": null
+    },
+    {
+      "name": "Sebastiano Luperto",
+      "pos": "DEF",
+      "age": 29,
+      "end": 2030,
+      "src": {
+        "ss": 27
+      },
+      "fee": null
+    },
+    {
+      "name": "Alessandro Vogliacco",
+      "pos": "DEF",
+      "age": 27,
+      "end": 2029,
+      "src": {
+        "ss": 21
+      },
+      "fee": null
+    },
+    {
+      "name": "Giuseppe Pezzella",
+      "pos": "DEF",
+      "age": 28,
+      "end": 2028,
+      "src": {
+        "ss": 20
+      },
+      "fee": null
+    },
+    {
+      "name": "Jari Vandeputte",
+      "pos": "ATT",
+      "age": 30,
+      "end": 2028,
+      "src": {
+        "ss": 19
+      },
+      "fee": null
+    },
+    {
+      "name": "Andrea Fulignati",
+      "pos": "GK",
+      "age": 31,
+      "end": null,
+      "src": {
+        "ss": 17
+      },
+      "fee": null
+    },
+    {
+      "name": "Morten Thorsby",
+      "pos": "MID",
+      "age": 30,
+      "end": null,
+      "src": {
+        "ss": 13
+      },
+      "fee": null
+    },
+    {
+      "name": "Milan Đurić",
+      "pos": "ATT",
+      "age": 36,
+      "end": 2027,
+      "src": {
+        "ss": 13
+      },
+      "fee": null
+    },
+    {
+      "name": "Matteo Bianchetti",
+      "pos": "DEF",
+      "age": 33,
+      "end": 2028,
+      "src": {
+        "ss": 12
+      },
+      "fee": null
+    },
+    {
+      "name": "Michele Collocolo",
+      "pos": "MID",
+      "age": 26,
+      "end": 2029,
+      "src": {
+        "ss": 9.2
+      },
+      "fee": null
+    },
+    {
+      "name": "Manuel De Luca",
+      "pos": "ATT",
+      "age": 27,
+      "end": 2028,
+      "src": {
+        "ss": 9
+      },
+      "fee": null
+    },
+    {
+      "name": "Adin Ličina",
+      "pos": "MID",
+      "age": 19,
+      "end": 2029,
+      "src": {
+        "ss": 8.7
+      },
+      "fee": null
+    },
+    {
+      "name": "Fabio Gerli",
+      "pos": "MID",
+      "age": 29,
+      "end": 2028,
+      "src": {
+        "ss": 8.6
+      },
+      "fee": null
+    },
+    {
+      "name": "Simone Pontisso",
+      "pos": "MID",
+      "age": 29,
+      "end": 2029,
+      "src": {
+        "ss": 8
+      },
+      "fee": null
+    },
+    {
+      "name": "Salvatore Elia",
+      "pos": "DEF",
+      "age": 27,
+      "end": 2029,
+      "src": {
+        "ss": 7.6
+      },
+      "fee": null
+    },
+    {
+      "name": "Tommaso Barbieri",
+      "pos": "DEF",
+      "age": 23,
+      "end": 2028,
+      "src": {
+        "ss": 7.6
+      },
+      "fee": null
+    },
+    {
+      "name": "Marco Nasti",
+      "pos": "ATT",
+      "age": 22,
+      "end": 2028,
+      "src": {
+        "ss": 3.8
+      },
+      "fee": null
+    },
+    {
+      "name": "Dachi Lordkipanizde",
+      "pos": "MID",
+      "age": 21,
+      "end": 2027,
+      "src": {
+        "ss": 2.8
+      },
+      "fee": null
+    },
+    {
+      "name": "David Stückler",
+      "pos": "ATT",
+      "age": 22,
+      "end": 2030,
+      "src": {
+        "ss": 2.4
+      },
+      "fee": null
+    },
+    {
+      "name": "Eddy Cabianca",
+      "pos": "DEF",
+      "age": 23,
+      "end": 2028,
+      "src": {
+        "ss": 2.3
+      },
+      "fee": null
+    },
+    {
+      "name": "Lapo Nava",
+      "pos": "GK",
+      "age": 22,
+      "end": 2028,
+      "src": {
+        "ss": 1.8
+      },
+      "fee": null
+    },
+    {
+      "name": "Fellipe Jack",
+      "pos": "DEF",
+      "age": 20,
+      "end": 2028,
+      "src": {
+        "ss": 1.3
+      },
+      "fee": null
+    }
+  ]
+}

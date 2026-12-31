@@ -1,0 +1,340 @@
+{
+  "clubName": "Hellas Verona",
+  "slug": "hellas-verona",
+  "valuationDate": "2026-12-30",
+  "contractEndSource": {
+    "label": "Salary Sport squad table, 30 Dec 2026",
+    "href": "https://salarysport.com/football/serie-b/hellas-verona/"
+  },
+  "wageSources": {
+    "salary_sport": {
+      "label": "Salary Sport",
+      "href": "https://salarysport.com/football/serie-b/hellas-verona/",
+      "asOf": "2026-12-30"
+    }
+  },
+  "feeSources": {},
+  "accounts": {
+    "season": "2025/26",
+    "staffCostsGbp": 36801450,
+    "staffCostsDisplayM": 36.8,
+    "revenueGbp": 101224850,
+    "revenueDisplayM": 101.2,
+    "wageRevenuePct": 36.4,
+    "amortisationGbp": null,
+    "amortisationDisplayM": null,
+    "squadBookValueGbp": null,
+    "squadBookValueDisplayM": null,
+    "priorStaffCostsDisplayM": 36.1,
+    "sources": [
+      {
+        "label": "CalcioHellas: Hellas Verona accounts to 30 June 2026",
+        "href": "https://www.calciohellas.it/2026/11/10/il-bilancio-gialloblu-al-30-giugno-2026-lanalisi/"
+      },
+      {
+        "label": "Calcio e Finanza: Hellas Verona bilancio 2026",
+        "href": "https://www.calcioefinanza.it/2026/11/17/hellas-verona-bilancio-2026-stipendio-zanzi/"
+      }
+    ],
+    "note": "Filed bilancio to 30 Jun 2026: value of production €121.3m (prior €101.6m, incl. €63.8m player trading), staff costs €44.1m (prior €43.3m), total costs €111.5m. Relegated to Serie B for 2026/27 (Salary Sport lists squad under /football/serie-b/hellas-verona/). Converted at 1 EUR = £0.8345."
+  },
+  "scr": {
+    "pct": null,
+    "season": "2026/27",
+    "asOf": "2026-12-30",
+    "label": "Not publicly disclosed; FIGC domestic cap lowered to 70% from 2026/27",
+    "href": "https://www.buoncalcioatutti.it/2026/12/27/genoa-il-resoconto-completo-dellassemblea-che-cosa-e-emerso/",
+    "domesticCap": 70,
+    "uefaCap": 70
+  },
+  "wageTrend": [
+    {
+      "season": "2024/25",
+      "label": "24/25",
+      "staffCostsM": 36.1
+    },
+    {
+      "season": "2025/26",
+      "label": "25/26",
+      "staffCostsM": 36.8
+    }
+  ],
+  "wageTrendSource": {
+    "label": "Filed club bilanci (converted EUR -> GBP at ECB 2026-12-30 rate 0.8345)",
+    "href": "https://www.calciohellas.it/2026/11/10/il-bilancio-gialloblu-al-30-giugno-2026-lanalisi/"
+  },
+  "workedRumourExample": null,
+  "notes": "Per-player wages from Salary Sport (GBP £k/wk). Spotrac does not cover Serie A (403); Capology returned 403 directly and Wayback Machine returned 429 rate-limit. Individual transfer fees left null pending per-player transfer sourcing; amortisation and book value are not estimated without verified fee reports.",
+  "players": [
+    {
+      "name": "Domagoj Bradaric",
+      "pos": "DEF",
+      "age": 26,
+      "end": 2028,
+      "src": {
+        "ss": 35
+      },
+      "fee": null
+    },
+    {
+      "name": "Amin Sarr",
+      "pos": "ATT",
+      "age": 25,
+      "end": 2029,
+      "src": {
+        "ss": 34
+      },
+      "fee": null
+    },
+    {
+      "name": "Suat Serdar",
+      "pos": "MID",
+      "age": 29,
+      "end": 2028,
+      "src": {
+        "ss": 30
+      },
+      "fee": null
+    },
+    {
+      "name": "Antoine Bernede",
+      "pos": "MID",
+      "age": 27,
+      "end": 2028,
+      "src": {
+        "ss": 29
+      },
+      "fee": null
+    },
+    {
+      "name": "Gabriele Zappa",
+      "pos": "DEF",
+      "age": 26,
+      "end": 2030,
+      "src": {
+        "ss": 20
+      },
+      "fee": null
+    },
+    {
+      "name": "Abdou Harroui",
+      "pos": "MID",
+      "age": 28,
+      "end": 2028,
+      "src": {
+        "ss": 19
+      },
+      "fee": null
+    },
+    {
+      "name": "Edoardo Iannoni",
+      "pos": "MID",
+      "age": 25,
+      "end": 2030,
+      "src": {
+        "ss": 16
+      },
+      "fee": null
+    },
+    {
+      "name": "Dailon Livramento",
+      "pos": "ATT",
+      "age": 25,
+      "end": 2028,
+      "src": {
+        "ss": 16
+      },
+      "fee": null
+    },
+    {
+      "name": "Caleb Ekuban",
+      "pos": "ATT",
+      "age": 32,
+      "end": null,
+      "src": {
+        "ss": 15
+      },
+      "fee": null
+    },
+    {
+      "name": "Grigoris Kastanos",
+      "pos": "MID",
+      "age": 28,
+      "end": 2028,
+      "src": {
+        "ss": 15
+      },
+      "fee": null
+    },
+    {
+      "name": "Stefan Mitrovic",
+      "pos": "ATT",
+      "age": 23,
+      "end": 2028,
+      "src": {
+        "ss": 13
+      },
+      "fee": null
+    },
+    {
+      "name": "Samuele Mulattieri",
+      "pos": "ATT",
+      "age": 25,
+      "end": 2028,
+      "src": {
+        "ss": 11
+      },
+      "fee": null
+    },
+    {
+      "name": "Daniel Mosquera",
+      "pos": "ATT",
+      "age": 26,
+      "end": 2028,
+      "src": {
+        "ss": 9.6
+      },
+      "fee": null
+    },
+    {
+      "name": "Martin Frese",
+      "pos": "DEF",
+      "age": 28,
+      "end": 2027,
+      "src": {
+        "ss": 8.5
+      },
+      "fee": null
+    },
+    {
+      "name": "Nicola Leali",
+      "pos": "GK",
+      "age": 33,
+      "end": 2028,
+      "src": {
+        "ss": 7.9
+      },
+      "fee": null
+    },
+    {
+      "name": "Simone Perilli",
+      "pos": "GK",
+      "age": 31,
+      "end": 2028,
+      "src": {
+        "ss": 7.2
+      },
+      "fee": null
+    },
+    {
+      "name": "Tomas Suslov",
+      "pos": "ATT",
+      "age": 24,
+      "end": 2027,
+      "src": {
+        "ss": 7.2
+      },
+      "fee": null
+    },
+    {
+      "name": "Tobias Slotsager",
+      "pos": "DEF",
+      "age": 20,
+      "end": null,
+      "src": {
+        "ss": 5.7
+      },
+      "fee": null
+    },
+    {
+      "name": "Federico Magro",
+      "pos": "GK",
+      "age": 21,
+      "end": 2027,
+      "src": {
+        "ss": 3.9
+      },
+      "fee": null
+    },
+    {
+      "name": "Paweł Dawidowicz",
+      "pos": "DEF",
+      "age": 31,
+      "end": 2027,
+      "src": {
+        "ss": 3.8
+      },
+      "fee": null
+    },
+    {
+      "name": "Junior Ajayi",
+      "pos": "ATT",
+      "age": 21,
+      "end": 2027,
+      "src": {
+        "ss": 3.2
+      },
+      "fee": null
+    },
+    {
+      "name": "Andrias Edmundsson",
+      "pos": "DEF",
+      "age": 25,
+      "end": 2029,
+      "src": {
+        "ss": 3
+      },
+      "fee": null
+    },
+    {
+      "name": "Nunzio Lella",
+      "pos": "MID",
+      "age": 25,
+      "end": 2028,
+      "src": {
+        "ss": 2.8
+      },
+      "fee": null
+    },
+    {
+      "name": "Seid Korać",
+      "pos": "DEF",
+      "age": 24,
+      "end": 2029,
+      "src": {
+        "ss": 2.2
+      },
+      "fee": null
+    },
+    {
+      "name": "Fallou Cham",
+      "pos": "DEF",
+      "age": 20,
+      "end": null,
+      "src": {
+        "ss": 2.1
+      },
+      "fee": null
+    },
+    {
+      "name": "Kacper Sezonienko",
+      "pos": "ATT",
+      "age": 23,
+      "end": 2030,
+      "src": {
+        "ss": 2
+      },
+      "fee": null
+    },
+    {
+      "name": "Giacomo Toniolo",
+      "pos": "GK",
+      "age": 22,
+      "end": null,
+      "src": {
+        "ss": 2
+      },
+      "fee": null
+    }
+  ]
+}

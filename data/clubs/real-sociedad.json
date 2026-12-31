@@ -1,0 +1,327 @@
+{
+  "clubName": "Real Sociedad",
+  "slug": "real-sociedad",
+  "valuationDate": "2026-12-30",
+  "contractEndSource": {
+    "label": "Salary Sport (Real Sociedad)",
+    "href": "https://salarysport.com/football/la-liga/real-sociedad/"
+  },
+  "wageSources": {
+    "salary_sport": {
+      "label": "Salary Sport",
+      "href": "https://salarysport.com/football/la-liga/real-sociedad/",
+      "asOf": "2026-12-30"
+    }
+  },
+  "feeSources": {
+    "ss_transfers": {
+      "label": "Salary Sport La Liga Transfers",
+      "href": "https://salarysport.com/football/la-liga/transfers/"
+    },
+    "ss_club": {
+      "label": "Salary Sport: Real Sociedad",
+      "href": "https://salarysport.com/football/la-liga/real-sociedad/"
+    }
+  },
+  "accounts": {
+    "season": "2024/25",
+    "staffCostsGbp": 81422202,
+    "staffCostsDisplayM": 81.4,
+    "revenueGbp": 105559311,
+    "revenueDisplayM": 105.6,
+    "wageRevenuePct": 77.1,
+    "amortisationGbp": null,
+    "amortisationDisplayM": null,
+    "squadBookValueGbp": null,
+    "squadBookValueDisplayM": null,
+    "priorStaffCostsDisplayM": 86.5,
+    "sources": [
+      {
+        "label": "Salary Sport: Real Sociedad finances and accounts (2024/25 filed accounts)",
+        "href": "https://salarysport.com/football/la-liga/real-sociedad/finances/"
+      },
+      {
+        "label": "LaLiga 2026/27 Squad Cost Limit (LCPD): €137.1m (Primera, Sep 2026)",
+        "href": "https://www.laligaschedule.com/blog/la-liga-salary-caps-2026-27"
+      }
+    ],
+    "notes": "Original 2024/25 filed accounts in EUR: revenue €126.5m, staff costs €97.6m. Converted to GBP at ECB 30 Dec 2026 rate (1 EUR = £0.83448). 2026/27 LaLiga LCPD ceiling (Sep 2026): €137.1m (Primera)."
+  },
+  "scr": {
+    "pct": null,
+    "season": "2026/27",
+    "asOf": "2026-12-30",
+    "label": "LaLiga 2026/27 LCPD ceiling: €137.1m (Primera, Sep 2026); actual SCR % not published",
+    "href": "https://www.laligaschedule.com/blog/la-liga-salary-caps-2026-27",
+    "domesticCap": null,
+    "uefaCap": 70,
+    "note": "LaLiga enforces a club-specific Squad Cost Limit (LCPD) rather than a fixed % cap and does not publish actual squad cost usage. Real Sociedad's Sep 2026 LCPD ceiling is €137.1m (Primera)."
+  },
+  "wageTrend": [
+    {
+      "season": "2023/24",
+      "label": "23/24",
+      "staffCostsM": 86.5
+    },
+    {
+      "season": "2024/25",
+      "label": "24/25",
+      "staffCostsM": 81.4
+    }
+  ],
+  "wageTrendSource": {
+    "label": "Salary Sport finances page (EUR converted to GBP at ECB 30 Dec 2026 rate 0.83448)",
+    "href": "https://salarysport.com/football/la-liga/real-sociedad/finances/"
+  },
+  "workedRumourExample": null,
+  "players": [
+    {
+      "name": "Héctor Fort",
+      "pos": "DEF",
+      "age": 19,
+      "end": 2031,
+      "src": {
+        "ss": 44
+      },
+      "fee": null
+    },
+    {
+      "name": "Sergio Gómez",
+      "pos": "DEF",
+      "age": 25,
+      "end": 2030,
+      "src": {
+        "ss": 41
+      },
+      "fee": null
+    },
+    {
+      "name": "Mamadou Sarr",
+      "pos": "DEF",
+      "age": 20,
+      "end": 2033,
+      "src": {
+        "ss": 39
+      },
+      "fee": null
+    },
+    {
+      "name": "Mikel Oyarzábal",
+      "pos": "MID",
+      "age": 29,
+      "end": 2028,
+      "src": {
+        "ss": 36
+      },
+      "fee": null
+    },
+    {
+      "name": "Carlos Soler",
+      "pos": "MID",
+      "age": 29,
+      "end": 2030,
+      "src": {
+        "ss": 35
+      },
+      "fee": null
+    },
+    {
+      "name": "Takefusa Kubo",
+      "pos": "MID",
+      "age": 25,
+      "end": 2029,
+      "src": {
+        "ss": 33
+      },
+      "fee": null
+    },
+    {
+      "name": "Álex Remiro",
+      "pos": "GK",
+      "age": 31,
+      "end": 2027,
+      "src": {
+        "ss": 33
+      },
+      "fee": null
+    },
+    {
+      "name": "Arsen Zakharyan",
+      "pos": "MID",
+      "age": 23,
+      "end": 2029,
+      "src": {
+        "ss": 26
+      },
+      "fee": null
+    },
+    {
+      "name": "Igor Zubeldia",
+      "pos": "DEF",
+      "age": 29,
+      "end": 2029,
+      "src": {
+        "ss": 26
+      },
+      "fee": null
+    },
+    {
+      "name": "Yangel Herrera",
+      "pos": "MID",
+      "age": 28,
+      "end": 2030,
+      "src": {
+        "ss": 24
+      },
+      "fee": {
+        "amount": 9.4,
+        "start": "2025-07-01",
+        "end": "2030-06-30",
+        "source": "ss_transfers",
+        "contractSource": "ss_club",
+        "extensions": [],
+        "detail": "Reported £9.4m transfer from Girona (2025/26 window, per Salary Sport transfers table). Start date approximated to 1 July of transfer season."
+      }
+    },
+    {
+      "name": "Ander Barrenetxea",
+      "pos": "ATT",
+      "age": 24,
+      "end": 2030,
+      "src": {
+        "ss": 24
+      },
+      "fee": null
+    },
+    {
+      "name": "Jon Aramburu",
+      "pos": "DEF",
+      "age": 23,
+      "end": 2030,
+      "src": {
+        "ss": 23
+      },
+      "fee": null
+    },
+    {
+      "name": "Gonçalo Guedes",
+      "pos": "MID",
+      "age": 29,
+      "end": 2028,
+      "src": {
+        "ss": 20
+      },
+      "fee": null
+    },
+    {
+      "name": "Aihen Muñoz",
+      "pos": "DEF",
+      "age": 28,
+      "end": 2027,
+      "src": {
+        "ss": 15
+      },
+      "fee": null
+    },
+    {
+      "name": "Luka Sucic",
+      "pos": "MID",
+      "age": 23,
+      "end": 2029,
+      "src": {
+        "ss": 15
+      },
+      "fee": null
+    },
+    {
+      "name": "Jon Gorrotxategi",
+      "pos": "MID",
+      "age": 24,
+      "end": 2030,
+      "src": {
+        "ss": 11
+      },
+      "fee": null
+    },
+    {
+      "name": "Beñat Turrientes",
+      "pos": "MID",
+      "age": 24,
+      "end": 2030,
+      "src": {
+        "ss": 9.5
+      },
+      "fee": null
+    },
+    {
+      "name": "Pablo Marín",
+      "pos": "MID",
+      "age": 23,
+      "end": 2029,
+      "src": {
+        "ss": 7.8
+      },
+      "fee": null
+    },
+    {
+      "name": "Álvaro Odriozola",
+      "pos": "DEF",
+      "age": 30,
+      "end": 2029,
+      "src": {
+        "ss": 7
+      },
+      "fee": null
+    },
+    {
+      "name": "Jon Pacheco",
+      "pos": "DEF",
+      "age": 25,
+      "end": 2030,
+      "src": {
+        "ss": 6.1
+      },
+      "fee": null
+    },
+    {
+      "name": "Orri Steinn Óskarsson",
+      "pos": "ATT",
+      "age": 21,
+      "end": 2030,
+      "src": {
+        "ss": 3.8
+      },
+      "fee": null
+    },
+    {
+      "name": "Unai Marrero",
+      "pos": "GK",
+      "age": 24,
+      "end": 2030,
+      "src": {
+        "ss": 2.5
+      },
+      "fee": null
+    },
+    {
+      "name": "Jon Martín",
+      "pos": "DEF",
+      "age": 20,
+      "end": 2031,
+      "src": {
+        "ss": 1.1
+      },
+      "fee": null
+    },
+    {
+      "name": "Job Nguono",
+      "pos": "ATT",
+      "age": 23,
+      "end": 2028,
+      "src": {
+        "ss": 0.5
+      },
+      "fee": null
+    }
+  ]
+}

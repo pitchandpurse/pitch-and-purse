@@ -1,0 +1,415 @@
+{
+  "clubName": "Sunderland",
+  "slug": "sunderland",
+  "valuationDate": "2026-12-30",
+  "contractEndSource": {
+    "label": "Spotrac, 30 Dec 2026",
+    "href": "https://www.spotrac.com/epl/sunderland-afc/payroll/"
+  },
+  "wageSources": {
+    "salary_sport": {
+      "label": "Salary Sport",
+      "href": "https://salarysport.com/football/premier-league/sunderland/",
+      "asOf": "2026-12-30"
+    },
+    "spotrac": {
+      "label": "Spotrac",
+      "href": "https://www.spotrac.com/epl/sunderland-afc/payroll/",
+      "asOf": "2026-12-30"
+    }
+  },
+  "feeSources": {
+    "wk2627": {
+      "label": "Wikipedia: 2026–27 Sunderland season",
+      "href": "https://en.wikipedia.org/wiki/2026–27_Sunderland_A.F.C._season"
+    }
+  },
+  "accounts": {
+    "season": "2024/25",
+    "staffCostsGbp": 52899000,
+    "staffCostsDisplayM": 52.9,
+    "revenueGbp": 39422000,
+    "revenueDisplayM": 39.4,
+    "wageRevenuePct": 134.2,
+    "amortisationGbp": 10409000,
+    "amortisationDisplayM": 10.4,
+    "squadBookValueGbp": null,
+    "squadBookValueDisplayM": null,
+    "priorStaffCostsDisplayM": 30.5,
+    "sources": [
+      {
+        "label": "Companies House: Sunderland Full accounts made up to 31 July 2026",
+        "href": "https://find-and-update.company-information.service.gov.uk/company/00049116/filing-history/MzU2MTE5MjQ3NWFkaXF6a2N4/document?format=pdf&download=0"
+      },
+      {
+        "label": "Salary Sport: Sunderland finances and accounts",
+        "href": "https://salarysport.com/football/premier-league/sunderland/finances/"
+      }
+    ]
+  },
+  "scr": {
+    "pct": 66.5,
+    "season": "2026/27",
+    "asOf": "2026-12-28",
+    "label": "Orange Ledger estimate, not official",
+    "href": "https://theorangeledger.com/clubs/premier-league/",
+    "domesticCap": 85,
+    "uefaCap": 70
+  },
+  "wageTrend": [
+    {
+      "season": "2015/16",
+      "label": "15/16",
+      "staffCostsM": 81.8
+    },
+    {
+      "season": "2016/17",
+      "label": "16/17",
+      "staffCostsM": 82.7
+    },
+    {
+      "season": "2017/18",
+      "label": "17/18",
+      "staffCostsM": 46.8
+    },
+    {
+      "season": "2022/23",
+      "label": "22/23",
+      "staffCostsM": 25.3
+    },
+    {
+      "season": "2023/24",
+      "label": "23/24",
+      "staffCostsM": 30.5
+    },
+    {
+      "season": "2024/25",
+      "label": "24/25",
+      "staffCostsM": 52.9
+    }
+  ],
+  "wageTrendSource": {
+    "label": "Salary Sport finances page, from Companies House filings",
+    "href": "https://salarysport.com/football/premier-league/sunderland/finances/"
+  },
+  "workedRumourExample": null,
+  "players": [
+    {
+      "name": "Granit Xhaka",
+      "pos": "MID",
+      "age": 34,
+      "end": 2028,
+      "src": {
+        "ss": 115,
+        "sp": 110
+      },
+      "fee": null
+    },
+    {
+      "name": "Enzo Le Fée",
+      "pos": "MID",
+      "age": 26,
+      "end": 2029,
+      "src": {
+        "ss": 92,
+        "sp": 100
+      },
+      "fee": null
+    },
+    {
+      "name": "Nordi Mukiele",
+      "pos": "DEF",
+      "age": 28,
+      "end": 2029,
+      "src": {
+        "ss": 69,
+        "sp": 100
+      },
+      "fee": null
+    },
+    {
+      "name": "Thomas Meunier",
+      "pos": "DEF",
+      "age": 35,
+      "end": 2028,
+      "src": {
+        "ss": 72,
+        "sp": 75
+      },
+      "fee": {
+        "amount": 0,
+        "start": "2026-07-15",
+        "end": "2028-06-30",
+        "source": "wk2627",
+        "contractSource": "wk2627",
+        "extensions": [],
+        "detail": "Free transfer; no transfer fee to amortise.",
+        "kind": "Free transfer"
+      }
+    },
+    {
+      "name": "Kevin Danso",
+      "pos": "DEF",
+      "age": 28,
+      "end": 2030,
+      "src": {
+        "ss": 75,
+        "sp": 70
+      },
+      "fee": null
+    },
+    {
+      "name": "Omar Alderete",
+      "pos": "DEF",
+      "age": 29,
+      "end": 2029,
+      "src": {
+        "ss": 74,
+        "sp": 65
+      },
+      "fee": null
+    },
+    {
+      "name": "Brian Brobbey",
+      "pos": "ATT",
+      "age": 24,
+      "end": 2029,
+      "src": {
+        "ss": 65,
+        "sp": 65
+      },
+      "fee": null
+    },
+    {
+      "name": "Malick Fofana",
+      "pos": "ATT",
+      "age": 21,
+      "end": 2031,
+      "src": {
+        "ss": 69,
+        "sp": 50
+      },
+      "fee": null
+    },
+    {
+      "name": "Habib Diarra",
+      "pos": "MID",
+      "age": 22,
+      "end": 2030,
+      "src": {
+        "ss": 66,
+        "sp": 50
+      },
+      "fee": null
+    },
+    {
+      "name": "Reinildo",
+      "pos": "DEF",
+      "age": 32,
+      "end": 2027,
+      "src": {
+        "ss": 63,
+        "sp": 50
+      },
+      "fee": null
+    },
+    {
+      "name": "Daniel Ballard",
+      "pos": "DEF",
+      "age": 27,
+      "end": 2028,
+      "src": {
+        "ss": 52,
+        "sp": 50
+      },
+      "fee": null
+    },
+    {
+      "name": "Dayann Methalie",
+      "pos": "DEF",
+      "age": 20,
+      "end": 2031,
+      "src": {
+        "ss": 67,
+        "sp": 30
+      },
+      "fee": null
+    },
+    {
+      "name": "Trai Hume",
+      "pos": "DEF",
+      "age": 24,
+      "end": 2030,
+      "src": {
+        "ss": 44,
+        "sp": 45
+      },
+      "fee": null
+    },
+    {
+      "name": "Chemsdine Talbi",
+      "pos": "ATT",
+      "age": 21,
+      "end": 2030,
+      "src": {
+        "ss": 47,
+        "sp": 40
+      },
+      "fee": null
+    },
+    {
+      "name": "Wilson Isidor",
+      "pos": "ATT",
+      "age": 26,
+      "end": 2030,
+      "src": {
+        "ss": 56,
+        "sp": 30
+      },
+      "fee": null
+    },
+    {
+      "name": "Noah Sadiki",
+      "pos": "MID",
+      "age": 21,
+      "end": 2030,
+      "src": {
+        "ss": 44,
+        "sp": 40
+      },
+      "fee": null
+    },
+    {
+      "name": "Robin Roefs",
+      "pos": "GK",
+      "age": 23,
+      "end": 2030,
+      "src": {
+        "ss": 48,
+        "sp": 35
+      },
+      "fee": null
+    },
+    {
+      "name": "Chris Rigg",
+      "pos": "MID",
+      "age": 19,
+      "end": 2030,
+      "src": {
+        "ss": 40,
+        "sp": 35
+      },
+      "fee": null
+    },
+    {
+      "name": "Nilson Angulo",
+      "pos": "ATT",
+      "age": 23,
+      "end": 2031,
+      "src": {
+        "ss": 34,
+        "sp": 30
+      },
+      "fee": null
+    },
+    {
+      "name": "Luke O&#39;Nien",
+      "pos": "DEF",
+      "age": 31,
+      "end": 2027,
+      "src": {
+        "ss": 40,
+        "sp": 20
+      },
+      "fee": null
+    },
+    {
+      "name": "Alan Browne",
+      "pos": "MID",
+      "age": 31,
+      "end": 2027,
+      "src": {
+        "ss": 41,
+        "sp": 15
+      },
+      "fee": null
+    },
+    {
+      "name": "Romaine Mundle",
+      "pos": "MID",
+      "age": 23,
+      "end": 2030,
+      "src": {
+        "ss": 28,
+        "sp": 15
+      },
+      "fee": null
+    },
+    {
+      "name": "Jules Ahoka",
+      "pos": "MID",
+      "age": 20,
+      "end": 2031,
+      "src": {
+        "ss": 15,
+        "sp": 25
+      },
+      "fee": null
+    },
+    {
+      "name": "Aji Alese",
+      "pos": "DEF",
+      "age": 25,
+      "end": 2027,
+      "src": {
+        "ss": 18,
+        "sp": 15
+      },
+      "fee": null
+    },
+    {
+      "name": "Jocelin Ta Bi",
+      "pos": "MID",
+      "age": 21,
+      "end": 2030,
+      "src": {
+        "ss": 15,
+        "sp": 10
+      },
+      "fee": null
+    },
+    {
+      "name": "Simon Moore",
+      "pos": "GK",
+      "age": 36,
+      "end": 2027,
+      "src": {
+        "ss": 9,
+        "sp": 15
+      },
+      "fee": null
+    },
+    {
+      "name": "Melker Ellborg",
+      "pos": "GK",
+      "age": 33,
+      "end": 2030,
+      "src": {
+        "ss": 14,
+        "sp": 10
+      },
+      "fee": null
+    },
+    {
+      "name": "Abdoullah Ba",
+      "pos": "MID",
+      "age": 23,
+      "end": 2027,
+      "src": {
+        "ss": 8.1,
+        "sp": 10
+      },
+      "fee": null
+    }
+  ]
+}

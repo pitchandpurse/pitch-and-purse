@@ -1,0 +1,339 @@
+{
+  "clubName": "Mallorca",
+  "slug": "mallorca",
+  "valuationDate": "2026-12-30",
+  "contractEndSource": {
+    "label": "Salary Sport (Mallorca)",
+    "href": "https://salarysport.com/football/la-liga-2/mallorca/"
+  },
+  "wageSources": {
+    "salary_sport": {
+      "label": "Salary Sport",
+      "href": "https://salarysport.com/football/la-liga-2/mallorca/",
+      "asOf": "2026-12-30"
+    }
+  },
+  "feeSources": {},
+  "accounts": {
+    "season": "2024/25",
+    "staffCostsGbp": 44649285,
+    "staffCostsDisplayM": 44.6,
+    "revenueGbp": 60809622,
+    "revenueDisplayM": 60.8,
+    "wageRevenuePct": 73.4,
+    "amortisationGbp": null,
+    "amortisationDisplayM": null,
+    "squadBookValueGbp": null,
+    "squadBookValueDisplayM": null,
+    "priorStaffCostsDisplayM": 39.8,
+    "sources": [
+      {
+        "label": "Salary Sport: Mallorca finances and accounts (2024/25 filed accounts)",
+        "href": "https://salarysport.com/football/la-liga-2/mallorca/finances/"
+      },
+      {
+        "label": "LaLiga 2026/27 Squad Cost Limit (LCPD): €34.7m (Segunda, Sep 2026)",
+        "href": "https://www.economiademallorca.com/empresas/mallorca-parte-segunda-347me-limite-salarial-segundo-mayor-categoria/20260911095549123325.html"
+      }
+    ],
+    "notes": "Original 2024/25 filed accounts in EUR: revenue €72.9m, staff costs €53.5m. Converted to GBP at ECB 30 Dec 2026 rate (1 EUR = £0.83448). 2026/27 LaLiga LCPD ceiling (Sep 2026): €34.7m (Segunda)."
+  },
+  "scr": {
+    "pct": null,
+    "season": "2026/27",
+    "asOf": "2026-12-30",
+    "label": "LaLiga 2026/27 LCPD ceiling: €34.7m (Segunda, Sep 2026); actual SCR % not published",
+    "href": "https://www.economiademallorca.com/empresas/mallorca-parte-segunda-347me-limite-salarial-segundo-mayor-categoria/20260911095549123325.html",
+    "domesticCap": null,
+    "uefaCap": 70,
+    "note": "LaLiga enforces a club-specific Squad Cost Limit (LCPD) rather than a fixed % cap and does not publish actual squad cost usage. Mallorca's Sep 2026 LCPD ceiling is €34.7m (Segunda)."
+  },
+  "wageTrend": [
+    {
+      "season": "2023/24",
+      "label": "23/24",
+      "staffCostsM": 39.8
+    },
+    {
+      "season": "2024/25",
+      "label": "24/25",
+      "staffCostsM": 44.6
+    }
+  ],
+  "wageTrendSource": {
+    "label": "Salary Sport finances page (EUR converted to GBP at ECB 30 Dec 2026 rate 0.83448)",
+    "href": "https://salarysport.com/football/la-liga-2/mallorca/finances/"
+  },
+  "workedRumourExample": null,
+  "players": [
+    {
+      "name": "Pablo Torre",
+      "pos": "MID",
+      "age": 23,
+      "end": 2029,
+      "src": {
+        "ss": 37
+      },
+      "fee": null
+    },
+    {
+      "name": "Adam Buksa",
+      "pos": "ATT",
+      "age": 30,
+      "end": 2029,
+      "src": {
+        "ss": 31
+      },
+      "fee": null
+    },
+    {
+      "name": "Alberto Moreno",
+      "pos": "DEF",
+      "age": 34,
+      "end": 2027,
+      "src": {
+        "ss": 25
+      },
+      "fee": null
+    },
+    {
+      "name": "Sergi Darder",
+      "pos": "MID",
+      "age": 32,
+      "end": 2028,
+      "src": {
+        "ss": 22
+      },
+      "fee": null
+    },
+    {
+      "name": "Arnau Tenas",
+      "pos": "GK",
+      "age": 25,
+      "end": 2029,
+      "src": {
+        "ss": 21
+      },
+      "fee": null
+    },
+    {
+      "name": "Zito Luvumbo",
+      "pos": "ATT",
+      "age": 24,
+      "end": 2028,
+      "src": {
+        "ss": 18
+      },
+      "fee": null
+    },
+    {
+      "name": "Antonio Raíllo",
+      "pos": "DEF",
+      "age": 34,
+      "end": 2027,
+      "src": {
+        "ss": 15
+      },
+      "fee": null
+    },
+    {
+      "name": "Martin Valjent",
+      "pos": "DEF",
+      "age": 30,
+      "end": 2029,
+      "src": {
+        "ss": 12
+      },
+      "fee": null
+    },
+    {
+      "name": "Manu Morlanes",
+      "pos": "MID",
+      "age": 27,
+      "end": 2031,
+      "src": {
+        "ss": 12
+      },
+      "fee": null
+    },
+    {
+      "name": "Aboubaka Soumahoro",
+      "pos": "DEF",
+      "age": 21,
+      "end": 2029,
+      "src": {
+        "ss": 10.4
+      },
+      "fee": null
+    },
+    {
+      "name": "Guille Fernández",
+      "pos": "MID",
+      "age": 18,
+      "end": 2031,
+      "src": {
+        "ss": 9.2
+      },
+      "fee": null
+    },
+    {
+      "name": "Arnau Puigmal",
+      "pos": "DEF",
+      "age": 25,
+      "end": 2029,
+      "src": {
+        "ss": 8.5
+      },
+      "fee": null
+    },
+    {
+      "name": "Antoniu",
+      "pos": "ATT",
+      "age": 23,
+      "end": 2028,
+      "src": {
+        "ss": 7.7
+      },
+      "fee": null
+    },
+    {
+      "name": "Adrián Liso",
+      "pos": "ATT",
+      "age": 21,
+      "end": 2029,
+      "src": {
+        "ss": 6.5
+      },
+      "fee": null
+    },
+    {
+      "name": "Toni Lato",
+      "pos": "DEF",
+      "age": 28,
+      "end": 2027,
+      "src": {
+        "ss": 6.5
+      },
+      "fee": null
+    },
+    {
+      "name": "Àlex Sala",
+      "pos": "MID",
+      "age": 25,
+      "end": 2028,
+      "src": {
+        "ss": 6.1
+      },
+      "fee": null
+    },
+    {
+      "name": "Lucas Bergström",
+      "pos": "GK",
+      "age": 23,
+      "end": 2027,
+      "src": {
+        "ss": 4
+      },
+      "fee": null
+    },
+    {
+      "name": "Abdón Prats",
+      "pos": "ATT",
+      "age": 33,
+      "end": 2028,
+      "src": {
+        "ss": 3.5
+      },
+      "fee": null
+    },
+    {
+      "name": "Antonio Sánchez",
+      "pos": "MID",
+      "age": 28,
+      "end": 2027,
+      "src": {
+        "ss": 3.5
+      },
+      "fee": null
+    },
+    {
+      "name": "Iván Cuéllar",
+      "pos": "GK",
+      "age": 42,
+      "end": 2027,
+      "src": {
+        "ss": 3.1
+      },
+      "fee": null
+    },
+    {
+      "name": "David López",
+      "pos": "DEF",
+      "age": 23,
+      "end": 2027,
+      "src": {
+        "ss": 2.4
+      },
+      "fee": null
+    },
+    {
+      "name": "Daniel Luna",
+      "pos": "MID",
+      "age": 23,
+      "end": 2028,
+      "src": {
+        "ss": 2.4
+      },
+      "fee": null
+    },
+    {
+      "name": "Justin Kalumba",
+      "pos": "DEF",
+      "age": 21,
+      "end": 2029,
+      "src": {
+        "ss": 2.1
+      },
+      "fee": null
+    },
+    {
+      "name": "John Chetauya",
+      "pos": "DEF",
+      "age": 25,
+      "end": 2028,
+      "src": {
+        "ss": 2.1
+      },
+      "fee": null
+    },
+    {
+      "name": "Adrián Fuentes",
+      "pos": "ATT",
+      "age": 29,
+      "end": 2030,
+      "src": {
+        "ss": 1.5
+      },
+      "fee": null
+    },
+    {
+      "name": "Josep Cerdà",
+      "pos": "MID",
+      "age": 23,
+      "end": 2030,
+      "src": {
+        "ss": 1.1
+      },
+      "fee": null
+    },
+    {
+      "name": "Jan Salas",
+      "pos": "MID",
+      "age": 20,
+      "end": 2028,
+      "src": {},
+      "fee": null,
+      "note": "No weekly wage published on Salary Sport as of 30 Dec 2026."
+    }
+  ]
+}

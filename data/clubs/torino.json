@@ -1,0 +1,376 @@
+{
+  "clubName": "Torino",
+  "slug": "torino",
+  "valuationDate": "2026-12-30",
+  "contractEndSource": {
+    "label": "Salary Sport squad table, 30 Dec 2026",
+    "href": "https://salarysport.com/football/serie-a/torino/"
+  },
+  "wageSources": {
+    "salary_sport": {
+      "label": "Salary Sport",
+      "href": "https://salarysport.com/football/serie-a/torino/",
+      "asOf": "2026-12-30"
+    },
+    "calcio_e_finanza_gazzetta": {
+      "label": "Calcio e Finanza / La Gazzetta dello Sport (club-level 2026/27 gross wage bill note)",
+      "href": "https://www.calcioefinanza.it/2026/09/07/stipendi-serie-a-2026-2027-inter-juve-milan-monte-ingaggi/",
+      "asOf": "2026-09-07",
+      "note": "Estimated 2026/27 gross player wage bill (excl. bonuses): €48.51m (~£40.5m). Extra club-level citation only; per-player rows use Salary Sport."
+    }
+  },
+  "feeSources": {},
+  "accounts": {
+    "season": "2025",
+    "staffCostsGbp": 57497050,
+    "staffCostsDisplayM": 57.5,
+    "revenueGbp": 102226250,
+    "revenueDisplayM": 102.2,
+    "wageRevenuePct": 56.2,
+    "amortisationGbp": null,
+    "amortisationDisplayM": null,
+    "squadBookValueGbp": null,
+    "squadBookValueDisplayM": null,
+    "priorStaffCostsDisplayM": 49.2,
+    "sources": [
+      {
+        "label": "TorinoPost: Torino FC accounts to 31 Dec 2025",
+        "href": "https://www.torinopost.it/articolo/economia/torino-i-conti-tornano-in-rosso-13-milioni-di-perdita-e-160-milioni-di-debiti-3330"
+      },
+      {
+        "label": "Calcio e Finanza: Torino bilancio 2025",
+        "href": "https://www.calcioefinanza.it/2026/04/17/torino-bilancio-2025-fatturato-costi-risultato-netto/"
+      }
+    ],
+    "note": "Filed bilancio to 31 Dec 2025 (calendar year-end): value of production €122.5m (prior €134.5m; core operating €78.4m), total staff costs €68.9m (prior €58.9m; salaries €63.7m), total costs €135.0m, net loss €13m. Converted at 1 EUR = £0.8345. Calcio e Finanza 2026/27 estimated gross player wage bill: €48.51m."
+  },
+  "scr": {
+    "pct": null,
+    "season": "2026/27",
+    "asOf": "2026-12-30",
+    "label": "Not publicly disclosed; FIGC domestic cap lowered to 70% from 2026/27",
+    "href": "https://www.buoncalcioatutti.it/2026/12/27/genoa-il-resoconto-completo-dellassemblea-che-cosa-e-emerso/",
+    "domesticCap": 70,
+    "uefaCap": 70
+  },
+  "wageTrend": [
+    {
+      "season": "2024",
+      "label": "2024",
+      "staffCostsM": 49.2
+    },
+    {
+      "season": "2025",
+      "label": "2025",
+      "staffCostsM": 57.5
+    }
+  ],
+  "wageTrendSource": {
+    "label": "Filed club bilanci (converted EUR -> GBP at ECB 2026-12-30 rate 0.8345)",
+    "href": "https://www.torinopost.it/articolo/economia/torino-i-conti-tornano-in-rosso-13-milioni-di-perdita-e-160-milioni-di-debiti-3330"
+  },
+  "workedRumourExample": null,
+  "notes": "Per-player wages from Salary Sport (GBP £k/wk). Spotrac does not cover Serie A (403); Capology returned 403 directly and Wayback Machine returned 429 rate-limit. Individual transfer fees left null pending per-player transfer sourcing; amortisation and book value are not estimated without verified fee reports.",
+  "players": [
+    {
+      "name": "Lucas Perri",
+      "pos": "GK",
+      "age": 28,
+      "end": 2029,
+      "src": {
+        "ss": 60
+      },
+      "fee": null
+    },
+    {
+      "name": "Che Adams",
+      "pos": "ATT",
+      "age": 30,
+      "end": 2027,
+      "src": {
+        "ss": 57
+      },
+      "fee": null
+    },
+    {
+      "name": "Giovanni Simeone",
+      "pos": "ATT",
+      "age": 31,
+      "end": 2028,
+      "src": {
+        "ss": 53
+      },
+      "fee": null
+    },
+    {
+      "name": "Cesare Casadei",
+      "pos": "MID",
+      "age": 23,
+      "end": 2029,
+      "src": {
+        "ss": 48
+      },
+      "fee": null
+    },
+    {
+      "name": "Duván Zapata",
+      "pos": "ATT",
+      "age": 35,
+      "end": 2028,
+      "src": {
+        "ss": 48
+      },
+      "fee": null
+    },
+    {
+      "name": "Rolando Mandragora",
+      "pos": "MID",
+      "age": 29,
+      "end": 2029,
+      "src": {
+        "ss": 47
+      },
+      "fee": null
+    },
+    {
+      "name": "Nikola Vlašic",
+      "pos": "ATT",
+      "age": 28,
+      "end": 2027,
+      "src": {
+        "ss": 41
+      },
+      "fee": null
+    },
+    {
+      "name": "Ardian Ismajli",
+      "pos": "DEF",
+      "age": 29,
+      "end": 2027,
+      "src": {
+        "ss": 40
+      },
+      "fee": null
+    },
+    {
+      "name": "Nathan Patterson",
+      "pos": "DEF",
+      "age": 24,
+      "end": 2029,
+      "src": {
+        "ss": 36
+      },
+      "fee": null
+    },
+    {
+      "name": "Ricardo Rodríguez",
+      "pos": "DEF",
+      "age": 33,
+      "end": 2027,
+      "src": {
+        "ss": 35
+      },
+      "fee": null
+    },
+    {
+      "name": "Zakaria Aboukhlal",
+      "pos": "ATT",
+      "age": 26,
+      "end": 2029,
+      "src": {
+        "ss": 34
+      },
+      "fee": null
+    },
+    {
+      "name": "Pietro Comuzzo",
+      "pos": "DEF",
+      "age": 21,
+      "end": 2028,
+      "src": {
+        "ss": 29
+      },
+      "fee": null
+    },
+    {
+      "name": "Saúl Coco",
+      "pos": "DEF",
+      "age": 27,
+      "end": 2029,
+      "src": {
+        "ss": 28
+      },
+      "fee": null
+    },
+    {
+      "name": "Sandro Kulenović",
+      "pos": "ATT",
+      "age": 26,
+      "end": 2029,
+      "src": {
+        "ss": 28
+      },
+      "fee": null
+    },
+    {
+      "name": "Franco Israel",
+      "pos": "GK",
+      "age": 26,
+      "end": 2028,
+      "src": {
+        "ss": 26
+      },
+      "fee": null
+    },
+    {
+      "name": "Gvidas Gineitis",
+      "pos": "MID",
+      "age": 22,
+      "end": 2029,
+      "src": {
+        "ss": 26
+      },
+      "fee": null
+    },
+    {
+      "name": "Cristiano Biraghi",
+      "pos": "DEF",
+      "age": 33,
+      "end": 2028,
+      "src": {
+        "ss": 21
+      },
+      "fee": null
+    },
+    {
+      "name": "Pietro Pellegri",
+      "pos": "ATT",
+      "age": 25,
+      "end": 2027,
+      "src": {
+        "ss": 20
+      },
+      "fee": null
+    },
+    {
+      "name": "Eray Cömert",
+      "pos": "DEF",
+      "age": 28,
+      "end": 2028,
+      "src": {
+        "ss": 17
+      },
+      "fee": null
+    },
+    {
+      "name": "Daniel Bragança",
+      "pos": "ATT",
+      "age": 27,
+      "end": 2028,
+      "src": {
+        "ss": 17
+      },
+      "fee": null
+    },
+    {
+      "name": "Rafik Belghali",
+      "pos": "DEF",
+      "age": 24,
+      "end": 2029,
+      "src": {
+        "ss": 16
+      },
+      "fee": null
+    },
+    {
+      "name": "Gaetano Oristanio",
+      "pos": "ATT",
+      "age": 23,
+      "end": 2029,
+      "src": {
+        "ss": 13
+      },
+      "fee": null
+    },
+    {
+      "name": "Kian Fitz-Jim",
+      "pos": "MID",
+      "age": 23,
+      "end": 2029,
+      "src": {
+        "ss": 12
+      },
+      "fee": null
+    },
+    {
+      "name": "Emirhan İlkhan",
+      "pos": "MID",
+      "age": 22,
+      "end": 2027,
+      "src": {
+        "ss": 6.6
+      },
+      "fee": null
+    },
+    {
+      "name": "Lapo Siviero",
+      "pos": "GK",
+      "age": 19,
+      "end": 2029,
+      "src": {
+        "ss": 6.1
+      },
+      "fee": null
+    },
+    {
+      "name": "Alessio Cacciamani",
+      "pos": "ATT",
+      "age": 19,
+      "end": 2031,
+      "src": {
+        "ss": 5.1
+      },
+      "fee": null
+    },
+    {
+      "name": "Diego Mascardi",
+      "pos": "GK",
+      "age": 19,
+      "end": 2031,
+      "src": {
+        "ss": 5
+      },
+      "fee": null
+    },
+    {
+      "name": "Andrea Luongo",
+      "pos": "ATT",
+      "age": 18,
+      "end": 2029,
+      "src": {
+        "ss": 4.1
+      },
+      "fee": null
+    },
+    {
+      "name": "Niccolò Fortini",
+      "pos": "DEF",
+      "age": 20,
+      "end": 2030,
+      "src": {
+        "ss": 3
+      },
+      "fee": null
+    },
+    {
+      "name": "Aaron Ciammaglichella",
+      "pos": "MID",
+      "age": 21,
+      "end": 2027,
+      "src": {
+        "ss": 2.5
+      },
+      "fee": null
+    }
+  ]
+}

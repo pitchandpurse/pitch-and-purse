@@ -1,0 +1,336 @@
+{
+  "clubName": "Napoli",
+  "slug": "napoli",
+  "valuationDate": "2026-12-30",
+  "contractEndSource": {
+    "label": "Salary Sport squad table, 30 Dec 2026",
+    "href": "https://salarysport.com/football/serie-a/napoli/"
+  },
+  "wageSources": {
+    "salary_sport": {
+      "label": "Salary Sport",
+      "href": "https://salarysport.com/football/serie-a/napoli/",
+      "asOf": "2026-12-30"
+    },
+    "calcio_e_finanza_gazzetta": {
+      "label": "Calcio e Finanza / La Gazzetta dello Sport (club-level 2026/27 gross wage bill note)",
+      "href": "https://www.calcioefinanza.it/2026/09/07/stipendi-serie-a-2026-2027-inter-juve-milan-monte-ingaggi/",
+      "asOf": "2026-09-07",
+      "note": "Estimated 2026/27 gross player wage bill (excl. bonuses): €109.72m (~£91.6m). Extra club-level citation only; per-player rows use Salary Sport."
+    }
+  },
+  "feeSources": {},
+  "accounts": {
+    "season": "2025/26",
+    "staffCostsGbp": 135105550,
+    "staffCostsDisplayM": 135.1,
+    "revenueGbp": 320698350,
+    "revenueDisplayM": 320.7,
+    "wageRevenuePct": 42.1,
+    "amortisationGbp": null,
+    "amortisationDisplayM": null,
+    "squadBookValueGbp": null,
+    "squadBookValueDisplayM": null,
+    "priorStaffCostsDisplayM": 110.9,
+    "sources": [
+      {
+        "label": "Il Napolista (citing Calcio e Finanza): Napoli accounts to 30 June 2026",
+        "href": "https://www.ilnapolista.it/2026/11/napoli-bilancio-in-attivo-e-fatturato-record-di-3843-milioni-aumentati-anche-gli-introiti-da-stadio/"
+      },
+      {
+        "label": "La Gazzetta dello Sport: Napoli bilancio 2026",
+        "href": "https://www.gazzetta.it/Calcio/Serie-A/Napoli/16-11-2026/napoli-bilancio-2026-fatturato-costi-utile-debiti.shtml"
+      }
+    ],
+    "note": "Filed bilancio to 30 Jun 2026: record revenue €384.3m, playing/registered staff salaries €161.9m (prior €132.9m), returned to net profit. Converted at 1 EUR = £0.8345. Calcio e Finanza 2026/27 estimated gross player wage bill: €109.72m (3rd in Serie A)."
+  },
+  "scr": {
+    "pct": null,
+    "season": "2026/27",
+    "asOf": "2026-12-30",
+    "label": "Not publicly disclosed; FIGC domestic cap lowered to 70% from 2026/27",
+    "href": "https://www.buoncalcioatutti.it/2026/12/27/genoa-il-resoconto-completo-dellassemblea-che-cosa-e-emerso/",
+    "domesticCap": 70,
+    "uefaCap": 70
+  },
+  "wageTrend": [
+    {
+      "season": "2024/25",
+      "label": "24/25",
+      "staffCostsM": 110.9
+    },
+    {
+      "season": "2025/26",
+      "label": "25/26",
+      "staffCostsM": 135.1
+    }
+  ],
+  "wageTrendSource": {
+    "label": "Filed club bilanci (converted EUR -> GBP at ECB 2026-12-30 rate 0.8345)",
+    "href": "https://www.ilnapolista.it/2026/11/napoli-bilancio-in-attivo-e-fatturato-record-di-3843-milioni-aumentati-anche-gli-introiti-da-stadio/"
+  },
+  "workedRumourExample": null,
+  "notes": "Per-player wages from Salary Sport (GBP £k/wk). Spotrac does not cover Serie A (403); Capology returned 403 directly and Wayback Machine returned 429 rate-limit. Individual transfer fees left null pending per-player transfer sourcing; amortisation and book value are not estimated without verified fee reports.",
+  "players": [
+    {
+      "name": "Kevin De Bruyne",
+      "pos": "ATT",
+      "age": 35,
+      "end": 2027,
+      "src": {
+        "ss": 184
+      },
+      "fee": null
+    },
+    {
+      "name": "Rasmus Højlund",
+      "pos": "ATT",
+      "age": 23,
+      "end": 2030,
+      "src": {
+        "ss": 153
+      },
+      "fee": null
+    },
+    {
+      "name": "Matteo Politano",
+      "pos": "ATT",
+      "age": 32,
+      "end": 2028,
+      "src": {
+        "ss": 107
+      },
+      "fee": null
+    },
+    {
+      "name": "Giovanni Di Lorenzo",
+      "pos": "DEF",
+      "age": 32,
+      "end": 2030,
+      "src": {
+        "ss": 107
+      },
+      "fee": null
+    },
+    {
+      "name": "Benoît Badiashile",
+      "pos": "DEF",
+      "age": 25,
+      "end": 2030,
+      "src": {
+        "ss": 105
+      },
+      "fee": null
+    },
+    {
+      "name": "David Neres",
+      "pos": "ATT",
+      "age": 29,
+      "end": 2028,
+      "src": {
+        "ss": 94
+      },
+      "fee": null
+    },
+    {
+      "name": "Scott McTominay",
+      "pos": "MID",
+      "age": 29,
+      "end": 2028,
+      "src": {
+        "ss": 89
+      },
+      "fee": null
+    },
+    {
+      "name": "Alex Meret",
+      "pos": "GK",
+      "age": 29,
+      "end": 2027,
+      "src": {
+        "ss": 79
+      },
+      "fee": null
+    },
+    {
+      "name": "Alessandro Buongiorno",
+      "pos": "DEF",
+      "age": 27,
+      "end": 2029,
+      "src": {
+        "ss": 79
+      },
+      "fee": null
+    },
+    {
+      "name": "Noa Lang",
+      "pos": "ATT",
+      "age": 27,
+      "end": 2030,
+      "src": {
+        "ss": 76
+      },
+      "fee": null
+    },
+    {
+      "name": "Vanja Milinkovic-Savic",
+      "pos": "GK",
+      "age": 29,
+      "end": 2030,
+      "src": {
+        "ss": 73
+      },
+      "fee": null
+    },
+    {
+      "name": "Lorenzo Lucca",
+      "pos": "ATT",
+      "age": 25,
+      "end": 2031,
+      "src": {
+        "ss": 61
+      },
+      "fee": null
+    },
+    {
+      "name": "Leonardo Spinazzola",
+      "pos": "DEF",
+      "age": 33,
+      "end": 2028,
+      "src": {
+        "ss": 61
+      },
+      "fee": null
+    },
+    {
+      "name": "André-Franck Zambo Anguissa",
+      "pos": "MID",
+      "age": 30,
+      "end": 2027,
+      "src": {
+        "ss": 60
+      },
+      "fee": null
+    },
+    {
+      "name": "Antonio Vergara",
+      "pos": "ATT",
+      "age": 23,
+      "end": 2031,
+      "src": {
+        "ss": 58
+      },
+      "fee": null
+    },
+    {
+      "name": "Billy Gilmour",
+      "pos": "MID",
+      "age": 25,
+      "end": 2029,
+      "src": {
+        "ss": 58
+      },
+      "fee": null
+    },
+    {
+      "name": "Stanislav Lobotka",
+      "pos": "MID",
+      "age": 31,
+      "end": 2027,
+      "src": {
+        "ss": 57
+      },
+      "fee": null
+    },
+    {
+      "name": "Amir Rrahmani",
+      "pos": "DEF",
+      "age": 32,
+      "end": 2029,
+      "src": {
+        "ss": 56
+      },
+      "fee": null
+    },
+    {
+      "name": "Sam Beukema",
+      "pos": "DEF",
+      "age": 27,
+      "end": 2030,
+      "src": {
+        "ss": 51
+      },
+      "fee": null
+    },
+    {
+      "name": "Mathías Olivera",
+      "pos": "DEF",
+      "age": 28,
+      "end": 2030,
+      "src": {
+        "ss": 42
+      },
+      "fee": null
+    },
+    {
+      "name": "Giovane",
+      "pos": "ATT",
+      "age": 22,
+      "end": 2031,
+      "src": {
+        "ss": 38
+      },
+      "fee": null
+    },
+    {
+      "name": "Rafa Marín",
+      "pos": "DEF",
+      "age": 24,
+      "end": 2029,
+      "src": {
+        "ss": 35
+      },
+      "fee": null
+    },
+    {
+      "name": "Alisson Santos",
+      "pos": "ATT",
+      "age": 23,
+      "end": 2031,
+      "src": {
+        "ss": 34
+      },
+      "fee": null
+    },
+    {
+      "name": "Luca Marianucci",
+      "pos": "DEF",
+      "age": 21,
+      "end": 2030,
+      "src": {
+        "ss": 30
+      },
+      "fee": null
+    },
+    {
+      "name": "Nikita Contini",
+      "pos": "GK",
+      "age": 30,
+      "end": 2031,
+      "src": {
+        "ss": 17
+      },
+      "fee": null
+    },
+    {
+      "name": "Constantino Favasuli",
+      "pos": "DEF",
+      "age": 22,
+      "end": 2029,
+      "src": {
+        "ss": 6.5
+      },
+      "fee": null
+    }
+  ]
+}

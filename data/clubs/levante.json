@@ -1,0 +1,308 @@
+{
+  "clubName": "Levante",
+  "slug": "levante",
+  "valuationDate": "2026-12-30",
+  "contractEndSource": {
+    "label": "Salary Sport (Levante)",
+    "href": "https://salarysport.com/football/la-liga/levante/"
+  },
+  "wageSources": {
+    "salary_sport": {
+      "label": "Salary Sport",
+      "href": "https://salarysport.com/football/la-liga/levante/",
+      "asOf": "2026-12-30"
+    }
+  },
+  "feeSources": {},
+  "accounts": {
+    "season": "2024/25",
+    "staffCostsGbp": 19575599,
+    "staffCostsDisplayM": 19.6,
+    "revenueGbp": 12624931,
+    "revenueDisplayM": 12.6,
+    "wageRevenuePct": 155.1,
+    "amortisationGbp": null,
+    "amortisationDisplayM": null,
+    "squadBookValueGbp": null,
+    "squadBookValueDisplayM": null,
+    "priorStaffCostsDisplayM": 20.6,
+    "sources": [
+      {
+        "label": "Salary Sport: Levante finances and accounts (2024/25 filed accounts)",
+        "href": "https://salarysport.com/football/la-liga/levante/finances/"
+      },
+      {
+        "label": "LaLiga 2026/27 Squad Cost Limit (LCPD): €45.5m (Primera, Sep 2026)",
+        "href": "https://www.laligaschedule.com/blog/la-liga-salary-caps-2026-27"
+      }
+    ],
+    "notes": "Original 2024/25 filed accounts in EUR: revenue €15.1m, staff costs €23.5m. Converted to GBP at ECB 30 Dec 2026 rate (1 EUR = £0.83448). 2026/27 LaLiga LCPD ceiling (Sep 2026): €45.5m (Primera)."
+  },
+  "scr": {
+    "pct": null,
+    "season": "2026/27",
+    "asOf": "2026-12-30",
+    "label": "LaLiga 2026/27 LCPD ceiling: €45.5m (Primera, Sep 2026); actual SCR % not published",
+    "href": "https://www.laligaschedule.com/blog/la-liga-salary-caps-2026-27",
+    "domesticCap": null,
+    "uefaCap": 70,
+    "note": "LaLiga enforces a club-specific Squad Cost Limit (LCPD) rather than a fixed % cap and does not publish actual squad cost usage. Levante's Sep 2026 LCPD ceiling is €45.5m (Primera)."
+  },
+  "wageTrend": [
+    {
+      "season": "2023/24",
+      "label": "23/24",
+      "staffCostsM": 20.6
+    },
+    {
+      "season": "2024/25",
+      "label": "24/25",
+      "staffCostsM": 19.6
+    }
+  ],
+  "wageTrendSource": {
+    "label": "Salary Sport finances page (EUR converted to GBP at ECB 30 Dec 2026 rate 0.83448)",
+    "href": "https://salarysport.com/football/la-liga/levante/finances/"
+  },
+  "workedRumourExample": null,
+  "players": [
+    {
+      "name": "Axel Tape",
+      "pos": "DEF",
+      "age": 18,
+      "end": 2030,
+      "src": {
+        "ss": 28
+      },
+      "fee": null
+    },
+    {
+      "name": "Aïssa Mandi",
+      "pos": "DEF",
+      "age": 34,
+      "end": 2028,
+      "src": {
+        "ss": 24
+      },
+      "fee": null
+    },
+    {
+      "name": "Karl Etta Eyong",
+      "pos": "MID",
+      "age": 22,
+      "end": 2029,
+      "src": {
+        "ss": 9
+      },
+      "fee": null
+    },
+    {
+      "name": "Hugo Sotelo",
+      "pos": "MID",
+      "age": 22,
+      "end": 2028,
+      "src": {
+        "ss": 8.2
+      },
+      "fee": null
+    },
+    {
+      "name": "Jeremy Toljan",
+      "pos": "DEF",
+      "age": 31,
+      "end": 2027,
+      "src": {
+        "ss": 8.1
+      },
+      "fee": null
+    },
+    {
+      "name": "Iván Romero",
+      "pos": "ATT",
+      "age": 25,
+      "end": 2028,
+      "src": {
+        "ss": 8.1
+      },
+      "fee": null
+    },
+    {
+      "name": "Manu Sánchez (Manuel Sánchez)",
+      "pos": "DEF",
+      "age": 25,
+      "end": 2028,
+      "src": {
+        "ss": 7.9
+      },
+      "fee": null
+    },
+    {
+      "name": "Adrián de la Fuente",
+      "pos": "DEF",
+      "age": 27,
+      "end": 2027,
+      "src": {
+        "ss": 7.5
+      },
+      "fee": null
+    },
+    {
+      "name": "Oriol Rey",
+      "pos": "MID",
+      "age": 28,
+      "end": 2027,
+      "src": {
+        "ss": 6.8
+      },
+      "fee": null
+    },
+    {
+      "name": "Petar Ratkov",
+      "pos": "ATT",
+      "age": 22,
+      "end": 2030,
+      "src": {
+        "ss": 6.8
+      },
+      "fee": null
+    },
+    {
+      "name": "Mathew Ryan",
+      "pos": "GK",
+      "age": 34,
+      "end": 2027,
+      "src": {
+        "ss": 5.9
+      },
+      "fee": null
+    },
+    {
+      "name": "Pablo Cuñat",
+      "pos": "GK",
+      "age": 24,
+      "end": 2027,
+      "src": {
+        "ss": 5.8
+      },
+      "fee": null
+    },
+    {
+      "name": "Enzo Bardeli",
+      "pos": "MID",
+      "age": 25,
+      "end": 2029,
+      "src": {
+        "ss": 5.3
+      },
+      "fee": null
+    },
+    {
+      "name": "Ifeanyi Ndukwe",
+      "pos": "DEF",
+      "age": 18,
+      "end": 2031,
+      "src": {
+        "ss": 4.1
+      },
+      "fee": null
+    },
+    {
+      "name": "Daniel Requena",
+      "pos": "MID",
+      "age": 22,
+      "end": 2028,
+      "src": {
+        "ss": 3.4
+      },
+      "fee": null
+    },
+    {
+      "name": "Jon Ander Olasagasti",
+      "pos": "MID",
+      "age": 25,
+      "end": 2028,
+      "src": {
+        "ss": 3.1
+      },
+      "fee": null
+    },
+    {
+      "name": "Jorge Cabello",
+      "pos": "DEF",
+      "age": 22,
+      "end": 2028,
+      "src": {
+        "ss": 3.1
+      },
+      "fee": null
+    },
+    {
+      "name": "Roger Brugué",
+      "pos": "MID",
+      "age": 29,
+      "end": 2028,
+      "src": {
+        "ss": 2.7
+      },
+      "fee": null
+    },
+    {
+      "name": "Víctor García (Víctor García Raja)",
+      "pos": "DEF",
+      "age": 29,
+      "end": 2027,
+      "src": {
+        "ss": 2.5
+      },
+      "fee": null
+    },
+    {
+      "name": "Paco Cortés",
+      "pos": "MID",
+      "age": 18,
+      "end": 2028,
+      "src": {
+        "ss": 2.3
+      },
+      "fee": null
+    },
+    {
+      "name": "Yanis Musuayi",
+      "pos": "ATT",
+      "age": 19,
+      "end": 2030,
+      "src": {
+        "ss": 1.9
+      },
+      "fee": null
+    },
+    {
+      "name": "Thiago Fernández",
+      "pos": "MID",
+      "age": 22,
+      "end": 2031,
+      "src": {
+        "ss": 0.6
+      },
+      "fee": null
+    },
+    {
+      "name": "Álex Primo",
+      "pos": "GK",
+      "age": 22,
+      "end": 2028,
+      "src": {},
+      "fee": null,
+      "note": "No weekly wage published on Salary Sport as of 30 Dec 2026."
+    },
+    {
+      "name": "Nacho Pérez",
+      "pos": "DEF",
+      "age": 17,
+      "end": 2028,
+      "src": {},
+      "fee": null,
+      "note": "No weekly wage published on Salary Sport as of 30 Dec 2026."
+    }
+  ]
+}

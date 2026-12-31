@@ -1,0 +1,372 @@
+{
+  "clubName": "Genoa",
+  "slug": "genoa",
+  "valuationDate": "2026-12-30",
+  "contractEndSource": {
+    "label": "Salary Sport squad table, 30 Dec 2026",
+    "href": "https://salarysport.com/football/serie-a/genoa-cfc/"
+  },
+  "wageSources": {
+    "salary_sport": {
+      "label": "Salary Sport",
+      "href": "https://salarysport.com/football/serie-a/genoa-cfc/",
+      "asOf": "2026-12-30"
+    },
+    "calcio_e_finanza_gazzetta": {
+      "label": "Calcio e Finanza / La Gazzetta dello Sport (club-level 2026/27 gross wage bill note)",
+      "href": "https://www.calcioefinanza.it/2026/09/07/stipendi-serie-a-2026-2027-inter-juve-milan-monte-ingaggi/",
+      "asOf": "2026-09-07",
+      "note": "Estimated 2026/27 gross player wage bill (excl. bonuses): €34.10m (~£28.5m). Extra club-level citation only; per-player rows use Salary Sport."
+    }
+  },
+  "feeSources": {},
+  "accounts": {
+    "season": "2025/26",
+    "staffCostsGbp": 33213100,
+    "staffCostsDisplayM": 33.2,
+    "revenueGbp": 102309700,
+    "revenueDisplayM": 102.3,
+    "wageRevenuePct": 32.5,
+    "amortisationGbp": 25952950,
+    "amortisationDisplayM": 26,
+    "squadBookValueGbp": null,
+    "squadBookValueDisplayM": null,
+    "priorStaffCostsDisplayM": 37.2,
+    "sources": [
+      {
+        "label": "BuonCalcioATutti: Genoa AGM full report on accounts to 30 June 2026",
+        "href": "https://www.buoncalcioatutti.it/2026/12/27/genoa-il-resoconto-completo-dellassemblea-che-cosa-e-emerso/"
+      }
+    ],
+    "note": "AGM report on bilancio to 30 Jun 2026: first-team playing staff costs €39.8m (prior €44.6m), amortisation & write-downs €31.1m, FIGC weighted revenue + player trading base ~€122.6m (FIGC squad-cost ratio 0.54 vs 0.70 cap), net loss €40.1m. Converted at 1 EUR = £0.8345. Calcio e Finanza 2026/27 estimated gross player wage bill: €34.10m."
+  },
+  "scr": {
+    "pct": 54,
+    "season": "2026/27",
+    "asOf": "2026-12-30",
+    "label": "Genoa AGM disclosure (FIGC Indicatore Costo del Lavoro Allargato: 0.54)",
+    "href": "https://www.buoncalcioatutti.it/2026/12/27/genoa-il-resoconto-completo-dellassemblea-che-cosa-e-emerso/",
+    "domesticCap": 70,
+    "uefaCap": 70
+  },
+  "wageTrend": [
+    {
+      "season": "2024/25",
+      "label": "24/25",
+      "staffCostsM": 37.2
+    },
+    {
+      "season": "2025/26",
+      "label": "25/26",
+      "staffCostsM": 33.2
+    }
+  ],
+  "wageTrendSource": {
+    "label": "Filed club bilanci (converted EUR -> GBP at ECB 2026-12-30 rate 0.8345)",
+    "href": "https://www.buoncalcioatutti.it/2026/12/27/genoa-il-resoconto-completo-dellassemblea-che-cosa-e-emerso/"
+  },
+  "workedRumourExample": null,
+  "notes": "Per-player wages from Salary Sport (GBP £k/wk). Spotrac does not cover Serie A (403); Capology returned 403 directly and Wayback Machine returned 429 rate-limit. Individual transfer fees left null pending per-player transfer sourcing; amortisation and book value are not estimated without verified fee reports.",
+  "players": [
+    {
+      "name": "Hamed Traoré",
+      "pos": "ATT",
+      "age": 26,
+      "end": 2030,
+      "src": {
+        "ss": 56
+      },
+      "fee": null
+    },
+    {
+      "name": "Justin Bijlow",
+      "pos": "GK",
+      "age": 28,
+      "end": 2029,
+      "src": {
+        "ss": 52
+      },
+      "fee": null
+    },
+    {
+      "name": "Vitinha",
+      "pos": "ATT",
+      "age": 26,
+      "end": 2028,
+      "src": {
+        "ss": 52
+      },
+      "fee": null
+    },
+    {
+      "name": "Djibril Sow",
+      "pos": "MID",
+      "age": 29,
+      "end": 2030,
+      "src": {
+        "ss": 48
+      },
+      "fee": null
+    },
+    {
+      "name": "Mario Mitaj",
+      "pos": "DEF",
+      "age": 22,
+      "end": 2028,
+      "src": {
+        "ss": 45
+      },
+      "fee": null
+    },
+    {
+      "name": "Leo Østigård",
+      "pos": "DEF",
+      "age": 26,
+      "end": 2030,
+      "src": {
+        "ss": 36
+      },
+      "fee": null
+    },
+    {
+      "name": "Stephan El Shaarawy",
+      "pos": "ATT",
+      "age": 33,
+      "end": 2027,
+      "src": {
+        "ss": 34
+      },
+      "fee": null
+    },
+    {
+      "name": "Tommaso Baldanzi",
+      "pos": "ATT",
+      "age": 23,
+      "end": 2028,
+      "src": {
+        "ss": 30
+      },
+      "fee": null
+    },
+    {
+      "name": "Johan Felipe Vásquez",
+      "pos": "DEF",
+      "age": 27,
+      "end": 2028,
+      "src": {
+        "ss": 21
+      },
+      "fee": null
+    },
+    {
+      "name": "Mikael Egill Ellertsson",
+      "pos": "ATT",
+      "age": 24,
+      "end": 2029,
+      "src": {
+        "ss": 18
+      },
+      "fee": null
+    },
+    {
+      "name": "Junior Messias",
+      "pos": "ATT",
+      "age": 35,
+      "end": 2027,
+      "src": {
+        "ss": 16
+      },
+      "fee": null
+    },
+    {
+      "name": "Morten Frendrup",
+      "pos": "MID",
+      "age": 25,
+      "end": 2028,
+      "src": {
+        "ss": 16
+      },
+      "fee": null
+    },
+    {
+      "name": "Milutin Osmajić",
+      "pos": "ATT",
+      "age": 26,
+      "end": 2029,
+      "src": {
+        "ss": 15
+      },
+      "fee": null
+    },
+    {
+      "name": "Kingsley Ehizibue",
+      "pos": "DEF",
+      "age": 31,
+      "end": 2027,
+      "src": {
+        "ss": 15
+      },
+      "fee": null
+    },
+    {
+      "name": "Lorenzo Colombo",
+      "pos": "ATT",
+      "age": 24,
+      "end": 2029,
+      "src": {
+        "ss": 15
+      },
+      "fee": null
+    },
+    {
+      "name": "Alessandro Marcandalli",
+      "pos": "DEF",
+      "age": 24,
+      "end": 2029,
+      "src": {
+        "ss": 14
+      },
+      "fee": null
+    },
+    {
+      "name": "Stefano Sabelli",
+      "pos": "DEF",
+      "age": 33,
+      "end": 2028,
+      "src": {
+        "ss": 13
+      },
+      "fee": null
+    },
+    {
+      "name": "Cody Drameh",
+      "pos": "DEF",
+      "age": 24,
+      "end": 2030,
+      "src": {
+        "ss": 9.7
+      },
+      "fee": null
+    },
+    {
+      "name": "Franz-Ethan Meichtry",
+      "pos": "MID",
+      "age": 21,
+      "end": 2030,
+      "src": {
+        "ss": 9.5
+      },
+      "fee": null
+    },
+    {
+      "name": "Amorim",
+      "pos": "ATT",
+      "age": 21,
+      "end": 2030,
+      "src": {
+        "ss": 8.1
+      },
+      "fee": null
+    },
+    {
+      "name": "Robinho Junior",
+      "pos": "ATT",
+      "age": 18,
+      "end": 2031,
+      "src": {
+        "ss": 7.2
+      },
+      "fee": null
+    },
+    {
+      "name": "David Puczka",
+      "pos": "DEF",
+      "age": 21,
+      "end": 2031,
+      "src": {
+        "ss": 6.5
+      },
+      "fee": null
+    },
+    {
+      "name": "Elias Havel",
+      "pos": "ATT",
+      "age": 23,
+      "end": 2030,
+      "src": {
+        "ss": 6.4
+      },
+      "fee": null
+    },
+    {
+      "name": "Samuel Wiafe",
+      "pos": "MID",
+      "age": 18,
+      "end": 2030,
+      "src": {
+        "ss": 5.7
+      },
+      "fee": null
+    },
+    {
+      "name": "Franz Stolz",
+      "pos": "GK",
+      "age": 25,
+      "end": 2027,
+      "src": {
+        "ss": 5.2
+      },
+      "fee": null
+    },
+    {
+      "name": "Daniele Sommariva",
+      "pos": "GK",
+      "age": 28,
+      "end": 2027,
+      "src": {
+        "ss": 5
+      },
+      "fee": null
+    },
+    {
+      "name": "Sebastian Otoa",
+      "pos": "DEF",
+      "age": 22,
+      "end": 2028,
+      "src": {
+        "ss": 4.2
+      },
+      "fee": null
+    },
+    {
+      "name": "Joi Nuredini",
+      "pos": "ATT",
+      "age": 18,
+      "end": 2029,
+      "src": {
+        "ss": 3.7
+      },
+      "fee": null
+    },
+    {
+      "name": "Lorenzo Venturino",
+      "pos": "ATT",
+      "age": 20,
+      "end": 2029,
+      "src": {
+        "ss": 3.1
+      },
+      "fee": null
+    },
+    {
+      "name": "Mamedi Doucouré",
+      "pos": "DEF",
+      "age": 19,
+      "end": 2027,
+      "src": {
+        "ss": 2.4
+      },
+      "fee": null
+    }
+  ]
+}

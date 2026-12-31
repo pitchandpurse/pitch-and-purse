@@ -1,0 +1,346 @@
+{
+  "clubName": "AC Milan",
+  "slug": "ac-milan",
+  "valuationDate": "2026-12-30",
+  "contractEndSource": {
+    "label": "Salary Sport squad table, 30 Dec 2026",
+    "href": "https://salarysport.com/football/serie-a/ac-milan/"
+  },
+  "wageSources": {
+    "salary_sport": {
+      "label": "Salary Sport",
+      "href": "https://salarysport.com/football/serie-a/ac-milan/",
+      "asOf": "2026-12-30"
+    },
+    "calcio_e_finanza_gazzetta": {
+      "label": "Calcio e Finanza / La Gazzetta dello Sport (club-level 2026/27 gross wage bill note)",
+      "href": "https://www.calcioefinanza.it/2026/09/07/stipendi-serie-a-2026-2027-inter-juve-milan-monte-ingaggi/",
+      "asOf": "2026-09-07",
+      "note": "Estimated 2026/27 gross player wage bill (excl. bonuses): €103.14m (~£86.1m). Extra club-level citation only; per-player rows use Salary Sport."
+    }
+  },
+  "feeSources": {},
+  "accounts": {
+    "season": "2025/26",
+    "staffCostsGbp": 150088998,
+    "staffCostsDisplayM": 150.1,
+    "revenueGbp": 387701190,
+    "revenueDisplayM": 387.7,
+    "wageRevenuePct": 38.7,
+    "amortisationGbp": 89906527,
+    "amortisationDisplayM": 89.9,
+    "squadBookValueGbp": null,
+    "squadBookValueDisplayM": null,
+    "priorStaffCostsDisplayM": 157.5,
+    "sources": [
+      {
+        "label": "MilanPress: AC Milan consolidated accounts to 30 June 2026",
+        "href": "https://www.milanpress.it/bilancio-milan-2025-26-perdita-sostegno/"
+      },
+      {
+        "label": "Calcio e Finanza: AC Milan bilancio 2026",
+        "href": "https://www.calcioefinanza.it/2026/10/16/milan-bilancio-2026-ricavi-costi-debiti-risultato-netto/"
+      }
+    ],
+    "note": "Filed consolidated bilancio to 30 Jun 2026: revenue €464.59m, total staff costs €179.86m (prior €188.72m; salaries €163.58m), intangible amortisation €107.74m, net loss €23.7m. Converted to GBP at ECB 2026-12-30 rate (1 EUR = £0.8345). Calcio e Finanza 2026/27 estimated gross player wage bill: €103.14m (excl. bonuses)."
+  },
+  "scr": {
+    "pct": null,
+    "season": "2026/27",
+    "asOf": "2026-12-30",
+    "label": "Not publicly disclosed; FIGC domestic cap lowered to 70% from 2026/27",
+    "href": "https://www.buoncalcioatutti.it/2026/12/27/genoa-il-resoconto-completo-dellassemblea-che-cosa-e-emerso/",
+    "domesticCap": 70,
+    "uefaCap": 70
+  },
+  "wageTrend": [
+    {
+      "season": "2024/25",
+      "label": "24/25",
+      "staffCostsM": 157.5
+    },
+    {
+      "season": "2025/26",
+      "label": "25/26",
+      "staffCostsM": 150.1
+    }
+  ],
+  "wageTrendSource": {
+    "label": "Filed club bilanci (converted EUR -> GBP at ECB 2026-12-30 rate 0.8345)",
+    "href": "https://www.milanpress.it/bilancio-milan-2025-26-perdita-sostegno/"
+  },
+  "workedRumourExample": null,
+  "notes": "Per-player wages from Salary Sport (GBP £k/wk). Spotrac does not cover Serie A (403); Capology returned 403 directly and Wayback Machine returned 429 rate-limit. Individual transfer fees left null pending per-player transfer sourcing; amortisation and book value are not estimated without verified fee reports.",
+  "players": [
+    {
+      "name": "Adrien Rabiot",
+      "pos": "MID",
+      "age": 31,
+      "end": 2028,
+      "src": {
+        "ss": 153
+      },
+      "fee": null
+    },
+    {
+      "name": "Gonçalo Ramos",
+      "pos": "ATT",
+      "age": 25,
+      "end": 2031,
+      "src": {
+        "ss": 122
+      },
+      "fee": null
+    },
+    {
+      "name": "Mike Maignan",
+      "pos": "GK",
+      "age": 31,
+      "end": 2031,
+      "src": {
+        "ss": 108
+      },
+      "fee": null
+    },
+    {
+      "name": "Luka Modric",
+      "pos": "MID",
+      "age": 40,
+      "end": 2027,
+      "src": {
+        "ss": 107
+      },
+      "fee": null
+    },
+    {
+      "name": "Mario Gila",
+      "pos": "DEF",
+      "age": 25,
+      "end": 2031,
+      "src": {
+        "ss": 95
+      },
+      "fee": null
+    },
+    {
+      "name": "Diego Moreira",
+      "pos": "DEF",
+      "age": 21,
+      "end": 2031,
+      "src": {
+        "ss": 94
+      },
+      "fee": null
+    },
+    {
+      "name": "Christian Pulisic",
+      "pos": "ATT",
+      "age": 27,
+      "end": 2027,
+      "src": {
+        "ss": 87
+      },
+      "fee": null
+    },
+    {
+      "name": "Ruben Loftus-Cheek",
+      "pos": "MID",
+      "age": 30,
+      "end": 2027,
+      "src": {
+        "ss": 83
+      },
+      "fee": null
+    },
+    {
+      "name": "Samuel Chukwueze",
+      "pos": "ATT",
+      "age": 27,
+      "end": 2028,
+      "src": {
+        "ss": 82
+      },
+      "fee": null
+    },
+    {
+      "name": "Ardon Jashari",
+      "pos": "MID",
+      "age": 23,
+      "end": 2030,
+      "src": {
+        "ss": 79
+      },
+      "fee": null
+    },
+    {
+      "name": "Fikayo Tomori",
+      "pos": "DEF",
+      "age": 28,
+      "end": 2027,
+      "src": {
+        "ss": 76
+      },
+      "fee": null
+    },
+    {
+      "name": "Pervis Estupiñán",
+      "pos": "DEF",
+      "age": 28,
+      "end": 2030,
+      "src": {
+        "ss": 75
+      },
+      "fee": null
+    },
+    {
+      "name": "Omari Hutchinson",
+      "pos": "ATT",
+      "age": 22,
+      "end": 2030,
+      "src": {
+        "ss": 74
+      },
+      "fee": null
+    },
+    {
+      "name": "Alexis Saelemaekers",
+      "pos": "DEF",
+      "age": 27,
+      "end": 2031,
+      "src": {
+        "ss": 67
+      },
+      "fee": null
+    },
+    {
+      "name": "Matteo Gabbia",
+      "pos": "DEF",
+      "age": 26,
+      "end": 2029,
+      "src": {
+        "ss": 54
+      },
+      "fee": null
+    },
+    {
+      "name": "Koni De Winter",
+      "pos": "DEF",
+      "age": 24,
+      "end": 2030,
+      "src": {
+        "ss": 52
+      },
+      "fee": null
+    },
+    {
+      "name": "Strahinja Pavlović",
+      "pos": "DEF",
+      "age": 25,
+      "end": 2028,
+      "src": {
+        "ss": 50
+      },
+      "fee": null
+    },
+    {
+      "name": "Yunus Musah",
+      "pos": "MID",
+      "age": 23,
+      "end": 2030,
+      "src": {
+        "ss": 38
+      },
+      "fee": null
+    },
+    {
+      "name": "Warren Bondo",
+      "pos": "MID",
+      "age": 22,
+      "end": 2029,
+      "src": {
+        "ss": 28
+      },
+      "fee": null
+    },
+    {
+      "name": "Filippo Terracciano",
+      "pos": "DEF",
+      "age": 23,
+      "end": 2028,
+      "src": {
+        "ss": 26
+      },
+      "fee": null
+    },
+    {
+      "name": "Francesco Camarda",
+      "pos": "ATT",
+      "age": 18,
+      "end": 2031,
+      "src": {
+        "ss": 26
+      },
+      "fee": null
+    },
+    {
+      "name": "Pietro Terracciano",
+      "pos": "GK",
+      "age": 36,
+      "end": 2027,
+      "src": {
+        "ss": 23
+      },
+      "fee": null
+    },
+    {
+      "name": "Davide Bartesaghi",
+      "pos": "DEF",
+      "age": 20,
+      "end": 2030,
+      "src": {
+        "ss": 20
+      },
+      "fee": null
+    },
+    {
+      "name": "Alphadjo Cissé",
+      "pos": "ATT",
+      "age": 19,
+      "end": 2030,
+      "src": {
+        "ss": 15
+      },
+      "fee": null
+    },
+    {
+      "name": "Christian Comotto",
+      "pos": "ATT",
+      "age": 18,
+      "end": 2031,
+      "src": {
+        "ss": 9.7
+      },
+      "fee": null
+    },
+    {
+      "name": "Sankhoum Bocum",
+      "pos": "DEF",
+      "age": 20,
+      "end": 2031,
+      "src": {
+        "ss": 8.9
+      },
+      "fee": null
+    },
+    {
+      "name": "Lorenzo Torriani",
+      "pos": "GK",
+      "age": 21,
+      "end": 2030,
+      "src": {
+        "ss": 6.1
+      },
+      "fee": null
+    }
+  ]
+}

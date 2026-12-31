@@ -1,0 +1,375 @@
+{
+  "clubName": "Leeds United",
+  "slug": "leeds-united",
+  "valuationDate": "2026-12-30",
+  "contractEndSource": {
+    "label": "Spotrac, 30 Dec 2026",
+    "href": "https://www.spotrac.com/epl/leeds-united-fc/payroll/"
+  },
+  "wageSources": {
+    "salary_sport": {
+      "label": "Salary Sport",
+      "href": "https://salarysport.com/football/premier-league/leeds-united/",
+      "asOf": "2026-12-30"
+    },
+    "spotrac": {
+      "label": "Spotrac",
+      "href": "https://www.spotrac.com/epl/leeds-united-fc/payroll/",
+      "asOf": "2026-12-30"
+    }
+  },
+  "feeSources": {
+    "wk2627": {
+      "label": "Wikipedia: 2026–27 Leeds United season",
+      "href": "https://en.wikipedia.org/wiki/2026–27_Leeds_United_F.C._season"
+    }
+  },
+  "accounts": {
+    "season": "2024/25",
+    "staffCostsGbp": 103000000,
+    "staffCostsDisplayM": 103,
+    "revenueGbp": 137000000,
+    "revenueDisplayM": 137,
+    "wageRevenuePct": 75.2,
+    "amortisationGbp": 46000000,
+    "amortisationDisplayM": 46,
+    "squadBookValueGbp": null,
+    "squadBookValueDisplayM": null,
+    "priorStaffCostsDisplayM": null,
+    "sources": [
+      {
+        "label": "Companies House: Leeds United filed accounts",
+        "href": "https://find-and-update.company-information.service.gov.uk/company/06233875/filing-history/MzU2MTM1MDM2OWFkaXF6a2N4/document?format=pdf&download=0"
+      },
+      {
+        "label": "Salary Sport: Leeds United finances and accounts",
+        "href": "https://salarysport.com/football/premier-league/leeds-united/finances/"
+      },
+      {
+        "label": "Dragon Football: Leeds United finances 2024/25",
+        "href": "https://dragonfootball.co.uk/football-finance/club/leeds-united/"
+      }
+    ]
+  },
+  "scr": {
+    "pct": 64.5,
+    "season": "2026/27",
+    "asOf": "2026-12-28",
+    "label": "Orange Ledger estimate, not official",
+    "href": "https://theorangeledger.com/clubs/premier-league/",
+    "domesticCap": 85,
+    "uefaCap": 70
+  },
+  "wageTrend": [
+    {
+      "season": "2022/23",
+      "label": "22/23",
+      "staffCostsM": 145.9
+    },
+    {
+      "season": "2024/25",
+      "label": "24/25",
+      "staffCostsM": 103
+    }
+  ],
+  "wageTrendSource": {
+    "label": "Salary Sport finances page & Dragon Football, from Companies House filings",
+    "href": "https://salarysport.com/football/premier-league/leeds-united/finances/"
+  },
+  "workedRumourExample": null,
+  "players": [
+    {
+      "name": "Tarik Muharemović",
+      "pos": "DEF",
+      "age": 23,
+      "end": 2031,
+      "src": {
+        "ss": 100,
+        "sp": 100
+      },
+      "fee": null
+    },
+    {
+      "name": "Dominic Calvert-Lewin",
+      "pos": "ATT",
+      "age": 29,
+      "end": 2028,
+      "src": {
+        "ss": 72,
+        "sp": 120
+      },
+      "fee": null
+    },
+    {
+      "name": "James Trafford",
+      "pos": "GK",
+      "age": 23,
+      "end": 2031,
+      "src": {
+        "ss": 90,
+        "sp": 100
+      },
+      "fee": null
+    },
+    {
+      "name": "Harry Wilson",
+      "pos": "MID",
+      "age": 29,
+      "end": 2030,
+      "src": {
+        "ss": 110,
+        "sp": 80
+      },
+      "fee": {
+        "amount": 0,
+        "start": "2026-07-08",
+        "end": "2030-06-30",
+        "source": "wk2627",
+        "contractSource": "wk2627",
+        "extensions": [],
+        "detail": "Free transfer; no transfer fee to amortise.",
+        "kind": "Free transfer"
+      }
+    },
+    {
+      "name": "Daniel James",
+      "pos": "ATT",
+      "age": 28,
+      "end": 2029,
+      "src": {
+        "ss": 67,
+        "sp": 85
+      },
+      "fee": null
+    },
+    {
+      "name": "Ethan Ampadu",
+      "pos": "DEF",
+      "age": 26,
+      "end": 2030,
+      "src": {
+        "ss": 72,
+        "sp": 80
+      },
+      "fee": null
+    },
+    {
+      "name": "Noah Okafor",
+      "pos": "ATT",
+      "age": 26,
+      "end": 2029,
+      "src": {
+        "ss": 64,
+        "sp": 80
+      },
+      "fee": null
+    },
+    {
+      "name": "Sean Longstaff",
+      "pos": "MID",
+      "age": 28,
+      "end": 2029,
+      "src": {
+        "ss": 53,
+        "sp": 90
+      },
+      "fee": null
+    },
+    {
+      "name": "Joe Rodon",
+      "pos": "DEF",
+      "age": 28,
+      "end": 2028,
+      "src": {
+        "ss": 65,
+        "sp": 75
+      },
+      "fee": null
+    },
+    {
+      "name": "Brenden Aaronson",
+      "pos": "MID",
+      "age": 25,
+      "end": 2027,
+      "src": {
+        "ss": 53,
+        "sp": 80
+      },
+      "fee": null
+    },
+    {
+      "name": "Anton Stach",
+      "pos": "DEF",
+      "age": 27,
+      "end": 2029,
+      "src": {
+        "ss": 78,
+        "sp": 50
+      },
+      "fee": null
+    },
+    {
+      "name": "Nico Elvedi",
+      "pos": "DEF",
+      "age": 29,
+      "end": 2029,
+      "src": {
+        "ss": 79,
+        "sp": 45
+      },
+      "fee": null
+    },
+    {
+      "name": "Jayden Bogle",
+      "pos": "DEF",
+      "age": 26,
+      "end": 2028,
+      "src": {
+        "ss": 55,
+        "sp": 55
+      },
+      "fee": null
+    },
+    {
+      "name": "Gabriel Gudmundsson",
+      "pos": "DEF",
+      "age": 27,
+      "end": 2029,
+      "src": {
+        "ss": 61,
+        "sp": 45
+      },
+      "fee": null
+    },
+    {
+      "name": "James Justin",
+      "pos": "DEF",
+      "age": 28,
+      "end": 2029,
+      "src": {
+        "ss": 65,
+        "sp": 40
+      },
+      "fee": null
+    },
+    {
+      "name": "Jaka Bijol",
+      "pos": "DEF",
+      "age": 27,
+      "end": 2030,
+      "src": {
+        "ss": 45,
+        "sp": 50
+      },
+      "fee": null
+    },
+    {
+      "name": "Lukas Nmecha",
+      "pos": "ATT",
+      "age": 27,
+      "end": 2027,
+      "src": {
+        "ss": 45,
+        "sp": 40
+      },
+      "fee": null
+    },
+    {
+      "name": "Michael Zetterer",
+      "pos": "GK",
+      "age": 31,
+      "end": 2029,
+      "src": {
+        "ss": 44,
+        "sp": 35
+      },
+      "fee": null
+    },
+    {
+      "name": "Ao Tanaka",
+      "pos": "MID",
+      "age": 28,
+      "end": 2028,
+      "src": {
+        "ss": 48,
+        "sp": 30
+      },
+      "fee": null
+    },
+    {
+      "name": "Melvin Bard",
+      "pos": "DEF",
+      "age": 25,
+      "end": 2028,
+      "src": {
+        "ss": 17,
+        "sp": 60
+      },
+      "fee": null
+    },
+    {
+      "name": "Iliya Gruev",
+      "pos": "MID",
+      "age": 26,
+      "end": 2027,
+      "src": {
+        "ss": 46,
+        "sp": 20
+      },
+      "fee": null
+    },
+    {
+      "name": "Sam Byram",
+      "pos": "DEF",
+      "age": 32,
+      "end": 2027,
+      "src": {
+        "sp": 25
+      },
+      "fee": null
+    },
+    {
+      "name": "Jean-Mattéo Bahoya",
+      "pos": "MID",
+      "age": 21,
+      "end": 2029,
+      "src": {
+        "ss": 21,
+        "sp": 25
+      },
+      "fee": null
+    },
+    {
+      "name": "Mateo Joseph (Mateo Joseph Fernández Regatillo)",
+      "pos": "ATT",
+      "age": 22,
+      "end": 2028,
+      "src": {
+        "ss": 22,
+        "sp": 20
+      },
+      "fee": null
+    },
+    {
+      "name": "Alex Cairns",
+      "pos": "GK",
+      "age": 33,
+      "end": 2028,
+      "src": {
+        "ss": 8.5,
+        "sp": 15
+      },
+      "fee": null
+    },
+    {
+      "name": "Charlie Crew",
+      "pos": "MID",
+      "age": 20,
+      "end": 2028,
+      "src": {
+        "sp": 1
+      },
+      "fee": null
+    }
+  ]
+}

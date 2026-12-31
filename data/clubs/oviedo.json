@@ -1,0 +1,336 @@
+{
+  "clubName": "Oviedo",
+  "slug": "oviedo",
+  "valuationDate": "2026-12-30",
+  "contractEndSource": {
+    "label": "Salary Sport (Oviedo)",
+    "href": "https://salarysport.com/football/la-liga-2/oviedo/"
+  },
+  "wageSources": {
+    "salary_sport": {
+      "label": "Salary Sport",
+      "href": "https://salarysport.com/football/la-liga-2/oviedo/",
+      "asOf": "2026-12-30"
+    }
+  },
+  "feeSources": {},
+  "accounts": {
+    "season": "2024/25",
+    "staffCostsGbp": 16361034,
+    "staffCostsDisplayM": 16.4,
+    "revenueGbp": 19343148,
+    "revenueDisplayM": 19.3,
+    "wageRevenuePct": 84.6,
+    "amortisationGbp": null,
+    "amortisationDisplayM": null,
+    "squadBookValueGbp": null,
+    "squadBookValueDisplayM": null,
+    "priorStaffCostsDisplayM": 11.2,
+    "sources": [
+      {
+        "label": "Salary Sport: Oviedo finances and accounts (2024/25 filed accounts)",
+        "href": "https://salarysport.com/football/la-liga-2/oviedo/finances/"
+      },
+      {
+        "label": "LaLiga 2026/27 Squad Cost Limit (LCPD): €20.7m (Segunda, Sep 2026)",
+        "href": "https://www.eldesmarque.com/futbol/liga-2a-division/20260910/limites-salariales-laliga-hypermotion-desvelados-clasificacion_18_020138976.html"
+      }
+    ],
+    "notes": "Original 2024/25 filed accounts in EUR: revenue €23.2m, staff costs €19.6m. Converted to GBP at ECB 30 Dec 2026 rate (1 EUR = £0.83448). 2026/27 LaLiga LCPD ceiling (Sep 2026): €20.7m (Segunda)."
+  },
+  "scr": {
+    "pct": null,
+    "season": "2026/27",
+    "asOf": "2026-12-30",
+    "label": "LaLiga 2026/27 LCPD ceiling: €20.7m (Segunda, Sep 2026); actual SCR % not published",
+    "href": "https://www.eldesmarque.com/futbol/liga-2a-division/20260910/limites-salariales-laliga-hypermotion-desvelados-clasificacion_18_020138976.html",
+    "domesticCap": null,
+    "uefaCap": 70,
+    "note": "LaLiga enforces a club-specific Squad Cost Limit (LCPD) rather than a fixed % cap and does not publish actual squad cost usage. Oviedo's Sep 2026 LCPD ceiling is €20.7m (Segunda)."
+  },
+  "wageTrend": [
+    {
+      "season": "2023/24",
+      "label": "23/24",
+      "staffCostsM": 11.2
+    },
+    {
+      "season": "2024/25",
+      "label": "24/25",
+      "staffCostsM": 16.4
+    }
+  ],
+  "wageTrendSource": {
+    "label": "Salary Sport finances page (EUR converted to GBP at ECB 30 Dec 2026 rate 0.83448)",
+    "href": "https://salarysport.com/football/la-liga-2/oviedo/finances/"
+  },
+  "workedRumourExample": null,
+  "players": [
+    {
+      "name": "Aarón Escandell",
+      "pos": "GK",
+      "age": 30,
+      "end": 2029,
+      "src": {
+        "ss": 14
+      },
+      "fee": null
+    },
+    {
+      "name": "Estanis Pedrola",
+      "pos": "ATT",
+      "age": 22,
+      "end": 2030,
+      "src": {
+        "ss": 13
+      },
+      "fee": null
+    },
+    {
+      "name": "José Luis Morales",
+      "pos": "ATT",
+      "age": 38,
+      "end": 2027,
+      "src": {
+        "ss": 10
+      },
+      "fee": null
+    },
+    {
+      "name": "Alberto Reina",
+      "pos": "MID",
+      "age": 28,
+      "end": 2027,
+      "src": {
+        "ss": 9.5
+      },
+      "fee": null
+    },
+    {
+      "name": "Nacho Vidal",
+      "pos": "DEF",
+      "age": 31,
+      "end": 2027,
+      "src": {
+        "ss": 7.9
+      },
+      "fee": null
+    },
+    {
+      "name": "Carlos Fernández",
+      "pos": "MID",
+      "age": 30,
+      "end": 2028,
+      "src": {
+        "ss": 7.4
+      },
+      "fee": null
+    },
+    {
+      "name": "Chris Ramos",
+      "pos": "ATT",
+      "age": 29,
+      "end": 2028,
+      "src": {
+        "ss": 5.4
+      },
+      "fee": null
+    },
+    {
+      "name": "Jacobo (Jacobo González Rodrigáñez)",
+      "pos": "MID",
+      "age": 29,
+      "end": 2028,
+      "src": {
+        "ss": 5.1
+      },
+      "fee": null
+    },
+    {
+      "name": "Ilyas Chaira",
+      "pos": "MID",
+      "age": 25,
+      "end": 2028,
+      "src": {
+        "ss": 5.1
+      },
+      "fee": null
+    },
+    {
+      "name": "David Costas",
+      "pos": "DEF",
+      "age": 31,
+      "end": 2028,
+      "src": {
+        "ss": 4.4
+      },
+      "fee": null
+    },
+    {
+      "name": "Aritz Aldasoro",
+      "pos": "MID",
+      "age": 27,
+      "end": 2029,
+      "src": {
+        "ss": 3.5
+      },
+      "fee": null
+    },
+    {
+      "name": "Carlos Domínguez",
+      "pos": "DEF",
+      "age": 25,
+      "end": 2028,
+      "src": {
+        "ss": 3.4
+      },
+      "fee": null
+    },
+    {
+      "name": "Juan Cruz",
+      "pos": "DEF",
+      "age": 33,
+      "end": 2028,
+      "src": {
+        "ss": 3.1
+      },
+      "fee": null
+    },
+    {
+      "name": "Mikel Goti",
+      "pos": "MID",
+      "age": 24,
+      "end": 2028,
+      "src": {
+        "ss": 2.9
+      },
+      "fee": null
+    },
+    {
+      "name": "Brandon Domingues",
+      "pos": "MID",
+      "age": 26,
+      "end": 2028,
+      "src": {
+        "ss": 2.5
+      },
+      "fee": null
+    },
+    {
+      "name": "Dani Calvo",
+      "pos": "DEF",
+      "age": 32,
+      "end": 2027,
+      "src": {
+        "ss": 2.4
+      },
+      "fee": null
+    },
+    {
+      "name": "Dani Villahermosa",
+      "pos": "MID",
+      "age": 25,
+      "end": 2029,
+      "src": {
+        "ss": 1.4
+      },
+      "fee": null
+    },
+    {
+      "name": "Miguel Narváez",
+      "pos": "GK",
+      "age": 24,
+      "end": 2027,
+      "src": {
+        "ss": 1.2
+      },
+      "fee": null
+    },
+    {
+      "name": "Pablo Sáenz",
+      "pos": "ATT",
+      "age": 25,
+      "end": 2028,
+      "src": {
+        "ss": 0.9
+      },
+      "fee": null
+    },
+    {
+      "name": "Víctor Mingo",
+      "pos": "ATT",
+      "age": 22,
+      "end": 2028,
+      "src": {
+        "ss": 0.7
+      },
+      "fee": null
+    },
+    {
+      "name": "Aisar Ahmed",
+      "pos": "DEF",
+      "age": 25,
+      "end": 2028,
+      "src": {
+        "ss": 0.6
+      },
+      "fee": null
+    },
+    {
+      "name": "Youness Lachhab",
+      "pos": "MID",
+      "age": 27,
+      "end": 2028,
+      "src": {
+        "ss": 0.5
+      },
+      "fee": null
+    },
+    {
+      "name": "Samuel Rodríguez",
+      "pos": "DEF",
+      "age": 21,
+      "end": 2029,
+      "src": {
+        "ss": 0.3
+      },
+      "fee": null
+    },
+    {
+      "name": "Diego Menéndez",
+      "pos": "MID",
+      "age": 21,
+      "end": 2028,
+      "src": {},
+      "fee": null,
+      "note": "No weekly wage published on Salary Sport as of 30 Dec 2026."
+    },
+    {
+      "name": "David Jiménez",
+      "pos": "DEF",
+      "age": 22,
+      "end": 2029,
+      "src": {},
+      "fee": null,
+      "note": "No weekly wage published on Salary Sport as of 30 Dec 2026."
+    },
+    {
+      "name": "Marco Esteban",
+      "pos": "DEF",
+      "age": 20,
+      "end": 2028,
+      "src": {},
+      "fee": null,
+      "note": "No weekly wage published on Salary Sport as of 30 Dec 2026."
+    },
+    {
+      "name": "Alexandru Işfan",
+      "pos": "MID",
+      "age": 26,
+      "end": 2028,
+      "src": {},
+      "fee": null,
+      "note": "No weekly wage published on Salary Sport as of 30 Dec 2026."
+    }
+  ]
+}

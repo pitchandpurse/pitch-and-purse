@@ -1,0 +1,297 @@
+{
+  "clubName": "Osasuna",
+  "slug": "osasuna",
+  "valuationDate": "2026-12-30",
+  "contractEndSource": {
+    "label": "Salary Sport (Osasuna)",
+    "href": "https://salarysport.com/football/la-liga/osasuna/"
+  },
+  "wageSources": {
+    "salary_sport": {
+      "label": "Salary Sport",
+      "href": "https://salarysport.com/football/la-liga/osasuna/",
+      "asOf": "2026-12-30"
+    }
+  },
+  "feeSources": {},
+  "accounts": {
+    "season": "2023/24",
+    "staffCostsGbp": 39162518,
+    "staffCostsDisplayM": 39.2,
+    "revenueGbp": 59430242,
+    "revenueDisplayM": 59.4,
+    "wageRevenuePct": 65.9,
+    "amortisationGbp": null,
+    "amortisationDisplayM": null,
+    "squadBookValueGbp": null,
+    "squadBookValueDisplayM": null,
+    "priorStaffCostsDisplayM": null,
+    "sources": [
+      {
+        "label": "CA Osasuna: 2025/26 accounts release (4 Dec 2026)",
+        "href": "https://www.osasuna.es/osasuna-temporada2526-millones-beneficio"
+      },
+      {
+        "label": "Salary Sport: Osasuna finances and accounts (2023/24 filed accounts)",
+        "href": "https://salarysport.com/football/la-liga/osasuna/finances/"
+      },
+      {
+        "label": "LaLiga 2026/27 Squad Cost Limit (LCPD): €55.3m (Primera, Sep 2026)",
+        "href": "https://www.laligaschedule.com/blog/la-liga-salary-caps-2026-27"
+      }
+    ],
+    "notes": "2025/26 official accounts (4 Dec 2026) reported €73.2m ordinary turnover (+€5.3m YoY) and €5.6m net profit; full staff-cost line item not in press release, so 2023/24 audited figures (€71.2m revenue / €46.9m staff costs) are shown in the structured fields. Original 2023/24 filed accounts in EUR: revenue €71.2m, staff costs €46.9m. Converted to GBP at ECB 30 Dec 2026 rate (1 EUR = £0.83448). 2026/27 LaLiga LCPD ceiling (Sep 2026): €55.3m (Primera)."
+  },
+  "scr": {
+    "pct": null,
+    "season": "2026/27",
+    "asOf": "2026-12-30",
+    "label": "LaLiga 2026/27 LCPD ceiling: €55.3m (Primera, Sep 2026); actual SCR % not published",
+    "href": "https://www.laligaschedule.com/blog/la-liga-salary-caps-2026-27",
+    "domesticCap": null,
+    "uefaCap": 70,
+    "note": "LaLiga enforces a club-specific Squad Cost Limit (LCPD) rather than a fixed % cap and does not publish actual squad cost usage. Osasuna's Sep 2026 LCPD ceiling is €55.3m (Primera)."
+  },
+  "wageTrend": [
+    {
+      "season": "2023/24",
+      "label": "23/24",
+      "staffCostsM": 39.2
+    }
+  ],
+  "wageTrendSource": {
+    "label": "Salary Sport finances page (EUR converted to GBP at ECB 30 Dec 2026 rate 0.83448)",
+    "href": "https://salarysport.com/football/la-liga/osasuna/finances/"
+  },
+  "workedRumourExample": null,
+  "players": [
+    {
+      "name": "Ante Budimir",
+      "pos": "ATT",
+      "age": 34,
+      "end": 2027,
+      "src": {
+        "ss": 30
+      },
+      "fee": null
+    },
+    {
+      "name": "Aimar",
+      "pos": "MID",
+      "age": 24,
+      "end": 2029,
+      "src": {
+        "ss": 26
+      },
+      "fee": null
+    },
+    {
+      "name": "Flavien-Enzo Boyomo",
+      "pos": "DEF",
+      "age": 24,
+      "end": 2029,
+      "src": {
+        "ss": 25
+      },
+      "fee": null
+    },
+    {
+      "name": "Abel Bretones",
+      "pos": "DEF",
+      "age": 25,
+      "end": 2029,
+      "src": {
+        "ss": 25
+      },
+      "fee": null
+    },
+    {
+      "name": "Aitor Fernández",
+      "pos": "GK",
+      "age": 35,
+      "end": 2027,
+      "src": {
+        "ss": 25
+      },
+      "fee": null
+    },
+    {
+      "name": "Alejandro Catena",
+      "pos": "DEF",
+      "age": 31,
+      "end": 2028,
+      "src": {
+        "ss": 20
+      },
+      "fee": null
+    },
+    {
+      "name": "Diego Rico",
+      "pos": "DEF",
+      "age": 33,
+      "end": 2027,
+      "src": {
+        "ss": 17
+      },
+      "fee": null
+    },
+    {
+      "name": "Lucas Torró",
+      "pos": "MID",
+      "age": 31,
+      "end": 2027,
+      "src": {
+        "ss": 16
+      },
+      "fee": null
+    },
+    {
+      "name": "Romain Del Castillo",
+      "pos": "ATT",
+      "age": 30,
+      "end": 2028,
+      "src": {
+        "ss": 16
+      },
+      "fee": null
+    },
+    {
+      "name": "Sergio Herrera",
+      "pos": "GK",
+      "age": 33,
+      "end": 2028,
+      "src": {
+        "ss": 14
+      },
+      "fee": null
+    },
+    {
+      "name": "Jon Moncayola",
+      "pos": "MID",
+      "age": 28,
+      "end": 2031,
+      "src": {
+        "ss": 14
+      },
+      "fee": null
+    },
+    {
+      "name": "Rubén García",
+      "pos": "MID",
+      "age": 32,
+      "end": 2027,
+      "src": {
+        "ss": 13
+      },
+      "fee": null
+    },
+    {
+      "name": "Jonathan Dubasin",
+      "pos": "ATT",
+      "age": 26,
+      "end": 2030,
+      "src": {
+        "ss": 11
+      },
+      "fee": null
+    },
+    {
+      "name": "Kike Barja",
+      "pos": "ATT",
+      "age": 29,
+      "end": 2028,
+      "src": {
+        "ss": 10
+      },
+      "fee": null
+    },
+    {
+      "name": "Moi Gómez",
+      "pos": "MID",
+      "age": 32,
+      "end": 2027,
+      "src": {
+        "ss": 8.9
+      },
+      "fee": null
+    },
+    {
+      "name": "Raúl García",
+      "pos": "ATT",
+      "age": 25,
+      "end": 2028,
+      "src": {
+        "ss": 8.7
+      },
+      "fee": null
+    },
+    {
+      "name": "Valentin Rosier",
+      "pos": "DEF",
+      "age": 29,
+      "end": 2028,
+      "src": {
+        "ss": 7.5
+      },
+      "fee": null
+    },
+    {
+      "name": "Iker Muñoz",
+      "pos": "MID",
+      "age": 23,
+      "end": 2030,
+      "src": {
+        "ss": 6.7
+      },
+      "fee": null
+    },
+    {
+      "name": "Raúl Moro",
+      "pos": "MID",
+      "age": 23,
+      "end": 2031,
+      "src": {
+        "ss": 5.7
+      },
+      "fee": null
+    },
+    {
+      "name": "Jorge Herrando",
+      "pos": "DEF",
+      "age": 25,
+      "end": 2030,
+      "src": {
+        "ss": 3.3
+      },
+      "fee": null
+    },
+    {
+      "name": "Íñigo Arguibide",
+      "pos": "ATT",
+      "age": 20,
+      "end": null,
+      "src": {
+        "ss": 0.5
+      },
+      "fee": null
+    },
+    {
+      "name": "Rockson Yeboah",
+      "pos": "DEF",
+      "age": 21,
+      "end": 2031,
+      "src": {},
+      "fee": null,
+      "note": "No weekly wage published on Salary Sport as of 30 Dec 2026."
+    },
+    {
+      "name": "Asier Osambela",
+      "pos": "DEF",
+      "age": 22,
+      "end": 2029,
+      "src": {},
+      "fee": null,
+      "note": "No weekly wage published on Salary Sport as of 30 Dec 2026."
+    }
+  ]
+}

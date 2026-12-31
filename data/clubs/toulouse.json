@@ -1,0 +1,298 @@
+{
+  "clubName": "Toulouse",
+  "slug": "toulouse",
+  "valuationDate": "2026-12-30",
+  "contractEndSource": {
+    "label": "Salary Sport (as of 30 Dec 2026)",
+    "href": "https://salarysport.com/football/ligue-1/toulouse/"
+  },
+  "wageSources": {
+    "salary_sport": {
+      "label": "Salary Sport",
+      "href": "https://salarysport.com/football/ligue-1/toulouse/",
+      "asOf": "2026-12-30"
+    },
+    "capology": {
+      "label": "Capology",
+      "href": "https://web.archive.org/web/20250115205303/https://www.capology.com/club/toulouse/salaries/",
+      "asOf": "2025-01-15",
+      "note": "Archived copy dated 2025-01-15; later arrivals or contract renewals are missing."
+    }
+  },
+  "feeSources": {},
+  "accounts": {
+    "season": "2024/25",
+    "staffCostsGbp": 27013787,
+    "staffCostsDisplayM": 27,
+    "revenueGbp": 30083838,
+    "revenueDisplayM": 30.1,
+    "wageRevenuePct": 89.8,
+    "amortisationGbp": 8933943,
+    "amortisationDisplayM": 8.9,
+    "squadBookValueGbp": null,
+    "squadBookValueDisplayM": null,
+    "priorStaffCostsDisplayM": 31.9,
+    "currencyNote": "Filed in EUR with DNCG (2024/25: revenue €36.1m, staff costs €32.4m, player amortisation €10.7m). Converted to GBP at the ECB 30 Dec 2026 reference rate (1 EUR = 0.83448 GBP).",
+    "sources": [
+      {
+        "label": "Salary Sport: Toulouse finances (from DNCG annual filings)",
+        "href": "https://salarysport.com/football/ligue-1/toulouse/finances/"
+      },
+      {
+        "label": "Statarena: DNCG 2024/25 Ligue 1 club accounts",
+        "href": "https://statarena.fr/comptes/"
+      }
+    ]
+  },
+  "scr": {
+    "pct": null,
+    "season": "2026/27",
+    "asOf": "2026-12-30",
+    "label": "Not published (DNCG monitors club budgets and net equity individually)",
+    "href": null,
+    "domesticCap": null,
+    "uefaCap": 70
+  },
+  "wageTrend": [
+    {
+      "season": "2020/21",
+      "label": "20/21",
+      "staffCostsM": 21.6
+    },
+    {
+      "season": "2021/22",
+      "label": "21/22",
+      "staffCostsM": 18.9
+    },
+    {
+      "season": "2022/23",
+      "label": "22/23",
+      "staffCostsM": 27.1
+    },
+    {
+      "season": "2023/24",
+      "label": "23/24",
+      "staffCostsM": 31.9
+    },
+    {
+      "season": "2024/25",
+      "label": "24/25",
+      "staffCostsM": 27
+    }
+  ],
+  "wageTrendSource": {
+    "label": "Salary Sport finances page, from DNCG filings (EUR converted to GBP at 0.83448)",
+    "href": "https://salarysport.com/football/ligue-1/toulouse/finances/"
+  },
+  "workedRumourExample": null,
+  "notes": "Spotrac does not cover French Ligue 1; omitted. Sportune/Capology (27 Dec 2026) estimates Toulouse's 2026/27 average gross annual squad salary at 890 000 € (https://sportune.20minutes.fr/sport-business/football/ligue-1-le-salaire-moyen-de-chaque-club-le-psg-15-fois-devant-le-mans-420031). L'Équipe's annual Ligue 1 salary list (March 2026, https://www.lequipe.fr/Football/Actualites/Les-salaires-de-la-ligue-1-2026-qui-sont-les-30-joueurs-les-mieux-payes/1664346) is paywalled; cited for context alongside Salary Sport and archived Capology.",
+  "players": [
+    {
+      "name": "Rasmus Nicolaisen",
+      "pos": "DEF",
+      "age": 29,
+      "end": 2029,
+      "src": {
+        "ss": 34,
+        "cap": 8.9
+      },
+      "fee": null
+    },
+    {
+      "name": "Aron Dønnum",
+      "pos": "ATT",
+      "age": 28,
+      "end": 2028,
+      "src": {
+        "ss": 30,
+        "cap": 9.7
+      },
+      "fee": null
+    },
+    {
+      "name": "Mark McKenzie",
+      "pos": "DEF",
+      "age": 27,
+      "end": 2027,
+      "src": {
+        "ss": 29,
+        "cap": 25
+      },
+      "fee": null
+    },
+    {
+      "name": "Niklas Schmidt",
+      "pos": "MID",
+      "age": 28,
+      "end": 2027,
+      "src": {
+        "ss": 20,
+        "cap": 9.3
+      },
+      "fee": null
+    },
+    {
+      "name": "Cristian Cásseres",
+      "pos": "MID",
+      "age": 26,
+      "end": 2028,
+      "src": {
+        "ss": 19,
+        "cap": 7.3
+      },
+      "fee": null
+    },
+    {
+      "name": "Guillaume Restes",
+      "pos": "GK",
+      "age": 21,
+      "end": 2028,
+      "src": {
+        "ss": 18,
+        "cap": 10
+      },
+      "fee": null
+    },
+    {
+      "name": "David Odogu",
+      "pos": "DEF",
+      "age": 20,
+      "end": 2029,
+      "src": {
+        "ss": 17
+      },
+      "fee": null
+    },
+    {
+      "name": "Mathis Amougou",
+      "pos": "MID",
+      "age": 20,
+      "end": 2030,
+      "src": {
+        "ss": 17
+      },
+      "fee": null
+    },
+    {
+      "name": "Abu Francis",
+      "pos": "MID",
+      "age": 25,
+      "end": 2029,
+      "src": {
+        "ss": 17
+      },
+      "fee": null
+    },
+    {
+      "name": "Casper Tengstedt",
+      "pos": "ATT",
+      "age": 26,
+      "end": null,
+      "src": {
+        "ss": 9.4
+      },
+      "fee": null
+    },
+    {
+      "name": "Jacen Russell-Rowe",
+      "pos": "ATT",
+      "age": 23,
+      "end": 2029,
+      "src": {
+        "ss": 9.1
+      },
+      "fee": null
+    },
+    {
+      "name": "Santiago Hidalgo",
+      "pos": "ATT",
+      "age": 21,
+      "end": 2029,
+      "src": {
+        "ss": 8
+      },
+      "fee": null
+    },
+    {
+      "name": "Alexis Vossah",
+      "pos": "MID",
+      "age": 18,
+      "end": 2030,
+      "src": {
+        "ss": 7.9
+      },
+      "fee": null
+    },
+    {
+      "name": "Rafik Messali",
+      "pos": "DEF",
+      "age": 23,
+      "end": 2028,
+      "src": {
+        "ss": 7.1
+      },
+      "fee": null
+    },
+    {
+      "name": "Julián Vignolo",
+      "pos": "ATT",
+      "age": 19,
+      "end": 2029,
+      "src": {
+        "ss": 6
+      },
+      "fee": null
+    },
+    {
+      "name": "Seny Koumbassa",
+      "pos": "DEF",
+      "age": 19,
+      "end": 2030,
+      "src": {
+        "ss": 5.5
+      },
+      "fee": null
+    },
+    {
+      "name": "Niko Sigur",
+      "pos": "DEF",
+      "age": 22,
+      "end": 2030,
+      "src": {
+        "ss": 2.9
+      },
+      "fee": null
+    },
+    {
+      "name": "Ylies Aradj",
+      "pos": "DEF",
+      "age": 21,
+      "end": 2028,
+      "src": {
+        "ss": 1.3,
+        "cap": 1.9
+      },
+      "fee": null
+    },
+    {
+      "name": "Christ Tapé",
+      "pos": "DEF",
+      "age": 20,
+      "end": 2030,
+      "src": {
+        "ss": 1
+      },
+      "fee": null
+    },
+    {
+      "name": "Gaëtan Bakhouche",
+      "pos": "DEF",
+      "age": 21,
+      "end": 2028,
+      "src": {
+        "ss": 0.9
+      },
+      "fee": null
+    }
+  ]
+}

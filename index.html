@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Pitch & Purse — European Football Finance & Rumours</title>
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/site.css">
 <style>
 :root {
   --bg:#080810; --surface:#0f0f1a; --surface2:#161625;
@@ -22,7 +23,6 @@ header{position:relative;z-index:10;padding:36px 48px 28px;border-bottom:1px sol
 .logo span{color:var(--green);}
 .hright{text-align:right;}
 .hright .season{font-size:11px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--subtext);display:block;margin-bottom:4px;}
-.hright .updated{font-family:'DM Mono',monospace;font-size:13px;color:var(--amber);}
 
 /* BANNERS */
 .banner{position:relative;z-index:10;background:rgba(255,171,0,.05);border-bottom:1px solid rgba(255,171,0,.15);padding:10px 48px;font-size:12px;color:var(--amber);display:flex;align-items:center;gap:8px;}
@@ -213,6 +213,8 @@ main{position:relative;z-index:10;padding:28px 48px 72px;}
   color: rgba(255,255,255,.55);
   margin-top: 3px;
 }
+.club-page-link{display:inline-block;margin:0 20px 12px;font-size:11px;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:var(--subtext2);text-decoration:none;}
+.club-page-link:hover{color:var(--green);}
 
 /* FOOTER */
 footer{position:relative;z-index:10;border-top:1px solid var(--border);padding:20px 48px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;}
@@ -298,9 +300,9 @@ footer{position:relative;z-index:10;border-top:1px solid var(--border);padding:2
   </div>
   <div class="hright">
     <span class="season">2025/26 Season</span>
-    <span class="updated">Last update unavailable</span>
   </div>
 </header>
+<nav class="site-nav" id="siteNav" aria-label="Site"></nav>
 
 <div class="banner">
   <span>⚠</span> All financial figures are estimates derived from public accounts and filings. PSR headroom involves undisclosed permitted deductions — treat all ranges as approximations, not official data.
@@ -327,7 +329,7 @@ footer{position:relative;z-index:10;border-top:1px solid var(--border);padding:2
   <div class="legend-item"><div class="ldot" style="background:var(--red)"></div>Must generate sales first</div>
 </div>
 
-<main>
+<main id="rumours">
   <div class="results-count"><span id="countNum">20</span> clubs shown</div>
   <div class="clubs-grid" id="clubsGrid"></div>
 </main>
@@ -343,7 +345,7 @@ footer{position:relative;z-index:10;border-top:1px solid var(--border);padding:2
 </section>
 
 <!-- ANALYTICS SECTION -->
-<section class="analytics">
+<section class="analytics" id="finance">
   <div class="analytics-header">
     <div>
       <div class="analytics-title">Club <span>Finance</span> Explorer</div>
@@ -391,11 +393,13 @@ footer{position:relative;z-index:10;border-top:1px solid var(--border);padding:2
 </section>
 
 <footer>
-  <div class="footer-note">Financial data from Companies House filings, Deloitte Football Finance reports, and verified transfer records. Rumours sourced from Sky Sports, ESPN, The Athletic, TEAMtalk, and Fabrizio Romano — all attributed. See the date at the top of the page for the latest data update.</div>
+  <div class="footer-note">Financial data from Companies House filings, Deloitte Football Finance reports, and verified transfer records. Rumours sourced from Sky Sports, ESPN, The Athletic, TEAMtalk, and Fabrizio Romano — all attributed.</div>
   <div class="footer-brand">Pitch <span>&</span> Purse</div>
 </footer>
 
+<script src="/js/site.js"></script>
 <script>
+mountNav('');
 // ══════════════════════════════════════════════════════════════
 // SUPABASE CONFIG
 // Replace these two values with your project's details.
@@ -403,8 +407,7 @@ footer{position:relative;z-index:10;border-top:1px solid var(--border);padding:2
 // ANON KEY is safe to expose here — it only allows public reads
 // (enforced by the RLS policies in supabase-schema.sql)
 // ══════════════════════════════════════════════════════════════
-const SUPABASE_URL = 'https://mypiidduemhkiumuxahv.supabase.co';
-const SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im15cGlpZGR1ZW1oa2l1bXV4YWh2Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzI5MDg0NDgsImV4cCI6MjA4ODQ4NDQ0OH0.nfgJ8_c5R7pUJyUzq6TXT2yNClmThyHpSxPqft7Qj3g';
+// Public Supabase URL and anon key are set by /js/site.js.
 
 // ── SEASON CONFIG ─────────────────────────────────────────────
 // Change this only after compliance_data contains the new season's rows.
@@ -462,6 +465,15 @@ function badgeUrl(clubName, league) {
   if (!clubName || !league) return '';
   const slug = clubName.toLowerCase().replace(/\s+/g, '-');
   return `${BADGE_BASE}/${league}/${slug}.png`;
+}
+
+function clubPageSlug(clubName) {
+  return String(clubName || '')
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-|-$/g, '');
 }
 
 // Legacy lookup kept for any stray references — dynamic function used at render time
@@ -573,6 +585,9 @@ async function loadAllData() {
         detail:    r.detail,
         source:    r.source,
         heat:      r.heat ?? r.heat_override,  // view computes heat; base rumours rows only have heat_override
+        rq_tier:   r.rq_tier,
+        rq_score:  r.rq_score,
+        stage:     r.stage,
         sources:   r.sources_count,
         recency:   recencyLabel(r.created_at),
         stale:     (Date.now() - new Date(r.created_at).getTime()) > 30 * 86400000,
@@ -617,30 +632,6 @@ async function loadAllData() {
       }
     }));
 
-    // Update the header from the newest valid timestamp in the loaded data
-    const timestamps = [];
-    function collectTimestamps(rows) {
-      if (!Array.isArray(rows)) return;
-      rows.forEach(row => {
-        const value = row.updated_at || row.created_at;
-        if (!value) return;
-        const ms = new Date(value).getTime();
-        if (Number.isFinite(ms)) timestamps.push(ms);
-      });
-    }
-    [psrRows, rumourRows, analyticsRows, clubRows, xPostRows].forEach(collectTimestamps);
-
-    const updatedEl = document.querySelector('.hright .updated');
-    if (updatedEl) {
-      if (timestamps.length) {
-        const newest = new Date(timestamps.reduce((a, b) => Math.max(a, b)));
-        updatedEl.textContent =
-          `Updated ${newest.toLocaleDateString('en-GB', {day:'numeric',month:'long',year:'numeric'})}`;
-      } else {
-        updatedEl.textContent = 'Last update unavailable';
-      }
-    }
-
     // ── Render everything ──────────────────────────────────────
     applyFilters();
     renderLeagueTable();
@@ -648,8 +639,6 @@ async function loadAllData() {
 
   } catch (err) {
     console.error(err);
-    const updatedEl = document.querySelector('.hright .updated');
-    if (updatedEl) updatedEl.textContent = 'Last update unavailable';
     showError(err.message);
   }
 }
@@ -854,6 +843,8 @@ function heatData(score) {
 }
 
 function buildHeat(r) {
+  // Prefer a Rumor Quality tier when the column exists. Fall back to heat when it is null.
+  if (typeof rumourBadge === 'function') return rumourBadge(r);
   // Confirmed/denied rumours get a special badge instead of flames
   if (r.status === 'confirmed') {
     return `<div class="heat-widget">
@@ -1039,6 +1030,7 @@ function renderCard(club, delay) {
         <div class="card-badge-sub">${leagueLabel} · ${DISPLAY_SEASON}</div>
       </div>
     </div>
+    <a class="club-page-link" href="/clubs/${clubPageSlug(club.name)}">Club page →</a>
 
     <div class="tab-bar">
       <button class="tab-btn active" onclick="switchTab('${id}','fin',this)">Financials</button>

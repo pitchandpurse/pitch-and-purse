@@ -1,0 +1,905 @@
+{
+  "clubName": "Liverpool",
+  "slug": "liverpool",
+  "valuationDate": "2026-12-30",
+  "contractEndSource": {
+    "label": "Liverpool.com, 4 Dec 2026",
+    "href": "https://www.liverpool.com/liverpool-fc-news/features/every-liverpool-contract-players-leave-34888002"
+  },
+  "wageSources": {
+    "salary_sport": {
+      "label": "Salary Sport",
+      "href": "https://salarysport.com/football/premier-league/liverpool-f.c./",
+      "asOf": "2026-12-30"
+    },
+    "spotrac": {
+      "label": "Spotrac",
+      "href": "https://www.spotrac.com/epl/liverpool-fc/payroll/",
+      "asOf": "2026-12-30"
+    },
+    "capology": {
+      "label": "Capology",
+      "href": "http://web.archive.org/web/20260716185703/https://www.capology.com/club/liverpool/salaries/",
+      "asOf": "2026-07-16",
+      "note": "Archived copy dated 16 Jul 2026; later arrivals are missing."
+    }
+  },
+  "feeSources": {
+    "sm23": {
+      "label": "Sports Mole",
+      "href": "https://www.sportsmole.co.uk/football/liverpool/transfer-talk/feature/liverpool-transfer-ins-and-outs-summer-2023_515149.html"
+    },
+    "sm25": {
+      "label": "Sports Mole",
+      "href": "https://www.sportsmole.co.uk/football/liverpool/transfer-talk/feature/liverpool-2025-summer-transfers-all-confirmed-ins-and-outs_573863.html"
+    },
+    "gakpo": {
+      "label": "Sports Mole",
+      "href": "https://www.sportsmole.co.uk/football/liverpool/transfer-talk/news/liverpool-complete-formalities-of-cody-gakpo-transfer_503370.html"
+    },
+    "barcola": {
+      "label": "BBC",
+      "href": "https://www.bbc.com/sport/football/articles/c9qrj4p58j4o"
+    },
+    "chiesa": {
+      "label": "BBC",
+      "href": "https://www.bbc.com/sport/football/articles/cdd7n622dzgo"
+    },
+    "munoz": {
+      "label": "BBC",
+      "href": "https://www.bbc.com/sport/football/articles/cdjkl44yrg3o"
+    },
+    "mama": {
+      "label": "BBC",
+      "href": "https://www.bbc.com/sport/football/articles/c23lrvk8r72o"
+    },
+    "jacquet": {
+      "label": "BBC",
+      "href": "https://www.bbc.com/sport/football/articles/cj6gd04814no"
+    },
+    "vvd": {
+      "label": "The Guardian",
+      "href": "https://www.theguardian.com/football/2018/jan/01/virgil-van-dijk-describes-liverpool-as-perfect-match-after-completing-75m-world-record-transfer"
+    },
+    "vvd21": {
+      "label": "BBC",
+      "href": "https://www.bbc.com/sport/football/58198972"
+    },
+    "vvd25": {
+      "label": "Liverpool FC",
+      "href": "https://www.liverpoolfc.com/news/virgil-van-dijk-signs-new-liverpool-fc-contract"
+    },
+    "ali": {
+      "label": "The Guardian",
+      "href": "https://www.theguardian.com/football/2018/jul/19/alisson-becker-completes-liverpool-move-world-record-deal-roma"
+    },
+    "ali21": {
+      "label": "BBC",
+      "href": "https://www.bbc.com/sport/football/58090690"
+    },
+    "gom": {
+      "label": "BBC",
+      "href": "https://www.bbc.com/sport/football/33210687"
+    },
+    "gom17": {
+      "label": "Sky Sports",
+      "href": "https://www.skysports.com/football/news/10745183/liverpool-defender-joe-gomez-signs-new-five-year-contract"
+    },
+    "gom18": {
+      "label": "Sky Sports",
+      "href": "https://www.skysports.com/football/news/11576952/joe-gomez-extends-liverpool-contract-until-2024"
+    },
+    "gom22": {
+      "label": "BBC",
+      "href": "https://www.bbc.com/sport/football/62084259"
+    },
+    "tsi": {
+      "label": "BBC",
+      "href": "https://www.bbc.com/sport/football/53730194"
+    },
+    "tsi23": {
+      "label": "BBC",
+      "href": "https://www.bbc.co.uk/sport/articles/cyd1pnpe38zo"
+    },
+    "ara": {
+      "label": "Sky Sports",
+      "href": "https://www.skysports.com/football/news/13570899/ronald-araujo-transfer-news-liverpool-complete-deal-to-sign-barcelona-defender-on-loan-with-option-to-buy"
+    },
+    "wood": {
+      "label": "BBC",
+      "href": "https://www.bbc.com/sport/football/articles/cx2k03837g4o"
+    },
+    "brad": {
+      "label": "BBC",
+      "href": "https://www.bbc.co.uk/sport/football/53579679"
+    },
+    "bradac": {
+      "label": "Belfast Telegraph",
+      "href": "https://www.belfasttelegraph.co.uk/sport/football/international/a-managers-dream-how-conor-bradley-earned-professional-liverpool-contract-after-joining-academy-aged-nine/39253819.html"
+    },
+    "ngu": {
+      "label": "BBC",
+      "href": "https://www.bbc.com/sport/football/articles/c1dkvy56vn3o"
+    },
+    "ngu25": {
+      "label": "Sports Mole",
+      "href": "https://www.sportsmole.co.uk/football/liverpool/news/all-the-details-as-amazing-finisher-ngumoha-signs-first-pro-contract-with-liverpool_582289.html"
+    },
+    "ny": {
+      "label": "Liverpool.com",
+      "href": "https://www.liverpool.com/liverpool-fc-news/transfer-news/liverpool-paid-measly-sum-trey-34862073"
+    },
+    "ny24": {
+      "label": "Liverpool FC",
+      "href": "https://www.liverpoolfc.com/news/trey-nyoni-signs-first-professional-contract-liverpool-fc"
+    },
+    "ny24end": {
+      "label": "This Is Anfield",
+      "href": "https://www.thisisanfield.com/2024/10/liverpool-fc-confirm-new-contract-for-trey-nyoni-after-first-team-breakthrough/"
+    },
+    "ny25": {
+      "label": "Liverpool FC",
+      "href": "https://www.liverpoolfc.com/news/trey-nyoni-signs-new-long-term-contract-with-liverpool-fc"
+    },
+    "ny26": {
+      "label": "BBC",
+      "href": "https://www.bbc.co.uk/sport/football/articles/c3wy0nzkr1g9o"
+    },
+    "sp30": {
+      "label": "Spotrac",
+      "href": "https://www.spotrac.com/epl/liverpool-fc/payroll/"
+    },
+    "contracts": {
+      "label": "Liverpool.com",
+      "href": "https://www.liverpool.com/liverpool-fc-news/features/every-liverpool-contract-players-leave-34888002"
+    },
+    "isak": {
+      "label": "Liverpool FC",
+      "href": "https://www.liverpoolfc.com/news/liverpool-complete-signing-alexander-isak"
+    },
+    "wirtz": {
+      "label": "BBC",
+      "href": "https://www.bbc.com/sport/football/articles/cg4rl52kee2o"
+    },
+    "sz": {
+      "label": "BBC",
+      "href": "https://www.bbc.co.uk/sport/football/66079379"
+    },
+    "szclub": {
+      "label": "Liverpool FC",
+      "href": "https://www.liverpoolfc.com/news/dominik-szoboszlai-signs-new-long-term-liverpool-contract"
+    },
+    "ek": {
+      "label": "Liverpool FC",
+      "href": "https://www.liverpoolfc.com/news/liverpool-agree-deal-sign-hugo-ekitike-eintracht-frankfurt"
+    },
+    "gak25": {
+      "label": "Liverpool FC",
+      "href": "https://www.liverpoolfc.com/news/cody-gakpo-signs-new-liverpool-fc-contract"
+    },
+    "gr": {
+      "label": "Liverpool FC",
+      "href": "https://www.liverpoolfc.com/news/liverpool-complete-signing-midfielder-ryan-gravenberch"
+    },
+    "gr26": {
+      "label": "Sky Sports",
+      "href": "https://www.skysports.com/football/news/13516498/ryan-gravenberch-liverpool-midfielder-signs-new-long-term-contract-until-2032"
+    },
+    "mac": {
+      "label": "BBC",
+      "href": "https://www.bbc.co.uk/sport/football/65842033"
+    },
+    "chclub": {
+      "label": "Liverpool FC",
+      "href": "https://www.liverpoolfc.com/news/liverpool-complete-signing-federico-chiesa"
+    },
+    "ker": {
+      "label": "BBC",
+      "href": "https://www.bbc.com/sport/football/articles/cy4eekx271wo"
+    },
+    "fri": {
+      "label": "BBC",
+      "href": "https://www.bbc.com/sport/football/articles/c93ygd459x9o"
+    },
+    "leo": {
+      "label": "Liverpool FC",
+      "href": "https://www.liverpoolfc.com/news/liverpool-fc-complete-signing-giovanni-leoni-parma"
+    },
+    "endo": {
+      "label": "Sky Sports",
+      "href": "https://www.skysports.com/football/news/12941826/wataru-endo-liverpool-sign-japan-midfielder-from-stuttgart-on-four-year-deal"
+    }
+  },
+  "accounts": {
+    "season": "2024/25",
+    "staffCostsGbp": 427727000,
+    "staffCostsDisplayM": 427.7,
+    "revenueGbp": 702722000,
+    "revenueDisplayM": 702.7,
+    "wageRevenuePct": 60.9,
+    "amortisationGbp": 117000000,
+    "amortisationDisplayM": 117,
+    "squadBookValueGbp": 334000000,
+    "squadBookValueDisplayM": 334,
+    "priorStaffCostsDisplayM": 386.1,
+    "sources": [
+      {
+        "label": "Companies House: Liverpool accounts to 31 May 2025",
+        "href": "https://find-and-update.company-information.service.gov.uk/company/00035668/filing-history/MzUwNzg0MzI1NmFkaXF6a2N4/document?format=pdf&download=0"
+      },
+      {
+        "label": "Salary Sport: Liverpool finances and accounts",
+        "href": "https://salarysport.com/football/premier-league/liverpool-f.c./finances/"
+      },
+      {
+        "label": "Dragon Football: Liverpool finances 2024/25",
+        "href": "https://dragonfootball.co.uk/football-finance/club/liverpool/"
+      }
+    ]
+  },
+  "scr": {
+    "pct": 69.1,
+    "season": "2026/27",
+    "asOf": "2026-12-28",
+    "label": "Orange Ledger estimate, not official",
+    "href": "https://theorangeledger.com/clubs/premier-league/",
+    "domesticCap": 85,
+    "uefaCap": 70
+  },
+  "wageTrend": [
+    {
+      "season": "2016/17",
+      "label": "16/17",
+      "staffCostsM": 208.3
+    },
+    {
+      "season": "2017/18",
+      "label": "17/18",
+      "staffCostsM": 263.6
+    },
+    {
+      "season": "2018/19",
+      "label": "18/19",
+      "staffCostsM": 309.9
+    },
+    {
+      "season": "2019/20",
+      "label": "19/20",
+      "staffCostsM": 325.6
+    },
+    {
+      "season": "2020/21",
+      "label": "20/21",
+      "staffCostsM": 314.4
+    },
+    {
+      "season": "2021/22",
+      "label": "21/22",
+      "staffCostsM": 366.1
+    },
+    {
+      "season": "2022/23",
+      "label": "22/23",
+      "staffCostsM": 372.9
+    },
+    {
+      "season": "2023/24",
+      "label": "23/24",
+      "staffCostsM": 386.1
+    },
+    {
+      "season": "2024/25",
+      "label": "24/25",
+      "staffCostsM": 427.7
+    }
+  ],
+  "wageTrendSource": {
+    "label": "Salary Sport finances page, from Companies House filings",
+    "href": "https://salarysport.com/football/premier-league/liverpool-f.c./finances/"
+  },
+  "workedRumourExample": {
+    "player": "Lamine Camara",
+    "fromClub": "Monaco",
+    "toClub": "Liverpool",
+    "window": "January 2027 target",
+    "detail": "Sky Sports (16 Dec 2026) reported Liverpool are interested and may move in January, likely needing a sale first. Monaco agreed a £47m deal to sell him to Chelsea in September 2026, which fell through; that fee is used here as the fee assumption.",
+    "rumourHref": "https://www.skysports.com/football/news/13624483/liverpool-transfer-news-club-interested-in-monaco-midfielder-lamine-camara-ahead-of-january-window",
+    "rumourLabel": "Sky Sports, 16 Dec 2026",
+    "feeM": 47,
+    "feeNote": "Chelsea deal agreed Sep 2026, per Sky Sports",
+    "wages": [
+      {
+        "source": "Salary Sport",
+        "weeklyK": 22,
+        "href": "https://salarysport.com/football/player/lamine-camara/",
+        "detail": "Salary Sport: £22,000/wk"
+      },
+      {
+        "source": "SalaryLeaks",
+        "weeklyK": 16,
+        "href": "https://www.salaryleaks.com/football/teams/as-monaco",
+        "detail": "SalaryLeaks: €18,500/wk, shown as ≈£16k (example conversion)"
+      }
+    ],
+    "note": "Worked example from the approved mockup. Not a row in the stored rumours table. SCR impact is not calculated: the Orange Ledger does not publish the squad-cost and revenue amounts behind its 69.1% estimate, and a new Liverpool wage for Camara is not reported. Contract length is an example input, not a reported term."
+  },
+  "players": [
+    {
+      "name": "Virgil van Dijk",
+      "pos": "DEF",
+      "age": 35,
+      "end": 2027,
+      "src": {
+        "ss": 350,
+        "sp": 350,
+        "cap": 350
+      },
+      "fee": {
+        "amount": 75,
+        "start": "2018-01-01",
+        "end": "2023-06-30",
+        "source": "vvd",
+        "contractSource": "vvd21",
+        "extensions": [
+          {
+            "date": "2021-08-13",
+            "end": "2025-06-30",
+            "source": "vvd21"
+          },
+          {
+            "date": "2025-04-17",
+            "end": "2027-06-30",
+            "source": "vvd25"
+          }
+        ],
+        "detail": "Model starts 1 January 2018, when the winter window opened for the transfer. Both extensions came before the fee was fully written off."
+      }
+    },
+    {
+      "name": "Alexander Isak",
+      "pos": "ATT",
+      "age": 27,
+      "end": 2031,
+      "src": {
+        "ss": 300,
+        "sp": 300,
+        "cap": 280
+      },
+      "fee": {
+        "amount": 125,
+        "start": "2025-09-01",
+        "end": "2031-06-30",
+        "source": "sm25",
+        "contractSource": "isak",
+        "extensions": [],
+        "detail": ""
+      }
+    },
+    {
+      "name": "Florian Wirtz",
+      "pos": "MID",
+      "age": 23,
+      "end": 2030,
+      "src": {
+        "ss": 200,
+        "sp": 250,
+        "cap": 200
+      },
+      "fee": {
+        "amount": 116,
+        "start": "2025-06-20",
+        "end": "2030-06-30",
+        "source": "sm25",
+        "contractSource": "wirtz",
+        "extensions": [],
+        "detail": ""
+      }
+    },
+    {
+      "name": "Alisson",
+      "pos": "GK",
+      "age": 33,
+      "end": 2027,
+      "src": {
+        "ss": 255,
+        "sp": 250,
+        "cap": 150
+      },
+      "fee": {
+        "amount": 56,
+        "start": "2018-07-19",
+        "end": "2024-06-30",
+        "source": "ali",
+        "contractSource": "ali",
+        "extensions": [
+          {
+            "date": "2021-08-04",
+            "end": "2027-06-30",
+            "source": "ali21"
+          }
+        ],
+        "detail": "Initial £56m; excludes £9m add-ons. Extended in 2021 before the original contract ended."
+      }
+    },
+    {
+      "name": "Bradley Barcola",
+      "pos": "ATT",
+      "age": 24,
+      "end": 2031,
+      "src": {
+        "ss": 220,
+        "sp": 280
+      },
+      "fee": {
+        "amount": 106,
+        "start": "2026-08-31",
+        "end": "2031-06-30",
+        "source": "barcola",
+        "contractSource": "barcola",
+        "extensions": [],
+        "detail": "Initial fee; excludes £17m potential add-ons."
+      },
+      "note": "Not on Capology's Jul 2026 list"
+    },
+    {
+      "name": "Dominik Szoboszlai",
+      "pos": "MID",
+      "age": 25,
+      "end": 2031,
+      "src": {
+        "ss": 225,
+        "sp": 320,
+        "cap": 120
+      },
+      "fee": {
+        "amount": 65,
+        "start": "2023-07-02",
+        "end": "2028-06-30",
+        "source": "sm23",
+        "contractSource": "sz",
+        "extensions": [
+          {
+            "date": "2026-07-17",
+            "end": "2031-06-30",
+            "source": "szclub"
+          }
+        ],
+        "detail": "Sports Mole lists £65m; BBC reported the release clause as £60m at signing."
+      }
+    },
+    {
+      "name": "Hugo Ekitiké",
+      "pos": "ATT",
+      "age": 24,
+      "end": 2031,
+      "src": {
+        "ss": 250,
+        "sp": 250,
+        "cap": 200
+      },
+      "fee": {
+        "amount": 69.4,
+        "start": "2025-07-23",
+        "end": "2031-06-30",
+        "source": "sm25",
+        "contractSource": "ek",
+        "extensions": [],
+        "detail": "Excludes potential add-ons; reported fee could rise to £79m."
+      }
+    },
+    {
+      "name": "Cody Gakpo",
+      "pos": "ATT",
+      "age": 27,
+      "end": 2030,
+      "src": {
+        "ss": 185,
+        "sp": 310,
+        "cap": 250
+      },
+      "fee": {
+        "amount": 37,
+        "start": "2023-01-03",
+        "end": "2028-06-30",
+        "source": "gakpo",
+        "contractSource": "gakpo",
+        "extensions": [
+          {
+            "date": "2025-08-30",
+            "end": "2030-06-30",
+            "source": "gak25"
+          }
+        ],
+        "detail": "Initial fee; transfer completed on 3 January 2023."
+      }
+    },
+    {
+      "name": "Ryan Gravenberch",
+      "pos": "MID",
+      "age": 24,
+      "end": 2032,
+      "src": {
+        "ss": 200,
+        "sp": 300,
+        "cap": 280
+      },
+      "fee": {
+        "amount": 34.3,
+        "start": "2023-09-01",
+        "end": "2028-06-30",
+        "source": "sm23",
+        "contractSource": "gr",
+        "extensions": [
+          {
+            "date": "2026-03-07",
+            "end": "2032-06-30",
+            "source": "gr26"
+          }
+        ],
+        "detail": ""
+      }
+    },
+    {
+      "name": "Alexis Mac Allister",
+      "pos": "MID",
+      "age": 27,
+      "end": 2028,
+      "src": {
+        "ss": 190,
+        "sp": 180,
+        "cap": 150
+      },
+      "fee": {
+        "amount": 35,
+        "start": "2023-06-08",
+        "end": "2028-06-30",
+        "source": "mac",
+        "contractSource": "mac",
+        "extensions": [],
+        "detail": "Initial fee; excludes potential add-ons."
+      }
+    },
+    {
+      "name": "Federico Chiesa",
+      "pos": "ATT",
+      "age": 28,
+      "end": 2028,
+      "src": {
+        "ss": 140,
+        "sp": 160,
+        "cap": 150
+      },
+      "fee": {
+        "amount": 10,
+        "start": "2024-08-29",
+        "end": "2028-06-30",
+        "source": "chiesa",
+        "contractSource": "chclub",
+        "extensions": [],
+        "detail": "Initial fee; excludes £2.5m potential add-ons."
+      }
+    },
+    {
+      "name": "Milos Kerkez",
+      "pos": "DEF",
+      "age": 22,
+      "end": 2030,
+      "src": {
+        "ss": 180,
+        "sp": 90,
+        "cap": 75
+      },
+      "fee": {
+        "amount": 40,
+        "start": "2025-06-26",
+        "end": "2030-06-30",
+        "source": "ker",
+        "contractSource": "ker",
+        "extensions": [],
+        "detail": ""
+      }
+    },
+    {
+      "name": "Jeremie Frimpong",
+      "pos": "DEF",
+      "age": 25,
+      "end": 2030,
+      "src": {
+        "ss": 200,
+        "sp": 120,
+        "cap": 100
+      },
+      "fee": {
+        "amount": 29.5,
+        "start": "2025-05-30",
+        "end": "2030-06-30",
+        "source": "fri",
+        "contractSource": "fri",
+        "extensions": [],
+        "detail": ""
+      }
+    },
+    {
+      "name": "Joe Gomez",
+      "pos": "DEF",
+      "age": 29,
+      "end": 2027,
+      "src": {
+        "ss": 150,
+        "sp": 85,
+        "cap": 85
+      },
+      "fee": {
+        "amount": 3.5,
+        "start": "2015-06-20",
+        "end": "2020-06-30",
+        "source": "gom",
+        "contractSource": "gom",
+        "extensions": [
+          {
+            "date": "2018-12-10",
+            "end": "2024-06-30",
+            "source": "gom18"
+          },
+          {
+            "date": "2022-07-07",
+            "end": "2027-06-30",
+            "source": "gom22"
+          }
+        ],
+        "detail": "Sky Sports headlined his January 2017 renewal as five years, but its report said it kept him until 2020, matching the original expiry. The calculation therefore keeps the original expiry until 2018.",
+        "extra": [
+          "gom17"
+        ]
+      }
+    },
+    {
+      "name": "Ronald Araujo",
+      "pos": "DEF",
+      "age": 27,
+      "end": 2027,
+      "src": {
+        "ss": 206,
+        "sp": 210
+      },
+      "fee": {
+        "amount": 0,
+        "start": "2026-09-01",
+        "end": "2027-06-30",
+        "source": "ara",
+        "contractSource": "ara",
+        "extensions": [],
+        "detail": "Loan with no loan fee. Liverpool covers his salary; the optional purchase fee is excluded unless exercised.",
+        "kind": "No loan fee"
+      },
+      "note": "Not on Capology's Jul 2026 list"
+    },
+    {
+      "name": "Víctor Muñoz",
+      "pos": "ATT",
+      "age": 23,
+      "end": 2032,
+      "src": {
+        "ss": 120,
+        "sp": 120
+      },
+      "fee": {
+        "amount": 34.5,
+        "start": "2026-06-18",
+        "end": "2032-06-30",
+        "source": "munoz",
+        "contractSource": "munoz",
+        "extensions": [],
+        "detail": "£34.5m release clause. Starts on the date BBC reported the signing."
+      },
+      "note": "Not on Capology's Jul 2026 list"
+    },
+    {
+      "name": "Giorgi Mamardashvili",
+      "pos": "GK",
+      "age": 25,
+      "end": 2031,
+      "src": {
+        "ss": 125,
+        "sp": 100,
+        "cap": 85
+      },
+      "fee": {
+        "amount": 25,
+        "start": "2025-07-01",
+        "end": "2031-06-30",
+        "source": "mama",
+        "contractSource": "mama",
+        "extensions": [],
+        "detail": "Starts on 1 July 2025 as an approximation for joining at the start of 2025/26; excludes £4m add-ons."
+      }
+    },
+    {
+      "name": "Conor Bradley",
+      "pos": "DEF",
+      "age": 23,
+      "end": 2029,
+      "src": {
+        "ss": 130,
+        "sp": 85,
+        "cap": 75
+      },
+      "fee": {
+        "amount": 0,
+        "start": "2020-07-28",
+        "end": "2029-06-30",
+        "source": "brad",
+        "contractSource": "brad",
+        "extensions": [],
+        "detail": "Academy player developed by Liverpool; no transfer fee was reported. Shared academy costs are not allocated to individual players.",
+        "kind": "Academy player",
+        "extra": [
+          "bradac"
+        ]
+      }
+    },
+    {
+      "name": "Konstantinos Tsimikas",
+      "pos": "DEF",
+      "age": 30,
+      "end": 2027,
+      "src": {
+        "ss": 130,
+        "sp": 85,
+        "cap": 75
+      },
+      "fee": {
+        "amount": 11.7,
+        "start": "2020-08-10",
+        "end": "2025-06-30",
+        "source": "tsi",
+        "contractSource": "tsi",
+        "extensions": [
+          {
+            "date": "2023-09-25",
+            "end": "2027-06-30",
+            "source": "tsi23"
+          }
+        ],
+        "detail": "Original five-year term is modelled to June 2025. Extended September 2023; Liverpool.com reports the current expiry as 2027."
+      }
+    },
+    {
+      "name": "Jérémy Jacquet",
+      "pos": "DEF",
+      "age": 21,
+      "end": 2031,
+      "src": {
+        "ss": 150,
+        "sp": 150
+      },
+      "fee": {
+        "amount": 55,
+        "start": "2026-07-01",
+        "end": "2031-06-30",
+        "source": "jacquet",
+        "contractSource": "jacquet",
+        "extensions": [],
+        "detail": "Joined 1 July 2026; excludes up to £5m add-ons."
+      },
+      "note": "Not on Capology's Jul 2026 list"
+    },
+    {
+      "name": "Giovanni Leoni",
+      "pos": "DEF",
+      "age": 19,
+      "end": 2031,
+      "src": {
+        "ss": 51,
+        "sp": 65,
+        "cap": 55
+      },
+      "fee": {
+        "amount": 26,
+        "start": "2025-08-15",
+        "end": "2031-06-30",
+        "source": "sm25",
+        "contractSource": "leo",
+        "extensions": [],
+        "detail": ""
+      }
+    },
+    {
+      "name": "Wataru Endo",
+      "pos": "MID",
+      "age": 33,
+      "end": 2027,
+      "src": {
+        "ss": 115,
+        "sp": 50,
+        "cap": 50
+      },
+      "fee": {
+        "amount": 16.2,
+        "start": "2023-08-18",
+        "end": "2027-06-30",
+        "source": "sm23",
+        "contractSource": "endo",
+        "extensions": [],
+        "detail": ""
+      }
+    },
+    {
+      "name": "Freddie Woodman",
+      "pos": "GK",
+      "age": 29,
+      "end": 2029,
+      "src": {
+        "ss": 27,
+        "sp": 30,
+        "cap": 25
+      },
+      "fee": {
+        "amount": 0,
+        "start": "2025-07-01",
+        "end": "2029-06-30",
+        "source": "wood",
+        "contractSource": "wood",
+        "extensions": [],
+        "detail": "Free transfer: no transfer fee to amortise. Undisclosed signing or agent costs are excluded.",
+        "kind": "Free transfer"
+      }
+    },
+    {
+      "name": "Trey Nyoni",
+      "pos": "MID",
+      "age": 19,
+      "end": 2032,
+      "src": {
+        "ss": 25,
+        "sp": 30,
+        "cap": 25
+      },
+      "fee": {
+        "amount": 1,
+        "start": "2023-09-01",
+        "end": "2027-06-30",
+        "source": "ny",
+        "contractSource": "ny24end",
+        "extensions": [
+          {
+            "date": "2025-06-30",
+            "end": "2030-06-30",
+            "source": "ny25"
+          },
+          {
+            "date": "2026-12-04",
+            "end": "2032-06-30",
+            "source": "ny26"
+          }
+        ],
+        "detail": "Illustrative upper estimate. The Athletic reported compensation to Leicester of just under £1m; this calculation uses £1m. It starts in September 2023, when Nyoni joined. The length of his June 2025 extension was not announced; 2030 is the previous expiry listed by Spotrac.",
+        "kind": "Illustrative",
+        "extra": [
+          "ny24",
+          "sp30"
+        ]
+      }
+    },
+    {
+      "name": "Rio Ngumoha",
+      "pos": "ATT",
+      "age": 18,
+      "end": 2028,
+      "src": {
+        "ss": 25,
+        "sp": 35,
+        "cap": 25
+      },
+      "fee": {
+        "amount": 2.8,
+        "start": "2024-09-01",
+        "end": "2028-06-30",
+        "source": "ngu",
+        "contractSource": "ngu25",
+        "extensions": [],
+        "detail": "Minimum tribunal compensation of £2.8m to Chelsea; excludes add-ons. Modelled from his September 2024 arrival to June 2028. The tribunal ruled in February 2026."
+      }
+    }
+  ]
+}

@@ -1,0 +1,376 @@
+{
+  "clubName": "Udinese",
+  "slug": "udinese",
+  "valuationDate": "2026-12-30",
+  "contractEndSource": {
+    "label": "Salary Sport squad table, 30 Dec 2026",
+    "href": "https://salarysport.com/football/serie-a/udinese/"
+  },
+  "wageSources": {
+    "salary_sport": {
+      "label": "Salary Sport",
+      "href": "https://salarysport.com/football/serie-a/udinese/",
+      "asOf": "2026-12-30"
+    },
+    "calcio_e_finanza_gazzetta": {
+      "label": "Calcio e Finanza / La Gazzetta dello Sport (club-level 2026/27 gross wage bill note)",
+      "href": "https://www.calcioefinanza.it/2026/09/07/stipendi-serie-a-2026-2027-inter-juve-milan-monte-ingaggi/",
+      "asOf": "2026-09-07",
+      "note": "Estimated 2026/27 gross player wage bill (excl. bonuses): €28.69m (~£23.9m). Extra club-level citation only; per-player rows use Salary Sport."
+    }
+  },
+  "feeSources": {},
+  "accounts": {
+    "season": "2025/26",
+    "staffCostsGbp": 30709600,
+    "staffCostsDisplayM": 30.7,
+    "revenueGbp": 107066350,
+    "revenueDisplayM": 107.1,
+    "wageRevenuePct": 28.7,
+    "amortisationGbp": 44311950,
+    "amortisationDisplayM": 44.3,
+    "squadBookValueGbp": null,
+    "squadBookValueDisplayM": null,
+    "priorStaffCostsDisplayM": 32,
+    "sources": [
+      {
+        "label": "La Gazzetta dello Sport: Udinese accounts to 30 June 2026",
+        "href": "https://www.gazzetta.it/Calcio/Serie-A/Udinese/02-12-2026/udinese-bilancio-2026-conti-utile-43-milioni-plusvalenze-2027.shtml"
+      },
+      {
+        "label": "Calcio e Finanza: Udinese bilancio 2026",
+        "href": "https://www.calcioefinanza.it/2026/12/02/udinese-bilancio-2026-ricavi-costi-risultato-netto/"
+      }
+    ],
+    "note": "Filed bilancio to 30 Jun 2026: value of production excl. player trading €78.2m + player trading gains €50.1m = €128.3m total, playing staff costs €36.8m (prior €38.4m), total amortisation & write-downs €53.1m (€41.7m players), net profit €1.48m. Converted at 1 EUR = £0.8345. Calcio e Finanza 2026/27 estimated gross player wage bill: €28.69m."
+  },
+  "scr": {
+    "pct": null,
+    "season": "2026/27",
+    "asOf": "2026-12-30",
+    "label": "Not publicly disclosed; FIGC domestic cap lowered to 70% from 2026/27",
+    "href": "https://www.buoncalcioatutti.it/2026/12/27/genoa-il-resoconto-completo-dellassemblea-che-cosa-e-emerso/",
+    "domesticCap": 70,
+    "uefaCap": 70
+  },
+  "wageTrend": [
+    {
+      "season": "2024/25",
+      "label": "24/25",
+      "staffCostsM": 32
+    },
+    {
+      "season": "2025/26",
+      "label": "25/26",
+      "staffCostsM": 30.7
+    }
+  ],
+  "wageTrendSource": {
+    "label": "Filed club bilanci (converted EUR -> GBP at ECB 2026-12-30 rate 0.8345)",
+    "href": "https://www.gazzetta.it/Calcio/Serie-A/Udinese/02-12-2026/udinese-bilancio-2026-conti-utile-43-milioni-plusvalenze-2027.shtml"
+  },
+  "workedRumourExample": null,
+  "notes": "Per-player wages from Salary Sport (GBP £k/wk). Spotrac does not cover Serie A (403); Capology returned 403 directly and Wayback Machine returned 429 rate-limit. Individual transfer fees left null pending per-player transfer sourcing; amortisation and book value are not estimated without verified fee reports.",
+  "players": [
+    {
+      "name": "David Alaba",
+      "pos": "DEF",
+      "age": 34,
+      "end": 2027,
+      "src": {
+        "ss": 57
+      },
+      "fee": null
+    },
+    {
+      "name": "Nicolò Zaniolo",
+      "pos": "ATT",
+      "age": 27,
+      "end": 2029,
+      "src": {
+        "ss": 54
+      },
+      "fee": null
+    },
+    {
+      "name": "Keinan Davis",
+      "pos": "ATT",
+      "age": 28,
+      "end": 2031,
+      "src": {
+        "ss": 32
+      },
+      "fee": null
+    },
+    {
+      "name": "Jesper Karlström",
+      "pos": "MID",
+      "age": 31,
+      "end": 2028,
+      "src": {
+        "ss": 31
+      },
+      "fee": null
+    },
+    {
+      "name": "Christian Kabasele",
+      "pos": "DEF",
+      "age": 35,
+      "end": 2027,
+      "src": {
+        "ss": 30
+      },
+      "fee": null
+    },
+    {
+      "name": "Mërgim Vojvoda",
+      "pos": "DEF",
+      "age": 31,
+      "end": 2028,
+      "src": {
+        "ss": 30
+      },
+      "fee": null
+    },
+    {
+      "name": "Hassane Kamara",
+      "pos": "DEF",
+      "age": 32,
+      "end": 2028,
+      "src": {
+        "ss": 26
+      },
+      "fee": null
+    },
+    {
+      "name": "Giorgi Chakvetadze",
+      "pos": "ATT",
+      "age": 26,
+      "end": 2030,
+      "src": {
+        "ss": 23
+      },
+      "fee": null
+    },
+    {
+      "name": "Jurgen Ekkelenkamp",
+      "pos": "ATT",
+      "age": 26,
+      "end": 2029,
+      "src": {
+        "ss": 22
+      },
+      "fee": null
+    },
+    {
+      "name": "Oumar Solet",
+      "pos": "DEF",
+      "age": 26,
+      "end": 2029,
+      "src": {
+        "ss": 20
+      },
+      "fee": null
+    },
+    {
+      "name": "Enzo Ebosse",
+      "pos": "DEF",
+      "age": 27,
+      "end": 2027,
+      "src": {
+        "ss": 19
+      },
+      "fee": null
+    },
+    {
+      "name": "Jakub Piotrowski",
+      "pos": "MID",
+      "age": 28,
+      "end": 2029,
+      "src": {
+        "ss": 19
+      },
+      "fee": null
+    },
+    {
+      "name": "Alessandro Zanoli",
+      "pos": "DEF",
+      "age": 25,
+      "end": 2030,
+      "src": {
+        "ss": 18
+      },
+      "fee": null
+    },
+    {
+      "name": "Bartosz Mrozek",
+      "pos": "GK",
+      "age": 26,
+      "end": 2030,
+      "src": {
+        "ss": 15
+      },
+      "fee": null
+    },
+    {
+      "name": "Damián Pizarro",
+      "pos": "ATT",
+      "age": 21,
+      "end": 2029,
+      "src": {
+        "ss": 14
+      },
+      "fee": null
+    },
+    {
+      "name": "Maduka Okoye",
+      "pos": "GK",
+      "age": 26,
+      "end": 2028,
+      "src": {
+        "ss": 14
+      },
+      "fee": null
+    },
+    {
+      "name": "Idrissa Guèye",
+      "pos": "ATT",
+      "age": 19,
+      "end": 2030,
+      "src": {
+        "ss": 13
+      },
+      "fee": null
+    },
+    {
+      "name": "Unai Gómez",
+      "pos": "ATT",
+      "age": 23,
+      "end": 2031,
+      "src": {
+        "ss": 12
+      },
+      "fee": null
+    },
+    {
+      "name": "Vakoun Issouf Bayo",
+      "pos": "ATT",
+      "age": 29,
+      "end": 2028,
+      "src": {
+        "ss": 12
+      },
+      "fee": null
+    },
+    {
+      "name": "Lennon Miller",
+      "pos": "MID",
+      "age": 19,
+      "end": 2030,
+      "src": {
+        "ss": 12
+      },
+      "fee": null
+    },
+    {
+      "name": "Sandi Lovrić",
+      "pos": "MID",
+      "age": 28,
+      "end": 2027,
+      "src": {
+        "ss": 12
+      },
+      "fee": null
+    },
+    {
+      "name": "Matteo Palma",
+      "pos": "DEF",
+      "age": 18,
+      "end": 2031,
+      "src": {
+        "ss": 12
+      },
+      "fee": null
+    },
+    {
+      "name": "Nicolò Bertola",
+      "pos": "DEF",
+      "age": 23,
+      "end": 2030,
+      "src": {
+        "ss": 11
+      },
+      "fee": null
+    },
+    {
+      "name": "Lazar Jovanović",
+      "pos": "ATT",
+      "age": 19,
+      "end": 2031,
+      "src": {
+        "ss": 9.2
+      },
+      "fee": null
+    },
+    {
+      "name": "David Pejičić",
+      "pos": "MID",
+      "age": 19,
+      "end": 2028,
+      "src": {
+        "ss": 8
+      },
+      "fee": null
+    },
+    {
+      "name": "Oier Zarraga",
+      "pos": "ATT",
+      "age": 27,
+      "end": 2027,
+      "src": {
+        "ss": 7.2
+      },
+      "fee": null
+    },
+    {
+      "name": "Daniele Padelli",
+      "pos": "GK",
+      "age": 40,
+      "end": 2027,
+      "src": {
+        "ss": 6.5
+      },
+      "fee": null
+    },
+    {
+      "name": "Juan David Arizala",
+      "pos": "DEF",
+      "age": 20,
+      "end": 2031,
+      "src": {
+        "ss": 6.2
+      },
+      "fee": null
+    },
+    {
+      "name": "Giulio Vinciati",
+      "pos": "ATT",
+      "age": 18,
+      "end": 2029,
+      "src": {
+        "ss": 3.3
+      },
+      "fee": null
+    },
+    {
+      "name": "James Abankwah",
+      "pos": "DEF",
+      "age": 22,
+      "end": 2029,
+      "src": {
+        "ss": 3.2
+      },
+      "fee": null
+    }
+  ]
+}
