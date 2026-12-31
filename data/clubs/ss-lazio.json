@@ -22,10 +22,10 @@
   "feeSources": {},
   "accounts": {
     "season": "2025/26",
-    "staffCostsGbp": 87288700,
-    "staffCostsDisplayM": 87.3,
-    "revenueGbp": 109945375,
-    "revenueDisplayM": 109.9,
+    "staffCostsGbp": 90144348,
+    "staffCostsDisplayM": 90.1,
+    "revenueGbp": 113542236,
+    "revenueDisplayM": 113.5,
     "wageRevenuePct": 79.4,
     "amortisationGbp": null,
     "amortisationDisplayM": null,
@@ -42,7 +42,7 @@
         "href": "https://www.gazzetta.it/Calcio/Serie-A/Lazio/22-09-2026/lazio-bilancio-2026-conti-club-fatturato-costi.shtml"
       }
     ],
-    "note": "Listed-club bilancio to 30 Jun 2026: value of production €131.75m, staff costs €104.6m, operating costs €187.4m, net loss €10.0m. Converted at 1 EUR = £0.8345. Calcio e Finanza 2026/27 estimated gross player wage bill: €69.87m.",
+    "note": "Listed-club bilancio to 30 Jun 2026: value of production €131.75m, staff costs €104.6m, operating costs €187.4m, net loss €10.0m. Converted at period-end rate, 30 Jun 2026. Calcio e Finanza 2026/27 estimated gross player wage bill: €69.87m.",
     "entity": "LazioPress: SS Lazio accounts to 30 June 2026 (listed on Borsa Italiana)",
     "period": "2025/26",
     "entityLabel": "LazioPress: SS Lazio accounts to 30 June 2026 (listed on Borsa Italiana), 2025/26",
@@ -50,25 +50,28 @@
     "figures": [
       {
         "metric": "staffCosts",
-        "displayM": 87.3,
+        "displayM": 90.2,
         "label": "LazioPress: SS Lazio accounts to 30 June 2026 (listed on Borsa Italiana), 2025/26",
         "period": "2025/26",
         "kind": "club",
         "markers": "",
         "href": "https://www.laziopress.it/news/262574870022/bilancio-lazio-2026-perdita-debiti-e-plusvalenze",
-        "linkLabel": "Filed accounts"
+        "linkLabel": "Filed accounts",
+        "note": "converted at period-end rate, 30 Jun 2026"
       },
       {
         "metric": "revenue",
-        "displayM": 109.9,
+        "displayM": 113.5,
         "label": "LazioPress: SS Lazio accounts to 30 June 2026 (listed on Borsa Italiana), 2025/26",
         "period": "2025/26",
         "kind": "club",
         "markers": "",
         "href": "https://www.laziopress.it/news/262574870022/bilancio-lazio-2026-perdita-debiti-e-plusvalenze",
-        "linkLabel": "Filed accounts"
+        "linkLabel": "Filed accounts",
+        "note": "converted at period-end rate, 30 Jun 2026"
       }
-    ]
+    ],
+    "currencyNote": "Converted at period-end rate, 30 Jun 2026 (ECB 0.86178)."
   },
   "scr": {
     "pct": null,
@@ -83,7 +86,7 @@
     {
       "season": "2025/26",
       "label": "25/26",
-      "staffCostsM": 87.3
+      "staffCostsM": 90.2
     }
   ],
   "wageTrendSource": {

@@ -399,7 +399,8 @@
           }
         ],
         "detail": "Model starts 1 January 2018, when the winter window opened for the transfer. Both extensions came before the fee was fully written off."
-      }
+      },
+      "dob": "1991-07-08"
     },
     {
       "name": "Alexander Isak",
@@ -419,7 +420,8 @@
         "contractSource": "isak",
         "extensions": [],
         "detail": ""
-      }
+      },
+      "dob": "1999-09-21"
     },
     {
       "name": "Florian Wirtz",
@@ -432,19 +434,21 @@
         "cap": 200
       },
       "fee": {
-        "amount": 116,
+        "amount": 100,
         "start": "2025-06-20",
         "end": "2030-06-30",
         "source": "sm25",
         "contractSource": "wirtz",
         "extensions": [],
-        "detail": ""
-      }
+        "detail": "Initial fee £100m, excluding add-ons. Up to £16m add-ons, £116m including add-ons.",
+        "feeLabel": "initial"
+      },
+      "dob": "2003-05-03"
     },
     {
       "name": "Alisson",
       "pos": "GK",
-      "age": 33,
+      "age": 34,
       "end": 2027,
       "src": {
         "ss": 255,
@@ -464,8 +468,10 @@
             "source": "ali21"
           }
         ],
-        "detail": "Initial £56m; excludes £9m add-ons. Extended in 2021 before the original contract ended."
-      }
+        "detail": "Initial £56m; excludes £9m add-ons. Extended in 2021 before the original contract ended. Initial fee, excluding £9m add-ons.",
+        "feeLabel": "initial"
+      },
+      "dob": "1992-10-02"
     },
     {
       "name": "Bradley Barcola",
@@ -485,12 +491,13 @@
         "extensions": [],
         "detail": "Initial fee; excludes £17m potential add-ons."
       },
-      "note": "Not on Capology's Jul 2026 list"
+      "note": "Not on Capology's Jul 2026 list",
+      "dob": "2002-09-02"
     },
     {
       "name": "Dominik Szoboszlai",
       "pos": "MID",
-      "age": 25,
+      "age": 26,
       "end": 2031,
       "src": {
         "ss": 225,
@@ -511,7 +518,8 @@
           }
         ],
         "detail": "Sports Mole lists £65m; BBC reported the release clause as £60m at signing."
-      }
+      },
+      "dob": "2000-10-25"
     },
     {
       "name": "Hugo Ekitiké",
@@ -531,7 +539,8 @@
         "contractSource": "ek",
         "extensions": [],
         "detail": "Excludes potential add-ons; reported fee could rise to £79m."
-      }
+      },
+      "dob": "2002-06-20"
     },
     {
       "name": "Cody Gakpo",
@@ -557,7 +566,8 @@
           }
         ],
         "detail": "Initial fee; transfer completed on 3 January 2023."
-      }
+      },
+      "dob": "1999-05-07"
     },
     {
       "name": "Ryan Gravenberch",
@@ -583,12 +593,13 @@
           }
         ],
         "detail": ""
-      }
+      },
+      "dob": "2002-05-16"
     },
     {
       "name": "Alexis Mac Allister",
       "pos": "MID",
-      "age": 27,
+      "age": 28,
       "end": 2028,
       "src": {
         "ss": 190,
@@ -603,12 +614,13 @@
         "contractSource": "mac",
         "extensions": [],
         "detail": "Initial fee; excludes potential add-ons."
-      }
+      },
+      "dob": "1998-12-24"
     },
     {
       "name": "Federico Chiesa",
       "pos": "ATT",
-      "age": 28,
+      "age": 29,
       "end": 2028,
       "src": {
         "ss": 140,
@@ -623,12 +635,13 @@
         "contractSource": "chclub",
         "extensions": [],
         "detail": "Initial fee; excludes £2.5m potential add-ons."
-      }
+      },
+      "dob": "1997-10-25"
     },
     {
       "name": "Milos Kerkez",
       "pos": "DEF",
-      "age": 22,
+      "age": 23,
       "end": 2030,
       "src": {
         "ss": 180,
@@ -643,12 +656,13 @@
         "contractSource": "ker",
         "extensions": [],
         "detail": ""
-      }
+      },
+      "dob": "2003-11-07"
     },
     {
       "name": "Jeremie Frimpong",
       "pos": "DEF",
-      "age": 25,
+      "age": 26,
       "end": 2030,
       "src": {
         "ss": 200,
@@ -663,7 +677,8 @@
         "contractSource": "fri",
         "extensions": [],
         "detail": ""
-      }
+      },
+      "dob": "2000-12-10"
     },
     {
       "name": "Joe Gomez",
@@ -697,7 +712,8 @@
         "extra": [
           "gom17"
         ]
-      }
+      },
+      "dob": "1997-05-23"
     },
     {
       "name": "Ronald Araujo",
@@ -718,7 +734,8 @@
         "detail": "Loan with no loan fee. Liverpool covers his salary; the optional purchase fee is excluded unless exercised.",
         "kind": "No loan fee"
       },
-      "note": "Not on Capology's Jul 2026 list"
+      "note": "Not on Capology's Jul 2026 list",
+      "dob": "1999-03-07"
     },
     {
       "name": "Víctor Muñoz",
@@ -738,12 +755,13 @@
         "extensions": [],
         "detail": "£34.5m release clause. Starts on the date BBC reported the signing."
       },
-      "note": "Not on Capology's Jul 2026 list"
+      "note": "Not on Capology's Jul 2026 list",
+      "dob": "2003-07-13"
     },
     {
       "name": "Giorgi Mamardashvili",
       "pos": "GK",
-      "age": 25,
+      "age": 26,
       "end": 2031,
       "src": {
         "ss": 125,
@@ -752,13 +770,18 @@
       },
       "fee": {
         "amount": 25,
-        "start": "2025-07-01",
+        "start": "2024-08-27",
         "end": "2031-06-30",
         "source": "mama",
         "contractSource": "mama",
         "extensions": [],
-        "detail": "Starts on 1 July 2025 as an approximation for joining at the start of 2025/26; excludes £4m add-ons."
-      }
+        "detail": "Starts on 1 July 2025 as an approximation for joining at the start of 2025/26; excludes £4m add-ons.",
+        "dealDateFx": {
+          "date": "2024-08-27",
+          "eur_gbp": 0.84438
+        }
+      },
+      "dob": "2000-09-29"
     },
     {
       "name": "Conor Bradley",
@@ -782,7 +805,8 @@
         "extra": [
           "bradac"
         ]
-      }
+      },
+      "dob": "2003-07-09"
     },
     {
       "name": "Konstantinos Tsimikas",
@@ -808,7 +832,8 @@
           }
         ],
         "detail": "Original five-year term is modelled to June 2025. Extended September 2023; Liverpool.com reports the current expiry as 2027."
-      }
+      },
+      "dob": "1996-05-12"
     },
     {
       "name": "Jérémy Jacquet",
@@ -828,12 +853,13 @@
         "extensions": [],
         "detail": "Joined 1 July 2026; excludes up to £5m add-ons."
       },
-      "note": "Not on Capology's Jul 2026 list"
+      "note": "Not on Capology's Jul 2026 list",
+      "dob": "2005-07-13"
     },
     {
       "name": "Giovanni Leoni",
       "pos": "DEF",
-      "age": 19,
+      "age": 20,
       "end": 2031,
       "src": {
         "ss": 51,
@@ -848,7 +874,8 @@
         "contractSource": "leo",
         "extensions": [],
         "detail": ""
-      }
+      },
+      "dob": "2006-12-21"
     },
     {
       "name": "Wataru Endo",
@@ -868,7 +895,8 @@
         "contractSource": "endo",
         "extensions": [],
         "detail": ""
-      }
+      },
+      "dob": "1993-02-09"
     },
     {
       "name": "Freddie Woodman",
@@ -889,7 +917,8 @@
         "extensions": [],
         "detail": "Free transfer: no transfer fee to amortise. Undisclosed signing or agent costs are excluded.",
         "kind": "Free transfer"
-      }
+      },
+      "dob": "1997-03-04"
     },
     {
       "name": "Trey Nyoni",
@@ -925,7 +954,8 @@
           "ny24",
           "sp30"
         ]
-      }
+      },
+      "dob": "2007-06-30"
     },
     {
       "name": "Rio Ngumoha",
@@ -945,7 +975,8 @@
         "contractSource": "ngu25",
         "extensions": [],
         "detail": "Minimum tribunal compensation of £2.8m to Chelsea; excludes add-ons. Modelled from his September 2024 arrival to June 2028. The tribunal ruled in February 2026."
-      }
+      },
+      "dob": "2008-08-29"
     },
     {
       "name": "Vítězslav Jaroš",
@@ -954,7 +985,8 @@
       "end": 2028,
       "src": {},
       "fee": null,
-      "note": "Transfermarkt. Wage and fee not available."
+      "note": "Transfermarkt. Wage and fee not available.",
+      "dob": "2001-07-23"
     },
     {
       "name": "Harvey Davies",
@@ -963,7 +995,8 @@
       "end": 2027,
       "src": {},
       "fee": null,
-      "note": "Transfermarkt. Wage and fee not available."
+      "note": "Transfermarkt. Wage and fee not available.",
+      "dob": "2003-09-03"
     },
     {
       "name": "Luke Chambers",
@@ -972,7 +1005,8 @@
       "end": 2029,
       "src": {},
       "fee": null,
-      "note": "Transfermarkt. Wage and fee not available."
+      "note": "Transfermarkt. Wage and fee not available.",
+      "dob": "2004-06-24"
     },
     {
       "name": "James McConnell",
@@ -981,7 +1015,8 @@
       "end": 2030,
       "src": {},
       "fee": null,
-      "note": "Transfermarkt. Wage and fee not available."
+      "note": "Transfermarkt. Wage and fee not available.",
+      "dob": "2004-09-13"
     },
     {
       "name": "Lewis Koumas",
@@ -990,7 +1025,8 @@
       "end": 2029,
       "src": {},
       "fee": null,
-      "note": "Transfermarkt. Wage and fee not available."
+      "note": "Transfermarkt. Wage and fee not available.",
+      "dob": "2005-09-19"
     },
     {
       "name": "Jayden Danns",
@@ -1000,7 +1036,8 @@
       "src": {},
       "fee": null,
       "note": "Transfermarkt. Wage and fee not available. Contract end not listed.",
-      "endLabel": "not available"
+      "endLabel": "not available",
+      "dob": "2006-01-16"
     }
   ]
 }

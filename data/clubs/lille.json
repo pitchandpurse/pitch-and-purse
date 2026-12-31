@@ -27,17 +27,17 @@
   },
   "accounts": {
     "season": "2024/25",
-    "staffCostsGbp": 74232837,
-    "staffCostsDisplayM": 74.2,
-    "revenueGbp": 160089981,
-    "revenueDisplayM": 160.1,
+    "staffCostsGbp": 76102713,
+    "staffCostsDisplayM": 76.1,
+    "revenueGbp": 164122542,
+    "revenueDisplayM": 164.1,
     "wageRevenuePct": 46.4,
-    "amortisationGbp": 21381047,
-    "amortisationDisplayM": 21.4,
+    "amortisationGbp": 21919621,
+    "amortisationDisplayM": 21.9,
     "squadBookValueGbp": null,
     "squadBookValueDisplayM": null,
     "priorStaffCostsDisplayM": 62.4,
-    "currencyNote": "Filed in EUR with DNCG (2024/25: revenue €191.8m, staff costs €89.0m, player amortisation €25.6m). Converted to GBP at the ECB 30 Dec 2026 reference rate (1 EUR = 0.83448 GBP).",
+    "currencyNote": "Converted at period-end rate, 30 Jun 2025 (ECB 0.8555).",
     "sources": [
       {
         "label": "Salary Sport: Lille finances (from DNCG annual filings)",
@@ -55,33 +55,36 @@
     "figures": [
       {
         "metric": "staffCosts",
-        "displayM": 74.2,
+        "displayM": 76.1,
         "label": "Salary Sport: Lille finances (from DNCG annual filings), 2024/25",
         "period": "2024/25",
         "kind": "club",
         "markers": "",
         "href": "https://salarysport.com/football/ligue-1/losc-lille/finances/",
-        "linkLabel": "Filed accounts"
+        "linkLabel": "Filed accounts",
+        "note": "converted at period-end rate, 30 Jun 2025"
       },
       {
         "metric": "revenue",
-        "displayM": 160.1,
+        "displayM": 164.1,
         "label": "Salary Sport: Lille finances (from DNCG annual filings), 2024/25",
         "period": "2024/25",
         "kind": "club",
         "markers": "",
         "href": "https://salarysport.com/football/ligue-1/losc-lille/finances/",
-        "linkLabel": "Filed accounts"
+        "linkLabel": "Filed accounts",
+        "note": "converted at period-end rate, 30 Jun 2025"
       },
       {
         "metric": "amortisation",
-        "displayM": 21.4,
+        "displayM": 21.9,
         "label": "Salary Sport: Lille finances (from DNCG annual filings), 2024/25",
         "period": "2024/25",
         "kind": "club",
         "markers": "",
         "href": "https://salarysport.com/football/ligue-1/losc-lille/finances/",
-        "linkLabel": "Filed accounts"
+        "linkLabel": "Filed accounts",
+        "note": "converted at period-end rate, 30 Jun 2025"
       }
     ]
   },
@@ -118,7 +121,7 @@
     {
       "season": "2024/25",
       "label": "24/25",
-      "staffCostsM": 74.2
+      "staffCostsM": 76.1
     }
   ],
   "wageTrendSource": {
@@ -131,13 +134,18 @@
     {
       "name": "Benjamin André",
       "pos": "MID",
-      "age": 35,
+      "age": 36,
       "end": 2028,
       "src": {
         "ss": 78,
         "cap": 35
       },
-      "fee": null
+      "fee": null,
+      "dob": "1990-08-03",
+      "wageRange": {
+        "low": 35,
+        "high": 78
+      }
     },
     {
       "name": "Tanguy Nianzou",
@@ -147,27 +155,32 @@
       "src": {
         "ss": 66
       },
-      "fee": null
+      "fee": null,
+      "dob": "2002-06-07",
+      "endUnverified": true
     },
     {
       "name": "Dilane Bakwa",
       "pos": "ATT",
-      "age": 23,
+      "age": 24,
       "end": 2030,
       "src": {
         "ss": 62
       },
-      "fee": null
+      "fee": null,
+      "dob": "2002-08-26",
+      "endUnverified": true
     },
     {
       "name": "Olivier Giroud",
       "pos": "ATT",
-      "age": 39,
+      "age": 40,
       "end": 2027,
       "src": {
         "ss": 44
       },
-      "fee": null
+      "fee": null,
+      "dob": "1986-09-30"
     },
     {
       "name": "Gaetan Perrin",
@@ -177,38 +190,46 @@
       "src": {
         "ss": 40
       },
-      "fee": null
+      "fee": null,
+      "dob": "1996-06-07"
     },
     {
       "name": "Alexsandro Ribeiro",
       "pos": "DEF",
-      "age": 26,
+      "age": 27,
       "end": 2028,
       "src": {
         "ss": 39
       },
-      "fee": null
+      "fee": null,
+      "dob": "1999-08-09"
     },
     {
       "name": "Romain Perraud",
       "pos": "DEF",
-      "age": 28,
+      "age": 29,
       "end": 2028,
       "src": {
         "ss": 37
       },
-      "fee": null
+      "fee": null,
+      "dob": "1997-09-22"
     },
     {
       "name": "Nabil Bentaleb",
       "pos": "MID",
-      "age": 31,
+      "age": 32,
       "end": 2028,
       "src": {
         "ss": 35,
         "cap": 16
       },
-      "fee": null
+      "fee": null,
+      "dob": "1994-11-24",
+      "wageRange": {
+        "low": 16,
+        "high": 35
+      }
     },
     {
       "name": "Berke Özer",
@@ -218,18 +239,20 @@
       "src": {
         "ss": 30
       },
-      "fee": null
+      "fee": null,
+      "dob": "2000-05-25"
     },
     {
       "name": "Tiago Santos",
       "pos": "DEF",
-      "age": 23,
+      "age": 24,
       "end": 2029,
       "src": {
         "ss": 27,
         "cap": 16
       },
-      "fee": null
+      "fee": null,
+      "dob": "2002-07-23"
     },
     {
       "name": "Calvin Verdonk",
@@ -239,7 +262,8 @@
       "src": {
         "ss": 26
       },
-      "fee": null
+      "fee": null,
+      "dob": "1997-04-26"
     },
     {
       "name": "Hákon Arnar Haraldsson",
@@ -250,17 +274,20 @@
         "ss": 23,
         "cap": 16
       },
-      "fee": null
+      "fee": null,
+      "dob": "2003-04-10"
     },
     {
       "name": "Hamza Igamane",
       "pos": "ATT",
-      "age": 23,
+      "age": 24,
       "end": 2030,
       "src": {
         "ss": 22
       },
-      "fee": null
+      "fee": null,
+      "dob": "2002-11-02",
+      "endUnverified": true
     },
     {
       "name": "Osame Sahraoui",
@@ -271,36 +298,43 @@
         "ss": 21,
         "cap": 15
       },
-      "fee": null
+      "fee": null,
+      "dob": "2001-06-11"
     },
     {
       "name": "Ayase Ueda",
       "pos": "ATT",
-      "age": 27,
+      "age": 28,
       "end": 2030,
       "src": {
         "ss": 16
       },
       "fee": {
         "amount": 12.9,
-        "start": "2026-07-01",
+        "start": "2026-08-31",
         "end": "2030-06-30",
         "source": "ss_l1_tr",
         "contractSource": "salary_sport",
         "extensions": [],
-        "detail": "Signed from Feyenoord Rotterdam (2026/27 window) for £12.9m per Salary Sport transfers table."
-      }
+        "detail": "Signed from Feyenoord Rotterdam (2026/27 window) for £12.9m per Salary Sport transfers table.",
+        "dealDateFx": {
+          "date": "2026-08-31",
+          "eur_gbp": 0.85648
+        }
+      },
+      "dob": "1998-08-28"
     },
     {
       "name": "Ngal'Ayel Mukau",
       "pos": "MID",
-      "age": 21,
+      "age": 22,
       "end": 2028,
       "src": {
         "ss": 16,
         "cap": 8.6
       },
-      "fee": null
+      "fee": null,
+      "dob": "2004-11-03"
     },
     {
       "name": "Nathan Ngoy",
@@ -310,18 +344,21 @@
       "src": {
         "ss": 14
       },
-      "fee": null
+      "fee": null,
+      "dob": "2003-06-10"
     },
     {
       "name": "Ethan Mbappé",
       "pos": "ATT",
-      "age": 19,
+      "age": 20,
       "end": 2027,
       "src": {
         "ss": 14,
         "cap": 8.6
       },
-      "fee": null
+      "fee": null,
+      "dob": "2006-12-29",
+      "endUnverified": true
     },
     {
       "name": "Orlando Gill",
@@ -331,7 +368,8 @@
       "src": {
         "ss": 6.8
       },
-      "fee": null
+      "fee": null,
+      "dob": "2000-06-11"
     },
     {
       "name": "Maurits Kjærgaard",
@@ -341,17 +379,19 @@
       "src": {
         "ss": 5.9
       },
-      "fee": null
+      "fee": null,
+      "dob": "2003-06-26"
     },
     {
       "name": "Tiago Morais",
       "pos": "ATT",
-      "age": 22,
+      "age": 23,
       "end": 2028,
       "src": {
         "ss": 5.5
       },
-      "fee": null
+      "fee": null,
+      "dob": "2003-09-03"
     },
     {
       "name": "Başar Önal",
@@ -361,7 +401,8 @@
       "src": {
         "ss": 3.5
       },
-      "fee": null
+      "fee": null,
+      "dob": "2004-07-06"
     }
   ]
 }

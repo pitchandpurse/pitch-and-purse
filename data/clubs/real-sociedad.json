@@ -25,10 +25,10 @@
   },
   "accounts": {
     "season": "2024/25",
-    "staffCostsGbp": 81422202,
-    "staffCostsDisplayM": 81.4,
-    "revenueGbp": 105559311,
-    "revenueDisplayM": 105.6,
+    "staffCostsGbp": 83473173,
+    "staffCostsDisplayM": 83.5,
+    "revenueGbp": 108218280,
+    "revenueDisplayM": 108.2,
     "wageRevenuePct": 77.1,
     "amortisationGbp": null,
     "amortisationDisplayM": null,
@@ -45,7 +45,7 @@
         "href": "https://www.laligaschedule.com/blog/la-liga-salary-caps-2026-27"
       }
     ],
-    "notes": "Original 2024/25 filed accounts in EUR: revenue €126.5m, staff costs €97.6m. Converted to GBP at ECB 30 Dec 2026 rate (1 EUR = £0.83448). 2026/27 LaLiga LCPD ceiling (Sep 2026): €137.1m (Primera).",
+    "notes": "Original 2024/25 filed accounts in EUR: revenue €126.5m, staff costs €97.6m. Converted at period-end rate, 30 Jun 2025. 2026/27 LaLiga LCPD ceiling (Sep 2026): €137.1m (Primera).",
     "entity": "Salary Sport: Real Sociedad finances and accounts (2024/25 filed accounts)",
     "period": "2024/25",
     "entityLabel": "Salary Sport: Real Sociedad finances and accounts (2024/25 filed accounts), 2024/25",
@@ -53,25 +53,28 @@
     "figures": [
       {
         "metric": "staffCosts",
-        "displayM": 81.4,
+        "displayM": 83.5,
         "label": "Salary Sport: Real Sociedad finances and accounts (2024/25 filed accounts), 2024/25",
         "period": "2024/25",
         "kind": "club",
         "markers": "",
         "href": "https://salarysport.com/football/la-liga/real-sociedad/finances/",
-        "linkLabel": "Filed accounts"
+        "linkLabel": "Filed accounts",
+        "note": "converted at period-end rate, 30 Jun 2025"
       },
       {
         "metric": "revenue",
-        "displayM": 105.6,
+        "displayM": 108.3,
         "label": "Salary Sport: Real Sociedad finances and accounts (2024/25 filed accounts), 2024/25",
         "period": "2024/25",
         "kind": "club",
         "markers": "",
         "href": "https://salarysport.com/football/la-liga/real-sociedad/finances/",
-        "linkLabel": "Filed accounts"
+        "linkLabel": "Filed accounts",
+        "note": "converted at period-end rate, 30 Jun 2025"
       }
-    ]
+    ],
+    "currencyNote": "Converted at period-end rate, 30 Jun 2025 (ECB 0.8555)."
   },
   "scr": {
     "pct": null,
@@ -92,7 +95,7 @@
     {
       "season": "2024/25",
       "label": "24/25",
-      "staffCostsM": 81.4
+      "staffCostsM": 83.5
     }
   ],
   "wageTrendSource": {
@@ -104,32 +107,36 @@
     {
       "name": "Héctor Fort",
       "pos": "DEF",
-      "age": 19,
+      "age": 20,
       "end": 2031,
       "src": {
         "ss": 44
       },
-      "fee": null
+      "fee": null,
+      "dob": "2006-08-02"
     },
     {
       "name": "Sergio Gómez",
       "pos": "DEF",
-      "age": 25,
+      "age": 26,
       "end": 2030,
       "src": {
         "ss": 41
       },
-      "fee": null
+      "fee": null,
+      "dob": "2000-09-04"
     },
     {
       "name": "Mamadou Sarr",
       "pos": "DEF",
-      "age": 20,
+      "age": 21,
       "end": 2033,
       "src": {
         "ss": 39
       },
-      "fee": null
+      "fee": null,
+      "dob": "2005-08-29",
+      "endUnverified": true
     },
     {
       "name": "Mikel Oyarzábal",
@@ -139,7 +146,8 @@
       "src": {
         "ss": 36
       },
-      "fee": null
+      "fee": null,
+      "dob": "1997-04-21"
     },
     {
       "name": "Carlos Soler",
@@ -149,7 +157,9 @@
       "src": {
         "ss": 35
       },
-      "fee": null
+      "fee": null,
+      "dob": "1997-01-02",
+      "endUnverified": true
     },
     {
       "name": "Takefusa Kubo",
@@ -159,7 +169,8 @@
       "src": {
         "ss": 33
       },
-      "fee": null
+      "fee": null,
+      "dob": "2001-06-04"
     },
     {
       "name": "Álex Remiro",
@@ -169,7 +180,8 @@
       "src": {
         "ss": 33
       },
-      "fee": null
+      "fee": null,
+      "dob": "1995-03-24"
     },
     {
       "name": "Arsen Zakharyan",
@@ -179,7 +191,8 @@
       "src": {
         "ss": 26
       },
-      "fee": null
+      "fee": null,
+      "dob": "2003-05-26"
     },
     {
       "name": "Igor Zubeldia",
@@ -189,7 +202,8 @@
       "src": {
         "ss": 26
       },
-      "fee": null
+      "fee": null,
+      "dob": "1997-03-30"
     },
     {
       "name": "Yangel Herrera",
@@ -201,63 +215,73 @@
       },
       "fee": {
         "amount": 9.4,
-        "start": "2025-07-01",
+        "start": "2025-09-01",
         "end": "2030-06-30",
         "source": "ss_transfers",
         "contractSource": "ss_club",
         "extensions": [],
-        "detail": "Reported £9.4m transfer from Girona (2025/26 window, per Salary Sport transfers table). Start date approximated to 1 July of transfer season."
-      }
+        "detail": "Reported £9.4m transfer from Girona (2025/26 window, per Salary Sport transfers table). Start date approximated to 1 July of transfer season.",
+        "dealDateFx": {
+          "date": "2025-09-01",
+          "eur_gbp": 0.8662
+        }
+      },
+      "dob": "1998-01-07"
     },
     {
       "name": "Ander Barrenetxea",
       "pos": "ATT",
-      "age": 24,
+      "age": 25,
       "end": 2030,
       "src": {
         "ss": 24
       },
-      "fee": null
+      "fee": null,
+      "dob": "2001-12-27"
     },
     {
       "name": "Jon Aramburu",
       "pos": "DEF",
-      "age": 23,
+      "age": 24,
       "end": 2030,
       "src": {
         "ss": 23
       },
-      "fee": null
+      "fee": null,
+      "dob": "2002-07-23"
     },
     {
       "name": "Gonçalo Guedes",
       "pos": "MID",
-      "age": 29,
+      "age": 30,
       "end": 2028,
       "src": {
         "ss": 20
       },
-      "fee": null
+      "fee": null,
+      "dob": "1996-11-29"
     },
     {
       "name": "Aihen Muñoz",
       "pos": "DEF",
-      "age": 28,
+      "age": 29,
       "end": 2027,
       "src": {
         "ss": 15
       },
-      "fee": null
+      "fee": null,
+      "dob": "1997-08-16"
     },
     {
       "name": "Luka Sucic",
       "pos": "MID",
-      "age": 23,
+      "age": 24,
       "end": 2029,
       "src": {
         "ss": 15
       },
-      "fee": null
+      "fee": null,
+      "dob": "2002-09-08"
     },
     {
       "name": "Jon Gorrotxategi",
@@ -267,7 +291,8 @@
       "src": {
         "ss": 11
       },
-      "fee": null
+      "fee": null,
+      "dob": "2002-09-02"
     },
     {
       "name": "Beñat Turrientes",
@@ -277,7 +302,8 @@
       "src": {
         "ss": 9.5
       },
-      "fee": null
+      "fee": null,
+      "dob": "2002-01-31"
     },
     {
       "name": "Pablo Marín",
@@ -287,17 +313,19 @@
       "src": {
         "ss": 7.8
       },
-      "fee": null
+      "fee": null,
+      "dob": "2003-07-03"
     },
     {
       "name": "Álvaro Odriozola",
       "pos": "DEF",
-      "age": 30,
+      "age": 31,
       "end": 2029,
       "src": {
         "ss": 7
       },
-      "fee": null
+      "fee": null,
+      "dob": "1995-12-14"
     },
     {
       "name": "Jon Pacheco",
@@ -307,27 +335,30 @@
       "src": {
         "ss": 6.1
       },
-      "fee": null
+      "fee": null,
+      "dob": "2001-01-08"
     },
     {
       "name": "Orri Steinn Óskarsson",
       "pos": "ATT",
-      "age": 21,
+      "age": 22,
       "end": 2030,
       "src": {
         "ss": 3.8
       },
-      "fee": null
+      "fee": null,
+      "dob": "2004-08-29"
     },
     {
       "name": "Unai Marrero",
       "pos": "GK",
-      "age": 24,
+      "age": 25,
       "end": 2030,
       "src": {
         "ss": 2.5
       },
-      "fee": null
+      "fee": null,
+      "dob": "2001-10-09"
     },
     {
       "name": "Jon Martín",
@@ -337,7 +368,9 @@
       "src": {
         "ss": 1.1
       },
-      "fee": null
+      "fee": null,
+      "dob": "2006-04-23",
+      "endUnverified": true
     },
     {
       "name": "Job Ochieng",
@@ -347,7 +380,8 @@
       "src": {
         "ss": 0.5
       },
-      "fee": null
+      "fee": null,
+      "dob": "2003-01-17"
     }
   ]
 }

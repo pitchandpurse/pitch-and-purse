@@ -22,16 +22,16 @@
   "feeSources": {},
   "accounts": {
     "season": "2025/26",
-    "staffCostsGbp": 135105550,
-    "staffCostsDisplayM": 135.1,
-    "revenueGbp": 320698350,
-    "revenueDisplayM": 320.7,
+    "staffCostsGbp": 139525526,
+    "staffCostsDisplayM": 139.5,
+    "revenueGbp": 331189991,
+    "revenueDisplayM": 331.2,
     "wageRevenuePct": 42.1,
     "amortisationGbp": null,
     "amortisationDisplayM": null,
     "squadBookValueGbp": null,
     "squadBookValueDisplayM": null,
-    "priorStaffCostsDisplayM": 110.9,
+    "priorStaffCostsDisplayM": 113.7,
     "sources": [
       {
         "label": "Il Napolista (citing Calcio e Finanza): Napoli accounts to 30 June 2026",
@@ -42,7 +42,7 @@
         "href": "https://www.gazzetta.it/Calcio/Serie-A/Napoli/16-11-2026/napoli-bilancio-2026-fatturato-costi-utile-debiti.shtml"
       }
     ],
-    "note": "Filed bilancio to 30 Jun 2026: record revenue €384.3m, playing/registered staff salaries €161.9m (prior €132.9m), returned to net profit. Converted at 1 EUR = £0.8345. Calcio e Finanza 2026/27 estimated gross player wage bill: €109.72m (3rd in Serie A).",
+    "note": "Filed bilancio to 30 Jun 2026: record revenue €384.3m, playing/registered staff salaries €161.9m (prior €132.9m), returned to net profit. Converted at period-end rate, 30 Jun 2026. Calcio e Finanza 2026/27 estimated gross player wage bill: €109.72m (3rd in Serie A).",
     "entity": "Il Napolista (citing Calcio e Finanza): Napoli accounts to 30 June 2026",
     "period": "2025/26",
     "entityLabel": "Il Napolista (citing Calcio e Finanza): Napoli accounts to 30 June 2026, 2025/26",
@@ -50,25 +50,28 @@
     "figures": [
       {
         "metric": "staffCosts",
-        "displayM": 135.1,
+        "displayM": 139.5,
         "label": "Il Napolista (citing Calcio e Finanza): Napoli accounts to 30 June 2026, 2025/26",
         "period": "2025/26",
         "kind": "club",
         "markers": "",
         "href": "https://www.ilnapolista.it/2026/11/napoli-bilancio-in-attivo-e-fatturato-record-di-3843-milioni-aumentati-anche-gli-introiti-da-stadio/",
-        "linkLabel": "Filed accounts"
+        "linkLabel": "Filed accounts",
+        "note": "converted at period-end rate, 30 Jun 2026"
       },
       {
         "metric": "revenue",
-        "displayM": 320.7,
+        "displayM": 331.2,
         "label": "Il Napolista (citing Calcio e Finanza): Napoli accounts to 30 June 2026, 2025/26",
         "period": "2025/26",
         "kind": "club",
         "markers": "",
         "href": "https://www.ilnapolista.it/2026/11/napoli-bilancio-in-attivo-e-fatturato-record-di-3843-milioni-aumentati-anche-gli-introiti-da-stadio/",
-        "linkLabel": "Filed accounts"
+        "linkLabel": "Filed accounts",
+        "note": "converted at period-end rate, 30 Jun 2026"
       }
-    ]
+    ],
+    "currencyNote": "Converted at period-end rate, 30 Jun 2026 (ECB 0.86178)."
   },
   "scr": {
     "pct": null,
@@ -83,12 +86,12 @@
     {
       "season": "2024/25",
       "label": "24/25",
-      "staffCostsM": 110.9
+      "staffCostsM": 113.7
     },
     {
       "season": "2025/26",
       "label": "25/26",
-      "staffCostsM": 135.1
+      "staffCostsM": 139.5
     }
   ],
   "wageTrendSource": {
@@ -106,7 +109,13 @@
       "src": {
         "ss": 184
       },
-      "fee": null
+      "fee": null,
+      "dob": "1991-06-28",
+      "wageRange": {
+        "low": 163.3,
+        "high": 184
+      },
+      "wageBasis": "Gazzetta/Calcio e Finanza net pay × 1.85, converted to gross"
     },
     {
       "name": "Rasmus Højlund",
@@ -116,27 +125,34 @@
       "src": {
         "ss": 153
       },
-      "fee": null
+      "fee": null,
+      "dob": "2003-02-04",
+      "endUnverified": true,
+      "wageBasis": "Gazzetta/Calcio e Finanza net pay × 1.85, converted to gross",
+      "wageUnverified": true,
+      "wageMarker": "*"
     },
     {
       "name": "Matteo Politano",
       "pos": "ATT",
-      "age": 32,
+      "age": 33,
       "end": 2028,
       "src": {
         "ss": 107
       },
-      "fee": null
+      "fee": null,
+      "dob": "1993-08-03"
     },
     {
       "name": "Giovanni Di Lorenzo",
       "pos": "DEF",
-      "age": 32,
+      "age": 33,
       "end": 2030,
       "src": {
         "ss": 107
       },
-      "fee": null
+      "fee": null,
+      "dob": "1993-08-04"
     },
     {
       "name": "Benoît Badiashile",
@@ -146,7 +162,9 @@
       "src": {
         "ss": 105
       },
-      "fee": null
+      "fee": null,
+      "dob": "2001-03-26",
+      "endUnverified": true
     },
     {
       "name": "David Neres",
@@ -156,17 +174,19 @@
       "src": {
         "ss": 94
       },
-      "fee": null
+      "fee": null,
+      "dob": "1997-03-03"
     },
     {
       "name": "Scott McTominay",
       "pos": "MID",
-      "age": 29,
+      "age": 30,
       "end": 2028,
       "src": {
         "ss": 89
       },
-      "fee": null
+      "fee": null,
+      "dob": "1996-12-08"
     },
     {
       "name": "Alex Meret",
@@ -176,7 +196,8 @@
       "src": {
         "ss": 79
       },
-      "fee": null
+      "fee": null,
+      "dob": "1997-03-22"
     },
     {
       "name": "Alessandro Buongiorno",
@@ -186,7 +207,8 @@
       "src": {
         "ss": 79
       },
-      "fee": null
+      "fee": null,
+      "dob": "1999-06-06"
     },
     {
       "name": "Noa Lang",
@@ -196,7 +218,8 @@
       "src": {
         "ss": 76
       },
-      "fee": null
+      "fee": null,
+      "dob": "1999-06-17"
     },
     {
       "name": "Vanja Milinkovic-Savic",
@@ -206,7 +229,9 @@
       "src": {
         "ss": 73
       },
-      "fee": null
+      "fee": null,
+      "dob": "1997-02-20",
+      "endUnverified": true
     },
     {
       "name": "Lorenzo Lucca",
@@ -226,17 +251,19 @@
       "src": {
         "ss": 61
       },
-      "fee": null
+      "fee": null,
+      "dob": "1993-03-25"
     },
     {
       "name": "André-Franck Zambo Anguissa",
       "pos": "MID",
-      "age": 30,
+      "age": 31,
       "end": 2027,
       "src": {
         "ss": 60
       },
-      "fee": null
+      "fee": null,
+      "dob": "1995-11-16"
     },
     {
       "name": "Antonio Vergara",
@@ -246,7 +273,8 @@
       "src": {
         "ss": 58
       },
-      "fee": null
+      "fee": null,
+      "dob": "2003-01-16"
     },
     {
       "name": "Billy Gilmour",
@@ -256,17 +284,19 @@
       "src": {
         "ss": 58
       },
-      "fee": null
+      "fee": null,
+      "dob": "2001-06-11"
     },
     {
       "name": "Stanislav Lobotka",
       "pos": "MID",
-      "age": 31,
+      "age": 32,
       "end": 2027,
       "src": {
         "ss": 57
       },
-      "fee": null
+      "fee": null,
+      "dob": "1994-11-25"
     },
     {
       "name": "Amir Rrahmani",
@@ -276,37 +306,42 @@
       "src": {
         "ss": 56
       },
-      "fee": null
+      "fee": null,
+      "dob": "1994-02-24",
+      "endUnverified": true
     },
     {
       "name": "Sam Beukema",
       "pos": "DEF",
-      "age": 27,
+      "age": 28,
       "end": 2030,
       "src": {
         "ss": 51
       },
-      "fee": null
+      "fee": null,
+      "dob": "1998-11-17"
     },
     {
       "name": "Mathías Olivera",
       "pos": "DEF",
-      "age": 28,
+      "age": 29,
       "end": 2030,
       "src": {
         "ss": 42
       },
-      "fee": null
+      "fee": null,
+      "dob": "1997-10-31"
     },
     {
       "name": "Giovane",
       "pos": "ATT",
-      "age": 22,
+      "age": 23,
       "end": 2031,
       "src": {
         "ss": 38
       },
-      "fee": null
+      "fee": null,
+      "dob": "2003-11-24"
     },
     {
       "name": "Rafa Marín",
@@ -316,27 +351,31 @@
       "src": {
         "ss": 35
       },
-      "fee": null
+      "fee": null,
+      "dob": "2002-05-19"
     },
     {
       "name": "Alisson Santos",
       "pos": "ATT",
-      "age": 23,
+      "age": 24,
       "end": 2031,
       "src": {
         "ss": 34
       },
-      "fee": null
+      "fee": null,
+      "dob": "2002-09-27"
     },
     {
       "name": "Luca Marianucci",
       "pos": "DEF",
-      "age": 21,
+      "age": 22,
       "end": 2030,
       "src": {
         "ss": 30
       },
-      "fee": null
+      "fee": null,
+      "dob": "2004-07-23",
+      "endUnverified": true
     },
     {
       "name": "Nikita Contini",
@@ -346,7 +385,8 @@
       "src": {
         "ss": 17
       },
-      "fee": null
+      "fee": null,
+      "dob": "1996-05-21"
     },
     {
       "name": "Constantino Favasuli",
@@ -356,7 +396,9 @@
       "src": {
         "ss": 6.5
       },
-      "fee": null
+      "fee": null,
+      "dob": "2004-04-26",
+      "endUnverified": true
     }
   ]
 }

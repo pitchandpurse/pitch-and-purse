@@ -139,29 +139,32 @@
         "ss": 412,
         "cap": 344.5
       },
-      "fee": null
+      "fee": null,
+      "dob": "2003-02-26"
     },
     {
       "name": "Harry Kane",
       "pos": "MID",
-      "age": 32,
-      "end": 2027,
+      "age": 33,
+      "end": 2029,
       "src": {
         "ss": 379,
         "cap": 415
       },
-      "fee": null
+      "fee": null,
+      "dob": "1993-07-28"
     },
     {
       "name": "Dayot Upamecano",
       "pos": "DEF",
-      "age": 27,
+      "age": 28,
       "end": 2030,
       "src": {
         "ss": 329,
         "cap": 166
       },
-      "fee": null
+      "fee": null,
+      "dob": "1998-10-27"
     },
     {
       "name": "Joshua Kimmich",
@@ -172,7 +175,8 @@
         "ss": 313,
         "cap": 332
       },
-      "fee": null
+      "fee": null,
+      "dob": "1995-02-08"
     },
     {
       "name": "Manuel Neuer",
@@ -183,18 +187,20 @@
         "ss": 264,
         "cap": 348.6
       },
-      "fee": null
+      "fee": null,
+      "dob": "1986-03-27"
     },
     {
       "name": "Alphonso Davies",
       "pos": "DEF",
-      "age": 25,
+      "age": 26,
       "end": 2030,
       "src": {
         "ss": 247,
         "cap": 249
       },
-      "fee": null
+      "fee": null,
+      "dob": "2000-11-02"
     },
     {
       "name": "Jonathan Tah",
@@ -213,18 +219,20 @@
         "contractSource": "cap_c",
         "extensions": [],
         "detail": "Reported fee from Bayer 04 Leverkusen per Salary Sport transfers."
-      }
+      },
+      "dob": "1996-02-11"
     },
     {
       "name": "Serge Gnabry",
       "pos": "MID",
-      "age": 30,
+      "age": 31,
       "end": 2028,
       "src": {
         "ss": 231,
         "cap": 215.8
       },
-      "fee": null
+      "fee": null,
+      "dob": "1995-07-14"
     },
     {
       "name": "Luis Díaz",
@@ -243,12 +251,13 @@
         "contractSource": "cap_c",
         "extensions": [],
         "detail": "Reported fee from Liverpool (2025/26 window) per Salary Sport transfers."
-      }
+      },
+      "dob": "1997-01-13"
     },
     {
       "name": "Michael Olise",
       "pos": "MID",
-      "age": 24,
+      "age": 25,
       "end": 2029,
       "src": {
         "ss": 222,
@@ -262,18 +271,20 @@
         "contractSource": "cap_c",
         "extensions": [],
         "detail": "Reported fee from Crystal Palace (2024/25 window) per Salary Sport transfers."
-      }
+      },
+      "dob": "2001-12-12"
     },
     {
       "name": "Kim Min-Jae",
       "pos": "DEF",
-      "age": 29,
+      "age": 30,
       "end": 2028,
       "src": {
         "ss": 198
       },
       "fee": null,
-      "note": "Not on Capology's 2026-04-10 archived list"
+      "note": "Not on Capology's 2026-04-10 archived list",
+      "dob": "1996-11-15"
     },
     {
       "name": "Konrad Laimer",
@@ -284,7 +295,8 @@
         "ss": 198,
         "cap": 149.4
       },
-      "fee": null
+      "fee": null,
+      "dob": "1997-05-27"
     },
     {
       "name": "Ismael Saibari",
@@ -303,7 +315,8 @@
         "extensions": [],
         "detail": "Reported fee from PSV Eindhoven (2026/27 window) per Salary Sport transfers."
       },
-      "note": "Not on Capology's 2026-04-10 archived list"
+      "note": "Not on Capology's 2026-04-10 archived list",
+      "dob": "2001-01-28"
     },
     {
       "name": "Nathaniel Brown",
@@ -315,14 +328,19 @@
       },
       "fee": {
         "amount": 42.9,
-        "start": "2026-07-01",
+        "start": "2026-07-03",
         "end": "2031-06-30",
         "source": "ss_tr",
         "contractSource": "ss_c",
         "extensions": [],
-        "detail": "Reported fee from Eintracht Frankfurt (2026/27 window) per Salary Sport transfers."
+        "detail": "Reported fee from Eintracht Frankfurt (2026/27 window) per Salary Sport transfers.",
+        "dealDateFx": {
+          "date": "2026-07-03",
+          "eur_gbp": 0.8572
+        }
       },
-      "note": "Not on Capology's 2026-04-10 archived list"
+      "note": "Not on Capology's 2026-04-10 archived list",
+      "dob": "2003-06-16"
     },
     {
       "name": "Aleksandar Pavlovic",
@@ -333,7 +351,8 @@
         "ss": 115,
         "cap": 94
       },
-      "fee": null
+      "fee": null,
+      "dob": "2004-05-03"
     },
     {
       "name": "Hiroki Itô",
@@ -352,7 +371,8 @@
         "contractSource": "cap_c",
         "extensions": [],
         "detail": "Reported fee from VfB Stuttgart per Salary Sport transfers."
-      }
+      },
+      "dob": "1999-05-12"
     },
     {
       "name": "Josip Stanišic",
@@ -363,7 +383,8 @@
         "ss": 99,
         "cap": 109.6
       },
-      "fee": null
+      "fee": null,
+      "dob": "2000-04-02"
     },
     {
       "name": "Tom Bischof",
@@ -382,12 +403,13 @@
         "contractSource": "cap_c",
         "extensions": [],
         "detail": "Reported fee from TSG 1899 Hoffenheim per Salary Sport transfers."
-      }
+      },
+      "dob": "2005-06-28"
     },
     {
       "name": "Jonas Urbig",
       "pos": "GK",
-      "age": 22,
+      "age": 23,
       "end": 2029,
       "src": {
         "ss": 66,
@@ -401,23 +423,25 @@
         "contractSource": "cap_c",
         "extensions": [],
         "detail": "Reported fee from 1.FC Köln per Salary Sport transfers."
-      }
+      },
+      "dob": "2003-08-08"
     },
     {
       "name": "Sacha Boey",
       "pos": "DEF",
-      "age": 25,
+      "age": 26,
       "end": 2028,
       "src": {
         "ss": 63,
         "cap": 23.6
       },
-      "fee": null
+      "fee": null,
+      "dob": "2000-09-13"
     },
     {
       "name": "Bara Sapoko Ndiaye",
       "pos": "MID",
-      "age": 18,
+      "age": 19,
       "end": 2031,
       "src": {
         "ss": 27,
@@ -426,12 +450,17 @@
       "fee": {
         "amount": 3,
         "start": "2026-01-03",
-        "end": "2026-06-30",
+        "end": "2031-06-30",
         "source": "ss_tr",
         "contractSource": "cap_c",
         "extensions": [],
-        "detail": "Reported fee from Gambinos Stars per Salary Sport transfers."
-      }
+        "detail": "Reported fee from Gambinos Stars per Salary Sport transfers.",
+        "dealDateFx": {
+          "date": "2026-08-10",
+          "eur_gbp": 0.85565
+        }
+      },
+      "dob": "2007-12-31"
     },
     {
       "name": "Lennart Karl",
@@ -442,18 +471,20 @@
         "ss": 24,
         "cap": 33.2
       },
-      "fee": null
+      "fee": null,
+      "dob": "2008-02-22"
     },
     {
       "name": "Sven Ulreich",
       "pos": "GK",
-      "age": 37,
+      "age": 38,
       "end": 2027,
       "src": {
         "ss": 14,
         "cap": 31.4
       },
-      "fee": null
+      "fee": null,
+      "dob": "1988-08-03"
     },
     {
       "name": "Cassiano Kiala",
@@ -476,7 +507,8 @@
         "ss": 10.2
       },
       "fee": null,
-      "note": "Not on Capology's 2026-04-10 archived list"
+      "note": "Not on Capology's 2026-04-10 archived list",
+      "dob": "2007-01-10"
     },
     {
       "name": "Guido Della Rovere",
@@ -521,17 +553,6 @@
       },
       "fee": null,
       "note": "Not on Capology's 2026-04-10 archived list"
-    },
-    {
-      "name": "Leon Klanac",
-      "pos": "GK",
-      "age": 19,
-      "end": 2027,
-      "src": {
-        "ss": 1.6,
-        "cap": 6.3
-      },
-      "fee": null
     }
   ]
 }

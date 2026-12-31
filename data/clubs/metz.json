@@ -21,17 +21,17 @@
   },
   "accounts": {
     "season": "2024/25",
-    "staffCostsGbp": 16669572,
-    "staffCostsDisplayM": 16.7,
-    "revenueGbp": 19622797,
-    "revenueDisplayM": 19.6,
+    "staffCostsGbp": 17089468,
+    "staffCostsDisplayM": 17.1,
+    "revenueGbp": 20117082,
+    "revenueDisplayM": 20.1,
     "wageRevenuePct": 85,
-    "amortisationGbp": 4339296,
-    "amortisationDisplayM": 4.3,
+    "amortisationGbp": 4448600,
+    "amortisationDisplayM": 4.4,
     "squadBookValueGbp": null,
     "squadBookValueDisplayM": null,
     "priorStaffCostsDisplayM": 25.4,
-    "currencyNote": "Filed in EUR with DNCG (2024/25: revenue €23.5m, staff costs €20.0m, player amortisation €5.2m). Converted to GBP at the ECB 30 Dec 2026 reference rate (1 EUR = 0.83448 GBP).",
+    "currencyNote": "Converted at period-end rate, 30 Jun 2025 (ECB 0.8555).",
     "sources": [
       {
         "label": "Salary Sport: Metz finances (from DNCG annual filings)",
@@ -45,33 +45,36 @@
     "figures": [
       {
         "metric": "staffCosts",
-        "displayM": 16.7,
+        "displayM": 17.1,
         "label": "Salary Sport: Metz finances (from DNCG annual filings), 2024/25",
         "period": "2024/25",
         "kind": "club",
         "markers": "",
         "href": "https://salarysport.com/football/ligue-2/fc-metz/finances/",
-        "linkLabel": "Filed accounts"
+        "linkLabel": "Filed accounts",
+        "note": "converted at period-end rate, 30 Jun 2025"
       },
       {
         "metric": "revenue",
-        "displayM": 19.6,
+        "displayM": 20.1,
         "label": "Salary Sport: Metz finances (from DNCG annual filings), 2024/25",
         "period": "2024/25",
         "kind": "club",
         "markers": "",
         "href": "https://salarysport.com/football/ligue-2/fc-metz/finances/",
-        "linkLabel": "Filed accounts"
+        "linkLabel": "Filed accounts",
+        "note": "converted at period-end rate, 30 Jun 2025"
       },
       {
         "metric": "amortisation",
-        "displayM": 4.3,
+        "displayM": 4.4,
         "label": "Salary Sport: Metz finances (from DNCG annual filings), 2024/25",
         "period": "2024/25",
         "kind": "club",
         "markers": "",
         "href": "https://salarysport.com/football/ligue-2/fc-metz/finances/",
-        "linkLabel": "Filed accounts"
+        "linkLabel": "Filed accounts",
+        "note": "converted at period-end rate, 30 Jun 2025"
       }
     ]
   },
@@ -108,7 +111,7 @@
     {
       "season": "2024/25",
       "label": "24/25",
-      "staffCostsM": 16.7
+      "staffCostsM": 17.1
     }
   ],
   "wageTrendSource": {

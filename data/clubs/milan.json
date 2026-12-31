@@ -22,16 +22,16 @@
   "feeSources": {},
   "accounts": {
     "season": "2025/26",
-    "staffCostsGbp": 150088998,
-    "staffCostsDisplayM": 150.1,
-    "revenueGbp": 387701190,
-    "revenueDisplayM": 387.7,
+    "staffCostsGbp": 154999157,
+    "staffCostsDisplayM": 155.0,
+    "revenueGbp": 400384828,
+    "revenueDisplayM": 400.4,
     "wageRevenuePct": 38.7,
-    "amortisationGbp": 89906527,
-    "amortisationDisplayM": 89.9,
+    "amortisationGbp": 92847818,
+    "amortisationDisplayM": 92.8,
     "squadBookValueGbp": null,
     "squadBookValueDisplayM": null,
-    "priorStaffCostsDisplayM": 157.5,
+    "priorStaffCostsDisplayM": 161.5,
     "sources": [
       {
         "label": "MilanPress: AC Milan consolidated accounts to 30 June 2026",
@@ -50,35 +50,39 @@
     "figures": [
       {
         "metric": "staffCosts",
-        "displayM": 150.1,
+        "displayM": 155.0,
         "label": "MilanPress: AC Milan consolidated accounts to 30 June 2026, 2025/26",
         "period": "2025/26",
         "kind": "club",
         "markers": "",
         "href": "https://www.milanpress.it/bilancio-milan-2025-26-perdita-sostegno/",
-        "linkLabel": "Filed accounts"
+        "linkLabel": "Filed accounts",
+        "note": "converted at period-end rate, 30 Jun 2026"
       },
       {
         "metric": "revenue",
-        "displayM": 387.7,
+        "displayM": 400.4,
         "label": "MilanPress: AC Milan consolidated accounts to 30 June 2026, 2025/26",
         "period": "2025/26",
         "kind": "club",
         "markers": "",
         "href": "https://www.milanpress.it/bilancio-milan-2025-26-perdita-sostegno/",
-        "linkLabel": "Filed accounts"
+        "linkLabel": "Filed accounts",
+        "note": "converted at period-end rate, 30 Jun 2026"
       },
       {
         "metric": "amortisation",
-        "displayM": 89.9,
+        "displayM": 92.8,
         "label": "MilanPress: AC Milan consolidated accounts to 30 June 2026, 2025/26",
         "period": "2025/26",
         "kind": "club",
         "markers": "",
         "href": "https://www.milanpress.it/bilancio-milan-2025-26-perdita-sostegno/",
-        "linkLabel": "Filed accounts"
+        "linkLabel": "Filed accounts",
+        "note": "converted at period-end rate, 30 Jun 2026"
       }
-    ]
+    ],
+    "currencyNote": "Converted at period-end rate, 30 Jun 2026 (ECB 0.86178)."
   },
   "scr": {
     "pct": null,
@@ -93,12 +97,12 @@
     {
       "season": "2024/25",
       "label": "24/25",
-      "staffCostsM": 157.5
+      "staffCostsM": 161.5
     },
     {
       "season": "2025/26",
       "label": "25/26",
-      "staffCostsM": 150.1
+      "staffCostsM": 155.0
     }
   ],
   "wageTrendSource": {
@@ -116,7 +120,13 @@
       "src": {
         "ss": 153
       },
-      "fee": null
+      "fee": null,
+      "dob": "1995-04-03",
+      "wageRange": {
+        "low": 103.9,
+        "high": 153
+      },
+      "wageBasis": "Gazzetta/Calcio e Finanza net pay × 1.85, converted to gross"
     },
     {
       "name": "Gonçalo Ramos",
@@ -126,7 +136,8 @@
       "src": {
         "ss": 122
       },
-      "fee": null
+      "fee": null,
+      "dob": "2001-06-20"
     },
     {
       "name": "Mike Maignan",
@@ -136,47 +147,53 @@
       "src": {
         "ss": 108
       },
-      "fee": null
+      "fee": null,
+      "dob": "1995-07-03"
     },
     {
       "name": "Luka Modric",
       "pos": "MID",
-      "age": 40,
+      "age": 41,
       "end": 2027,
       "src": {
         "ss": 107
       },
-      "fee": null
+      "fee": null,
+      "dob": "1985-09-09"
     },
     {
       "name": "Mario Gila",
       "pos": "DEF",
-      "age": 25,
+      "age": 26,
       "end": 2031,
       "src": {
         "ss": 95
       },
-      "fee": null
+      "fee": null,
+      "dob": "2000-08-29"
     },
     {
       "name": "Diego Moreira",
       "pos": "DEF",
-      "age": 21,
+      "age": 22,
       "end": 2031,
       "src": {
         "ss": 94
       },
-      "fee": null
+      "fee": null,
+      "dob": "2004-08-06"
     },
     {
       "name": "Christian Pulisic",
       "pos": "ATT",
-      "age": 27,
+      "age": 28,
       "end": 2027,
       "src": {
         "ss": 87
       },
-      "fee": null
+      "fee": null,
+      "dob": "1998-09-18",
+      "endUnverified": true
     },
     {
       "name": "Ruben Loftus-Cheek",
@@ -186,7 +203,8 @@
       "src": {
         "ss": 83
       },
-      "fee": null
+      "fee": null,
+      "dob": "1996-01-23"
     },
     {
       "name": "Samuel Chukwueze",
@@ -196,27 +214,30 @@
       "src": {
         "ss": 82
       },
-      "fee": null
+      "fee": null,
+      "dob": "1999-05-22"
     },
     {
       "name": "Ardon Jashari",
       "pos": "MID",
-      "age": 23,
+      "age": 24,
       "end": 2030,
       "src": {
         "ss": 79
       },
-      "fee": null
+      "fee": null,
+      "dob": "2002-07-30"
     },
     {
       "name": "Fikayo Tomori",
       "pos": "DEF",
-      "age": 28,
+      "age": 29,
       "end": 2027,
       "src": {
         "ss": 76
       },
-      "fee": null
+      "fee": null,
+      "dob": "1997-12-19"
     },
     {
       "name": "Pervis Estupiñán",
@@ -226,17 +247,20 @@
       "src": {
         "ss": 75
       },
-      "fee": null
+      "fee": null,
+      "dob": "1998-01-21"
     },
     {
       "name": "Omari Hutchinson",
       "pos": "ATT",
-      "age": 22,
+      "age": 23,
       "end": 2030,
       "src": {
         "ss": 74
       },
-      "fee": null
+      "fee": null,
+      "dob": "2003-10-30",
+      "endUnverified": true
     },
     {
       "name": "Alexis Saelemaekers",
@@ -246,17 +270,19 @@
       "src": {
         "ss": 67
       },
-      "fee": null
+      "fee": null,
+      "dob": "1999-06-27"
     },
     {
       "name": "Matteo Gabbia",
       "pos": "DEF",
-      "age": 26,
+      "age": 27,
       "end": 2029,
       "src": {
         "ss": 54
       },
-      "fee": null
+      "fee": null,
+      "dob": "1999-10-21"
     },
     {
       "name": "Koni De Winter",
@@ -266,7 +292,8 @@
       "src": {
         "ss": 52
       },
-      "fee": null
+      "fee": null,
+      "dob": "2002-06-12"
     },
     {
       "name": "Strahinja Pavlović",
@@ -276,27 +303,32 @@
       "src": {
         "ss": 50
       },
-      "fee": null
+      "fee": null,
+      "dob": "2001-05-24",
+      "endUnverified": true
     },
     {
       "name": "Yunus Musah",
       "pos": "MID",
-      "age": 23,
+      "age": 24,
       "end": 2030,
       "src": {
         "ss": 38
       },
-      "fee": null
+      "fee": null,
+      "dob": "2002-11-29",
+      "endUnverified": true
     },
     {
       "name": "Warren Bondo",
       "pos": "MID",
-      "age": 22,
+      "age": 23,
       "end": 2029,
       "src": {
         "ss": 28
       },
-      "fee": null
+      "fee": null,
+      "dob": "2003-09-15"
     },
     {
       "name": "Filippo Terracciano",
@@ -306,7 +338,8 @@
       "src": {
         "ss": 26
       },
-      "fee": null
+      "fee": null,
+      "dob": "2003-02-08"
     },
     {
       "name": "Francesco Camarda",
@@ -316,7 +349,8 @@
       "src": {
         "ss": 26
       },
-      "fee": null
+      "fee": null,
+      "dob": "2008-03-10"
     },
     {
       "name": "Pietro Terracciano",
@@ -326,27 +360,30 @@
       "src": {
         "ss": 23
       },
-      "fee": null
+      "fee": null,
+      "dob": "1990-03-08"
     },
     {
       "name": "Davide Bartesaghi",
       "pos": "DEF",
-      "age": 20,
+      "age": 21,
       "end": 2030,
       "src": {
         "ss": 20
       },
-      "fee": null
+      "fee": null,
+      "dob": "2005-12-29"
     },
     {
       "name": "Alphadjo Cissé",
       "pos": "ATT",
-      "age": 19,
+      "age": 20,
       "end": 2030,
       "src": {
         "ss": 15
       },
-      "fee": null
+      "fee": null,
+      "dob": "2006-10-22"
     },
     {
       "name": "Christian Comotto",
@@ -356,7 +393,8 @@
       "src": {
         "ss": 9.7
       },
-      "fee": null
+      "fee": null,
+      "dob": "2008-04-25"
     },
     {
       "name": "Sankhoum Bocum",
@@ -376,7 +414,8 @@
       "src": {
         "ss": 6.1
       },
-      "fee": null
+      "fee": null,
+      "dob": "2005-01-31"
     }
   ]
 }

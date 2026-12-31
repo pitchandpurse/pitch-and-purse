@@ -22,16 +22,16 @@
   "feeSources": {},
   "accounts": {
     "season": "2025/26",
-    "staffCostsGbp": 200029650,
-    "staffCostsDisplayM": 200,
-    "revenueGbp": 432020650,
-    "revenueDisplayM": 432,
+    "staffCostsGbp": 206568000,
+    "staffCostsDisplayM": 206.6,
+    "revenueGbp": 446144000,
+    "revenueDisplayM": 446.1,
     "wageRevenuePct": 46.3,
-    "amortisationGbp": 66676550,
-    "amortisationDisplayM": 66.7,
+    "amortisationGbp": 68857872,
+    "amortisationDisplayM": 68.9,
     "squadBookValueGbp": null,
     "squadBookValueDisplayM": null,
-    "priorStaffCostsDisplayM": 211.3,
+    "priorStaffCostsDisplayM": 216.6,
     "sources": [
       {
         "label": "Affaritaliani: Inter Milan accounts to 30 June 2026",
@@ -42,7 +42,7 @@
         "href": "https://www.calcioefinanza.it/2026/09/07/stipendi-serie-a-2026-2027-inter-juve-milan-monte-ingaggi/"
       }
     ],
-    "note": "Filed bilancio to 30 Jun 2026: revenue €517.7m (prior €567.0m), total staff costs €239.7m (prior €253.2m), amortisation & write-downs €79.9m (prior €91.0m), net profit €22.7m (second consecutive profitable year). Converted at 1 EUR = £0.8345. Calcio e Finanza 2026/27 estimated gross player wage bill: €145.82m (highest in Serie A; Gazzetta dello Sport Dec 2026 also cites Lautaro Martínez as Serie A's top earner).",
+    "note": "Filed bilancio to 30 Jun 2026: revenue €517.7m (prior €567.0m), total staff costs €239.7m (prior €253.2m), amortisation & write-downs €79.9m (prior €91.0m), net profit €22.7m (second consecutive profitable year). Converted at period-end rate, 30 Jun 2026. Calcio e Finanza 2026/27 estimated gross player wage bill: €145.82m (highest in Serie A; Gazzetta dello Sport Dec 2026 also cites Lautaro Martínez as Serie A's top earner).",
     "entity": "Affaritaliani: Inter Milan accounts to 30 June 2026",
     "period": "2025/26",
     "entityLabel": "Affaritaliani: Inter Milan accounts to 30 June 2026, 2025/26",
@@ -50,35 +50,39 @@
     "figures": [
       {
         "metric": "staffCosts",
-        "displayM": 200,
+        "displayM": 206.6,
         "label": "Affaritaliani: Inter Milan accounts to 30 June 2026, 2025/26",
         "period": "2025/26",
         "kind": "club",
-        "markers": "",
+        "markers": "*",
         "href": "https://www.affaritaliani.it/sport/inter-i-conti-sorridono-utile-bis-ma-i-debiti-non-mollano-tutti-i-numeri-del-bilancio-nerazzurro.html",
-        "linkLabel": "Filed accounts"
+        "linkLabel": "Filed accounts",
+        "note": "converted at period-end rate, 30 Jun 2026"
       },
       {
         "metric": "revenue",
-        "displayM": 432,
+        "displayM": 446.1,
         "label": "Affaritaliani: Inter Milan accounts to 30 June 2026, 2025/26",
         "period": "2025/26",
         "kind": "club",
-        "markers": "",
+        "markers": "*",
         "href": "https://www.affaritaliani.it/sport/inter-i-conti-sorridono-utile-bis-ma-i-debiti-non-mollano-tutti-i-numeri-del-bilancio-nerazzurro.html",
-        "linkLabel": "Filed accounts"
+        "linkLabel": "Filed accounts",
+        "note": "converted at period-end rate, 30 Jun 2026"
       },
       {
         "metric": "amortisation",
-        "displayM": 66.7,
+        "displayM": 68.9,
         "label": "Affaritaliani: Inter Milan accounts to 30 June 2026, 2025/26",
         "period": "2025/26",
         "kind": "club",
         "markers": "",
         "href": "https://www.affaritaliani.it/sport/inter-i-conti-sorridono-utile-bis-ma-i-debiti-non-mollano-tutti-i-numeri-del-bilancio-nerazzurro.html",
-        "linkLabel": "Filed accounts"
+        "linkLabel": "Filed accounts",
+        "note": "converted at period-end rate, 30 Jun 2026"
       }
-    ]
+    ],
+    "currencyNote": "Converted at period-end rate, 30 Jun 2026 (ECB 0.86178)."
   },
   "scr": {
     "pct": null,
@@ -93,12 +97,12 @@
     {
       "season": "2024/25",
       "label": "24/25",
-      "staffCostsM": 211.3
+      "staffCostsM": 216.6
     },
     {
       "season": "2025/26",
       "label": "25/26",
-      "staffCostsM": 200
+      "staffCostsM": 206.6
     }
   ],
   "wageTrendSource": {
@@ -111,12 +115,15 @@
     {
       "name": "Lautaro Martínez",
       "pos": "ATT",
-      "age": 28,
+      "age": 29,
       "end": 2029,
       "src": {
         "ss": 275
       },
-      "fee": null
+      "fee": null,
+      "dob": "1997-08-22",
+      "wageBasis": "Gazzetta/Calcio e Finanza net pay × 1.85, converted to gross",
+      "wageMarker": "none"
     },
     {
       "name": "Nicolò Barella",
@@ -126,7 +133,10 @@
       "src": {
         "ss": 199
       },
-      "fee": null
+      "fee": null,
+      "dob": "1997-02-07",
+      "wageBasis": "Gazzetta/Calcio e Finanza net pay × 1.85, converted to gross",
+      "wageMarker": "none"
     },
     {
       "name": "Hakan Çalhanoglu",
@@ -136,7 +146,10 @@
       "src": {
         "ss": 184
       },
-      "fee": null
+      "fee": null,
+      "dob": "1994-02-08",
+      "wageBasis": "Gazzetta/Calcio e Finanza net pay × 1.85, converted to gross",
+      "wageMarker": "none"
     },
     {
       "name": "Alessandro Bastoni",
@@ -146,7 +159,10 @@
       "src": {
         "ss": 168
       },
-      "fee": null
+      "fee": null,
+      "dob": "1999-04-13",
+      "wageBasis": "Gazzetta/Calcio e Finanza net pay × 1.85, converted to gross",
+      "wageMarker": "none"
     },
     {
       "name": "Piotr Zielinski",
@@ -156,27 +172,36 @@
       "src": {
         "ss": 138
       },
-      "fee": null
+      "fee": null,
+      "dob": "1994-05-20"
     },
     {
       "name": "Marcus Thuram",
       "pos": "ATT",
-      "age": 28,
+      "age": 29,
       "end": 2028,
       "src": {
         "ss": 127
       },
-      "fee": null
+      "fee": null,
+      "dob": "1997-08-06",
+      "wageRange": {
+        "low": 127,
+        "high": 178.1
+      },
+      "wageBasis": "Gazzetta/Calcio e Finanza net pay × 1.85, converted to gross"
     },
     {
       "name": "Federico Dimarco",
       "pos": "DEF",
-      "age": 28,
+      "age": 29,
       "end": 2027,
       "src": {
         "ss": 122
       },
-      "fee": null
+      "fee": null,
+      "dob": "1997-11-10",
+      "endUnverified": true
     },
     {
       "name": "John Stones",
@@ -186,17 +211,19 @@
       "src": {
         "ss": 122
       },
-      "fee": null
+      "fee": null,
+      "dob": "1994-05-28"
     },
     {
       "name": "Manuel Akanji",
       "pos": "DEF",
-      "age": 30,
+      "age": 31,
       "end": 2028,
       "src": {
         "ss": 115
       },
-      "fee": null
+      "fee": null,
+      "dob": "1995-07-19"
     },
     {
       "name": "Curtis Jones",
@@ -206,7 +233,8 @@
       "src": {
         "ss": 107
       },
-      "fee": null
+      "fee": null,
+      "dob": "2001-01-30"
     },
     {
       "name": "Benjamin Pavard",
@@ -216,17 +244,19 @@
       "src": {
         "ss": 106
       },
-      "fee": null
+      "fee": null,
+      "dob": "1996-03-28"
     },
     {
       "name": "Djed Spence",
       "pos": "DEF",
-      "age": 25,
+      "age": 26,
       "end": 2031,
       "src": {
         "ss": 94
       },
-      "fee": null
+      "fee": null,
+      "dob": "2000-08-09"
     },
     {
       "name": "Francesco Pio Esposito",
@@ -236,17 +266,19 @@
       "src": {
         "ss": 84
       },
-      "fee": null
+      "fee": null,
+      "dob": "2005-06-28"
     },
     {
       "name": "Luís Henrique",
       "pos": "DEF",
-      "age": 24,
+      "age": 25,
       "end": 2030,
       "src": {
         "ss": 64
       },
-      "fee": null
+      "fee": null,
+      "dob": "2001-12-14"
     },
     {
       "name": "Andy Diouf",
@@ -256,27 +288,30 @@
       "src": {
         "ss": 64
       },
-      "fee": null
+      "fee": null,
+      "dob": "2003-05-17"
     },
     {
       "name": "Yann-Aurel Bisseck",
       "pos": "DEF",
-      "age": 25,
+      "age": 26,
       "end": 2031,
       "src": {
         "ss": 59
       },
-      "fee": null
+      "fee": null,
+      "dob": "2000-11-29"
     },
     {
       "name": "Yoan Bonny",
       "pos": "ATT",
-      "age": 22,
+      "age": 23,
       "end": 2030,
       "src": {
         "ss": 57
       },
-      "fee": null
+      "fee": null,
+      "dob": "2003-10-25"
     },
     {
       "name": "Kristjan Asllani",
@@ -286,7 +321,9 @@
       "src": {
         "ss": 54
       },
-      "fee": null
+      "fee": null,
+      "loanClub": "Al-Jazira",
+      "loanUntil": "2027-06-30"
     },
     {
       "name": "Carlos Augusto",
@@ -296,7 +333,9 @@
       "src": {
         "ss": 49
       },
-      "fee": null
+      "fee": null,
+      "dob": "1999-01-07",
+      "endUnverified": true
     },
     {
       "name": "Ivan Provedel",
@@ -306,7 +345,8 @@
       "src": {
         "ss": 47
       },
-      "fee": null
+      "fee": null,
+      "dob": "1994-03-17"
     },
     {
       "name": "Josep Martínez",
@@ -316,17 +356,19 @@
       "src": {
         "ss": 46
       },
-      "fee": null
+      "fee": null,
+      "dob": "1998-05-27"
     },
     {
       "name": "Petar Sučić",
       "pos": "MID",
-      "age": 22,
+      "age": 23,
       "end": 2030,
       "src": {
         "ss": 44
       },
-      "fee": null
+      "fee": null,
+      "dob": "2003-10-25"
     },
     {
       "name": "Henrikh Mkhitaryan",
@@ -336,17 +378,19 @@
       "src": {
         "ss": 43
       },
-      "fee": null
+      "fee": null,
+      "dob": "1989-01-21"
     },
     {
       "name": "Aleksandar Stankovic",
       "pos": "MID",
-      "age": 20,
+      "age": 21,
       "end": 2031,
       "src": {
         "ss": 37
       },
-      "fee": null
+      "fee": null,
+      "dob": "2005-08-03"
     },
     {
       "name": "Charlys",
@@ -361,12 +405,13 @@
     {
       "name": "Raffaele Di Gennaro",
       "pos": "GK",
-      "age": 32,
+      "age": 33,
       "end": 2027,
       "src": {
         "ss": 4.3
       },
-      "fee": null
+      "fee": null,
+      "dob": "1993-10-03"
     }
   ]
 }

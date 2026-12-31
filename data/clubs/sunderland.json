@@ -139,7 +139,8 @@
         "ss": 115,
         "sp": 110
       },
-      "fee": null
+      "fee": null,
+      "dob": "1992-09-27"
     },
     {
       "name": "Enzo Le Fée",
@@ -150,18 +151,21 @@
         "ss": 92,
         "sp": 100
       },
-      "fee": null
+      "fee": null,
+      "dob": "2000-02-03",
+      "endUnverified": true
     },
     {
       "name": "Nordi Mukiele",
       "pos": "DEF",
-      "age": 28,
+      "age": 29,
       "end": 2029,
       "src": {
         "ss": 69,
         "sp": 100
       },
-      "fee": null
+      "fee": null,
+      "dob": "1997-11-01"
     },
     {
       "name": "Thomas Meunier",
@@ -181,7 +185,8 @@
         "extensions": [],
         "detail": "Free transfer; no transfer fee to amortise.",
         "kind": "Free transfer"
-      }
+      },
+      "dob": "1991-09-12"
     },
     {
       "name": "Kevin Danso",
@@ -192,18 +197,21 @@
         "ss": 75,
         "sp": 70
       },
-      "fee": null
+      "fee": null,
+      "dob": "1998-09-19",
+      "endUnverified": true
     },
     {
       "name": "Omar Alderete",
       "pos": "DEF",
-      "age": 29,
+      "age": 30,
       "end": 2029,
       "src": {
         "ss": 74,
         "sp": 65
       },
-      "fee": null
+      "fee": null,
+      "dob": "1996-12-26"
     },
     {
       "name": "Brian Brobbey",
@@ -214,7 +222,9 @@
         "ss": 65,
         "sp": 65
       },
-      "fee": null
+      "fee": null,
+      "dob": "2002-02-01",
+      "endUnverified": true
     },
     {
       "name": "Malick Fofana",
@@ -225,7 +235,8 @@
         "ss": 69,
         "sp": 50
       },
-      "fee": null
+      "fee": null,
+      "dob": "2005-03-31"
     },
     {
       "name": "Habib Diarra",
@@ -236,7 +247,8 @@
         "ss": 66,
         "sp": 50
       },
-      "fee": null
+      "fee": null,
+      "dob": "2004-01-03"
     },
     {
       "name": "Reinildo",
@@ -247,7 +259,8 @@
         "ss": 63,
         "sp": 50
       },
-      "fee": null
+      "fee": null,
+      "dob": "1994-01-21"
     },
     {
       "name": "Daniel Ballard",
@@ -258,7 +271,9 @@
         "ss": 52,
         "sp": 50
       },
-      "fee": null
+      "fee": null,
+      "dob": "1999-09-22",
+      "endUnverified": true
     },
     {
       "name": "Dayann Methalie",
@@ -269,7 +284,8 @@
         "ss": 67,
         "sp": 30
       },
-      "fee": null
+      "fee": null,
+      "dob": "2006-02-15"
     },
     {
       "name": "Trai Hume",
@@ -280,7 +296,8 @@
         "ss": 44,
         "sp": 45
       },
-      "fee": null
+      "fee": null,
+      "dob": "2002-03-18"
     },
     {
       "name": "Chemsdine Talbi",
@@ -291,7 +308,8 @@
         "ss": 47,
         "sp": 40
       },
-      "fee": null
+      "fee": null,
+      "dob": "2005-05-09"
     },
     {
       "name": "Wilson Isidor",
@@ -302,18 +320,20 @@
         "ss": 56,
         "sp": 30
       },
-      "fee": null
+      "fee": null,
+      "dob": "2000-08-27"
     },
     {
       "name": "Noah Sadiki",
       "pos": "MID",
-      "age": 21,
+      "age": 22,
       "end": 2030,
       "src": {
         "ss": 44,
         "sp": 40
       },
-      "fee": null
+      "fee": null,
+      "dob": "2004-12-17"
     },
     {
       "name": "Robin Roefs",
@@ -324,7 +344,9 @@
         "ss": 48,
         "sp": 35
       },
-      "fee": null
+      "fee": null,
+      "dob": "2003-01-17",
+      "endUnverified": true
     },
     {
       "name": "Chris Rigg",
@@ -335,7 +357,8 @@
         "ss": 40,
         "sp": 35
       },
-      "fee": null
+      "fee": null,
+      "dob": "2007-06-18"
     },
     {
       "name": "Nilson Angulo",
@@ -346,18 +369,21 @@
         "ss": 34,
         "sp": 30
       },
-      "fee": null
+      "fee": null,
+      "dob": "2003-06-19",
+      "endUnverified": true
     },
     {
       "name": "Luke O&#39;Nien",
       "pos": "DEF",
-      "age": 31,
+      "age": 32,
       "end": 2027,
       "src": {
         "ss": 40,
         "sp": 20
       },
-      "fee": null
+      "fee": null,
+      "dob": "1994-11-21"
     },
     {
       "name": "Alan Browne",
@@ -368,7 +394,8 @@
         "ss": 41,
         "sp": 15
       },
-      "fee": null
+      "fee": null,
+      "dob": "1995-04-15"
     },
     {
       "name": "Romaine Mundle",
@@ -379,7 +406,8 @@
         "ss": 28,
         "sp": 15
       },
-      "fee": null
+      "fee": null,
+      "dob": "2003-04-24"
     },
     {
       "name": "Jules Ahoka",
@@ -390,7 +418,8 @@
         "ss": 15,
         "sp": 25
       },
-      "fee": null
+      "fee": null,
+      "dob": "2006-05-08"
     },
     {
       "name": "Aji Alese",
@@ -401,7 +430,8 @@
         "ss": 18,
         "sp": 15
       },
-      "fee": null
+      "fee": null,
+      "dob": "2001-01-17"
     },
     {
       "name": "Jocelin Ta Bi",
@@ -412,7 +442,8 @@
         "ss": 15,
         "sp": 10
       },
-      "fee": null
+      "fee": null,
+      "dob": "2005-02-09"
     },
     {
       "name": "Simon Moore",
@@ -423,18 +454,20 @@
         "ss": 9,
         "sp": 15
       },
-      "fee": null
+      "fee": null,
+      "dob": "1990-05-19"
     },
     {
       "name": "Melker Ellborg",
       "pos": "GK",
-      "age": 33,
+      "age": 23,
       "end": 2030,
       "src": {
         "ss": 14,
         "sp": 10
       },
-      "fee": null
+      "fee": null,
+      "dob": "2003-05-22"
     },
     {
       "name": "Abdoullah Ba",
@@ -445,7 +478,8 @@
         "ss": 8.1,
         "sp": 10
       },
-      "fee": null
+      "fee": null,
+      "dob": "2003-07-31"
     }
   ]
 }

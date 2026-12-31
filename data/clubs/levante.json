@@ -16,10 +16,10 @@
   "feeSources": {},
   "accounts": {
     "season": "2024/25",
-    "staffCostsGbp": 19575599,
-    "staffCostsDisplayM": 19.6,
-    "revenueGbp": 12624931,
-    "revenueDisplayM": 12.6,
+    "staffCostsGbp": 20068695,
+    "staffCostsDisplayM": 20.1,
+    "revenueGbp": 12942945,
+    "revenueDisplayM": 12.9,
     "wageRevenuePct": 155.1,
     "amortisationGbp": null,
     "amortisationDisplayM": null,
@@ -36,7 +36,7 @@
         "href": "https://www.laligaschedule.com/blog/la-liga-salary-caps-2026-27"
       }
     ],
-    "notes": "Original 2024/25 filed accounts in EUR: revenue €15.1m, staff costs €23.5m. Converted to GBP at ECB 30 Dec 2026 rate (1 EUR = £0.83448). 2026/27 LaLiga LCPD ceiling (Sep 2026): €45.5m (Primera).",
+    "notes": "Original 2024/25 filed accounts in EUR: revenue €15.1m, staff costs €23.5m. Converted at period-end rate, 30 Jun 2025. 2026/27 LaLiga LCPD ceiling (Sep 2026): €45.5m (Primera).",
     "entity": "Salary Sport: Levante finances and accounts (2024/25 filed accounts)",
     "period": "2024/25",
     "entityLabel": "Salary Sport: Levante finances and accounts (2024/25 filed accounts), 2024/25",
@@ -44,25 +44,28 @@
     "figures": [
       {
         "metric": "staffCosts",
-        "displayM": 19.6,
+        "displayM": 20.1,
         "label": "Salary Sport: Levante finances and accounts (2024/25 filed accounts), 2024/25",
         "period": "2024/25",
         "kind": "club",
         "markers": "",
         "href": "https://salarysport.com/football/la-liga/levante/finances/",
-        "linkLabel": "Filed accounts"
+        "linkLabel": "Filed accounts",
+        "note": "converted at period-end rate, 30 Jun 2025"
       },
       {
         "metric": "revenue",
-        "displayM": 12.6,
+        "displayM": 12.9,
         "label": "Salary Sport: Levante finances and accounts (2024/25 filed accounts), 2024/25",
         "period": "2024/25",
         "kind": "club",
         "markers": "",
         "href": "https://salarysport.com/football/la-liga/levante/finances/",
-        "linkLabel": "Filed accounts"
+        "linkLabel": "Filed accounts",
+        "note": "converted at period-end rate, 30 Jun 2025"
       }
-    ]
+    ],
+    "currencyNote": "Converted at period-end rate, 30 Jun 2025 (ECB 0.8555)."
   },
   "scr": {
     "pct": null,
@@ -83,7 +86,7 @@
     {
       "season": "2024/25",
       "label": "24/25",
-      "staffCostsM": 19.6
+      "staffCostsM": 20.1
     }
   ],
   "wageTrendSource": {

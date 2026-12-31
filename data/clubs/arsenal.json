@@ -200,7 +200,8 @@
           "label": "Capology via Sports Mole",
           "weeklyK": 350
         }
-      ]
+      ],
+      "dob": "2001-09-05"
     },
     {
       "name": "Declan Rice",
@@ -237,7 +238,8 @@
           "label": "Arsenal, 8 Dec 2026",
           "href": "https://www.arsenal.com/news/declan-rice-signs-new-long-term-arsenal-contract-a4D5N1O4ONge"
         }
-      ]
+      ],
+      "dob": "1999-01-14"
     },
     {
       "name": "Kai Havertz",
@@ -256,7 +258,8 @@
         "contractSource": "wk2627",
         "extensions": [],
         "detail": ""
-      }
+      },
+      "dob": "1999-06-11"
     },
     {
       "name": "William Saliba",
@@ -275,7 +278,8 @@
         "contractSource": "wk2627",
         "extensions": [],
         "detail": ""
-      }
+      },
+      "dob": "2001-03-24"
     },
     {
       "name": "Martin Ødegaard",
@@ -293,13 +297,18 @@
         "source": "wk2627",
         "contractSource": "wk2627",
         "extensions": [],
-        "detail": "Permanent fee £30m following prior loan. Fee start given as August 2021; day not stated."
-      }
+        "detail": "Permanent fee £30m following prior loan. Fee start given as August 2021; day not stated.",
+        "dealDateFx": {
+          "date": "2021-08-20",
+          "eur_gbp": 0.8575
+        }
+      },
+      "dob": "1998-12-17"
     },
     {
       "name": "Bruno Guimarães",
       "pos": "MID",
-      "age": 28,
+      "age": 29,
       "end": 2031,
       "src": {
         "ss": 230,
@@ -313,7 +322,9 @@
         "contractSource": "wk2627",
         "extensions": [],
         "detail": ""
-      }
+      },
+      "dob": "1997-11-16",
+      "endUnverified": true
     },
     {
       "name": "Viktor Gyökeres",
@@ -332,7 +343,8 @@
         "contractSource": "wk2627",
         "extensions": [],
         "detail": ""
-      }
+      },
+      "dob": "1998-06-04"
     },
     {
       "name": "Ebere Eze",
@@ -350,13 +362,19 @@
         "source": "wk2627",
         "contractSource": "wk2627",
         "extensions": [],
-        "detail": "Fee start given as August 2025; day not stated."
-      }
+        "detail": "Fee start given as August 2025; day not stated.",
+        "dealDateFx": {
+          "date": "2025-08-22",
+          "eur_gbp": 0.8653
+        }
+      },
+      "dob": "1998-06-29",
+      "endUnverified": true
     },
     {
       "name": "Gabriel",
       "pos": "DEF",
-      "age": 28,
+      "age": 29,
       "end": 2029,
       "src": {
         "ss": 190,
@@ -370,12 +388,13 @@
         "contractSource": "wk2627",
         "extensions": [],
         "detail": "Fee start given as September 2020; day not stated."
-      }
+      },
+      "dob": "1997-12-19"
     },
     {
       "name": "Ezri Konsa",
       "pos": "DEF",
-      "age": 28,
+      "age": 29,
       "end": 2030,
       "src": {
         "ss": 150,
@@ -389,7 +408,8 @@
         "contractSource": "wk2627",
         "extensions": [],
         "detail": ""
-      }
+      },
+      "dob": "1997-10-23"
     },
     {
       "name": "Martín Zubimendi",
@@ -408,7 +428,8 @@
         "contractSource": "wk2627",
         "extensions": [],
         "detail": ""
-      }
+      },
+      "dob": "1999-02-02"
     },
     {
       "name": "David Raya",
@@ -427,7 +448,8 @@
         "contractSource": "wk2627",
         "extensions": [],
         "detail": "Permanent fee £27m following prior loan."
-      }
+      },
+      "dob": "1995-09-15"
     },
     {
       "name": "Mikel Merino",
@@ -446,7 +468,8 @@
         "contractSource": "wk2627",
         "extensions": [],
         "detail": ""
-      }
+      },
+      "dob": "1996-06-22"
     },
     {
       "name": "Piero Hincapié",
@@ -470,7 +493,8 @@
         {
           "label": "Evening Standard, 23 Dec 2026"
         }
-      ]
+      ],
+      "dob": "2002-01-09"
     },
     {
       "name": "Noni Madueke",
@@ -489,12 +513,13 @@
         "contractSource": "wk2627",
         "extensions": [],
         "detail": ""
-      }
+      },
+      "dob": "2002-03-10"
     },
     {
       "name": "Benjamin White",
       "pos": "DEF",
-      "age": 28,
+      "age": 29,
       "end": 2028,
       "src": {
         "ss": 110,
@@ -502,14 +527,19 @@
       },
       "fee": {
         "amount": 50,
-        "start": "2021-07-01",
+        "start": "2021-07-30",
         "end": "2028-06-30",
         "source": "wk2627",
         "contractSource": "wk2627",
         "extensions": [],
-        "detail": "Fee start given as July 2021; day not stated. Amortisation runs to 30 June 2028. Contract runs to 2028, plus a club option to 2029."
+        "detail": "Fee start given as July 2021; day not stated. Amortisation runs to 30 June 2028. Contract runs to 2028, plus a club option to 2029.",
+        "dealDateFx": {
+          "date": "2021-07-30",
+          "eur_gbp": 0.8514
+        }
       },
-      "endLabel": "2028, plus a club option to 2029"
+      "endLabel": "2028, plus a club option to 2029",
+      "dob": "1997-10-08"
     },
     {
       "name": "Jurriën Timber",
@@ -533,7 +563,8 @@
         {
           "label": "Sky, 16 Dec 2026"
         }
-      ]
+      ],
+      "dob": "2001-06-17"
     },
     {
       "name": "Riccardo Calafiori",
@@ -552,7 +583,8 @@
         "contractSource": "wk2627",
         "extensions": [],
         "detail": ""
-      }
+      },
+      "dob": "2002-05-19"
     },
     {
       "name": "Christos Tzolis",
@@ -571,12 +603,13 @@
         "contractSource": "wk2627",
         "extensions": [],
         "detail": ""
-      }
+      },
+      "dob": "2002-01-30"
     },
     {
       "name": "Kepa Arrizabalaga",
       "pos": "GK",
-      "age": 31,
+      "age": 32,
       "end": 2028,
       "src": {
         "ss": 100,
@@ -590,7 +623,8 @@
         "contractSource": "wk2627",
         "extensions": [],
         "detail": ""
-      }
+      },
+      "dob": "1994-10-03"
     },
     {
       "name": "Cristhian Mosquera",
@@ -609,7 +643,8 @@
         "contractSource": "wk2627",
         "extensions": [],
         "detail": ""
-      }
+      },
+      "dob": "2004-06-27"
     },
     {
       "name": "Myles Lewis-Skelly",
@@ -629,7 +664,8 @@
         "extensions": [],
         "detail": "Academy graduate; no transfer fee.",
         "kind": "Academy player"
-      }
+      },
+      "dob": "2006-09-26"
     },
     {
       "name": "Illan Meslier",
@@ -649,7 +685,9 @@
         "extensions": [],
         "detail": "Free transfer; no transfer fee to amortise.",
         "kind": "Free transfer"
-      }
+      },
+      "dob": "2000-03-02",
+      "endUnverified": true
     },
     {
       "name": "Max Dowman",
@@ -675,7 +713,9 @@
           "label": "Guardian, 31 Dec 2026"
         }
       ],
-      "note": "Contract ends June 2029, plus a two-year option."
+      "note": "Contract ends June 2029, plus a two-year option.",
+      "dob": "2009-12-31",
+      "endUnverified": true
     },
     {
       "name": "Marli Salmon",

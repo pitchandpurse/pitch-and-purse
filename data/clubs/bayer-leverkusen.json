@@ -135,7 +135,8 @@
         "ss": 132,
         "cap": 125.3
       },
-      "fee": null
+      "fee": null,
+      "dob": "1996-01-24"
     },
     {
       "name": "Edmond Tapsoba",
@@ -146,7 +147,8 @@
         "ss": 124,
         "cap": 94
       },
-      "fee": null
+      "fee": null,
+      "dob": "1999-02-02"
     },
     {
       "name": "Moussa Diaby",
@@ -158,14 +160,19 @@
       },
       "fee": {
         "amount": 25.7,
-        "start": "2026-07-01",
+        "start": "2026-09-01",
         "end": "2031-06-30",
         "source": "ss_tr",
         "contractSource": "ss_c",
         "extensions": [],
-        "detail": "Reported fee from Al-Ittihad Club (KSA) (2026/27 window) per Salary Sport transfers."
+        "detail": "Reported fee from Al-Ittihad Club (KSA) (2026/27 window) per Salary Sport transfers.",
+        "dealDateFx": {
+          "date": "2026-09-01",
+          "eur_gbp": 0.85655
+        }
       },
-      "note": "Not on Capology's 2026-03-26 archived list"
+      "note": "Not on Capology's 2026-03-26 archived list",
+      "dob": "1999-07-07"
     },
     {
       "name": "Lucas Vázquez",
@@ -185,7 +192,8 @@
         "extensions": [],
         "detail": "Free transfer from Real Madrid per Salary Sport transfers.",
         "kind": "Free transfer"
-      }
+      },
+      "dob": "1991-07-01"
     },
     {
       "name": "Loïc Badé",
@@ -204,7 +212,8 @@
         "contractSource": "cap_c",
         "extensions": [],
         "detail": "Reported fee from Sevilla FC per Salary Sport transfers."
-      }
+      },
+      "dob": "2000-04-11"
     },
     {
       "name": "Malik Tillman",
@@ -223,37 +232,44 @@
         "contractSource": "cap_c",
         "extensions": [],
         "detail": "Reported fee from PSV Eindhoven (2025/26 window) per Salary Sport transfers."
-      }
+      },
+      "dob": "2002-05-28"
     },
     {
       "name": "Miguel Gutiérrez",
       "pos": "DEF",
-      "age": 24,
+      "age": 25,
       "end": 2031,
       "src": {
         "ss": 90
       },
       "fee": {
         "amount": 22.3,
-        "start": "2026-07-01",
+        "start": "2026-08-05",
         "end": "2031-06-30",
         "source": "ss_tr",
         "contractSource": "ss_c",
         "extensions": [],
-        "detail": "Reported fee from SSC Napoli per Salary Sport transfers."
+        "detail": "Reported fee from SSC Napoli per Salary Sport transfers.",
+        "dealDateFx": {
+          "date": "2026-08-05",
+          "eur_gbp": 0.8572
+        }
       },
-      "note": "Not on Capology's 2026-03-26 archived list"
+      "note": "Not on Capology's 2026-03-26 archived list",
+      "dob": "2001-07-27"
     },
     {
       "name": "Robert Andrich",
       "pos": "DEF",
-      "age": 31,
+      "age": 32,
       "end": 2028,
       "src": {
         "ss": 89,
         "cap": 62.6
       },
-      "fee": null
+      "fee": null,
+      "dob": "1994-09-22"
     },
     {
       "name": "Aleix García",
@@ -272,18 +288,20 @@
         "contractSource": "cap_c",
         "extensions": [],
         "detail": "Reported fee from Girona FC per Salary Sport transfers."
-      }
+      },
+      "dob": "1997-06-28"
     },
     {
       "name": "Ezequiel Fernández",
       "pos": "MID",
-      "age": 23,
+      "age": 24,
       "end": 2030,
       "src": {
         "ss": 84,
         "cap": 40.7
       },
-      "fee": null
+      "fee": null,
+      "dob": "2002-07-25"
     },
     {
       "name": "Facundo Medina",
@@ -295,25 +313,31 @@
       },
       "fee": {
         "amount": 19.7,
-        "start": "2026-07-01",
+        "start": "2026-08-11",
         "end": "2031-06-30",
         "source": "ss_tr",
         "contractSource": "ss_c",
         "extensions": [],
-        "detail": "Reported fee from Olympique Marseille per Salary Sport transfers."
+        "detail": "Reported fee from Olympique Marseille per Salary Sport transfers.",
+        "dealDateFx": {
+          "date": "2026-08-11",
+          "eur_gbp": 0.85483
+        }
       },
-      "note": "Not on Capology's 2026-03-26 archived list"
+      "note": "Not on Capology's 2026-03-26 archived list",
+      "dob": "1999-05-28"
     },
     {
       "name": "Jonas Hofmann",
       "pos": "MID",
-      "age": 33,
+      "age": 34,
       "end": 2027,
       "src": {
         "ss": 83,
         "cap": 72
       },
-      "fee": null
+      "fee": null,
+      "dob": "1992-07-14"
     },
     {
       "name": "Mark Flekken",
@@ -332,7 +356,8 @@
         "contractSource": "cap_c",
         "extensions": [],
         "detail": "Reported fee from Brentford FC per Salary Sport transfers."
-      }
+      },
+      "dob": "1993-06-13"
     },
     {
       "name": "Martin Terrier",
@@ -351,37 +376,45 @@
         "contractSource": "cap_c",
         "extensions": [],
         "detail": "Reported fee from Stade Rennais FC per Salary Sport transfers."
-      }
+      },
+      "dob": "1997-03-04"
     },
     {
       "name": "Victor Boniface",
       "pos": "MID",
-      "age": 25,
+      "age": 26,
       "end": 2029,
       "src": {
         "ss": 79,
         "cap": 47
       },
-      "fee": null
+      "fee": null,
+      "dob": "2000-12-23",
+      "endUnverified": true
     },
     {
       "name": "Guela Doué",
       "pos": "DEF",
-      "age": 23,
+      "age": 24,
       "end": 2031,
       "src": {
         "ss": 75
       },
       "fee": {
         "amount": 25.7,
-        "start": "2026-07-01",
+        "start": "2026-09-01",
         "end": "2031-06-30",
         "source": "ss_tr",
         "contractSource": "ss_c",
         "extensions": [],
-        "detail": "Reported fee from RC Strasbourg Alsace (2026/27 window) per Salary Sport transfers."
+        "detail": "Reported fee from RC Strasbourg Alsace (2026/27 window) per Salary Sport transfers.",
+        "dealDateFx": {
+          "date": "2026-09-01",
+          "eur_gbp": 0.85655
+        }
       },
-      "note": "Not on Capology's 2026-03-26 archived list"
+      "note": "Not on Capology's 2026-03-26 archived list",
+      "dob": "2002-10-17"
     },
     {
       "name": "Afonso Moreira",
@@ -400,7 +433,8 @@
         "extensions": [],
         "detail": "Reported fee from Olympique Lyon per Salary Sport transfers."
       },
-      "note": "Not on Capology's 2026-03-26 archived list"
+      "note": "Not on Capology's 2026-03-26 archived list",
+      "dob": "2005-03-19"
     },
     {
       "name": "Eliesse Ben Seghir",
@@ -419,7 +453,8 @@
         "contractSource": "cap_c",
         "extensions": [],
         "detail": "Reported fee from AS Monaco (2025/26 window) per Salary Sport transfers."
-      }
+      },
+      "dob": "2005-02-16"
     },
     {
       "name": "Jarell Quansah",
@@ -438,7 +473,8 @@
         "contractSource": "cap_c",
         "extensions": [],
         "detail": "Reported fee from Liverpool (2025/26 window) per Salary Sport transfers."
-      }
+      },
+      "dob": "2003-01-29"
     },
     {
       "name": "Nathan Tella",
@@ -449,12 +485,13 @@
         "ss": 65,
         "cap": 56.4
       },
-      "fee": null
+      "fee": null,
+      "dob": "1999-07-05"
     },
     {
       "name": "Kennet Eichhorn",
       "pos": "MID",
-      "age": 16,
+      "age": 17,
       "end": 2031,
       "src": {
         "ss": 49
@@ -468,12 +505,13 @@
         "extensions": [],
         "detail": "Reported fee from Hertha BSC per Salary Sport transfers."
       },
-      "note": "Not on Capology's 2026-03-26 archived list"
+      "note": "Not on Capology's 2026-03-26 archived list",
+      "dob": "2009-07-27"
     },
     {
       "name": "Ibrahim Maza",
       "pos": "MID",
-      "age": 20,
+      "age": 21,
       "end": 2030,
       "src": {
         "ss": 34,
@@ -487,12 +525,14 @@
         "contractSource": "cap_c",
         "extensions": [],
         "detail": "Reported fee from Hertha BSC per Salary Sport transfers."
-      }
+      },
+      "dob": "2005-11-24",
+      "endUnverified": true
     },
     {
       "name": "Christian Kofane",
       "pos": "MID",
-      "age": 19,
+      "age": 20,
       "end": 2029,
       "src": {
         "ss": 27,
@@ -506,7 +546,8 @@
         "contractSource": "cap_c",
         "extensions": [],
         "detail": "Reported fee from Albacete Balompié per Salary Sport transfers."
-      }
+      },
+      "dob": "2006-07-26"
     },
     {
       "name": "Janis Blaswich",
@@ -525,23 +566,25 @@
         "contractSource": "cap_c",
         "extensions": [],
         "detail": "Reported fee from RB Leipzig per Salary Sport transfers."
-      }
+      },
+      "dob": "1991-05-02"
     },
     {
       "name": "Montrell Culbreath",
       "pos": "DEF",
-      "age": 18,
+      "age": 19,
       "end": 2031,
       "src": {
         "ss": 24,
         "cap": 5.6
       },
-      "fee": null
+      "fee": null,
+      "dob": "2007-08-29"
     },
     {
       "name": "Tim Oermann",
       "pos": "DEF",
-      "age": 22,
+      "age": 23,
       "end": 2029,
       "src": {
         "ss": 22,
@@ -555,7 +598,8 @@
         "contractSource": "cap_c",
         "extensions": [],
         "detail": "Reported fee from VfL Bochum per Salary Sport transfers."
-      }
+      },
+      "dob": "2003-10-06"
     },
     {
       "name": "Aleksa Damjanović",
@@ -588,18 +632,20 @@
         "ss": 8.1
       },
       "fee": null,
-      "note": "Not on Capology's 2026-03-26 archived list"
+      "note": "Not on Capology's 2026-03-26 archived list",
+      "dob": "2008-03-12"
     },
     {
       "name": "Niklas Lomb",
       "pos": "GK",
-      "age": 32,
+      "age": 33,
       "end": 2027,
       "src": {
         "ss": 5.6,
         "cap": 12.5
       },
-      "fee": null
+      "fee": null,
+      "dob": "1993-07-28"
     },
     {
       "name": "Issa Traoré",

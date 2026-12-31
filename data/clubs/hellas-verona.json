@@ -16,16 +16,16 @@
   "feeSources": {},
   "accounts": {
     "season": "2025/26",
-    "staffCostsGbp": 36801450,
-    "staffCostsDisplayM": 36.8,
-    "revenueGbp": 101224850,
-    "revenueDisplayM": 101.2,
+    "staffCostsGbp": 38005409,
+    "staffCostsDisplayM": 38.0,
+    "revenueGbp": 104536419,
+    "revenueDisplayM": 104.5,
     "wageRevenuePct": 36.4,
     "amortisationGbp": null,
     "amortisationDisplayM": null,
     "squadBookValueGbp": null,
     "squadBookValueDisplayM": null,
-    "priorStaffCostsDisplayM": 36.1,
+    "priorStaffCostsDisplayM": 37.0,
     "sources": [
       {
         "label": "CalcioHellas: Hellas Verona accounts to 30 June 2026",
@@ -36,7 +36,7 @@
         "href": "https://www.calcioefinanza.it/2026/11/17/hellas-verona-bilancio-2026-stipendio-zanzi/"
       }
     ],
-    "note": "Filed bilancio to 30 Jun 2026: value of production €121.3m (prior €101.6m, incl. €63.8m player trading), staff costs €44.1m (prior €43.3m), total costs €111.5m. Relegated to Serie B for 2026/27 (Salary Sport lists squad under /football/serie-b/hellas-verona/). Converted at 1 EUR = £0.8345.",
+    "note": "Filed bilancio to 30 Jun 2026: value of production €121.3m (prior €101.6m, incl. €63.8m player trading), staff costs €44.1m (prior €43.3m), total costs €111.5m. Relegated to Serie B for 2026/27 (Salary Sport lists squad under /football/serie-b/hellas-verona/). Converted at period-end rate, 30 Jun 2026.",
     "entity": "CalcioHellas: Hellas Verona accounts to 30 June 2026",
     "period": "2025/26",
     "entityLabel": "CalcioHellas: Hellas Verona accounts to 30 June 2026, 2025/26",
@@ -44,25 +44,28 @@
     "figures": [
       {
         "metric": "staffCosts",
-        "displayM": 36.8,
+        "displayM": 38.0,
         "label": "CalcioHellas: Hellas Verona accounts to 30 June 2026, 2025/26",
         "period": "2025/26",
         "kind": "club",
         "markers": "",
         "href": "https://www.calciohellas.it/2026/11/10/il-bilancio-gialloblu-al-30-giugno-2026-lanalisi/",
-        "linkLabel": "Filed accounts"
+        "linkLabel": "Filed accounts",
+        "note": "converted at period-end rate, 30 Jun 2026"
       },
       {
         "metric": "revenue",
-        "displayM": 101.2,
+        "displayM": 104.5,
         "label": "CalcioHellas: Hellas Verona accounts to 30 June 2026, 2025/26",
         "period": "2025/26",
         "kind": "club",
         "markers": "",
         "href": "https://www.calciohellas.it/2026/11/10/il-bilancio-gialloblu-al-30-giugno-2026-lanalisi/",
-        "linkLabel": "Filed accounts"
+        "linkLabel": "Filed accounts",
+        "note": "converted at period-end rate, 30 Jun 2026"
       }
-    ]
+    ],
+    "currencyNote": "Converted at period-end rate, 30 Jun 2026 (ECB 0.86178)."
   },
   "scr": {
     "pct": null,
@@ -77,12 +80,12 @@
     {
       "season": "2024/25",
       "label": "24/25",
-      "staffCostsM": 36.1
+      "staffCostsM": 37.0
     },
     {
       "season": "2025/26",
       "label": "25/26",
-      "staffCostsM": 36.8
+      "staffCostsM": 38.0
     }
   ],
   "wageTrendSource": {

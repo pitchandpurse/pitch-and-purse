@@ -22,17 +22,17 @@
   "feeSources": {},
   "accounts": {
     "season": "2024/25",
-    "staffCostsGbp": 31704399,
-    "staffCostsDisplayM": 31.7,
-    "revenueGbp": 32815092,
-    "revenueDisplayM": 32.8,
+    "staffCostsGbp": 32503012,
+    "staffCostsDisplayM": 32.5,
+    "revenueGbp": 33641682,
+    "revenueDisplayM": 33.6,
     "wageRevenuePct": 96.6,
-    "amortisationGbp": 2536819,
-    "amortisationDisplayM": 2.5,
+    "amortisationGbp": 2600720,
+    "amortisationDisplayM": 2.6,
     "squadBookValueGbp": null,
     "squadBookValueDisplayM": null,
     "priorStaffCostsDisplayM": 19.3,
-    "currencyNote": "Filed in EUR with DNCG (2024/25: revenue €39.3m, staff costs €38.0m, player amortisation €3.0m). Converted to GBP at the ECB 30 Dec 2026 reference rate (1 EUR = 0.83448 GBP).",
+    "currencyNote": "Converted at period-end rate, 30 Jun 2025 (ECB 0.8555).",
     "sources": [
       {
         "label": "Salary Sport: Auxerre finances (from DNCG annual filings)",
@@ -50,33 +50,36 @@
     "figures": [
       {
         "metric": "staffCosts",
-        "displayM": 31.7,
+        "displayM": 32.5,
         "label": "Salary Sport: Auxerre finances (from DNCG annual filings), 2024/25",
         "period": "2024/25",
         "kind": "club",
         "markers": "",
         "href": "https://salarysport.com/football/ligue-1/auxerre/finances/",
-        "linkLabel": "Filed accounts"
+        "linkLabel": "Filed accounts",
+        "note": "converted at period-end rate, 30 Jun 2025"
       },
       {
         "metric": "revenue",
-        "displayM": 32.8,
+        "displayM": 33.6,
         "label": "Salary Sport: Auxerre finances (from DNCG annual filings), 2024/25",
         "period": "2024/25",
         "kind": "club",
         "markers": "",
         "href": "https://salarysport.com/football/ligue-1/auxerre/finances/",
-        "linkLabel": "Filed accounts"
+        "linkLabel": "Filed accounts",
+        "note": "converted at period-end rate, 30 Jun 2025"
       },
       {
         "metric": "amortisation",
-        "displayM": 2.5,
+        "displayM": 2.6,
         "label": "Salary Sport: Auxerre finances (from DNCG annual filings), 2024/25",
         "period": "2024/25",
         "kind": "club",
         "markers": "",
         "href": "https://salarysport.com/football/ligue-1/auxerre/finances/",
-        "linkLabel": "Filed accounts"
+        "linkLabel": "Filed accounts",
+        "note": "converted at period-end rate, 30 Jun 2025"
       }
     ]
   },
@@ -113,7 +116,7 @@
     {
       "season": "2024/25",
       "label": "24/25",
-      "staffCostsM": 31.7
+      "staffCostsM": 32.5
     }
   ],
   "wageTrendSource": {

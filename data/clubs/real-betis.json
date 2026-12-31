@@ -25,16 +25,16 @@
   },
   "accounts": {
     "season": "2025/26",
-    "staffCostsGbp": 95172444,
-    "staffCostsDisplayM": 95.2,
-    "revenueGbp": 135945137,
-    "revenueDisplayM": 135.9,
+    "staffCostsGbp": 98286009,
+    "staffCostsDisplayM": 98.3,
+    "revenueGbp": 140392580,
+    "revenueDisplayM": 140.4,
     "wageRevenuePct": 70,
-    "amortisationGbp": 31560034,
-    "amortisationDisplayM": 31.6,
+    "amortisationGbp": 32592520,
+    "amortisationDisplayM": 32.6,
     "squadBookValueGbp": null,
     "squadBookValueDisplayM": null,
-    "priorStaffCostsDisplayM": 85.7,
+    "priorStaffCostsDisplayM": 87.9,
     "sources": [
       {
         "label": "Marca: Real Betis 2025/26 cuentas anuales (10 Dec 2026)",
@@ -49,7 +49,7 @@
         "href": "https://www.laligaschedule.com/blog/la-liga-salary-caps-2026-27"
       }
     ],
-    "notes": "Audited 2025/26 cuentas anuales submitted to AGM on 10 Dec 2026: €162.91m revenue, €114.05m total staff costs (€93.90m sporting squad), €37.82m amortisation (up from €27.26m), €15.19m net loss. Converted from EUR to GBP at ECB 30 Dec 2026 rate (1 EUR = £0.83448). 2026/27 LaLiga LCPD ceiling (Sep 2026): €142.8m (Primera).",
+    "notes": "Audited 2025/26 cuentas anuales submitted to AGM on 10 Dec 2026: €162.91m revenue, €114.05m total staff costs (€93.90m sporting squad), €37.82m amortisation (up from €27.26m), €15.19m net loss. Converted at period-end rate, 30 Jun 2026. 2026/27 LaLiga LCPD ceiling (Sep 2026): €142.8m (Primera).",
     "entity": "Marca: Real Betis 2025/26 cuentas anuales (10 Dec 2026)",
     "period": "2025/26",
     "entityLabel": "Marca: Real Betis 2025/26 cuentas anuales (10 Dec 2026), 2025/26",
@@ -57,35 +57,39 @@
     "figures": [
       {
         "metric": "staffCosts",
-        "displayM": 95.2,
+        "displayM": 98.3,
         "label": "Marca: Real Betis 2025/26 cuentas anuales (10 Dec 2026), 2025/26",
         "period": "2025/26",
         "kind": "club",
         "markers": "",
         "href": "https://www.marca.com/futbol/betis/2026/12/10/betis-presentara-15-2-millones-perdidas-pese-elevar-facturacion-163-millones.html",
-        "linkLabel": "Filed accounts"
+        "linkLabel": "Filed accounts",
+        "note": "converted at period-end rate, 30 Jun 2026"
       },
       {
         "metric": "revenue",
-        "displayM": 135.9,
+        "displayM": 140.3,
         "label": "Marca: Real Betis 2025/26 cuentas anuales (10 Dec 2026), 2025/26",
         "period": "2025/26",
         "kind": "club",
         "markers": "",
         "href": "https://www.marca.com/futbol/betis/2026/12/10/betis-presentara-15-2-millones-perdidas-pese-elevar-facturacion-163-millones.html",
-        "linkLabel": "Filed accounts"
+        "linkLabel": "Filed accounts",
+        "note": "converted at period-end rate, 30 Jun 2026"
       },
       {
         "metric": "amortisation",
-        "displayM": 31.6,
+        "displayM": 32.6,
         "label": "Marca: Real Betis 2025/26 cuentas anuales (10 Dec 2026), 2025/26",
         "period": "2025/26",
         "kind": "club",
         "markers": "",
         "href": "https://www.marca.com/futbol/betis/2026/12/10/betis-presentara-15-2-millones-perdidas-pese-elevar-facturacion-163-millones.html",
-        "linkLabel": "Filed accounts"
+        "linkLabel": "Filed accounts",
+        "note": "converted at period-end rate, 30 Jun 2026"
       }
-    ]
+    ],
+    "currencyNote": "Converted at period-end rate, 30 Jun 2026 (ECB 0.86178)."
   },
   "scr": {
     "pct": null,
@@ -106,12 +110,12 @@
     {
       "season": "2024/25",
       "label": "24/25",
-      "staffCostsM": 85.7
+      "staffCostsM": 87.9
     },
     {
       "season": "2025/26",
       "label": "25/26",
-      "staffCostsM": 95.2
+      "staffCostsM": 98.3
     }
   ],
   "wageTrendSource": {
@@ -123,12 +127,13 @@
     {
       "name": "Dani Ceballos",
       "pos": "MID",
-      "age": 29,
+      "age": 30,
       "end": 2029,
       "src": {
         "ss": 172
       },
-      "fee": null
+      "fee": null,
+      "dob": "1996-08-07"
     },
     {
       "name": "Cucho Hernández",
@@ -140,13 +145,18 @@
       },
       "fee": {
         "amount": 11.1,
-        "start": "2024-07-01",
+        "start": "2025-02-03",
         "end": "2030-06-30",
         "source": "ss_transfers",
         "contractSource": "ss_club",
         "extensions": [],
-        "detail": "Reported £11.1m transfer from Columbus Crew (2024/25 window, per Salary Sport transfers table). Start date approximated to 1 July of transfer season."
-      }
+        "detail": "Reported £11.1m transfer from Columbus Crew (2024/25 window, per Salary Sport transfers table). Start date approximated to 1 July of transfer season.",
+        "dealDateFx": {
+          "date": "2025-02-03",
+          "eur_gbp": 0.83136
+        }
+      },
+      "dob": "1999-04-20"
     },
     {
       "name": "Giovani Lo Celso",
@@ -156,17 +166,20 @@
       "src": {
         "ss": 100
       },
-      "fee": null
+      "fee": null,
+      "dob": "1996-04-09",
+      "endUnverified": true
     },
     {
       "name": "Fran García (Francisco García Torres)",
       "pos": "DEF",
-      "age": 26,
+      "age": 27,
       "end": 2030,
       "src": {
         "ss": 88
       },
-      "fee": null
+      "fee": null,
+      "dob": "1999-08-14"
     },
     {
       "name": "Isco",
@@ -176,7 +189,8 @@
       "src": {
         "ss": 45
       },
-      "fee": null
+      "fee": null,
+      "dob": "1992-04-21"
     },
     {
       "name": "Pablo Fornals",
@@ -186,7 +200,8 @@
       "src": {
         "ss": 42
       },
-      "fee": null
+      "fee": null,
+      "dob": "1996-02-22"
     },
     {
       "name": "Antony",
@@ -198,13 +213,18 @@
       },
       "fee": {
         "amount": 18.9,
-        "start": "2025-07-01",
+        "start": "2025-09-01",
         "end": "2030-06-30",
         "source": "ss_transfers",
         "contractSource": "ss_club",
         "extensions": [],
-        "detail": "Reported £18.9m transfer from Manchester United (2025/26 window, per Salary Sport transfers table). Start date approximated to 1 July of transfer season."
-      }
+        "detail": "Reported £18.9m transfer from Manchester United (2025/26 window, per Salary Sport transfers table). Start date approximated to 1 July of transfer season.",
+        "dealDateFx": {
+          "date": "2025-09-01",
+          "eur_gbp": 0.8662
+        }
+      },
+      "dob": "2000-02-24"
     },
     {
       "name": "Marc Bartra",
@@ -214,7 +234,8 @@
       "src": {
         "ss": 30
       },
-      "fee": null
+      "fee": null,
+      "dob": "1991-01-15"
     },
     {
       "name": "Álvaro Fidalgo",
@@ -224,37 +245,42 @@
       "src": {
         "ss": 27
       },
-      "fee": null
+      "fee": null,
+      "dob": "1997-04-09"
     },
     {
       "name": "Diego Llorente",
       "pos": "DEF",
-      "age": 32,
+      "age": 33,
       "end": 2028,
       "src": {
         "ss": 25
       },
-      "fee": null
+      "fee": null,
+      "dob": "1993-08-16"
     },
     {
       "name": "Marc Roca",
       "pos": "MID",
-      "age": 29,
+      "age": 30,
       "end": 2029,
       "src": {
         "ss": 24
       },
-      "fee": null
+      "fee": null,
+      "dob": "1996-11-26"
     },
     {
       "name": "Diego Conde",
       "pos": "GK",
-      "age": 27,
+      "age": 28,
       "end": 2029,
       "src": {
         "ss": 21
       },
-      "fee": null
+      "fee": null,
+      "dob": "1998-10-28",
+      "endUnverified": true
     },
     {
       "name": "Héctor Bellerín",
@@ -264,17 +290,20 @@
       "src": {
         "ss": 21
       },
-      "fee": null
+      "fee": null,
+      "dob": "1995-03-19",
+      "endUnverified": true
     },
     {
       "name": "Ez Abde",
       "pos": "ATT",
-      "age": 24,
+      "age": 25,
       "end": 2029,
       "src": {
         "ss": 21
       },
-      "fee": null
+      "fee": null,
+      "dob": "2001-12-17"
     },
     {
       "name": "Aitor Ruibal",
@@ -284,17 +313,19 @@
       "src": {
         "ss": 19
       },
-      "fee": null
+      "fee": null,
+      "dob": "1996-03-22"
     },
     {
       "name": "Álvaro Vallés",
       "pos": "GK",
-      "age": 28,
+      "age": 29,
       "end": 2030,
       "src": {
         "ss": 19
       },
-      "fee": null
+      "fee": null,
+      "dob": "1997-07-25"
     },
     {
       "name": "Natan",
@@ -304,7 +335,8 @@
       "src": {
         "ss": 18
       },
-      "fee": null
+      "fee": null,
+      "dob": "2001-02-06"
     },
     {
       "name": "Rodrigo Riquelme",
@@ -314,27 +346,30 @@
       "src": {
         "ss": 17
       },
-      "fee": null
+      "fee": null,
+      "dob": "2000-04-02"
     },
     {
       "name": "Júnior Firpo",
       "pos": "DEF",
-      "age": 29,
+      "age": 30,
       "end": 2028,
       "src": {
         "ss": 13
       },
-      "fee": null
+      "fee": null,
+      "dob": "1996-08-22"
     },
     {
       "name": "Facundo Bernal",
       "pos": "MID",
-      "age": 22,
+      "age": 23,
       "end": 2031,
       "src": {
         "ss": 9.3
       },
-      "fee": null
+      "fee": null,
+      "dob": "2003-08-21"
     },
     {
       "name": "Troy Parrott",
@@ -346,13 +381,18 @@
       },
       "fee": {
         "amount": 13.7,
-        "start": "2026-07-01",
+        "start": "2026-08-20",
         "end": "2031-06-30",
         "source": "ss_transfers",
         "contractSource": "ss_club",
         "extensions": [],
-        "detail": "Reported £13.7m transfer from AZ Alkmaar (2026/27 window, per Salary Sport transfers table). Start date approximated to 1 July of transfer season."
-      }
+        "detail": "Reported £13.7m transfer from AZ Alkmaar (2026/27 window, per Salary Sport transfers table). Start date approximated to 1 July of transfer season.",
+        "dealDateFx": {
+          "date": "2026-08-20",
+          "eur_gbp": 0.85725
+        }
+      },
+      "dob": "2002-02-04"
     },
     {
       "name": "Valentín Gómez",
@@ -362,7 +402,8 @@
       "src": {
         "ss": 7.5
       },
-      "fee": null
+      "fee": null,
+      "dob": "2003-06-26"
     },
     {
       "name": "Nelson Deossa",
@@ -374,33 +415,40 @@
       },
       "fee": {
         "amount": 10,
-        "start": "2025-07-01",
+        "start": "2025-08-04",
         "end": "2030-06-30",
         "source": "ss_transfers",
         "contractSource": "ss_club",
         "extensions": [],
-        "detail": "Reported £10m transfer from CF Monterrey (2025/26 window, per Salary Sport transfers table). Start date approximated to 1 July of transfer season."
-      }
+        "detail": "Reported £10m transfer from CF Monterrey (2025/26 window, per Salary Sport transfers table). Start date approximated to 1 July of transfer season.",
+        "dealDateFx": {
+          "date": "2025-08-04",
+          "eur_gbp": 0.8704
+        }
+      },
+      "dob": "2000-02-06"
     },
     {
       "name": "Iker Losada",
       "pos": "MID",
-      "age": 24,
+      "age": 25,
       "end": 2029,
       "src": {
         "ss": 4.1
       },
-      "fee": null
+      "fee": null,
+      "dob": "2001-08-01"
     },
     {
       "name": "Ángel Ortiz",
       "pos": "DEF",
-      "age": 21,
+      "age": 22,
       "end": 2029,
       "src": {
         "ss": 2
       },
-      "fee": null
+      "fee": null,
+      "dob": "2004-07-25"
     },
     {
       "name": "Manu González",

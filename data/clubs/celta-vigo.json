@@ -16,10 +16,10 @@
   "feeSources": {},
   "accounts": {
     "season": "2024/25",
-    "staffCostsGbp": 52029466,
-    "staffCostsDisplayM": 52,
-    "revenueGbp": 60859079,
-    "revenueDisplayM": 60.9,
+    "staffCostsGbp": 53340054,
+    "staffCostsDisplayM": 53.3,
+    "revenueGbp": 62392079,
+    "revenueDisplayM": 62.4,
     "wageRevenuePct": 85.5,
     "amortisationGbp": null,
     "amortisationDisplayM": null,
@@ -36,7 +36,7 @@
         "href": "https://www.laligaschedule.com/blog/la-liga-salary-caps-2026-27"
       }
     ],
-    "notes": "Original 2024/25 filed accounts in EUR: revenue €72.9m, staff costs €62.3m. Converted to GBP at ECB 30 Dec 2026 rate (1 EUR = £0.83448). 2026/27 LaLiga LCPD ceiling (Sep 2026): €88m (Primera).",
+    "notes": "Original 2024/25 filed accounts in EUR: revenue €72.9m, staff costs €62.3m. Converted at period-end rate, 30 Jun 2025. 2026/27 LaLiga LCPD ceiling (Sep 2026): €88m (Primera).",
     "entity": "Salary Sport: Celta Vigo finances and accounts (2024/25 filed accounts)",
     "period": "2024/25",
     "entityLabel": "Salary Sport: Celta Vigo finances and accounts (2024/25 filed accounts), 2024/25",
@@ -44,25 +44,28 @@
     "figures": [
       {
         "metric": "staffCosts",
-        "displayM": 52,
+        "displayM": 53.3,
         "label": "Salary Sport: Celta Vigo finances and accounts (2024/25 filed accounts), 2024/25",
         "period": "2024/25",
         "kind": "club",
         "markers": "",
         "href": "https://salarysport.com/football/la-liga/celta-vigo/finances/",
-        "linkLabel": "Filed accounts"
+        "linkLabel": "Filed accounts",
+        "note": "converted at period-end rate, 30 Jun 2025"
       },
       {
         "metric": "revenue",
-        "displayM": 60.9,
+        "displayM": 62.4,
         "label": "Salary Sport: Celta Vigo finances and accounts (2024/25 filed accounts), 2024/25",
         "period": "2024/25",
         "kind": "club",
         "markers": "",
         "href": "https://salarysport.com/football/la-liga/celta-vigo/finances/",
-        "linkLabel": "Filed accounts"
+        "linkLabel": "Filed accounts",
+        "note": "converted at period-end rate, 30 Jun 2025"
       }
-    ]
+    ],
+    "currencyNote": "Converted at period-end rate, 30 Jun 2025 (ECB 0.8555)."
   },
   "scr": {
     "pct": null,
@@ -83,7 +86,7 @@
     {
       "season": "2024/25",
       "label": "24/25",
-      "staffCostsM": 52
+      "staffCostsM": 53.3
     }
   ],
   "wageTrendSource": {
@@ -100,7 +103,8 @@
       "src": {
         "ss": 43
       },
-      "fee": null
+      "fee": null,
+      "dob": "1998-04-14"
     },
     {
       "name": "Ilaix Moriba",
@@ -110,27 +114,31 @@
       "src": {
         "ss": 34
       },
-      "fee": null
+      "fee": null,
+      "dob": "2003-01-19"
     },
     {
       "name": "Abdoulaye Faye",
       "pos": "DEF",
-      "age": 21,
+      "age": 22,
       "end": 2031,
       "src": {
         "ss": 28
       },
-      "fee": null
+      "fee": null,
+      "dob": "2004-09-22",
+      "endUnverified": true
     },
     {
       "name": "Javi Galán",
       "pos": "DEF",
-      "age": 31,
+      "age": 32,
       "end": 2028,
       "src": {
         "ss": 23
       },
-      "fee": null
+      "fee": null,
+      "dob": "1994-11-19"
     },
     {
       "name": "Carl Starfelt",
@@ -140,7 +148,8 @@
       "src": {
         "ss": 22
       },
-      "fee": null
+      "fee": null,
+      "dob": "1995-06-01"
     },
     {
       "name": "Ionut Radu",
@@ -150,7 +159,8 @@
       "src": {
         "ss": 19
       },
-      "fee": null
+      "fee": null,
+      "dob": "1997-05-28"
     },
     {
       "name": "Hugo Álvarez",
@@ -160,27 +170,31 @@
       "src": {
         "ss": 18
       },
-      "fee": null
+      "fee": null,
+      "dob": "2003-07-02"
     },
     {
       "name": "Marcos Alonso",
       "pos": "DEF",
-      "age": 35,
+      "age": 36,
       "end": 2028,
       "src": {
         "ss": 17
       },
-      "fee": null
+      "fee": null,
+      "dob": "1990-12-28"
     },
     {
       "name": "Iago Aspas",
       "pos": "MID",
-      "age": 38,
+      "age": 39,
       "end": 2029,
       "src": {
         "ss": 15
       },
-      "fee": null
+      "fee": null,
+      "dob": "1987-08-01",
+      "endUnverified": true
     },
     {
       "name": "Iván Villar",
@@ -190,7 +204,8 @@
       "src": {
         "ss": 15
       },
-      "fee": null
+      "fee": null,
+      "dob": "1997-07-09"
     },
     {
       "name": "Borja Iglesias",
@@ -200,7 +215,9 @@
       "src": {
         "ss": 14
       },
-      "fee": null
+      "fee": null,
+      "dob": "1993-01-17",
+      "endUnverified": true
     },
     {
       "name": "Aleix Febas",
@@ -210,7 +227,8 @@
       "src": {
         "ss": 13
       },
-      "fee": null
+      "fee": null,
+      "dob": "1996-02-02"
     },
     {
       "name": "Couhaib Driouech",
@@ -220,27 +238,30 @@
       "src": {
         "ss": 13
       },
-      "fee": null
+      "fee": null,
+      "dob": "2002-04-17"
     },
     {
       "name": "Sebastián Cáceres",
       "pos": "DEF",
-      "age": 26,
+      "age": 27,
       "end": 2030,
       "src": {
         "ss": 11
       },
-      "fee": null
+      "fee": null,
+      "dob": "1999-08-18"
     },
     {
       "name": "Sergio Carreira",
       "pos": "DEF",
-      "age": 25,
+      "age": 26,
       "end": 2029,
       "src": {
         "ss": 8.6
       },
-      "fee": null
+      "fee": null,
+      "dob": "2000-10-13"
     },
     {
       "name": "Javi Rodríguez",
@@ -250,7 +271,8 @@
       "src": {
         "ss": 7.1
       },
-      "fee": null
+      "fee": null,
+      "dob": "2003-06-27"
     },
     {
       "name": "Ferran Jutglà",
@@ -260,7 +282,8 @@
       "src": {
         "ss": 3.3
       },
-      "fee": null
+      "fee": null,
+      "dob": "1999-02-01"
     },
     {
       "name": "Javi Rueda",
@@ -270,7 +293,8 @@
       "src": {
         "ss": 3.1
       },
-      "fee": null
+      "fee": null,
+      "dob": "2002-05-08"
     },
     {
       "name": "Álvaro Núñez",
@@ -280,17 +304,19 @@
       "src": {
         "ss": 3
       },
-      "fee": null
+      "fee": null,
+      "dob": "2000-07-07"
     },
     {
       "name": "Miguel Román",
       "pos": "MID",
-      "age": 23,
+      "age": 24,
       "end": 2028,
       "src": {
         "ss": 2.9
       },
-      "fee": null
+      "fee": null,
+      "dob": "2002-12-26"
     },
     {
       "name": "Williot Swedberg",
@@ -300,7 +326,8 @@
       "src": {
         "ss": 2.4
       },
-      "fee": null
+      "fee": null,
+      "dob": "2004-02-01"
     },
     {
       "name": "Yoel Lago",
@@ -310,7 +337,8 @@
       "src": {
         "ss": 2.3
       },
-      "fee": null
+      "fee": null,
+      "dob": "2004-03-25"
     },
     {
       "name": "Hugo González",
@@ -320,7 +348,8 @@
       "src": {
         "ss": 2.2
       },
-      "fee": null
+      "fee": null,
+      "dob": "2003-02-07"
     },
     {
       "name": "Jones El-Abdellaoui",
@@ -330,7 +359,8 @@
       "src": {
         "ss": 2.1
       },
-      "fee": null
+      "fee": null,
+      "dob": "2006-01-12"
     },
     {
       "name": "Pablo Durán",
@@ -340,7 +370,8 @@
       "src": {
         "ss": 0.6
       },
-      "fee": null
+      "fee": null,
+      "dob": "2001-05-25"
     }
   ]
 }

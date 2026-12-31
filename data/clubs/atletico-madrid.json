@@ -118,25 +118,31 @@
       "src": {
         "ss": 344
       },
-      "fee": null
+      "fee": null,
+      "dob": "1993-01-07"
     },
     {
       "name": "Ademola Lookman",
       "pos": "MID",
-      "age": 28,
+      "age": 29,
       "end": 2030,
       "src": {
         "ss": 206
       },
       "fee": {
         "amount": 30,
-        "start": "2025-07-01",
+        "start": "2026-02-02",
         "end": "2030-06-30",
         "source": "ss_transfers",
         "contractSource": "ss_club",
         "extensions": [],
-        "detail": "Reported £30m transfer from Atalanta (2025/26 window, per Salary Sport transfers table). Start date approximated to 1 July of transfer season."
-      }
+        "detail": "Reported £30m transfer from Atalanta (2025/26 window, per Salary Sport transfers table). Start date approximated to 1 July of transfer season.",
+        "dealDateFx": {
+          "date": "2026-02-02",
+          "eur_gbp": 0.8658
+        }
+      },
+      "dob": "1997-10-20"
     },
     {
       "name": "Cristian Romero",
@@ -148,23 +154,29 @@
       },
       "fee": {
         "amount": 28.3,
-        "start": "2026-07-01",
+        "start": "2026-08-15",
         "end": "2031-06-30",
         "source": "ss_transfers",
         "contractSource": "ss_club",
         "extensions": [],
-        "detail": "Reported £28.3m transfer from Tottenham Hotspur (2026/27 window, per Salary Sport transfers table). Start date approximated to 1 July of transfer season."
-      }
+        "detail": "Reported £28.3m transfer from Tottenham Hotspur (2026/27 window, per Salary Sport transfers table). Start date approximated to 1 July of transfer season.",
+        "dealDateFx": {
+          "date": "2026-08-14",
+          "eur_gbp": 0.8545
+        }
+      },
+      "dob": "1998-04-27"
     },
     {
       "name": "Álex Grimaldo",
       "pos": "DEF",
-      "age": 30,
+      "age": 31,
       "end": 2030,
       "src": {
         "ss": 198
       },
-      "fee": null
+      "fee": null,
+      "dob": "1995-09-20"
     },
     {
       "name": "Jonathan David",
@@ -174,7 +186,9 @@
       "src": {
         "ss": 184
       },
-      "fee": null
+      "fee": null,
+      "dob": "2000-01-14",
+      "endUnverified": true
     },
     {
       "name": "Marcos Llorente",
@@ -184,7 +198,8 @@
       "src": {
         "ss": 137
       },
-      "fee": null
+      "fee": null,
+      "dob": "1995-01-30"
     },
     {
       "name": "Morten Hjulmand",
@@ -196,13 +211,18 @@
       },
       "fee": {
         "amount": 34.3,
-        "start": "2026-07-01",
+        "start": "2026-07-11",
         "end": "2031-06-30",
         "source": "ss_transfers",
         "contractSource": "ss_club",
         "extensions": [],
-        "detail": "Reported £34.3m transfer from Sporting Clube de Portugal (2026/27 window, per Salary Sport transfers table). Start date approximated to 1 July of transfer season."
-      }
+        "detail": "Reported £34.3m transfer from Sporting Clube de Portugal (2026/27 window, per Salary Sport transfers table). Start date approximated to 1 July of transfer season.",
+        "dealDateFx": {
+          "date": "2026-07-10",
+          "eur_gbp": 0.85155
+        }
+      },
+      "dob": "1999-06-25"
     },
     {
       "name": "Julián Álvarez",
@@ -214,49 +234,64 @@
       },
       "fee": {
         "amount": 64.3,
-        "start": "2024-07-01",
+        "start": "2024-08-12",
         "end": "2030-06-30",
         "source": "ss_transfers",
         "contractSource": "ss_club",
         "extensions": [],
-        "detail": "Reported £64.3m transfer from Manchester City (2024/25 window, per Salary Sport transfers table). Start date approximated to 1 July of transfer season."
-      }
+        "detail": "Reported £64.3m transfer from Manchester City (2024/25 window, per Salary Sport transfers table). Start date approximated to 1 July of transfer season.",
+        "dealDateFx": {
+          "date": "2024-08-12",
+          "eur_gbp": 0.85554
+        }
+      },
+      "dob": "2000-01-31"
     },
     {
       "name": "Alexander Sørloth",
       "pos": "ATT",
-      "age": 30,
+      "age": 31,
       "end": 2028,
       "src": {
         "ss": 112
       },
       "fee": {
         "amount": 27.4,
-        "start": "2024-07-01",
+        "start": "2024-08-03",
         "end": "2028-06-30",
         "source": "ss_transfers",
         "contractSource": "ss_club",
         "extensions": [],
-        "detail": "Reported £27.4m transfer from Villarreal (2024/25 window, per Salary Sport transfers table). Start date approximated to 1 July of transfer season."
-      }
+        "detail": "Reported £27.4m transfer from Villarreal (2024/25 window, per Salary Sport transfers table). Start date approximated to 1 July of transfer season.",
+        "dealDateFx": {
+          "date": "2024-08-02",
+          "eur_gbp": 0.85
+        }
+      },
+      "dob": "1995-12-05"
     },
     {
       "name": "Dávid Hancko",
       "pos": "DEF",
-      "age": 28,
+      "age": 29,
       "end": 2030,
       "src": {
         "ss": 110
       },
       "fee": {
         "amount": 22.3,
-        "start": "2025-07-01",
+        "start": "2025-07-24",
         "end": "2030-06-30",
         "source": "ss_transfers",
         "contractSource": "ss_club",
         "extensions": [],
-        "detail": "Reported £22.3m transfer from Feyenoord Rotterdam (2025/26 window, per Salary Sport transfers table). Start date approximated to 1 July of transfer season."
-      }
+        "detail": "Reported £22.3m transfer from Feyenoord Rotterdam (2025/26 window, per Salary Sport transfers table). Start date approximated to 1 July of transfer season.",
+        "dealDateFx": {
+          "date": "2025-07-24",
+          "eur_gbp": 0.8675
+        }
+      },
+      "dob": "1997-12-13"
     },
     {
       "name": "Koke",
@@ -266,7 +301,8 @@
       "src": {
         "ss": 110
       },
-      "fee": null
+      "fee": null,
+      "dob": "1992-01-08"
     },
     {
       "name": "Kang-In Lee",
@@ -277,14 +313,20 @@
         "ss": 107
       },
       "fee": {
-        "amount": 34.3,
-        "start": "2026-07-01",
+        "amount": 30.0,
+        "start": "2026-07-25",
         "end": "2031-06-30",
         "source": "ss_transfers",
         "contractSource": "ss_club",
         "extensions": [],
-        "detail": "Reported £34.3m transfer from Paris Saint-Germain (2026/27 window, per Salary Sport transfers table). Start date approximated to 1 July of transfer season."
-      }
+        "detail": "Reported £34.3m transfer from Paris Saint-Germain (2026/27 window, per Salary Sport transfers table). Start date approximated to 1 July of transfer season. Initial fee, excluding add-ons.",
+        "dealDateFx": {
+          "date": "2026-07-24",
+          "eur_gbp": 0.85388
+        },
+        "feeLabel": "initial"
+      },
+      "dob": "2001-02-19"
     },
     {
       "name": "Pablo Barrios",
@@ -294,63 +336,76 @@
       "src": {
         "ss": 103
       },
-      "fee": null
+      "fee": null,
+      "dob": "2003-06-15"
     },
     {
       "name": "Robin Le Normand",
       "pos": "DEF",
-      "age": 29,
+      "age": 30,
       "end": 2029,
       "src": {
         "ss": 103
       },
       "fee": {
         "amount": 29.6,
-        "start": "2024-07-01",
+        "start": "2024-07-27",
         "end": "2029-06-30",
         "source": "ss_transfers",
         "contractSource": "ss_club",
         "extensions": [],
-        "detail": "Reported £29.6m transfer from Real Sociedad (2024/25 window, per Salary Sport transfers table). Start date approximated to 1 July of transfer season."
-      }
+        "detail": "Reported £29.6m transfer from Real Sociedad (2024/25 window, per Salary Sport transfers table). Start date approximated to 1 July of transfer season.",
+        "dealDateFx": {
+          "date": "2024-07-26",
+          "eur_gbp": 0.84378
+        }
+      },
+      "dob": "1996-11-11"
     },
     {
       "name": "Álex Baena",
       "pos": "MID",
-      "age": 24,
+      "age": 25,
       "end": 2030,
       "src": {
         "ss": 73
       },
       "fee": {
         "amount": 36,
-        "start": "2025-07-01",
+        "start": "2025-07-02",
         "end": "2030-06-30",
         "source": "ss_transfers",
         "contractSource": "ss_club",
         "extensions": [],
-        "detail": "Reported £36m transfer from Villarreal (2025/26 window, per Salary Sport transfers table). Start date approximated to 1 July of transfer season."
-      }
+        "detail": "Reported £36m transfer from Villarreal (2025/26 window, per Salary Sport transfers table). Start date approximated to 1 July of transfer season.",
+        "dealDateFx": {
+          "date": "2025-07-02",
+          "eur_gbp": 0.8605
+        }
+      },
+      "dob": "2001-07-20"
     },
     {
       "name": "Johnny",
       "pos": "MID",
-      "age": 24,
+      "age": 25,
       "end": 2030,
       "src": {
         "ss": 69
       },
-      "fee": null
+      "fee": null,
+      "dob": "2001-09-20"
     },
     {
       "name": "Giuliano Simeone",
       "pos": "DEF",
-      "age": 23,
+      "age": 24,
       "end": 2030,
       "src": {
         "ss": 63
       },
-      "fee": null
+      "fee": null,
+      "dob": "2002-12-18"
     },
     {
       "name": "Juan Musso",
@@ -360,7 +415,8 @@
       "src": {
         "ss": 55
       },
-      "fee": null
+      "fee": null,
+      "dob": "1994-05-06"
     },
     {
       "name": "Marc Pubill",
@@ -372,13 +428,19 @@
       },
       "fee": {
         "amount": 13.7,
-        "start": "2025-07-01",
+        "start": "2025-07-23",
         "end": "2031-06-30",
         "source": "ss_transfers",
         "contractSource": "ss_club",
         "extensions": [],
-        "detail": "Reported £13.7m transfer from Almería (2025/26 window, per Salary Sport transfers table). Start date approximated to 1 July of transfer season."
-      }
+        "detail": "Reported £13.7m transfer from Almería (2025/26 window, per Salary Sport transfers table). Start date approximated to 1 July of transfer season.",
+        "dealDateFx": {
+          "date": "2025-07-23",
+          "eur_gbp": 0.8665
+        }
+      },
+      "dob": "2003-06-20",
+      "endUnverified": true
     },
     {
       "name": "Rodrigo Mendoza",
@@ -390,23 +452,29 @@
       },
       "fee": {
         "amount": 13.7,
-        "start": "2025-07-01",
+        "start": "2026-02-02",
         "end": "2031-06-30",
         "source": "ss_transfers",
         "contractSource": "ss_club",
         "extensions": [],
-        "detail": "Reported £13.7m transfer from Elche (2025/26 window, per Salary Sport transfers table). Start date approximated to 1 July of transfer season."
-      }
+        "detail": "Reported £13.7m transfer from Elche (2025/26 window, per Salary Sport transfers table). Start date approximated to 1 July of transfer season.",
+        "dealDateFx": {
+          "date": "2026-02-02",
+          "eur_gbp": 0.8658
+        }
+      },
+      "dob": "2005-03-15"
     },
     {
       "name": "Obed Vargas",
       "pos": "MID",
-      "age": 20,
+      "age": 21,
       "end": 2030,
       "src": {
         "ss": 12
       },
-      "fee": null
+      "fee": null,
+      "dob": "2005-08-05"
     },
     {
       "name": "Salvi Esquivel",
@@ -415,7 +483,8 @@
       "end": 2029,
       "src": {},
       "fee": null,
-      "note": "No weekly wage published on Salary Sport as of 30 Dec 2026."
+      "note": "No weekly wage published on Salary Sport as of 30 Dec 2026.",
+      "dob": "2005-09-30"
     },
     {
       "name": "Dani Martínez",
@@ -424,16 +493,18 @@
       "end": 2030,
       "src": {},
       "fee": null,
-      "note": "No weekly wage published on Salary Sport as of 30 Dec 2026."
+      "note": "No weekly wage published on Salary Sport as of 30 Dec 2026.",
+      "dob": "2004-05-05"
     },
     {
       "name": "Arnau Ortiz",
       "pos": "MID",
-      "age": 24,
+      "age": 25,
       "end": 2028,
       "src": {},
       "fee": null,
-      "note": "No weekly wage published on Salary Sport as of 30 Dec 2026."
+      "note": "No weekly wage published on Salary Sport as of 30 Dec 2026.",
+      "dob": "2001-10-29"
     }
   ]
 }

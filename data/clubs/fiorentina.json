@@ -22,16 +22,16 @@
   "feeSources": {},
   "accounts": {
     "season": "2025/26",
-    "staffCostsGbp": 109319500,
-    "staffCostsDisplayM": 109.3,
-    "revenueGbp": 115578250,
-    "revenueDisplayM": 115.6,
+    "staffCostsGbp": 112895886,
+    "staffCostsDisplayM": 112.9,
+    "revenueGbp": 119359391,
+    "revenueDisplayM": 119.4,
     "wageRevenuePct": 94.6,
     "amortisationGbp": null,
     "amortisationDisplayM": null,
     "squadBookValueGbp": null,
     "squadBookValueDisplayM": null,
-    "priorStaffCostsDisplayM": 79,
+    "priorStaffCostsDisplayM": 81.0,
     "sources": [
       {
         "label": "FirenzeToday: Fiorentina accounts to 30 June 2026",
@@ -42,7 +42,7 @@
         "href": "https://www.calcioefinanza.it/2026/11/12/fiorentina-bilancio-2026-ricavi-costi-perdita/"
       }
     ],
-    "note": "Filed bilancio to 30 Jun 2026: total revenue €138.5m (prior €134.7m), total staff costs ~€131.0m (prior €94.7m), net loss €136.41m. Player amortisation rose ~€16.5m YoY (exact total not stated in accessible excerpt). Converted at 1 EUR = £0.8345. Calcio e Finanza 2026/27 estimated gross player wage bill: €60.87m.",
+    "note": "Filed bilancio to 30 Jun 2026: total revenue €138.5m (prior €134.7m), total staff costs ~€131.0m (prior €94.7m), net loss €136.41m. Player amortisation rose ~€16.5m YoY (exact total not stated in accessible excerpt). Converted at period-end rate, 30 Jun 2026. Calcio e Finanza 2026/27 estimated gross player wage bill: €60.87m.",
     "entity": "FirenzeToday: Fiorentina accounts to 30 June 2026",
     "period": "2025/26",
     "entityLabel": "FirenzeToday: Fiorentina accounts to 30 June 2026, 2025/26",
@@ -50,25 +50,28 @@
     "figures": [
       {
         "metric": "staffCosts",
-        "displayM": 109.3,
+        "displayM": 112.9,
         "label": "FirenzeToday: Fiorentina accounts to 30 June 2026, 2025/26",
         "period": "2025/26",
         "kind": "club",
         "markers": "",
         "href": "https://www.firenzetoday.it/sport/calcio/fiorentina-bilancio-in-rosso-per-136-milioni-tutti-i-numeri-e-quanto-e-costato-il-mercato-estivo.html",
-        "linkLabel": "Filed accounts"
+        "linkLabel": "Filed accounts",
+        "note": "converted at period-end rate, 30 Jun 2026"
       },
       {
         "metric": "revenue",
-        "displayM": 115.6,
+        "displayM": 119.4,
         "label": "FirenzeToday: Fiorentina accounts to 30 June 2026, 2025/26",
         "period": "2025/26",
         "kind": "club",
         "markers": "",
         "href": "https://www.firenzetoday.it/sport/calcio/fiorentina-bilancio-in-rosso-per-136-milioni-tutti-i-numeri-e-quanto-e-costato-il-mercato-estivo.html",
-        "linkLabel": "Filed accounts"
+        "linkLabel": "Filed accounts",
+        "note": "converted at period-end rate, 30 Jun 2026"
       }
-    ]
+    ],
+    "currencyNote": "Converted at period-end rate, 30 Jun 2026 (ECB 0.86178)."
   },
   "scr": {
     "pct": null,
@@ -83,12 +86,12 @@
     {
       "season": "2024/25",
       "label": "24/25",
-      "staffCostsM": 79
+      "staffCostsM": 81.0
     },
     {
       "season": "2025/26",
       "label": "25/26",
-      "staffCostsM": 109.3
+      "staffCostsM": 112.9
     }
   ],
   "wageTrendSource": {

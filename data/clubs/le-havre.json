@@ -22,17 +22,17 @@
   "feeSources": {},
   "accounts": {
     "season": "2024/25",
-    "staffCostsGbp": 25510054,
-    "staffCostsDisplayM": 25.5,
-    "revenueGbp": 27084717,
-    "revenueDisplayM": 27.1,
+    "staffCostsGbp": 26152635,
+    "staffCostsDisplayM": 26.2,
+    "revenueGbp": 27766963,
+    "revenueDisplayM": 27.8,
     "wageRevenuePct": 94.2,
-    "amortisationGbp": 1314306,
+    "amortisationGbp": 1347413,
     "amortisationDisplayM": 1.3,
     "squadBookValueGbp": null,
     "squadBookValueDisplayM": null,
     "priorStaffCostsDisplayM": 25.8,
-    "currencyNote": "Filed in EUR with DNCG (2024/25: revenue €32.5m, staff costs €30.6m, player amortisation €1.6m). Converted to GBP at the ECB 30 Dec 2026 reference rate (1 EUR = 0.83448 GBP).",
+    "currencyNote": "Converted at period-end rate, 30 Jun 2025 (ECB 0.8555).",
     "sources": [
       {
         "label": "Salary Sport: Le Havre finances (from DNCG annual filings)",
@@ -50,23 +50,25 @@
     "figures": [
       {
         "metric": "staffCosts",
-        "displayM": 25.5,
+        "displayM": 26.1,
         "label": "Salary Sport: Le Havre finances (from DNCG annual filings), 2024/25",
         "period": "2024/25",
         "kind": "club",
         "markers": "",
         "href": "https://salarysport.com/football/ligue-1/le-havre/finances/",
-        "linkLabel": "Filed accounts"
+        "linkLabel": "Filed accounts",
+        "note": "converted at period-end rate, 30 Jun 2025"
       },
       {
         "metric": "revenue",
-        "displayM": 27.1,
+        "displayM": 27.8,
         "label": "Salary Sport: Le Havre finances (from DNCG annual filings), 2024/25",
         "period": "2024/25",
         "kind": "club",
         "markers": "",
         "href": "https://salarysport.com/football/ligue-1/le-havre/finances/",
-        "linkLabel": "Filed accounts"
+        "linkLabel": "Filed accounts",
+        "note": "converted at period-end rate, 30 Jun 2025"
       },
       {
         "metric": "amortisation",
@@ -76,7 +78,8 @@
         "kind": "club",
         "markers": "",
         "href": "https://salarysport.com/football/ligue-1/le-havre/finances/",
-        "linkLabel": "Filed accounts"
+        "linkLabel": "Filed accounts",
+        "note": "converted at period-end rate, 30 Jun 2025"
       }
     ]
   },
@@ -113,7 +116,7 @@
     {
       "season": "2024/25",
       "label": "24/25",
-      "staffCostsM": 25.5
+      "staffCostsM": 26.1
     }
   ],
   "wageTrendSource": {

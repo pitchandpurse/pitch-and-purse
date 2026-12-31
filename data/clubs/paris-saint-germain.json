@@ -27,17 +27,17 @@
   },
   "accounts": {
     "season": "2024/25",
-    "staffCostsGbp": 446434283,
-    "staffCostsDisplayM": 446.4,
-    "revenueGbp": 698468939,
-    "revenueDisplayM": 698.5,
+    "staffCostsGbp": 457679668,
+    "staffCostsDisplayM": 457.7,
+    "revenueGbp": 716062910,
+    "revenueDisplayM": 716.1,
     "wageRevenuePct": 63.9,
-    "amortisationGbp": 133440862,
-    "amortisationDisplayM": 133.4,
+    "amortisationGbp": 136802149,
+    "amortisationDisplayM": 136.8,
     "squadBookValueGbp": null,
     "squadBookValueDisplayM": null,
     "priorStaffCostsDisplayM": 549.6,
-    "currencyNote": "Filed in EUR with DNCG (2024/25: revenue €837.0m, staff costs €535.0m, player amortisation €159.9m). Converted to GBP at the ECB 30 Dec 2026 reference rate (1 EUR = 0.83448 GBP).",
+    "currencyNote": "Converted at period-end rate, 30 Jun 2025 (ECB 0.8555).",
     "sources": [
       {
         "label": "Salary Sport: Paris Saint-Germain finances (from DNCG annual filings)",
@@ -55,33 +55,36 @@
     "figures": [
       {
         "metric": "staffCosts",
-        "displayM": 446.4,
+        "displayM": 457.6,
         "label": "Salary Sport: Paris Saint-Germain finances (from DNCG annual filings), 2024/25",
         "period": "2024/25",
         "kind": "club",
         "markers": "",
         "href": "https://salarysport.com/football/ligue-1/paris-saint-germain/finances/",
-        "linkLabel": "Filed accounts"
+        "linkLabel": "Filed accounts",
+        "note": "converted at period-end rate, 30 Jun 2025"
       },
       {
         "metric": "revenue",
-        "displayM": 698.5,
+        "displayM": 716.1,
         "label": "Salary Sport: Paris Saint-Germain finances (from DNCG annual filings), 2024/25",
         "period": "2024/25",
         "kind": "club",
         "markers": "",
         "href": "https://salarysport.com/football/ligue-1/paris-saint-germain/finances/",
-        "linkLabel": "Filed accounts"
+        "linkLabel": "Filed accounts",
+        "note": "converted at period-end rate, 30 Jun 2025"
       },
       {
         "metric": "amortisation",
-        "displayM": 133.4,
+        "displayM": 136.8,
         "label": "Salary Sport: Paris Saint-Germain finances (from DNCG annual filings), 2024/25",
         "period": "2024/25",
         "kind": "club",
         "markers": "",
         "href": "https://salarysport.com/football/ligue-1/paris-saint-germain/finances/",
-        "linkLabel": "Filed accounts"
+        "linkLabel": "Filed accounts",
+        "note": "converted at period-end rate, 30 Jun 2025"
       }
     ]
   },
@@ -118,7 +121,7 @@
     {
       "season": "2024/25",
       "label": "24/25",
-      "staffCostsM": 446.4
+      "staffCostsM": 457.6
     }
   ],
   "wageTrendSource": {
@@ -137,7 +140,10 @@
         "ss": 300,
         "cap": 302
       },
-      "fee": null
+      "fee": null,
+      "dob": "1997-05-15",
+      "wageBasis": "L'Équipe gross monthly",
+      "wageMarker": "none"
     },
     {
       "name": "Khvicha Kvaratskhelia",
@@ -156,7 +162,13 @@
         "contractSource": "salary_sport",
         "extensions": [],
         "detail": "Signed from Napoli (2024/25 window) for £68.6m per Salary Sport transfers table."
-      }
+      },
+      "dob": "2001-02-12",
+      "wageRange": {
+        "low": 180.9,
+        "high": 272
+      },
+      "wageBasis": "L'Équipe gross monthly"
     },
     {
       "name": "Ferran Torres",
@@ -168,24 +180,32 @@
       },
       "fee": {
         "amount": 41.6,
-        "start": "2026-07-01",
+        "start": "2026-08-15",
         "end": "2031-06-30",
         "source": "ss_l1_tr",
         "contractSource": "salary_sport",
         "extensions": [],
-        "detail": "Signed from Barcelona (2026/27 window) for £41.6m per Salary Sport transfers table."
-      }
+        "detail": "Signed from Barcelona (2026/27 window) for £41.6m per Salary Sport transfers table.",
+        "dealDateFx": {
+          "date": "2026-08-14",
+          "eur_gbp": 0.8545
+        }
+      },
+      "dob": "2000-02-29"
     },
     {
       "name": "Achraf Hakimi",
       "pos": "DEF",
-      "age": 27,
+      "age": 28,
       "end": 2029,
       "src": {
         "ss": 225,
         "cap": 226
       },
-      "fee": null
+      "fee": null,
+      "dob": "1998-11-04",
+      "wageBasis": "L'Équipe gross monthly",
+      "wageMarker": "none"
     },
     {
       "name": "Marquinhos",
@@ -196,7 +216,10 @@
         "ss": 222,
         "cap": 223
       },
-      "fee": null
+      "fee": null,
+      "dob": "1994-05-14",
+      "wageBasis": "L'Équipe gross monthly",
+      "wageMarker": "none"
     },
     {
       "name": "Lucas Hernández",
@@ -207,7 +230,10 @@
         "ss": 219,
         "cap": 220
       },
-      "fee": null
+      "fee": null,
+      "dob": "1996-02-14",
+      "wageBasis": "L'Équipe gross monthly",
+      "wageMarker": "none"
     },
     {
       "name": "Vitinha",
@@ -218,7 +244,10 @@
         "ss": 195,
         "cap": 196
       },
-      "fee": null
+      "fee": null,
+      "dob": "2000-02-13",
+      "wageBasis": "L'Équipe gross monthly",
+      "wageMarker": "none"
     },
     {
       "name": "Warren Zaïre-Emery",
@@ -229,7 +258,10 @@
         "ss": 189,
         "cap": 190
       },
-      "fee": null
+      "fee": null,
+      "dob": "2006-03-08",
+      "wageBasis": "L'Équipe gross monthly",
+      "wageMarker": "none"
     },
     {
       "name": "Nuno Mendes",
@@ -240,7 +272,13 @@
         "ss": 180,
         "cap": 181
       },
-      "fee": null
+      "fee": null,
+      "dob": "2002-06-19",
+      "wageRange": {
+        "low": 160.8,
+        "high": 181
+      },
+      "wageBasis": "L'Équipe gross monthly"
     },
     {
       "name": "Fabián",
@@ -250,12 +288,13 @@
       "src": {
         "ss": 150
       },
-      "fee": null
+      "fee": null,
+      "dob": "1996-04-03"
     },
     {
       "name": "Willian Pacho",
       "pos": "DEF",
-      "age": 24,
+      "age": 25,
       "end": 2031,
       "src": {
         "ss": 150,
@@ -269,12 +308,15 @@
         "contractSource": "salary_sport",
         "extensions": [],
         "detail": "Signed from Eintracht Frankfurt (2024/25 window) for £34.3m per Salary Sport transfers table."
-      }
+      },
+      "dob": "2001-10-16",
+      "wageBasis": "L'Équipe gross monthly",
+      "wageMarker": "none"
     },
     {
       "name": "João Neves",
       "pos": "MID",
-      "age": 21,
+      "age": 22,
       "end": 2031,
       "src": {
         "ss": 150,
@@ -288,17 +330,19 @@
         "contractSource": "salary_sport",
         "extensions": [],
         "detail": "Signed from Sport Lisboa e Benfica (2024/25 window) for £56.5m per Salary Sport transfers table."
-      }
+      },
+      "dob": "2004-09-27"
     },
     {
       "name": "Lucas Digne",
       "pos": "DEF",
-      "age": 32,
+      "age": 33,
       "end": 2029,
       "src": {
         "ss": 120
       },
-      "fee": null
+      "fee": null,
+      "dob": "1993-07-20"
     },
     {
       "name": "Désiré Doué",
@@ -317,12 +361,13 @@
         "contractSource": "salary_sport",
         "extensions": [],
         "detail": "Signed from Stade Rennais FC (2024/25 window) for £42.9m per Salary Sport transfers table."
-      }
+      },
+      "dob": "2005-06-03"
     },
     {
       "name": "Lucas Chevalier",
       "pos": "GK",
-      "age": 24,
+      "age": 25,
       "end": 2030,
       "src": {
         "ss": 105,
@@ -336,27 +381,30 @@
         "contractSource": "salary_sport",
         "extensions": [],
         "detail": "Signed from LOSC Lille (2025/26 window) for £34.3m per Salary Sport transfers table."
-      }
+      },
+      "dob": "2001-11-06"
     },
     {
       "name": "Illia Zabarnyi",
       "pos": "DEF",
-      "age": 23,
+      "age": 24,
       "end": 2030,
       "src": {
         "ss": 91
       },
-      "fee": null
+      "fee": null,
+      "dob": "2002-09-01"
     },
     {
       "name": "Beraldo (Lucas Lopes Beraldo)",
       "pos": "DEF",
-      "age": 22,
+      "age": 23,
       "end": 2031,
       "src": {
         "ss": 72
       },
-      "fee": null
+      "fee": null,
+      "dob": "2003-11-24"
     },
     {
       "name": "Matvey Safonov",
@@ -375,7 +423,8 @@
         "contractSource": "salary_sport",
         "extensions": [],
         "detail": "Signed from FC Krasnodar (2024/25 window) for £17.1m per Salary Sport transfers table."
-      }
+      },
+      "dob": "1999-02-25"
     },
     {
       "name": "Senny Mayulu",
@@ -386,7 +435,8 @@
         "ss": 34,
         "cap": 36
       },
-      "fee": null
+      "fee": null,
+      "dob": "2006-05-17"
     },
     {
       "name": "Dro",
@@ -396,18 +446,20 @@
       "src": {
         "ss": 32
       },
-      "fee": null
+      "fee": null,
+      "dob": "2008-01-12"
     },
     {
       "name": "Quentin Ndjantou",
       "pos": "ATT",
-      "age": 18,
+      "age": 19,
       "end": 2028,
       "src": {
         "ss": 22,
         "cap": 24
       },
-      "fee": null
+      "fee": null,
+      "dob": "2007-07-23"
     },
     {
       "name": "Maghnes Akliouche",
@@ -419,13 +471,18 @@
       },
       "fee": {
         "amount": 42.9,
-        "start": "2026-07-01",
+        "start": "2026-08-06",
         "end": "2031-06-30",
         "source": "ss_l1_tr",
         "contractSource": "salary_sport",
         "extensions": [],
-        "detail": "Signed from AS Monaco (2026/27 window) for £42.9m per Salary Sport transfers table."
-      }
+        "detail": "Signed from AS Monaco (2026/27 window) for £42.9m per Salary Sport transfers table.",
+        "dealDateFx": {
+          "date": "2026-08-06",
+          "eur_gbp": 0.85705
+        }
+      },
+      "dob": "2002-02-25"
     },
     {
       "name": "Mika Godts",
@@ -437,13 +494,18 @@
       },
       "fee": {
         "amount": 38.6,
-        "start": "2026-07-01",
+        "start": "2026-08-15",
         "end": "2031-06-30",
         "source": "ss_l1_tr",
         "contractSource": "salary_sport",
         "extensions": [],
-        "detail": "Signed from AFC Ajax (2026/27 window) for £38.6m per Salary Sport transfers table."
-      }
+        "detail": "Signed from AFC Ajax (2026/27 window) for £38.6m per Salary Sport transfers table.",
+        "dealDateFx": {
+          "date": "2026-08-14",
+          "eur_gbp": 0.8545
+        }
+      },
+      "dob": "2005-06-07"
     },
     {
       "name": "Yoram Zague",
@@ -453,7 +515,9 @@
       "src": {
         "ss": 14
       },
-      "fee": null
+      "fee": null,
+      "loanClub": "Pafos",
+      "loanUntil": "2027-06-30"
     }
   ]
 }

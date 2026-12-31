@@ -135,7 +135,8 @@
         "ss": 57,
         "cap": 122
       },
-      "fee": null
+      "fee": null,
+      "dob": "1994-01-19"
     },
     {
       "name": "Vincenzo Grifo",
@@ -146,7 +147,8 @@
         "ss": 46,
         "cap": 15.3
       },
-      "fee": null
+      "fee": null,
+      "dob": "1993-04-07"
     },
     {
       "name": "Philipp Lienhart",
@@ -157,18 +159,20 @@
         "ss": 45,
         "cap": 11
       },
-      "fee": null
+      "fee": null,
+      "dob": "1996-07-11"
     },
     {
       "name": "Maximilian Eggestein",
       "pos": "MID",
-      "age": 29,
+      "age": 30,
       "end": 2029,
       "src": {
         "ss": 41,
         "cap": 15.5
       },
-      "fee": null
+      "fee": null,
+      "dob": "1996-12-08"
     },
     {
       "name": "Mio Backhaus",
@@ -187,7 +191,8 @@
         "extensions": [],
         "detail": "Reported fee from SV Werder Bremen (2026/27 window) per Salary Sport transfers."
       },
-      "note": "Not on Capology's 2025-01-31 archived list"
+      "note": "Not on Capology's 2025-01-31 archived list",
+      "dob": "2004-04-16"
     },
     {
       "name": "Niklas Beste",
@@ -199,14 +204,19 @@
       },
       "fee": {
         "amount": 6.9,
-        "start": "2026-07-01",
+        "start": "2025-01-31",
         "end": "2030-06-30",
         "source": "ss_tr",
         "contractSource": "ss_c",
         "extensions": [],
-        "detail": "Reported fee from SL Benfica Primeira Liga per Salary Sport transfers."
+        "detail": "Reported fee from SL Benfica Primeira Liga per Salary Sport transfers.",
+        "dealDateFx": {
+          "date": "2025-01-31",
+          "eur_gbp": 0.83608
+        }
       },
-      "note": "Not on Capology's 2025-01-31 archived list"
+      "note": "Not on Capology's 2025-01-31 archived list",
+      "dob": "1999-01-04"
     },
     {
       "name": "Patrick Osterhage",
@@ -220,12 +230,13 @@
       "fee": {
         "amount": 4.1,
         "start": "2024-07-01",
-        "end": "2025-06-30",
+        "end": "2029-06-30",
         "source": "ss_tr",
         "contractSource": "cap_c",
         "extensions": [],
         "detail": "Reported fee from VfL Bochum per Salary Sport transfers."
-      }
+      },
+      "dob": "2000-02-01"
     },
     {
       "name": "Christian Günter",
@@ -236,7 +247,8 @@
         "ss": 27,
         "cap": 16.5
       },
-      "fee": null
+      "fee": null,
+      "dob": "1993-02-28"
     },
     {
       "name": "Igor Matanović",
@@ -248,25 +260,31 @@
       },
       "fee": {
         "amount": 5.7,
-        "start": "2026-07-01",
+        "start": "2025-07-09",
         "end": "2029-06-30",
         "source": "ss_tr",
         "contractSource": "ss_c",
         "extensions": [],
-        "detail": "Reported fee from Eintracht Frankfurt per Salary Sport transfers."
+        "detail": "Reported fee from Eintracht Frankfurt per Salary Sport transfers.",
+        "dealDateFx": {
+          "date": "2025-07-09",
+          "eur_gbp": 0.8613
+        }
       },
-      "note": "Not on Capology's 2025-01-31 archived list"
+      "note": "Not on Capology's 2025-01-31 archived list",
+      "dob": "2003-03-31"
     },
     {
       "name": "Lukas Kübler",
       "pos": "DEF",
-      "age": 33,
+      "age": 34,
       "end": 2027,
       "src": {
         "ss": 24,
         "cap": 6.3
       },
-      "fee": null
+      "fee": null,
+      "dob": "1992-08-30"
     },
     {
       "name": "Lucas Höler",
@@ -277,26 +295,32 @@
         "ss": 24,
         "cap": 8.4
       },
-      "fee": null
+      "fee": null,
+      "dob": "1994-07-10"
     },
     {
       "name": "Philipp Treu",
       "pos": "DEF",
-      "age": 25,
+      "age": 26,
       "end": 2029,
       "src": {
         "ss": 23
       },
       "fee": {
         "amount": 4.7,
-        "start": "2026-07-01",
+        "start": "2025-07-01",
         "end": "2029-06-30",
         "source": "ss_tr",
         "contractSource": "ss_c",
         "extensions": [],
-        "detail": "Reported fee from FC St. Pauli per Salary Sport transfers."
+        "detail": "Reported fee from FC St. Pauli per Salary Sport transfers.",
+        "dealDateFx": {
+          "date": "2025-07-01",
+          "eur_gbp": 0.8588
+        }
       },
-      "note": "Not on Capology's 2025-01-31 archived list"
+      "note": "Not on Capology's 2025-01-31 archived list",
+      "dob": "2000-12-03"
     },
     {
       "name": "Berkay Yilmaz",
@@ -307,26 +331,32 @@
         "ss": 22
       },
       "fee": null,
-      "note": "Not on Capology's 2025-01-31 archived list"
+      "note": "Not on Capology's 2025-01-31 archived list",
+      "dob": "2005-02-25"
     },
     {
       "name": "Derry Scherhant",
       "pos": "ATT",
-      "age": 23,
+      "age": 24,
       "end": 2029,
       "src": {
         "ss": 22
       },
       "fee": {
         "amount": 1.7,
-        "start": "2026-07-01",
+        "start": "2025-07-01",
         "end": "2029-06-30",
         "source": "ss_tr",
         "contractSource": "ss_c",
         "extensions": [],
-        "detail": "Reported fee from Hertha BSC per Salary Sport transfers."
+        "detail": "Reported fee from Hertha BSC per Salary Sport transfers.",
+        "dealDateFx": {
+          "date": "2025-07-01",
+          "eur_gbp": 0.8588
+        }
       },
-      "note": "Not on Capology's 2025-01-31 archived list"
+      "note": "Not on Capology's 2025-01-31 archived list",
+      "dob": "2002-11-10"
     },
     {
       "name": "Cyriaque Irié Bi",
@@ -337,7 +367,8 @@
         "ss": 22
       },
       "fee": null,
-      "note": "Not on Capology's 2025-01-31 archived list"
+      "note": "Not on Capology's 2025-01-31 archived list",
+      "dob": "2005-06-20"
     },
     {
       "name": "Florent Muslija",
@@ -348,18 +379,20 @@
         "ss": 21,
         "cap": 8.9
       },
-      "fee": null
+      "fee": null,
+      "dob": "1998-07-06"
     },
     {
       "name": "Florian Müller",
       "pos": "GK",
-      "age": 28,
+      "age": 29,
       "end": 2028,
       "src": {
         "ss": 21,
         "cap": 8.1
       },
-      "fee": null
+      "fee": null,
+      "dob": "1997-11-13"
     },
     {
       "name": "Yannik Engelhardt",
@@ -371,19 +404,24 @@
       },
       "fee": {
         "amount": 6,
-        "start": "2026-07-01",
+        "start": "2026-07-18",
         "end": "2030-06-30",
         "source": "ss_tr",
         "contractSource": "ss_c",
         "extensions": [],
-        "detail": "Reported fee from Como 1907 per Salary Sport transfers."
+        "detail": "Reported fee from Como 1907 per Salary Sport transfers.",
+        "dealDateFx": {
+          "date": "2026-07-17",
+          "eur_gbp": 0.85098
+        }
       },
-      "note": "Not on Capology's 2025-01-31 archived list"
+      "note": "Not on Capology's 2025-01-31 archived list",
+      "dob": "2001-02-07"
     },
     {
       "name": "Yuito Suzuki",
       "pos": "MID",
-      "age": 24,
+      "age": 25,
       "end": 2030,
       "src": {
         "ss": 21
@@ -397,7 +435,8 @@
         "extensions": [],
         "detail": "Reported fee from Brøndbyernes Idrætsforening (2025/26 window) per Salary Sport transfers."
       },
-      "note": "Not on Capology's 2025-01-31 archived list"
+      "note": "Not on Capology's 2025-01-31 archived list",
+      "dob": "2001-10-25"
     },
     {
       "name": "Keisuke Goto",
@@ -416,23 +455,26 @@
         "extensions": [],
         "detail": "Reported fee from RSC Anderlecht (2026/27 window) per Salary Sport transfers."
       },
-      "note": "Not on Capology's 2025-01-31 archived list"
+      "note": "Not on Capology's 2025-01-31 archived list",
+      "dob": "2005-06-03"
     },
     {
       "name": "Jordy Makengo",
       "pos": "DEF",
-      "age": 24,
+      "age": 25,
       "end": 2029,
       "src": {
         "ss": 20,
         "cap": 3.6
       },
-      "fee": null
+      "fee": null,
+      "dob": "2001-08-03",
+      "endUnverified": true
     },
     {
       "name": "Anthony Jung",
       "pos": "DEF",
-      "age": 34,
+      "age": 35,
       "end": 2027,
       "src": {
         "ss": 19
@@ -447,7 +489,8 @@
         "detail": "Free transfer from SV Werder Bremen per Salary Sport transfers.",
         "kind": "Free transfer"
       },
-      "note": "Not on Capology's 2025-01-31 archived list"
+      "note": "Not on Capology's 2025-01-31 archived list",
+      "dob": "1991-11-03"
     },
     {
       "name": "Max Rosenfelder",
@@ -458,12 +501,13 @@
         "ss": 19,
         "cap": 2.9
       },
-      "fee": null
+      "fee": null,
+      "dob": "2003-02-10"
     },
     {
       "name": "Rihito Yamamoto",
       "pos": "MID",
-      "age": 24,
+      "age": 25,
       "end": 2030,
       "src": {
         "ss": 18
@@ -477,18 +521,21 @@
         "extensions": [],
         "detail": "Reported fee from Sint-Truidense VV Belgian Pro League per Salary Sport transfers."
       },
-      "note": "Not on Capology's 2025-01-31 archived list"
+      "note": "Not on Capology's 2025-01-31 archived list",
+      "dob": "2001-12-12",
+      "endUnverified": true
     },
     {
       "name": "Bruno Ogbus",
       "pos": "DEF",
-      "age": 20,
+      "age": 21,
       "end": 2028,
       "src": {
         "ss": 8.7,
         "cap": 2.7
       },
-      "fee": null
+      "fee": null,
+      "dob": "2005-12-17"
     },
     {
       "name": "Jannik Huth",
@@ -508,7 +555,8 @@
         "extensions": [],
         "detail": "Free transfer from SC Paderborn 07 per Salary Sport transfers.",
         "kind": "Free transfer"
-      }
+      },
+      "dob": "1994-04-15"
     },
     {
       "name": "Rouven Tarnutzer",
@@ -520,7 +568,8 @@
         "ss": 4.6
       },
       "fee": null,
-      "note": "Not on Capology's 2025-01-31 archived list"
+      "note": "Not on Capology's 2025-01-31 archived list",
+      "dob": "2007-07-24"
     }
   ]
 }
