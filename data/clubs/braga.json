@@ -1,0 +1,498 @@
+{
+  "clubName": "Braga",
+  "slug": "braga",
+  "valuationDate": "2026-12-30",
+  "emptySections": "coming-soon",
+  "contractEndSource": {
+    "label": "Transfermarkt SC Braga squad, 26/27",
+    "href": "https://www.transfermarkt.com/sc-braga/kader/verein/1075/saison_id/2026"
+  },
+  "wageSources": {
+    "salary_sport": {
+      "label": "Salary Sport",
+      "href": "https://salarysport.com/football/premeira-liga/sporting-clube-de-braga/",
+      "asOf": "2026-12-31"
+    },
+    "capology": {
+      "label": "Capology",
+      "href": "https://web.archive.org/web/20260729013910/https://www.capology.com/club/braga/salaries/",
+      "asOf": "2026-07-29",
+      "note": "Archived 2026/27 copy dated 29 Jul 2026; later arrivals are missing. Capology euro weekly figures converted to GBP at 1 EUR = £0.83448."
+    }
+  },
+  "feeSources": {
+    "wk": {
+      "label": "Wikipedia: 2026–27 Sporting CP season",
+      "href": "https://en.wikipedia.org/wiki/2026–27_Sporting_CP_season"
+    }
+  },
+  "accounts": {
+    "season": "2025/26",
+    "entity": "Sporting Clube de Braga – Futebol, SAD",
+    "period": "1 Jul 2025 to 30 Jun 2026",
+    "currency": "EUR",
+    "staffCostsDisplayM": 45.7,
+    "revenueDisplayM": 48.0,
+    "wageRevenuePct": 95.2,
+    "amortisationDisplayM": 16.3,
+    "squadBookValueDisplayM": 62.8,
+    "priorStaffCostsDisplayM": 39.5,
+    "sources": [
+      {
+        "label": "SC Braga SAD Relatório e Contas 2025/26",
+        "href": "https://assets.scbraga.pt/RC-2025-26-SAD.pdf"
+      }
+    ],
+    "notes": "Filed SAD accounts: operating income excluding player rights €48.0m; staff costs €45.7m; amortisation of player registration rights €16.3m; squad book value €62.8m. Shown in euro as filed."
+  },
+  "scr": null,
+  "wageTrend": [
+    {
+      "season": "2024/25",
+      "label": "24/25",
+      "staffCostsM": 39.5
+    },
+    {
+      "season": "2025/26",
+      "label": "25/26",
+      "staffCostsM": 45.7
+    }
+  ],
+  "wageTrendSource": {
+    "label": "SC Braga SAD Relatório e Contas 2025/26",
+    "href": "https://assets.scbraga.pt/RC-2025-26-SAD.pdf"
+  },
+  "workedRumourExample": null,
+  "notes": "Squad from Transfermarkt 26/27, cross-checked with Wikipedia SC Braga squad and loan lists. Official scbraga.pt squad page is JavaScript-rendered and did not return a full list. Wages from Salary Sport and the 29 Jul 2026 Capology archive. A wage with fewer than three independent sources is marked *. Sources more than 10% apart are marked †. Capology live pages returned 403. No wage is invented.",
+  "players": [
+    {
+      "name": "Bernardo",
+      "pos": "GK",
+      "age": 24,
+      "nationality": "Brazil",
+      "end": 2030,
+      "src": {
+        "ss": 8.6
+      },
+      "fee": null
+    },
+    {
+      "name": "João Carvalho",
+      "pos": "GK",
+      "age": 22,
+      "nationality": "Portugal",
+      "end": 2028,
+      "src": {
+        "ss": 3.1
+      },
+      "fee": null
+    },
+    {
+      "name": "Tiago Sá",
+      "pos": "GK",
+      "age": 31,
+      "nationality": "Portugal",
+      "end": 2027,
+      "src": {
+        "ss": 3.1,
+        "cap": 4.8
+      },
+      "fee": null
+    },
+    {
+      "name": "Gustaf Lagerbielke",
+      "pos": "DEF",
+      "age": 26,
+      "nationality": "Sweden",
+      "end": 2030,
+      "src": {
+        "ss": 15,
+        "cap": 13.8
+      },
+      "fee": null
+    },
+    {
+      "name": "Bright Arrey-Mbi",
+      "pos": "DEF",
+      "age": 23,
+      "nationality": "Germany",
+      "end": 2029,
+      "src": {
+        "ss": 18,
+        "cap": 15.4
+      },
+      "fee": null
+    },
+    {
+      "name": "Sikou Niakaté",
+      "pos": "DEF",
+      "age": 27,
+      "nationality": "Mali",
+      "end": 2030,
+      "src": {
+        "ss": 14,
+        "cap": 5.5
+      },
+      "fee": null
+    },
+    {
+      "name": "Adrian Barišić",
+      "pos": "DEF",
+      "age": 25,
+      "nationality": "Bosnia and Herzegovina",
+      "end": 2030,
+      "src": {
+        "ss": 9.5
+      },
+      "fee": null
+    },
+    {
+      "name": "Adrian Bajrami",
+      "pos": "DEF",
+      "age": 24,
+      "nationality": "Switzerland",
+      "end": 2031,
+      "src": {
+        "ss": 8.3
+      },
+      "fee": null
+    },
+    {
+      "name": "Sergio Barcia",
+      "pos": "DEF",
+      "age": 26,
+      "nationality": "Spain",
+      "end": 2030,
+      "src": {
+        "ss": 8.6
+      },
+      "fee": null
+    },
+    {
+      "name": "Víctor Gómez",
+      "pos": "DEF",
+      "age": 26,
+      "nationality": "Spain",
+      "end": 2030,
+      "src": {
+        "ss": 14,
+        "cap": 5.6
+      },
+      "fee": null
+    },
+    {
+      "name": "Mario Dorgeles",
+      "pos": "DEF",
+      "age": 22,
+      "nationality": "Côte d'Ivoire",
+      "end": 2030,
+      "src": {
+        "ss": 10,
+        "cap": 6.1
+      },
+      "fee": null
+    },
+    {
+      "name": "Diogo Travassos",
+      "pos": "DEF",
+      "age": 22,
+      "nationality": "Portugal",
+      "end": 2031,
+      "src": {
+        "ss": 8.5
+      },
+      "fee": {
+        "amount": 5.5,
+        "currency": "EUR",
+        "start": "2026-07-01",
+        "end": "2031-06-30",
+        "source": "wk",
+        "contractSource": "wk",
+        "extensions": [],
+        "detail": "Wikipedia 2026–27 Sporting CP season lists €5,500,000 to Braga.",
+        "extra": []
+      }
+    },
+    {
+      "name": "Demir Ege Tıknaz",
+      "pos": "MID",
+      "age": 22,
+      "nationality": "Türkiye",
+      "end": 2031,
+      "src": {
+        "ss": 1.4,
+        "cap": 10.8
+      },
+      "fee": null
+    },
+    {
+      "name": "Tommy Marqués",
+      "pos": "MID",
+      "age": 20,
+      "nationality": "Spain",
+      "end": 2031,
+      "src": {
+        "ss": 8
+      },
+      "fee": null
+    },
+    {
+      "name": "Vítor Carvalho",
+      "pos": "MID",
+      "age": 29,
+      "nationality": "Brazil",
+      "end": 2028,
+      "src": {
+        "ss": 7,
+        "cap": 9.1
+      },
+      "fee": null
+    },
+    {
+      "name": "Gorby",
+      "pos": "MID",
+      "age": 24,
+      "nationality": "France",
+      "end": 2028,
+      "src": {
+        "ss": 8,
+        "cap": 7.7
+      },
+      "fee": null
+    },
+    {
+      "name": "Diego Rodrigues",
+      "pos": "MID",
+      "age": 21,
+      "nationality": "Portugal",
+      "end": 2030,
+      "src": {
+        "ss": 8.2,
+        "cap": 7.7
+      },
+      "fee": null
+    },
+    {
+      "name": "Denis Huseinbašić",
+      "pos": "MID",
+      "age": 25,
+      "nationality": "Bosnia and Herzegovina",
+      "end": 2031,
+      "src": {
+        "ss": 19
+      },
+      "fee": null
+    },
+    {
+      "name": "João Moutinho",
+      "pos": "MID",
+      "age": 40,
+      "nationality": "Portugal",
+      "end": 2027,
+      "src": {
+        "ss": 17,
+        "cap": 12.4
+      },
+      "fee": null
+    },
+    {
+      "name": "João Trovisco",
+      "pos": "MID",
+      "age": 19,
+      "nationality": "Portugal",
+      "end": 2029,
+      "src": {},
+      "fee": null,
+      "note": "Wage not available from Salary Sport, Capology or a press figure."
+    },
+    {
+      "name": "Gabri Martínez",
+      "pos": "ATT",
+      "age": 23,
+      "nationality": "Spain",
+      "end": 2029,
+      "src": {
+        "ss": 12,
+        "cap": 7.7
+      },
+      "fee": null
+    },
+    {
+      "name": "Gabriel Silva",
+      "pos": "ATT",
+      "age": 24,
+      "nationality": "Brazil",
+      "end": 2031,
+      "src": {
+        "ss": 9.2
+      },
+      "fee": null
+    },
+    {
+      "name": "Ricardo Horta",
+      "pos": "ATT",
+      "age": 32,
+      "nationality": "Portugal",
+      "end": 2028,
+      "src": {
+        "ss": 18,
+        "cap": 16.0
+      },
+      "fee": null
+    },
+    {
+      "name": "Pau Víctor",
+      "pos": "ATT",
+      "age": 25,
+      "nationality": "Spain",
+      "end": 2030,
+      "src": {
+        "ss": 17,
+        "cap": 9.3
+      },
+      "fee": null
+    },
+    {
+      "name": "Jovan Milošević",
+      "pos": "ATT",
+      "age": 21,
+      "nationality": "Serbia",
+      "end": 2031,
+      "src": {
+        "ss": 20
+      },
+      "fee": null
+    },
+    {
+      "name": "Fran Navarro",
+      "pos": "ATT",
+      "age": 28,
+      "nationality": "Spain",
+      "end": 2029,
+      "src": {
+        "ss": 15,
+        "cap": 18.5
+      },
+      "fee": null
+    },
+    {
+      "name": "Jonas Wind",
+      "pos": "ATT",
+      "age": 27,
+      "nationality": "Denmark",
+      "end": 2029,
+      "src": {
+        "ss": 25
+      },
+      "fee": null
+    },
+    {
+      "name": "Chissumba",
+      "pos": "DEF",
+      "age": 21,
+      "nationality": "Portugal",
+      "end": 2028,
+      "src": {
+        "cap": 1.4
+      },
+      "fee": null,
+      "loanClub": "Alverca"
+    },
+    {
+      "name": "Ismaël Gharbi",
+      "pos": "ATT",
+      "age": 22,
+      "nationality": "Tunisia",
+      "end": 2029,
+      "src": {
+        "cap": 7.7
+      },
+      "fee": null,
+      "loanClub": "Leganés"
+    },
+    {
+      "name": "Amine El Ouazzani",
+      "pos": "ATT",
+      "age": 25,
+      "nationality": "Morocco",
+      "end": 2029,
+      "src": {
+        "cap": 7.7
+      },
+      "fee": null,
+      "loanClub": "Angers"
+    },
+    {
+      "name": "Leonardo Lelo",
+      "pos": "DEF",
+      "age": 26,
+      "nationality": "Portugal",
+      "end": 2029,
+      "src": {
+        "cap": 12.4
+      },
+      "fee": null,
+      "loanClub": "Almería"
+    },
+    {
+      "name": "Thiago Helguera",
+      "pos": "MID",
+      "age": 20,
+      "nationality": "Uruguay",
+      "end": 2029,
+      "src": {
+        "ss": 6.9,
+        "cap": 3.2
+      },
+      "fee": null,
+      "loanClub": "Atlético Madrileño"
+    },
+    {
+      "name": "João Marques",
+      "pos": "ATT",
+      "age": 24,
+      "nationality": "Portugal",
+      "end": 2029,
+      "src": {
+        "ss": 7,
+        "cap": 7.7
+      },
+      "fee": null,
+      "loanClub": "Torreense"
+    },
+    {
+      "name": "Bartlomiej Wdowik",
+      "pos": "DEF",
+      "age": 26,
+      "nationality": "Poland",
+      "end": 2028,
+      "src": {},
+      "fee": null,
+      "loanClub": "Jagiellonia Białystok",
+      "note": "Wage not available from Salary Sport, Capology or a press figure."
+    },
+    {
+      "name": "Alaa Bellaarouch",
+      "pos": "GK",
+      "age": 24,
+      "nationality": "Morocco",
+      "end": 2030,
+      "src": {
+        "ss": 2.6
+      },
+      "fee": null,
+      "loanClub": "Dinamo București"
+    },
+    {
+      "name": "Luisinho",
+      "pos": "MID",
+      "age": 20,
+      "nationality": "Portugal",
+      "end": 2030,
+      "src": {},
+      "fee": null,
+      "loanClub": "Feirense",
+      "note": "Wage not available from Salary Sport, Capology or a press figure."
+    }
+  ]
+}

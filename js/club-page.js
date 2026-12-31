@@ -49,6 +49,11 @@ function mfmt(m) {
 function bfmt(m) {
   return m === 0 ? '£0' : '£' + Number(m).toFixed(2) + 'm';
 }
+function feeFmt(fee) {
+  if (!fee || fee.amount == null) return '—';
+  if (fee.currency === 'EUR') return '€' + Number(fee.amount).toFixed(2) + 'm';
+  return bfmt(fee.amount);
+}
 function dateFmt(d) {
   return new Date(d + 'T00:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
 }
@@ -297,19 +302,39 @@ function shownWage(k) {
 }
 
 function contractEndText(p) {
-  if (p && p.endLabel) return p.endLabel;
-  if (p && p.end != null) return String(p.end) + (p.end === 2027 ? (p.name === 'Ronald Araujo' ? ' · loan ends' : ' · expiring') : '');
+  const star = p && p.endUnverified ? '*' : '';
+  if (p && p.endLabel) return p.endLabel + star;
+  if (p && p.end != null) return String(p.end) + star + (p.end === 2027 ? (p.name === 'Ronald Araujo' ? ' · loan ends' : ' · expiring') : '');
   return 'Gap';
 }
 
 function playerSubtitle(p) {
   const bits = [];
   if (p.age != null) bits.push('Age ' + p.age);
+  if (p.nationality) bits.push(p.nationality);
+  if (p.loanFrom) bits.push('On loan from ' + p.loanFrom);
   if (p.loanClub) bits.push('On loan at ' + p.loanClub);
   if (p.endLabel) bits.push(p.endLabel);
   const note = playerNote(p);
   if (note) bits.push(note);
   return bits.join(' · ');
+}
+
+function accountsCurrency(accounts) {
+  return accounts && accounts.currency === 'EUR' ? '€' : '£';
+}
+
+function accountsMoney(accounts, displayM) {
+  if (displayM == null) return null;
+  return accountsCurrency(accounts) + displayM + 'm';
+}
+
+function comingSoon(section) {
+  return '<p class="empty">' + escapeHtml(section) + ' coming soon.</p>';
+}
+
+function usesComingSoon() {
+  return !!(state.wage && state.wage.emptySections === 'coming-soon');
 }
 
 function extLink(href, label) {
@@ -347,7 +372,7 @@ function renderWageTable() {
         ${(p.sources || []).map(source => `<div>${source.href ? extLink(source.href, source.label || source.href) : escapeHtml(source.label || 'Source')}${source.weeklyK != null ? ' · ' + kfmt(source.weeklyK) + '/wk' : ''}</div>`).join('')}
         ${raisePct == null ? '' : `<div>+${escapeHtml(raisePct)}% raise · assumption. The wage shown stays the current wage.</div>`}
         ${playerNote(p) ? `<div>${escapeHtml(playerNote(p))}</div>` : ''}
-        <div style="margin-top:6px;"><strong>Pitch &amp; Purse estimate</strong> · fee ${p.fee && p.fee.amount != null ? bfmt(p.fee.amount) : '—'}${sourceCite(feeSrc, p.fee && p.fee.amount === 0 ? ' source' : ' fee report') ? ' · ' + sourceCite(feeSrc, p.fee && p.fee.amount === 0 ? ' source' : ' fee report') : ''}</div>
+        <div style="margin-top:6px;"><strong>Pitch &amp; Purse estimate</strong> · fee ${p.fee && p.fee.amount != null ? feeFmt(p.fee) : '—'}${sourceCite(feeSrc, p.fee && p.fee.amount === 0 ? ' source' : ' fee report') ? ' · ' + sourceCite(feeSrc, p.fee && p.fee.amount === 0 ? ' source' : ' fee report') : ''}</div>
         ${p.fee && p.fee.amount > 0 ? steps + `<div>Book value on 30 Dec 2026 = ${bfmt(p.fee.amount)} − ${bfmt(p.fee.amount - (p.book ?? 0))} accumulated amortisation = ${bfmt(p.book ?? 0)}.</div>` : '<div>No transfer fee is recorded, so amortisation and book value are not estimated.</div>'}
         ${p.fee && p.fee.detail ? `<div>${escapeHtml(p.fee.detail)}</div>` : ''}
         ${extras}
@@ -364,8 +389,8 @@ function renderWageTable() {
       <td class="num col-wage"><div class="money">${shownWage(cons)}${star}</div><div class="money" style="font-size:11px;color:var(--subtext2)">${escapeHtml(rangeText)}</div></td>
       <td class="num money col-range" style="color:var(--subtext2)">${escapeHtml(rangeText)}</td>
       <td class="col-sources"><div class="src-chips">${chips}</div></td>
-      <td class="num col-amort"><div class="money">${p.amort == null ? 'not available' : feeAmount != null && feeAmount < 5 ? bfmt(p.amort) : mfmt(p.amort)}</div><div style="font-size:10px;color:var(--subtext2)">${p.amort == null ? 'Fee data missing' : amortLabel}</div><div style="font-size:10px">${sourceCite(feeSrc)}</div></td>
-      <td class="num col-book"><div class="money">${p.book == null ? 'not available' : bfmt(p.book)}</div><div style="font-size:10px;color:var(--subtext2)">${p.book == null ? 'Fee data missing' : bookLabel}</div></td>
+      <td class="num col-amort"><div class="money">${p.amort == null ? 'not available' : (p.fee && p.fee.currency === 'EUR' ? '€' + Number(p.amort).toFixed(2) + 'm' : (feeAmount != null && feeAmount < 5 ? bfmt(p.amort) : mfmt(p.amort)))}</div><div style="font-size:10px;color:var(--subtext2)">${p.amort == null ? 'Fee data missing' : amortLabel}</div><div style="font-size:10px">${sourceCite(feeSrc)}</div></td>
+      <td class="num col-book"><div class="money">${p.book == null ? 'not available' : (p.fee && p.fee.currency === 'EUR' ? '€' + Number(p.book).toFixed(2) + 'm' : bfmt(p.book))}</div><div style="font-size:10px;color:var(--subtext2)">${p.book == null ? 'Fee data missing' : bookLabel}</div></td>
       <td class="num col-cost">${cost === null ? '<span class="gap">Gap</span>' : `<span class="money">${mfmt(cost)}</span>`}</td>
       <td class="money col-end">${escapeHtml(contractEndText(p))}</td>
       <td class="col-conf">${escapeHtml(conf)}</td>
@@ -404,6 +429,7 @@ function renderWageTable() {
     <p class="caption" style="margin-top:10px">${rows.length} players shown. Open a row to see each stored source's weekly estimate. Consensus is the unweighted median of the wage figures present for that player, with the source range underneath, unless a corrected wage is stored. Annual = weekly × 52. Annual club cost = consensus annual wage + Pitch &amp; Purse estimated amortisation, only when fee data is present. Missing wage, amortisation or book value is shown as not available. Confidence: High only when the wage has no marker and at least 3 independent sources agree within 10%; Medium = within 1.8×; Low = wider spread or fewer than 2 sources.</p>
     ${rows.some(row => row.fewSources && row.cons != null) ? `<p class="caption">* Our best estimate, but we've found it in fewer than three sources, so we can't fully verify it yet.</p>` : ''}
     ${rows.some(row => row.disagree && row.cons != null) ? `<p class="caption">† Sources disagree by more than 10%, so we show the middle figure.</p>` : ''}
+    ${rows.some(row => row.p && row.p.endUnverified) ? `<p class="caption">* Contract end not fully verified; sources differ.</p>` : ''}
     ${wageSourceEntries(wage).filter(s => !['ss','sp','cap'].includes(s.short)).map(s => `<p class="caption">${sourceCite(s)}${s.note ? ' · ' + escapeHtml(s.note) : ''}</p>`).join('')}
     ${wage.notes ? `<p class="caption">${escapeHtml(wage.notes)}</p>` : ''}`;
 }
@@ -420,32 +446,34 @@ function renderExpiryChart() {
 
 function renderWageTrend() {
   const trend = (state.wage && state.wage.wageTrend) || [];
-  if (!trend.length) return '<p class="empty">Wage-bill trend not yet available.</p>';
+  if (!trend.length) return usesComingSoon() ? comingSoon('Wage-bill trend') : '<p class="empty">Wage-bill trend not yet available.</p>';
   const max = Math.max(...trend.map(d => d.staffCostsM || 0), 1);
   const source = state.wage.wageTrendSource;
-  return `<div class="label">Staff costs by season · filed accounts, £m</div>
-    <div class="bars">${trend.map(d => `<div class="bar-col"><span class="money" style="font-size:11px">${d.staffCostsM == null ? '—' : '£' + d.staffCostsM + 'm'}</span><div class="bar" style="height:${Math.max(4, ((d.staffCostsM || 0) / max) * 110)}px"></div><span class="money" style="font-size:11px;color:var(--subtext2)">${escapeHtml(d.label || d.season || '')}</span></div>`).join('')}</div>
+  const cur = accountsCurrency(state.wage && state.wage.accounts);
+  return `<div class="label">Staff costs by season · filed accounts, ${cur}m</div>
+    <div class="bars">${trend.map(d => `<div class="bar-col"><span class="money" style="font-size:11px">${d.staffCostsM == null ? '—' : cur + d.staffCostsM + 'm'}</span><div class="bar" style="height:${Math.max(4, ((d.staffCostsM || 0) / max) * 110)}px"></div><span class="money" style="font-size:11px;color:var(--subtext2)">${escapeHtml(d.label || d.season || '')}</span></div>`).join('')}</div>
     <p class="caption">${source && source.href ? 'Source: ' + extLink(source.href, source.label) + '. ' : ''}Staff costs cover all employees, not only players.</p>`;
 }
 
 function renderSquadStrip() {
   const a = state.wage && state.wage.accounts;
   const scr = state.wage && state.wage.scr;
-  if (!a && !scr) return '<p class="empty">Wage data not yet available.</p>';
+  if (!a && !scr) return usesComingSoon() ? comingSoon('Finance data') : '<p class="empty">Wage data not yet available.</p>';
   const tiles = [];
+  const entity = a && a.entity ? a.entity + ' · ' : '';
   if (a && a.staffCostsDisplayM != null) {
     const yoy = a.priorStaffCostsDisplayM ? Math.round(((a.staffCostsDisplayM - a.priorStaffCostsDisplayM) / a.priorStaffCostsDisplayM) * 1000) / 10 : null;
-    tiles.push({ label: 'Wage bill · filed ' + (a.season || ''), value: '£' + a.staffCostsDisplayM + 'm', detail: yoy == null ? 'Staff costs, all employees' : `Staff costs, all employees · ${yoy > 0 ? '+' : ''}${yoy}% on the prior stored season` });
+    tiles.push({ label: 'Wage bill · filed ' + (a.season || ''), value: accountsMoney(a, a.staffCostsDisplayM), detail: (entity + (a.period || '') + (a.period ? ' · ' : '') + (yoy == null ? 'Staff costs, all employees' : `Staff costs, all employees · ${yoy > 0 ? '+' : ''}${yoy}% on the prior stored season`)).replace(/^ · /, '') });
   }
-  if (a && a.revenueDisplayM != null) tiles.push({ label: 'Revenue · filed ' + (a.season || ''), value: '£' + a.revenueDisplayM + 'm', detail: a.wageRevenuePct != null ? 'Wages / revenue ' + a.wageRevenuePct + '%' : 'Wage ratio not published' });
+  if (a && a.revenueDisplayM != null) tiles.push({ label: 'Revenue · filed ' + (a.season || ''), value: accountsMoney(a, a.revenueDisplayM), detail: (entity + (a.period || '') + (a.period ? ' · ' : '') + (a.wageRevenuePct != null ? 'Wages / revenue ' + a.wageRevenuePct + '%' : 'Wage ratio not published')).replace(/^ · /, '') });
   if (a) {
     const arsenalAccounts = state.wage && state.wage.slug === 'arsenal' && a.amortisationDisplayM === 171.6;
     tiles.push({
       label: arsenalAccounts ? 'Amortisation of player registrations, 2024/25, filed accounts (Arsenal Holdings Ltd, note 4, p.32)' : 'Amortisation · filed ' + (a.season || ''),
-      value: a.amortisationDisplayM == null ? 'not disclosed' : '£' + a.amortisationDisplayM + 'm',
-      detail: arsenalAccounts ? '' : (a.squadBookValueDisplayM == null ? 'Squad book value not disclosed' : 'Player registrations · squad book value £' + a.squadBookValueDisplayM + 'm'),
-      href: arsenalAccounts ? 'https://find-and-update.company-information.service.gov.uk/company/04250459/filing-history/MzUwNzE0ODU1NmFkaXF6a2N4/document?format=pdf&download=0' : '',
-      linkLabel: arsenalAccounts ? 'Filed accounts' : ''
+      value: a.amortisationDisplayM == null ? 'not disclosed' : accountsMoney(a, a.amortisationDisplayM),
+      detail: arsenalAccounts ? '' : (entity + (a.period || '') + (a.period ? ' · ' : '') + (a.squadBookValueDisplayM == null ? 'Squad book value not disclosed' : 'Player registrations · squad book value ' + accountsMoney(a, a.squadBookValueDisplayM))).replace(/^ · /, ''),
+      href: arsenalAccounts ? 'https://find-and-update.company-information.service.gov.uk/company/04250459/filing-history/MzUwNzE0ODU1NmFkaXF6a2N4/document?format=pdf&download=0' : ((a.sources && a.sources[0] && a.sources[0].href) || ''),
+      linkLabel: arsenalAccounts ? 'Filed accounts' : 'Filed accounts'
     });
   }
   if (scr && scr.pct != null) {
@@ -468,7 +496,7 @@ function renderSquadStrip() {
   } else if (scr && scr.label) {
     tiles.push({ label: 'SCR', value: 'not disclosed', detail: scr.label, href: scr.href || '', linkLabel: 'Source' });
   }
-  if (!tiles.length) return '<p class="empty">Wage data not yet available.</p>';
+  if (!tiles.length) return usesComingSoon() ? comingSoon('Finance data') : '<p class="empty">Wage data not yet available.</p>';
   const notes = [a && a.notes, a && a.note, a && a.currencyNote, scr && scr.note].filter(Boolean);
   return `<div class="strip">${tiles.map(t => `<div class="tile"><div class="label">${escapeHtml(t.label)}</div><div class="value">${escapeHtml(t.value)}</div><div class="detail">${escapeHtml(t.detail)}${t.href ? (t.detail ? ' · ' : '') + extLink(t.href, t.linkLabel || 'Source') : ''}</div></div>`).join('')}</div>${notes.map(n => `<p class="caption">${escapeHtml(n)}</p>`).join('')}`;
 }
@@ -547,11 +575,13 @@ function rumourRow(r) {
 function rumourColumns() {
   const incoming = state.rumours.filter(r => r.direction === 'in');
   const outgoing = state.rumours.filter(r => r.direction !== 'in');
+  if (state.rumoursFailed) return '<p class="empty">Rumours could not be loaded.</p>';
+  if (!state.rumours.length) return '<p class="empty">No news or rumours yet</p>';
   const col = (title, rows) => `<div><div class="label" style="margin-bottom:8px">${title}</div>${
-    rows.length ? rows.map(rumourRow).join('') : '<p class="empty">None stored.</p>'
+    rows.length ? rows.map(rumourRow).join('') : '<p class="empty">No news or rumours yet</p>'
   }</div>`;
   const stale = state.rumours.length && state.rumours.every(r => (Date.now() - new Date(r.created_at).getTime()) > 30 * 86400000);
-  return `${stale ? '<div class="notice">These stored reports are more than 30 days old and may no longer be current. The latest stored rumours date from 8 March 2026.</div>' : ''}${state.rumoursFailed ? '<p class="empty">Rumours could not be loaded.</p>' : `<div class="cols">${col('Incoming', incoming)}${col('Outgoing', outgoing)}</div>`}`;
+  return `${stale ? '<div class="notice">These stored reports are more than 30 days old and may no longer be current. The latest stored rumours date from 8 March 2026.</div>' : ''}<div class="cols">${col('Incoming', incoming)}${col('Outgoing', outgoing)}</div>`;
 }
 
 function windowTracker(club) {
@@ -561,6 +591,9 @@ function windowTracker(club) {
   const outs = confirmed.filter(r => r.direction !== 'in' && !loans.includes(r));
   const targets = state.rumours.filter(r => r.direction === 'in' && r.status !== 'confirmed' && r.status !== 'denied');
   const list = (rows, empty) => rows.length ? rows.map(r => `<div class="caption">${escapeHtml(r.player)}${r.stage ? ' · ' + escapeHtml(r.stage) : ''}</div>`).join('') : `<p class="empty">${empty}</p>`;
+  if (usesComingSoon() && !state.rumours.length && !state.rumoursFailed) {
+    return comingSoon('January window tracker');
+  }
   return `<p class="caption">${escapeHtml(windowCountdown(club.leagueSlug))}</p>
     <div class="strip">
       <div class="tile"><div class="label">Confirmed in</div><div class="value">${ins.length}</div>${list(ins, 'No confirmed arrivals stored.')}</div>
@@ -620,7 +653,7 @@ function moneyStripHeadroom(c) {
 function moneyStrip() {
   const c = state.compliance;
   if (!c) {
-    return '<p class="empty">Compliance figures for this club are not loaded. Unverified fields are left empty.</p>';
+    return usesComingSoon() ? comingSoon('Compliance figures') : '<p class="empty">Compliance figures for this club are not loaded. Unverified fields are left empty.</p>';
   }
   const statusCls = ['green','amber','red'].includes(c.status) ? c.status : '';
   const confidence = c.confidence || c.confidence_tier || 'Not published';
@@ -636,7 +669,20 @@ function moneyStrip() {
 
 function financeBreakdown() {
   const rows = state.analyticsRows || [];
-  if (!rows.length) return '<p class="empty">No finance breakdown is stored for this club. Premier League finance detail currently covers the years on record.</p>';
+  if (!rows.length) {
+    const a = state.wage && state.wage.accounts;
+    if (a && (a.revenueDisplayM != null || a.staffCostsDisplayM != null)) {
+      const tiles = [];
+      if (a.revenueDisplayM != null) tiles.push(`<div class="tile"><div class="label">Revenue</div><div class="value">${escapeHtml(accountsMoney(a, a.revenueDisplayM))}</div></div>`);
+      if (a.staffCostsDisplayM != null) tiles.push(`<div class="tile"><div class="label">Staff costs</div><div class="value">${escapeHtml(accountsMoney(a, a.staffCostsDisplayM))}</div></div>`);
+      if (a.amortisationDisplayM != null) tiles.push(`<div class="tile"><div class="label">Amortisation</div><div class="value">${escapeHtml(accountsMoney(a, a.amortisationDisplayM))}</div></div>`);
+      if (a.squadBookValueDisplayM != null) tiles.push(`<div class="tile"><div class="label">Squad book value</div><div class="value">${escapeHtml(accountsMoney(a, a.squadBookValueDisplayM))}</div></div>`);
+      const source = a.sources && a.sources[0];
+      return `<div class="strip">${tiles.join('')}</div>
+        <p class="caption">${escapeHtml(a.entity || 'Filed accounts')} · ${escapeHtml(a.period || a.season || '')}. Figures are filed ${a.currency === 'EUR' ? 'euro' : 'sterling'} millions.${source && source.href ? ' Source: ' + extLink(source.href, source.label || 'Filed accounts') + '.' : ''}</p>`;
+    }
+    return usesComingSoon() ? '<p class="empty">Finance data coming soon</p>' : '<p class="empty">No finance breakdown is stored for this club. Premier League finance detail currently covers the years on record.</p>';
+  }
   const latest = rows[rows.length - 1];
   const cell = (label, v) => `<div class="tile"><div class="label">${label}</div><div class="value">${v == null ? '—' : '£' + v + 'm'}</div></div>`;
   const trend = rows.length > 1
@@ -655,7 +701,7 @@ function fixturesBlock() {
   const fixtures = state.fixtures || [];
   const standing = state.standing;
   if (!fixtures.length && !standing) {
-    return '<p class="empty">No cached API-Football standings or fixtures are available for this club yet.</p>';
+    return usesComingSoon() ? comingSoon('Fixtures and standing') : '<p class="empty">No cached API-Football standings or fixtures are available for this club yet.</p>';
   }
   const standingHtml = standing
     ? `<p class="caption">Cached standing: rank ${escapeHtml(standing.rank ?? '—')}, ${escapeHtml(standing.points ?? '—')} points, played ${escapeHtml(standing.played ?? '—')}. API-Football season ${escapeHtml(standing.season ?? '2024')}.</p>`
@@ -718,9 +764,9 @@ function headerBlock(club, europe, pageType) {
 function renderFull(club, europe) {
   const hasPlayers = !!(state.wage && Array.isArray(state.wage.players) && state.wage.players.length);
   const wageBlock = `
-    <section class="module" id="squad-cost"><h2>Squad cost summary</h2>${state.wage ? renderSquadStrip() : '<p class="empty">Wage data not yet available.</p>'}</section>
-    <section class="module" id="wages"><h2>Squad and contracts</h2>${hasPlayers ? '<p class="caption">Market estimates, each labelled by source. Open a row for the source breakdown. Amortisation and book value are Pitch &amp; Purse straight-line estimates.</p><div id="wageTable">' + renderWageTable() + '</div>' : '<p class="empty">Wage data not yet available.</p>'}</section>
-    <section class="module" id="charts"><h2>Contracts and wage-bill trend</h2>${hasPlayers || (state.wage && state.wage.wageTrend && state.wage.wageTrend.length) ? '<div class="charts"><div>' + (hasPlayers ? renderExpiryChart() : '<p class="empty">Contract data not yet available.</p>') + '</div><div>' + renderWageTrend() + '</div></div>' : '<p class="empty">Wage data not yet available.</p>'}</section>
+    <section class="module" id="squad-cost"><h2>Squad cost summary</h2>${state.wage ? renderSquadStrip() : (usesComingSoon() ? comingSoon('Squad cost summary') : '<p class="empty">Wage data not yet available.</p>')}</section>
+    <section class="module" id="wages"><h2>Squad and contracts</h2>${hasPlayers ? '<p class="caption">Market estimates, each labelled by source. Open a row for the source breakdown. Amortisation and book value are Pitch &amp; Purse straight-line estimates.</p><div id="wageTable">' + renderWageTable() + '</div>' : (usesComingSoon() ? comingSoon('Squad and contracts') : '<p class="empty">Wage data not yet available.</p>')}</section>
+    <section class="module" id="charts"><h2>Contracts and wage-bill trend</h2>${hasPlayers || (state.wage && state.wage.wageTrend && state.wage.wageTrend.length) ? '<div class="charts"><div>' + (hasPlayers ? renderExpiryChart() : (usesComingSoon() ? comingSoon('Contract data') : '<p class="empty">Contract data not yet available.</p>')) + '</div><div>' + renderWageTrend() + '</div></div>' : (usesComingSoon() ? comingSoon('Contracts and wage-bill trend') : '<p class="empty">Wage data not yet available.</p>')}</section>
   `;
   return `${headerBlock(club, europe, 'full')}
     <section class="module"><h2>Money strip</h2>${moneyStrip()}</section>
@@ -895,8 +941,12 @@ async function loadRumours(clubName) {
   }
   const rows = [...(active || []), ...(confirmed || [])];
   const seen = new Set();
+  const wanted = slugify(clubName);
+  const wantedMapped = (state.directory && state.directory.aliases && state.directory.aliases[wanted]) || wanted;
   state.rumours = rows.filter(r => {
-    if (r.club_name !== clubName) return false;
+    const raw = slugify(r.club_name);
+    const mapped = (state.directory && state.directory.aliases && state.directory.aliases[raw]) || raw;
+    if (r.club_name !== clubName && mapped !== wantedMapped && raw !== wanted) return false;
     const id = r.id ?? `${r.player}-${r.created_at}`;
     if (seen.has(id)) return false;
     seen.add(id);

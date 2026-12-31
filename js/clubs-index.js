@@ -60,8 +60,19 @@ function render() {
 async function boot() {
   const directory = await fetch('/data/club-directory.json').then(r => r.json()).catch(() => ({ clubs: [], aliases: {}, europeBySlug: {} }));
   const compliance = await sbFetchSoft('compliance_data', 'season=eq.2025%2F26&select=club_name,league');
+  const fromDirectory = (directory.clubs || []).filter(c => c.page === 'full').map(c => ({
+    slug: c.slug,
+    name: c.name,
+    league: c.league,
+    europe: resolveEurope(c.slug, directory, c)
+  }));
   if (!compliance) {
-    document.getElementById('clubIndex').innerHTML = '<p class="empty">The 2025/26 club list could not be loaded.</p>';
+    clubs = fromDirectory;
+    if (!clubs.length) {
+      document.getElementById('clubIndex').innerHTML = '<p class="empty">The 2025/26 club list could not be loaded.</p>';
+      return;
+    }
+    render();
     return;
   }
   clubs = compliance.map(row => {
@@ -74,6 +85,10 @@ async function boot() {
       league: leagueLabel(row.league),
       europe: resolveEurope(canonical, directory, listed)
     };
+  });
+  const seen = new Set(clubs.map(c => c.slug));
+  fromDirectory.forEach(c => {
+    if (!seen.has(c.slug)) clubs.push(c);
   });
   render();
 }
