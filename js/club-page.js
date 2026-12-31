@@ -210,7 +210,7 @@ function renderWageTable() {
       <td>${escapeHtml(p.pos || '—')}</td>
       <td class="num"><div class="money">${shownWage(cons)}</div><div class="money" style="font-size:11px;color:var(--subtext2)">${cons == null ? '—' : state.period === 'Weekly' ? mfmt((cons * 52) / 1000) + '/yr' : kfmt(cons) + '/wk'}</div></td>
       <td class="num money" style="color:var(--subtext2)">${lo == null ? '—' : lo === hi ? shownWage(lo) : shownWage(lo) + ' – ' + shownWage(hi)}</td>
-      <td><div class="src-chips">${chips}</div><div style="font-size:11px;color:var(--subtext);margin-top:4px">${xs.length} of 3</div></td>
+      <td><div class="src-chips">${chips}</div><div style="font-size:11px;color:var(--subtext);margin-top:4px">${xs.length} of ${sourceEntries.length}</div></td>
       <td class="num"><div class="money">${p.amort == null ? 'not disclosed' : feeAmount != null && feeAmount < 5 ? bfmt(p.amort) : mfmt(p.amort)}</div><div style="font-size:10px;color:var(--subtext2)">${p.amort == null ? 'Fee data missing' : amortLabel}</div><div style="font-size:10px">${feeSrc.href && feeSrc.href !== '#' ? extLink(feeSrc.href, feeSrc.label) : ''}</div></td>
       <td class="num"><div class="money">${p.book == null ? 'not disclosed' : bfmt(p.book)}</div><div style="font-size:10px;color:var(--subtext2)">${p.book == null ? 'Fee data missing' : bookLabel}</div></td>
       <td class="num">${cost === null ? '<span class="gap">Gap</span>' : `<span class="money">${mfmt(cost)}</span>`}</td>
