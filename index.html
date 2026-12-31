@@ -366,26 +366,23 @@ footer{position:relative;z-index:10;border-top:1px solid var(--border);padding:2
     <div class="lt-controls">
       <span class="lt-sort-label">Sort by:</span>
       <button class="lt-sort-btn active" onclick="sortTable('revenue',this)">Total Revenue</button>
-      <button class="lt-sort-btn" onclick="sortTable('broadcast',this)">Broadcast</button>
-      <button class="lt-sort-btn" onclick="sortTable('matchday',this)">Matchday</button>
-      <button class="lt-sort-btn" onclick="sortTable('commercial',this)">Commercial</button>
       <button class="lt-sort-btn" onclick="sortTable('wages',this)">Wages</button>
-      <button class="lt-sort-btn" onclick="sortTable('netTransfer',this)">Net Transfer</button>
-      <button class="lt-sort-btn" onclick="sortTable('opProfit',this)">Op. Profit/Loss</button>
-      <button class="lt-sort-btn" onclick="sortTable('debt',this)">Total Debt</button>
+      <button class="lt-sort-btn" onclick="sortTable('amortisation',this)">Amortisation</button>
+      <button class="lt-sort-btn" onclick="sortTable('profitOnSales',this)">Profit on player sales</button>
+      <button class="lt-sort-btn" onclick="sortTable('pretax',this)">Pre-tax result</button>
     </div>
     <div style="overflow-x:auto;">
       <table class="lt-table">
         <thead><tr>
-          <th>#</th><th>Club</th>
-          <th>Revenue</th><th>Broadcast</th><th>Matchday</th><th>Commercial</th>
-          <th>Wages</th><th>Net Transfer</th><th>Op. P/L</th><th>Debt</th>
+          <th>#</th><th>Club</th><th>Period</th>
+          <th>Revenue</th><th>Wages</th><th>Amortisation</th>
+          <th>Profit on player sales</th><th>Pre-tax result</th>
           <th style="min-width:140px">Bar</th>
         </tr></thead>
         <tbody id="leagueTableBody"></tbody>
       </table>
     </div>
-    <div class="data-note" id="financePeriodNote"><strong>&#7497; Estimated</strong> &mdash; figures marked &#7497; are derived from category ratios where full breakdowns are not publicly available. All figures &pound;m. Latest filed accounts, mostly FY2023/24.</div>
+    <div class="data-note" id="financePeriodNote">Latest filed or reported accounts; period shown per club. Figures use the same club-page accounts and finance sources. Missing metrics are left blank rather than shown as zero.</div>
   </div>
   <div id="h2hMode" style="display:none">
     <div class="h2h-pickers">
@@ -394,7 +391,7 @@ footer{position:relative;z-index:10;border-top:1px solid var(--border);padding:2
       <select class="club-picker" id="pickerB" onchange="renderH2H()"><option value="">Select club B&hellip;</option></select>
     </div>
     <div id="h2hContent"><div class="h2h-placeholder">Select two clubs above to compare their finances side by side.</div></div>
-    <div class="data-note" id="financePeriodNoteH2H"><strong>&#7497; Estimated</strong> &mdash; some subcategories estimated where clubs do not publish full breakdowns. All figures &pound;m. Latest filed accounts, mostly FY2023/24.</div>
+    <div class="data-note" id="financePeriodNoteH2H">Latest filed or reported accounts; period shown per club.</div>
   </div>
 </section>
 
@@ -574,12 +571,12 @@ async function loadAllData() {
     await loadCrestConfig();
     homepageDirectory = await loadDirectory();
     // Parallel fetch — all four tables at once, plus X posts (soft-fails if table missing)
-    const [psrRows, rumourRows, analyticsRows, clubRows, xRows] = await Promise.all([
+    const [psrRows, rumourRows, clubRows, xRows, financeSources] = await Promise.all([
       sbFetch('compliance_data',  `season=eq.${encodeURIComponent(DISPLAY_SEASON)}&select=*`),
       loadRumours(),
-      sbFetch('analytics', `select=*`),
       sbFetch('clubs',     `select=*`),
-      loadXPosts()
+      loadXPosts(),
+      fetch('/data/finance-sources.json').then(r => r.ok ? r.json() : []).catch(() => [])
     ]);
     xPostRows = Array.isArray(xRows) ? xRows : [];
 
@@ -646,8 +643,9 @@ async function loadAllData() {
     });
 
     // ── Build finData array from the 2026/27 club list ─────────
-    finData = buildFinanceExplorerRows(analyticsRows, homepageDirectory);
-    updateFinancePeriodNotes(finData);
+    const clubAccounts = await loadClubAccountFiles(homepageDirectory);
+    finData = buildFinanceExplorerRows(clubAccounts, financeSources, homepageDirectory);
+    updateFinancePeriodNotes();
 
     // ── Render everything ──────────────────────────────────────
     applyFilters();
@@ -1219,74 +1217,178 @@ function sortTable(key, btn) {
   renderLeagueTable();
 }
 
-function financeYearRank(year) {
-  const text = String(year || '');
-  const match = text.match(/(\d{4})/);
-  return match ? Number(match[1]) : 0;
+function explorerPeriodRank(period, season) {
+  const text = `${period || ''} ${season || ''}`;
+  const range = text.match(/(20\d{2})\s*[\/-]\s*(\d{2})/);
+  if (range) return Number(range[1]) + 1;
+  const years = [...text.matchAll(/20\d{2}/g)].map(m => Number(m[0]));
+  return years.length ? Math.max(...years) : 0;
 }
 
-function latestAnalyticsByClub(rows, directory) {
-  const latest = {};
-  (rows || []).forEach(row => {
-    const slug = clubSlugFromName(row.club_name, directory);
-    const prev = latest[slug];
-    if (!prev || financeYearRank(row.financial_year) > financeYearRank(prev.financial_year) ||
-        (financeYearRank(row.financial_year) === financeYearRank(prev.financial_year) && String(row.financial_year || '') > String(prev.financial_year || ''))) {
-      latest[slug] = row;
+function explorerFyLabel(period, season) {
+  const text = String(period || season || '');
+  const range = text.match(/(20\d{2})\s*[\/-]\s*(\d{2})/);
+  if (range) return `FY${range[1]}/${range[2]}`;
+  const years = [...text.matchAll(/20\d{2}/g)].map(m => Number(m[0]));
+  if (!years.length) return text || 'Period not listed';
+  const end = Math.max(...years);
+  if (/jul|may|jun|apr|to 30 jun|to 31/i.test(text) || /YE /i.test(text)) {
+    return `FY${end - 1}/${String(end).slice(2)}`;
+  }
+  if (/^\d{4}$/.test(text.trim())) return `FY${text.trim()}`;
+  return `FY${end - 1}/${String(end).slice(2)}`;
+}
+
+function explorerMoney(value, currency, markers) {
+  if (value === null || value === undefined || value === '') return '—';
+  const n = Math.round(Number(value) * 10) / 10;
+  if (!Number.isFinite(n)) return '—';
+  const abs = Math.abs(n);
+  const text = Number.isInteger(abs) ? String(abs) : abs.toFixed(1);
+  return (n < 0 ? '-' : '') + (currency === 'EUR' ? '€' : '£') + text + 'm' + (markers || '');
+}
+
+function explorerFiledLabel(entry) {
+  const raw = String(entry.entity || '');
+  const group = /group|consolidated|holdings|plc/i.test(raw);
+  const name = raw.replace(/\s*\(.*\)\s*$/, '').trim();
+  const alreadyNamedGroup = /\bgroup\b/i.test(name);
+  return name + (group && !alreadyNamedGroup ? ' group accounts, ' : ' accounts, ') + (entry.period || '');
+}
+
+async function loadClubAccountFiles(directory) {
+  const clubs = inScopeClubs(directory);
+  const entries = await Promise.all(clubs.map(async club => {
+    try {
+      const res = await fetch('/data/clubs/' + encodeURIComponent(club.slug) + '.json');
+      return [club.slug, res.ok ? await res.json() : null];
+    } catch (err) {
+      return [club.slug, null];
     }
+  }));
+  return Object.fromEntries(entries);
+}
+
+function clubExplorerFigures(clubJson, sourceRows) {
+  const figures = [];
+  const accounts = clubJson && clubJson.accounts;
+  const accountCurrency = accounts && accounts.currency === 'EUR' ? 'EUR' : 'GBP';
+  if (accounts) {
+    const stored = Array.isArray(accounts.figures) && accounts.figures.length
+      ? accounts.figures
+      : [
+          accounts.revenueDisplayM != null ? { metric: 'revenue', displayM: accounts.revenueDisplayM, period: accounts.period, label: accounts.entityLabel, markers: '' } : null,
+          accounts.staffCostsDisplayM != null ? { metric: 'staffCosts', displayM: accounts.staffCostsDisplayM, period: accounts.period, label: accounts.entityLabel, markers: '' } : null,
+          accounts.amortisationDisplayM != null ? { metric: 'amortisation', displayM: accounts.amortisationDisplayM, period: accounts.period, label: accounts.entityLabel, markers: '' } : null
+        ].filter(Boolean);
+    stored.forEach(figure => {
+      if (figure.displayM == null || figure.displayM === '') return;
+      figures.push({
+        metric: figure.metric === 'wages' ? 'staffCosts' : figure.metric,
+        value: Number(figure.displayM),
+        period: figure.period || accounts.period || accounts.season || '',
+        season: accounts.season || '',
+        label: figure.label || accounts.entityLabel || '',
+        entity: accounts.entity || '',
+        markers: figure.markers || '',
+        currency: figure.currency || accountCurrency,
+        sourceType: 'filed',
+        primary: true
+      });
+    });
+  }
+  (sourceRows || []).forEach(row => {
+    if (!row || row.metric === 'wage_revenue_ratio' || row.value_gbp_m == null || Number(row.value_gbp_m) === 0) return;
+    figures.push({
+      metric: row.metric === 'wages' ? 'staffCosts' : row.metric,
+      value: Number(row.value_gbp_m),
+      period: row.period || '',
+      season: '',
+      label: explorerFiledLabel(row),
+      entity: row.entity || '',
+      markers: row.markers || '',
+      currency: 'GBP',
+      sourceType: row.source_type || 'filed',
+      primary: false,
+      note: row.note || ''
+    });
   });
-  return latest;
+  return figures;
 }
 
-function buildFinanceExplorerRows(analyticsRows, directory) {
-  const latest = latestAnalyticsByClub(analyticsRows, directory);
+function pickExplorerMetric(figures, metric, fy) {
+  const rows = figures.filter(f => f.metric === metric && explorerFyLabel(f.period, f.season) === fy && f.value != null);
+  if (!rows.length) return null;
+  const chosen = rows.find(f => f.primary) || rows.find(f => f.sourceType === 'filed') || rows[0];
+  const marked = rows.find(f => f.markers);
+  if (chosen && marked && !chosen.markers) chosen.markers = marked.markers;
+  return chosen;
+}
+
+function buildFinanceExplorerRows(clubAccounts, financeSources, directory) {
   return inScopeClubs(directory).map(club => {
-    const row = latest[club.slug];
-    if (!row) {
-      return {
-        name: club.name,
-        slug: club.slug,
-        league: club.leagueSlug || club.league,
-        comingSoon: true,
-        financialYear: null
-      };
+    const figures = clubExplorerFigures(clubAccounts[club.slug], (financeSources || []).filter(row => row && row.club === club.slug));
+    if (!figures.length) {
+      return { name: club.name, slug: club.slug, league: club.leagueSlug || club.league, comingSoon: true };
     }
+    const newest = figures.slice().sort((a, b) => explorerPeriodRank(b.period, b.season) - explorerPeriodRank(a.period, a.season))[0];
+    const fy = explorerFyLabel(newest.period, newest.season);
+    const revenue = pickExplorerMetric(figures, 'revenue', fy);
+    const wages = pickExplorerMetric(figures, 'staffCosts', fy);
+    const amortisation = pickExplorerMetric(figures, 'amortisation', fy);
+    const profitOnSales = pickExplorerMetric(figures, 'profit_on_player_sales', fy);
+    const pretax = pickExplorerMetric(figures, 'pretax_result', fy);
+    const lead = revenue || wages || amortisation || profitOnSales || pretax || newest;
     return {
       name: club.name,
       slug: club.slug,
       league: club.leagueSlug || club.league,
       comingSoon: false,
-      financialYear: row.financial_year || null,
-      revenue: row.revenue,
-      broadcast: row.broadcast,
-      matchday: row.matchday,
-      commercial: row.commercial,
-      wages: row.wages,
-      netTransfer: row.net_transfer,
-      opProfit: row.op_profit,
-      debt: row.debt,
-      est: {
-        broadcast: row.broadcast_est,
-        matchday: row.matchday_est,
-        commercial: row.commercial_est
+      period: fy,
+      entityLabel: lead.label || lead.entity || '',
+      currency: lead.currency || 'GBP',
+      revenue: revenue ? revenue.value : null,
+      wages: wages ? wages.value : null,
+      amortisation: amortisation ? amortisation.value : null,
+      profitOnSales: profitOnSales ? profitOnSales.value : null,
+      pretax: pretax ? pretax.value : null,
+      markers: {
+        revenue: revenue && revenue.markers || '',
+        wages: wages && wages.markers || '',
+        amortisation: amortisation && amortisation.markers || '',
+        profitOnSales: profitOnSales && profitOnSales.markers || '',
+        pretax: pretax && pretax.markers || ''
+      },
+      currencies: {
+        revenue: revenue && revenue.currency || lead.currency || 'GBP',
+        wages: wages && wages.currency || lead.currency || 'GBP',
+        amortisation: amortisation && amortisation.currency || lead.currency || 'GBP',
+        profitOnSales: profitOnSales && profitOnSales.currency || lead.currency || 'GBP',
+        pretax: pretax && pretax.currency || lead.currency || 'GBP'
       }
     };
   }).sort((a, b) => a.name.localeCompare(b.name));
 }
 
-function financePeriodSummary(rows) {
-  const years = Array.from(new Set((rows || []).filter(r => !r.comingSoon && r.financialYear).map(r => String(r.financialYear).replace(/^FY/, '')))).sort();
-  if (!years.length) return 'No filed explorer figures are stored yet.';
-  if (years.length === 1) return `Latest filed accounts, ${years[0]}.`;
-  return `Latest filed accounts, ${years[0]}–${years[years.length - 1]}.`;
-}
-
-function updateFinancePeriodNotes(rows) {
-  const summary = financePeriodSummary(rows);
+function updateFinancePeriodNotes() {
+  const note = 'Latest filed or reported accounts; period shown per club.';
+  const markers = (finData || []).map(d => Object.values(d.markers || {}).join('')).join('');
+  const footnotes = [];
+  if (markers.includes('*')) footnotes.push('* Fewer than three independent sources so far.');
+  if (markers.includes('†')) footnotes.push('† Sources disagree.');
   const tableNote = document.getElementById('financePeriodNote');
   const h2hNote = document.getElementById('financePeriodNoteH2H');
-  if (tableNote) tableNote.innerHTML = `<strong>&#7497; Estimated</strong> &mdash; figures marked &#7497; are derived from category ratios where full breakdowns are not publicly available. All figures &pound;m. ${summary}`;
-  if (h2hNote) h2hNote.innerHTML = `<strong>&#7497; Estimated</strong> &mdash; some subcategories estimated where clubs do not publish full breakdowns. All figures &pound;m. ${summary}`;
+  if (tableNote) tableNote.textContent = [note, 'Figures use the same club-page accounts and finance sources. Missing metrics are left blank rather than shown as zero.'].concat(footnotes).join(' ');
+  if (h2hNote) h2hNote.textContent = [note].concat(footnotes).join(' ');
+}
+
+function explorerCell(row, key, signed) {
+  const value = row[key];
+  if (value === null || value === undefined) return '—';
+  const text = explorerMoney(value, row.currencies && row.currencies[key], row.markers && row.markers[key]);
+  if (!signed) return text;
+  const cls = value >= 0 ? 'lt-pos' : 'lt-neg';
+  return `<span class="${cls}">${value >= 0 ? '+' : ''}${text}</span>`;
 }
 
 function renderLeagueTable() {
@@ -1312,34 +1414,33 @@ function renderLeagueTable() {
           <span class="lt-club-name">${d.name}</span>
         </div>
       </td>
-      <td colspan="9">Figures coming soon</td>
+      <td colspan="7">Figures coming soon</td>
     </tr>`;
     }
-    const barPct = maxVal > 0 ? Math.round((Math.abs(d[key]) / maxVal) * 100) : 0;
-    const barColor = key === 'opProfit' || key === 'netTransfer'
-      ? (d[key] >= 0 ? 'var(--green)' : 'var(--red)')
-      : key === 'debt' ? 'var(--red)' : 'var(--green)';
+    const barValue = d[key];
+    const barPct = maxVal > 0 && barValue != null ? Math.round((Math.abs(barValue) / maxVal) * 100) : 0;
+    const barColor = key === 'pretax' || key === 'profitOnSales'
+      ? (barValue >= 0 ? 'var(--green)' : 'var(--red)')
+      : 'var(--green)';
 
     return `<tr>
       <td>${i+1}</td>
       <td>
         <div class="lt-club-cell">
           <img class="lt-badge" src="${badgeUrl(d.name, d.league)||''}" alt="" onerror="this.style.display='none'">
-          <span class="lt-club-name">${d.name}</span>
+          <span class="lt-club-name">${d.name}<span class="meta" style="display:block;font-weight:400;color:var(--subtext)">${escapeHtml(d.entityLabel || '')}</span></span>
         </div>
       </td>
-      <td>${fmt(d.revenue)}</td>
-      <td>${fmt(d.broadcast)}${estMark(d,'broadcast')}</td>
-      <td>${fmt(d.matchday)}${estMark(d,'matchday')}</td>
-      <td>${fmt(d.commercial)}${estMark(d,'commercial')}</td>
-      <td>${fmt(d.wages)}</td>
-      <td>${fmtNT(d.netTransfer)}</td>
-      <td>${fmtPL(d.opProfit)}</td>
-      <td><span class="lt-neg">${fmt(d.debt)}</span></td>
+      <td>${escapeHtml(d.period || '—')}</td>
+      <td>${explorerCell(d, 'revenue')}</td>
+      <td>${explorerCell(d, 'wages')}</td>
+      <td>${explorerCell(d, 'amortisation')}</td>
+      <td>${explorerCell(d, 'profitOnSales', true)}</td>
+      <td>${explorerCell(d, 'pretax', true)}</td>
       <td>
         <div class="lt-bar-wrap">
           <div class="lt-bar-track"><div class="lt-bar-fill" style="width:${barPct}%;background:${barColor}"></div></div>
-          <span class="lt-bar-val">${fmt(d[key])}</span>
+          <span class="lt-bar-val">${barValue == null ? '—' : explorerCell(d, key)}</span>
         </div>
       </td>
     </tr>`;
@@ -1361,13 +1462,11 @@ function populatePickers() {
 }
 
 const H2H_METRICS = [
-  { key:'broadcast',   label:'Broadcast Revenue',  color:'#448aff', higherBetter:true  },
-  { key:'matchday',    label:'Matchday Revenue',    color:'#00e676', higherBetter:true  },
-  { key:'commercial',  label:'Commercial Revenue',  color:'#ffab00', higherBetter:true  },
-  { key:'wages',       label:'Total Wages',         color:'#ff3d57', higherBetter:false },
-  { key:'netTransfer', label:'Net Transfer Spend',  color:'#7c4dff', higherBetter:true  },
-  { key:'opProfit',    label:'Operating Profit/Loss',color:'#00e676',higherBetter:true  },
-  { key:'debt',        label:'Total Debt',          color:'#ff3d57', higherBetter:false }
+  { key:'revenue',       label:'Revenue',                 color:'#448aff', higherBetter:true  },
+  { key:'wages',         label:'Wages',                   color:'#ff3d57', higherBetter:false },
+  { key:'amortisation',  label:'Amortisation',            color:'#ffab00', higherBetter:false },
+  { key:'profitOnSales', label:'Profit on player sales',  color:'#7c4dff', higherBetter:true  },
+  { key:'pretax',        label:'Pre-tax result',          color:'#00e676', higherBetter:true  }
 ];
 
 function renderH2H() {
@@ -1399,7 +1498,8 @@ function renderH2H() {
       <img class="h2h-club-badge" src="${badgeUrl(d.name, d.league)||''}" alt="" onerror="this.style.display='none'">
       <div>
         <div class="h2h-club-name">${d.name}</div>
-        <div style="font-size:10px;color:rgba(255,255,255,.4);letter-spacing:1px;text-transform:uppercase;margin-top:2px;">Revenue: ${fmt(d.revenue)}</div>
+        <div style="font-size:10px;color:rgba(255,255,255,.4);letter-spacing:1px;text-transform:uppercase;margin-top:2px;">${escapeHtml(d.period || '')} · Revenue: ${d.revenue == null ? '—' : explorerMoney(d.revenue, d.currencies && d.currencies.revenue, d.markers && d.markers.revenue)}</div>
+        <div style="font-size:10px;color:rgba(255,255,255,.55);margin-top:2px;">${escapeHtml(d.entityLabel || '')}</div>
       </div>
     </div>`;
   }
@@ -1408,16 +1508,16 @@ function renderH2H() {
     return H2H_METRICS.map(m => {
       const val = d[m.key];
       const otherVal = other[m.key];
-      const max = Math.max(Math.abs(val), Math.abs(otherVal), 1);
-      const pct = Math.round((Math.abs(val) / max) * 100);
-      const wins = m.higherBetter ? val > otherVal : val < otherVal;
-      const barColor = m.key === 'wages' || m.key === 'debt' ? 'var(--red)' :
-                       m.key === 'opProfit' || m.key === 'netTransfer'
+      const max = Math.max(Math.abs(val || 0), Math.abs(otherVal || 0), 1);
+      const pct = val == null ? 0 : Math.round((Math.abs(val) / max) * 100);
+      const wins = val != null && otherVal != null && (m.higherBetter ? val > otherVal : val < otherVal);
+      const barColor = m.key === 'wages' || m.key === 'amortisation' ? 'var(--red)' :
+                       m.key === 'pretax' || m.key === 'profitOnSales'
                          ? (val >= 0 ? 'var(--green)' : 'var(--red)')
                          : m.color;
-      const valStr = (m.key === 'opProfit' || m.key === 'netTransfer')
-        ? (val >= 0 ? `+${fmt(val)}` : fmt(val))
-        : fmt(val);
+      const valStr = val == null ? '—' : ((m.key === 'pretax' || m.key === 'profitOnSales')
+        ? ((val >= 0 ? '+' : '') + explorerMoney(val, d.currencies && d.currencies[m.key], d.markers && d.markers[m.key]))
+        : explorerMoney(val, d.currencies && d.currencies[m.key], d.markers && d.markers[m.key]));
 
       return `<div class="h2h-row">
         <div class="h2h-label">${m.label}</div>
