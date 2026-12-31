@@ -1,0 +1,57 @@
+{
+  "fallbackRegion": "UK",
+  "note": "Static, sourced 2026/27 rights. Unconfirmed or conflicting entries are omitted rather than guessed. Check the broadcaster before kick-off.",
+  "localeMap": {
+    "en-GB": "UK",
+    "en-IE": "UK",
+    "en-US": "US",
+    "es-US": "US",
+    "en-CA": "CA",
+    "fr-CA": "CA",
+    "es-ES": "ES",
+    "ca-ES": "ES",
+    "de-DE": "DE",
+    "de-AT": "DE",
+    "it-IT": "IT",
+    "fr-FR": "FR",
+    "pt-PT": "PT",
+    "pt-BR": "PT"
+  },
+  "languageMap": {
+    "en": "UK",
+    "es": "ES",
+    "de": "DE",
+    "it": "IT",
+    "fr": "FR",
+    "pt": "PT"
+  },
+  "regions": {
+    "UK": "United Kingdom",
+    "US": "United States",
+    "CA": "Canada",
+    "ES": "Spain",
+    "DE": "Germany",
+    "IT": "Italy",
+    "FR": "France",
+    "PT": "Portugal"
+  },
+  "entries": [
+    { "competition": "Premier League", "region": "UK", "outlet": "Sky Sports; TNT Sports via HBO Max. BBC highlights only. Saturday 15:00 kick-offs not shown live.", "status": "verified", "source": "https://www.footballverge.com/news/how-to-watch-premier-league-2026-27" },
+    { "competition": "Premier League", "region": "US", "outlet": "NBC, Peacock and USA Network", "status": "verified", "source": "https://premierleaguenewsnow.com/2026/12/13/how-to-watch-premier-league-in-us/" },
+    { "competition": "Premier League", "region": "CA", "outlet": "Fubo", "status": "verified", "source": "https://www.dazn.com/en-CA/news/soccer/how-to-watch-2026-27-premier-league-in-canada/38g8g9ujuw1r103wxlunsfovo" },
+    { "competition": "La Liga", "region": "UK", "outlet": "Premier Sports", "status": "verified", "source": "https://www.radiotimes.com/tv/sport/football/watch-la-liga-tv-uk/" },
+    { "competition": "La Liga", "region": "US", "outlet": "ESPN Select and ESPN Unlimited", "status": "verified", "source": "https://www.antennaland.com/how-to-watch-la-liga/" },
+    { "competition": "Serie A", "region": "UK", "outlet": "DAZN", "status": "verified", "source": "https://www.dazn.com/en-GB/news/football/serie-a-watch-in-uk-ireland-on-dazn/12b9k1cfyat9710b0eu33mtrdb" },
+    { "competition": "Serie A", "region": "US", "outlet": "Paramount+; selected games on CBS, CBS Sports Network and CBS Sports Golazo Network", "status": "verified", "source": "https://www.onlyfootballfan.com/blog/how-to-watch-serie-a-in-the-usa" },
+    { "competition": "Bundesliga", "region": "UK", "outlet": "Sky Sports (Saturday 17:30); BBC iPlayer (Friday nights); Amazon Prime Video (Sunday games)", "status": "verified", "source": "https://www.radiotimes.com/tv/sport/football/watch-bundesliga-tv-uk/" },
+    { "competition": "Bundesliga", "region": "US", "outlet": "Fandango for most matches; at least 30 on USA Network. Spanish: Telemundo, Universo and Peacock", "status": "verified", "source": "https://tvlander.com/stories/is-the-bundesliga-free-in-the-us-fandango-usa-network-2026-27" },
+    { "competition": "Champions League", "region": "UK", "outlet": "TNT Sports; one Tuesday pick on Amazon Prime Video. BBC highlights.", "status": "verified", "source": "https://premierleaguenewsnow.com/2026/12/29/how-watch-champions-league-uk-tnt-prime/" },
+    { "competition": "Champions League", "region": "US", "outlet": "Paramount+; select games on CBS Sports Network", "status": "verified", "source": "Pitch & Purse Matchday research, 31 Dec 2026" },
+    { "competition": "Champions League", "region": "CA", "outlet": "DAZN, with many matches also on TSN", "status": "verified", "source": "https://www.renderfoot.com/blog/how-to-watch-champions-league-in-canada" },
+    { "competition": "Carabao Cup", "region": "UK", "outlet": "Sky Sports", "status": "matchday", "source": "Pitch & Purse Matchday, 31 Dec 2026" },
+    { "competition": "Carabao Cup", "region": "US", "outlet": "Paramount+; selected ties on CBS Sports Network or CBS Sports Golazo Network", "status": "matchday", "source": "https://www.renderfoot.com/blog/how-to-watch-carabao-cup-in-usa" },
+    { "competition": "FA Cup", "region": "US", "outlet": "ESPN+", "status": "matchday", "source": "https://www.renderfoot.com/blog/how-to-watch-fa-cup-in-usa" },
+    { "competition": "Copa del Rey", "region": "US", "outlet": "ESPN (ESPN+ / ESPN Deportes)", "status": "matchday", "source": "https://en.as.com/soccer/how-to-watch-the-copa-del-rey-in-the-us-as-real-madrid-and-barcelona-kick-off-their-cup-runs-tv-online-f202612-n/" },
+    { "competition": "Coppa Italia", "region": "US", "outlet": "Paramount+", "status": "matchday", "source": "Pitch & Purse Matchday, 31 Dec 2026" }
+  ]
+}

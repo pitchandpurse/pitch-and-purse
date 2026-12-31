@@ -4,16 +4,15 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Clubs · Pitch &amp; Purse</title>
-<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/css/club-page.css">
 <link rel="stylesheet" href="/css/site.css">
 </head>
 <body>
-<header class="topbar"><a class="logo" href="/">Pitch <span>&amp;</span> Purse</a></header>
-<nav class="site-nav" id="siteNav" aria-label="Site"></nav>
 <main class="page-wrap">
   <h1>Clubs</h1>
-  <p class="page-lead"><span id="clubCount">…</span> clubs from the 2025/26 season, grouped by league. Every club links to a full club page. European competition is shown where it is sourced; otherwise the status is left unknown. Wage figures appear on a club page when they are available.</p>
+  <p class="page-lead"><span id="clubCount">…</span> clubs from the 2025/26 season, grouped by league. Full club pages and Team page coming placeholders are both listed. European competition is shown where it is sourced; otherwise the status is left unknown. Wage figures appear on a club page when they are available.</p>
   <div class="filter-row" id="europeFilter">
     <button type="button" data-filter="all" class="active">All</button>
     <button type="button" data-filter="ucl">Champions League</button>
@@ -25,7 +24,7 @@
   <div id="clubIndex"><p class="empty">Loading clubs…</p></div>
 </main>
 <script src="/js/site.js"></script>
-<script>mountNav('clubs');</script>
+<script>mountHeader('clubs'); mountBreadcrumbs([{label:'Home', href:'/'}, {label:'Clubs'}]);</script>
 <script src="/js/clubs-index.js"></script>
 </body>
 </html>

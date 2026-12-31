@@ -4,22 +4,24 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Pitch & Purse — European Football Finance & Rumours</title>
-<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/css/site.css">
 <style>
 :root {
-  --bg:#080810; --surface:#0f0f1a; --surface2:#161625;
-  --border:#1c1c2e; --border2:#252540;
-  --green:#00e676; --amber:#ffab00; --red:#ff3d57; --blue:#448aff;
-  --muted:#30304a; --text:#e8e8f4; --subtext:#6060a0; --subtext2:#9090b8;
+  --bg:#FBFCF8; --surface:#FFFFFF; --surface2:#F1F6F2;
+  --border:#E3EAE4; --border2:#CDD6CF;
+  --green:#087A45; --amber:#9A5B00; --amberSoft:#FFF1D2; --red:#C62828; --blue:#1D4ED8;
+  --slateBlueSoft:#E5EDF3; --slateBlueText:#2F4B66;
+  --muted:#5C6B64; --text:#12201A; --subtext:#3E4F47; --subtext2:#3E4F47;
 }
 *{margin:0;padding:0;box-sizing:border-box;}
 body{background:var(--bg);color:var(--text);font-family:'DM Sans',sans-serif;min-height:100vh;overflow-x:hidden;}
-body::before{content:'';position:fixed;inset:0;background-image:linear-gradient(rgba(0,230,118,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(0,230,118,.025) 1px,transparent 1px);background-size:52px 52px;pointer-events:none;z-index:0;}
+body::before{display:none;}
 
 /* HEADER */
 header{position:relative;z-index:10;padding:36px 48px 28px;border-bottom:1px solid var(--border);display:flex;align-items:flex-end;justify-content:space-between;flex-wrap:wrap;gap:16px;}
-.logo{font-family:'Bebas Neue',sans-serif;font-size:44px;letter-spacing:3px;line-height:1;}
+.logo{font-family:'Bricolage Grotesque','DM Sans',sans-serif;font-size:28px;letter-spacing:-0.3px;line-height:1;}
 .logo span{color:var(--green);}
 .hright{text-align:right;}
 .hright .season{font-size:11px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--subtext);display:block;margin-bottom:4px;}
@@ -56,7 +58,7 @@ main{position:relative;z-index:10;padding:28px 48px 72px;}
 .club-card::before{content:'';display:block;height:3px;}
 .club-card.green::before{background:var(--green);}
 .club-card.amber::before{background:var(--amber);}
-.club-card.red::before{background:var(--red);}
+.club-card.red::before{background:var(--amber);}
 
 /* TAB BAR */
 .tab-bar{display:flex;border-bottom:1px solid var(--border);}
@@ -71,22 +73,22 @@ main{position:relative;z-index:10;padding:28px 48px 72px;}
 
 /* FINANCIALS */
 .card-header{display:flex;align-items:flex-start;justify-content:space-between;margin-bottom:14px;}
-.club-name{font-family:'Bebas Neue',sans-serif;font-size:22px;letter-spacing:1px;line-height:1;}
+.club-name{font-family:'Bricolage Grotesque','DM Sans',sans-serif;font-size:22px;letter-spacing:-0.2px;line-height:1;}
 .club-sub{font-size:10px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:var(--subtext);margin-top:3px;}
 .status-badge{display:flex;align-items:center;gap:5px;padding:4px 10px;border-radius:100px;font-size:10px;font-weight:700;letter-spacing:.5px;text-transform:uppercase;white-space:nowrap;}
 .status-badge.green{background:rgba(0,230,118,.1);color:var(--green);}
 .status-badge.amber{background:rgba(255,171,0,.1);color:var(--amber);}
-.status-badge.red{background:rgba(255,61,87,.1);color:var(--red);}
+.status-badge.red{background:var(--amberSoft, #FFF1D2);color:var(--amber);}
 .sdot{width:5px;height:5px;border-radius:50%;flex-shrink:0;}
 .green .sdot{background:var(--green);}
 .amber .sdot{background:var(--amber);}
-.red .sdot{background:var(--red);}
-.must-sell-tag{display:inline-flex;align-items:center;gap:5px;background:rgba(255,61,87,.08);border:1px solid rgba(255,61,87,.25);color:var(--red);font-size:10px;font-weight:600;letter-spacing:1px;text-transform:uppercase;padding:3px 9px;border-radius:4px;margin-bottom:12px;}
+.red .sdot{background:var(--amber);}
+.must-sell-tag{display:inline-flex;align-items:center;gap:5px;background:var(--amberSoft, #FFF1D2);border:1px solid #E6C98A;color:var(--amber);font-size:10px;font-weight:600;letter-spacing:1px;text-transform:uppercase;padding:3px 9px;border-radius:4px;margin-bottom:12px;}
 .spend-label{font-size:10px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:var(--subtext);margin-bottom:4px;}
-.spend-range{font-family:'Bebas Neue',sans-serif;font-size:30px;letter-spacing:1px;line-height:1;margin-bottom:14px;}
+.spend-range{font-family:'Bricolage Grotesque','DM Sans',sans-serif;font-size:30px;letter-spacing:-0.3px;line-height:1;margin-bottom:14px;}
 .spend-range.green{color:var(--green);}
 .spend-range.amber{color:var(--amber);}
-.spend-range.red{color:var(--red);}
+.spend-range.red{color:var(--amber);}
 .psr-row{margin-bottom:14px;}
 .psr-head{display:flex;justify-content:space-between;margin-bottom:5px;}
 .psr-lbl{font-size:10px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:var(--subtext);}
@@ -95,7 +97,7 @@ main{position:relative;z-index:10;padding:28px 48px 72px;}
 .psr-fill{height:100%;border-radius:2px;}
 .psr-fill.green{background:var(--green);}
 .psr-fill.amber{background:var(--amber);}
-.psr-fill.red{background:var(--red);}
+.psr-fill.red{background:var(--amber);}
 .metrics-row{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:14px;}
 .metric-box{background:rgba(255,255,255,.02);border:1px solid var(--border);border-radius:6px;padding:9px 11px;}
 .metric-box-lbl{font-size:9px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:var(--subtext);margin-bottom:3px;}
@@ -109,11 +111,11 @@ main{position:relative;z-index:10;padding:28px 48px 72px;}
 .rumour-item:first-child{padding-top:0;}
 .r-dir{display:inline-flex;align-items:center;gap:4px;font-size:9px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;padding:2px 7px;border-radius:3px;margin-bottom:5px;}
 .r-dir.in{background:rgba(0,230,118,.1);color:var(--green);}
-.r-dir.out{background:rgba(255,61,87,.1);color:var(--red);}
+.r-dir.out{background:var(--slateBlueSoft, #E5EDF3);color:var(--slateBlueText, #2F4B66);}
 .item-type{display:inline-flex;align-items:center;font-size:9px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;padding:2px 7px;border-radius:3px;margin-bottom:5px;margin-left:6px;}
 .item-type.news{background:rgba(68,138,255,.12);color:var(--blue);}
 .item-type.rumor{background:rgba(255,171,0,.1);color:var(--amber);}
-.r-player{font-family:'Bebas Neue',sans-serif;font-size:18px;letter-spacing:.5px;line-height:1;margin-bottom:4px;}
+.r-player{font-family:'Bricolage Grotesque','DM Sans',sans-serif;font-size:18px;letter-spacing:-0.2px;line-height:1;margin-bottom:4px;}
 .r-detail{font-size:12px;color:var(--subtext2);line-height:1.5;margin-bottom:7px;}
 .r-source{display:inline-flex;align-items:center;gap:4px;font-size:10px;color:var(--subtext);border:1px solid var(--border);padding:2px 8px;border-radius:3px;text-decoration:none;transition:border-color .15s,color .15s;}
 .r-source:hover{border-color:var(--green);color:var(--green);}
@@ -140,7 +142,7 @@ main{position:relative;z-index:10;padding:28px 48px 72px;}
 /* RUMOUR WIRE */
 .wire-hidden{display:none !important;}
 .wire-header{padding:24px 48px 6px;position:relative;z-index:10;}
-.wire-title{font-family:'Bebas Neue',sans-serif;font-size:32px;letter-spacing:2px;line-height:1;}
+.wire-title{font-family:'Bricolage Grotesque','DM Sans',sans-serif;font-size:32px;letter-spacing:-0.3px;line-height:1;}
 .wire-title span{color:var(--green);}
 .wire-sub{font-size:12px;color:var(--subtext2);margin-top:6px;letter-spacing:.5px;}
 .wire-count{font-family:'DM Mono',monospace;font-size:11px;color:var(--subtext);padding:20px 48px 0;}
@@ -199,11 +201,10 @@ main{position:relative;z-index:10;padding:28px 48px 72px;}
 .card-badge-name {
   position: relative;
   z-index: 2;
-  font-family: 'Bebas Neue', sans-serif;
-  font-size: 26px;
-  letter-spacing: 1.5px;
-  color: #fff;
-  text-shadow: 0 1px 8px rgba(0,0,0,.7);
+  font-family: 'Bricolage Grotesque', 'DM Sans', sans-serif;
+  font-size: 22px;
+  letter-spacing: -0.2px;
+  color: var(--text);
   line-height: 1;
 }
 .card-badge-sub {
@@ -211,9 +212,9 @@ main{position:relative;z-index:10;padding:28px 48px 72px;}
   z-index: 2;
   font-size: 10px;
   font-weight: 600;
-  letter-spacing: 2px;
+  letter-spacing: 1px;
   text-transform: uppercase;
-  color: rgba(255,255,255,.55);
+  color: var(--subtext);
   margin-top: 3px;
 }
 .club-page-link{display:inline-block;margin:0 20px 12px;font-size:11px;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:var(--subtext2);text-decoration:none;}
@@ -222,7 +223,7 @@ main{position:relative;z-index:10;padding:28px 48px 72px;}
 /* FOOTER */
 footer{position:relative;z-index:10;border-top:1px solid var(--border);padding:20px 48px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;}
 .footer-note{font-size:11px;color:var(--subtext);max-width:580px;line-height:1.6;}
-.footer-brand{font-family:'Bebas Neue',sans-serif;font-size:18px;letter-spacing:2px;color:var(--muted);}
+.footer-brand{font-family:'Bricolage Grotesque','DM Sans',sans-serif;font-size:18px;color:var(--muted);}
 .footer-brand span{color:var(--green);}
 .empty-state{grid-column:1/-1;text-align:center;padding:80px 20px;color:var(--subtext);font-size:15px;}
 
@@ -231,12 +232,12 @@ footer{position:relative;z-index:10;border-top:1px solid var(--border);padding:2
 /* ── ANALYTICS SECTION ── */
 .analytics{position:relative;z-index:10;border-top:2px solid var(--border);padding:48px 48px 72px;}
 .analytics-header{display:flex;align-items:flex-end;justify-content:space-between;flex-wrap:wrap;gap:16px;margin-bottom:32px;}
-.analytics-title{font-family:'Bebas Neue',sans-serif;font-size:36px;letter-spacing:2px;line-height:1;}
+.analytics-title{font-family:'Bricolage Grotesque','DM Sans',sans-serif;font-size:32px;letter-spacing:-0.3px;line-height:1;}
 .analytics-title span{color:var(--green);}
 .analytics-sub{font-size:13px;color:var(--subtext2);margin-top:6px;max-width:480px;line-height:1.5;}
 .mode-toggle{display:flex;background:var(--surface);border:1px solid var(--border);border-radius:6px;overflow:hidden;}
 .mode-btn{padding:9px 20px;background:transparent;border:none;font-family:'DM Sans',sans-serif;font-size:12px;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:var(--subtext);cursor:pointer;transition:all .15s;}
-.mode-btn.active{background:var(--green);color:#000;}
+.mode-btn.active{background:var(--green);color:#fff;}
 .lt-controls{display:flex;align-items:center;gap:8px;margin-bottom:20px;flex-wrap:wrap;}
 .lt-sort-label{font-size:11px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:var(--subtext);}
 .lt-sort-btn{background:transparent;border:1px solid var(--muted);color:var(--subtext);padding:5px 12px;border-radius:4px;font-family:'DM Sans',sans-serif;font-size:11px;font-weight:600;cursor:pointer;transition:all .15s;white-space:nowrap;}
@@ -261,14 +262,14 @@ footer{position:relative;z-index:10;border-top:1px solid var(--border);padding:2
 .lt-pos{color:var(--green);}
 .lt-est{font-size:9px;color:var(--subtext);margin-left:1px;vertical-align:super;}
 .h2h-pickers{display:grid;grid-template-columns:1fr auto 1fr;gap:16px;align-items:center;margin-bottom:32px;}
-.h2h-vs{font-family:'Bebas Neue',sans-serif;font-size:28px;color:var(--subtext);text-align:center;letter-spacing:2px;}
+.h2h-vs{font-family:'Bricolage Grotesque','DM Sans',sans-serif;font-size:28px;color:var(--subtext);text-align:center;}
 .club-picker{background:var(--surface);border:1px solid var(--border);border-radius:6px;padding:10px 14px;font-family:'DM Sans',sans-serif;font-size:13px;color:var(--text);width:100%;outline:none;cursor:pointer;transition:border-color .15s;}
 .club-picker:focus{border-color:var(--green);}
-.club-picker option{background:#0f0f1a;}
+.club-picker option{background:#fff;}
 .h2h-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;}
 .h2h-club-header{display:flex;align-items:center;gap:12px;padding:14px 18px;border-radius:8px;margin-bottom:16px;}
 .h2h-club-badge{width:36px;height:36px;object-fit:contain;}
-.h2h-club-name{font-family:'Bebas Neue',sans-serif;font-size:20px;letter-spacing:1px;}
+.h2h-club-name{font-family:'Bricolage Grotesque','DM Sans',sans-serif;font-size:20px;}
 .h2h-section-title{font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--subtext);margin-bottom:12px;padding-bottom:8px;border-bottom:1px solid var(--border);}
 .h2h-row{display:grid;grid-template-columns:110px 1fr 56px;align-items:center;gap:8px;margin-bottom:10px;}
 .h2h-label{font-size:11px;color:var(--subtext2);}
@@ -296,16 +297,8 @@ footer{position:relative;z-index:10;border-top:1px solid var(--border);padding:2
 </head>
 <body>
 
-<header>
-  <div>
-    <div class="logo">Pitch <span>&</span> Purse</div>
-    <div style="font-size:12px;color:var(--subtext);margin-top:5px;letter-spacing:.5px;">European Football Finance & Rumours</div>
-  </div>
-  <div class="hright">
-    <span class="season">2025/26 Season</span>
-  </div>
-</header>
-<nav class="site-nav" id="siteNav" aria-label="Site"></nav>
+<header class="site-header"></header>
+<p class="caption" style="padding:8px 24px 0">European Football Finance &amp; Rumours · <span class="season">2025/26 Season</span></p>
 
 <div class="banner">
   <span>⚠</span> All financial figures are estimates derived from public accounts and filings. PSR headroom involves undisclosed permitted deductions — treat all ranges as approximations, not official data.
@@ -322,30 +315,40 @@ footer{position:relative;z-index:10;border-top:1px solid var(--border);padding:2
   <button class="filter-btn" onclick="filterCards('green',this)">🟢 Free to Spend</button>
   <button class="filter-btn" onclick="filterCards('amber',this)">🟡 Limited</button>
   <button class="filter-btn" onclick="filterCards('red',this)">🔴 Must Sell</button>
-  <button class="filter-btn" id="wireBtn" onclick="toggleRumourWire(this)" style="margin-left:auto">𝕏 Rumour Wire</button>
   <input class="search-box" type="text" placeholder="Search club…" oninput="searchCards(this.value)"/>
 </div>
 
 <div class="legend">
   <div class="legend-item"><div class="ldot" style="background:var(--green)"></div>Free to spend (£50m+ headroom)</div>
   <div class="legend-item"><div class="ldot" style="background:var(--amber)"></div>Constrained (£10m–£50m)</div>
-  <div class="legend-item"><div class="ldot" style="background:var(--red)"></div>Must generate sales first</div>
+  <div class="legend-item"><div class="ldot" style="background:var(--amber)"></div>Must generate sales first</div>
 </div>
+
+<section class="page-wrap" id="homeModules" style="padding-bottom:0">
+  <div class="home-modules">
+    <div class="home-module">
+      <h2 style="color:var(--green);border-bottom:3px solid var(--green);padding-bottom:4px">Latest news</h2>
+      <div id="latestNews"><p class="empty">Loading news…</p></div>
+    </div>
+    <div class="home-module">
+      <h2 style="color:var(--cautionText);border-bottom:3px solid var(--caution);padding-bottom:4px">Transfer rumors</h2>
+      <div id="latestRumors"><p class="empty">Loading rumors…</p></div>
+    </div>
+  </div>
+  <p><a href="/news-rumors">Open News &amp; Rumors →</a></p>
+  <div class="home-module" id="weekMatches">
+    <div style="display:flex;justify-content:space-between;gap:8px;align-items:baseline">
+      <h2>This week’s matches</h2>
+      <a href="/matches">Open match calendar →</a>
+    </div>
+    <div id="weekMatchList"><p class="empty">Loading fixtures…</p></div>
+  </div>
+</section>
 
 <main id="rumours">
   <div class="results-count"><span id="countNum">20</span> clubs shown</div>
   <div class="clubs-grid" id="clubsGrid"></div>
 </main>
-
-<!-- RUMOUR WIRE (hidden until toggled) -->
-<section id="rumourWire" class="wire-hidden">
-  <div class="wire-header">
-    <div class="wire-title">Rumour <span>Wire</span></div>
-    <div class="wire-sub">Automated transfer-rumour ingest from X, filtered to posts mentioning a top-5-league club. Verify with original sources.</div>
-  </div>
-  <div class="wire-count"><span id="wireCountNum">0</span> posts</div>
-  <div class="wire-grid" id="wireGrid"></div>
-</section>
 
 <!-- ANALYTICS SECTION -->
 <section class="analytics" id="finance">
@@ -397,12 +400,13 @@ footer{position:relative;z-index:10;border-top:1px solid var(--border);padding:2
 
 <footer>
   <div class="footer-note">Financial data from Companies House filings, Deloitte Football Finance reports, and verified transfer records. Rumours sourced from Sky Sports, ESPN, The Athletic, TEAMtalk, and Fabrizio Romano — all attributed.</div>
-  <div class="footer-brand">Pitch <span>&</span> Purse</div>
+  <div class="footer-brand">Pitch <span>&amp;</span> Purse</div>
 </footer>
 
 <script src="/js/site.js"></script>
 <script>
-mountNav('');
+mountHeader('');
+mountBreadcrumbs([{label:'Home'}]);
 // ══════════════════════════════════════════════════════════════
 // SUPABASE CONFIG
 // Replace these two values with your project's details.
@@ -416,7 +420,8 @@ mountNav('');
 // Change this only after compliance_data contains the new season's rows.
 const DISPLAY_SEASON = '2025/26';
 
-document.querySelector('.hright .season').textContent = `${DISPLAY_SEASON} Season`;
+const seasonEl = document.querySelector('.season');
+if (seasonEl) seasonEl.textContent = `${DISPLAY_SEASON} Season`;
 
 // Update the displayed-data sentence in the rules notice (added by fix 04).
 const ruleDataSeason = document.getElementById('ruleDataSeason');
@@ -558,6 +563,7 @@ async function loadRumours() {
 async function loadAllData() {
   showLoading();
   try {
+    await loadCrestConfig();
     // Parallel fetch — all four tables at once, plus X posts (soft-fails if table missing)
     const [psrRows, rumourRows, analyticsRows, clubRows, xRows] = await Promise.all([
       sbFetch('compliance_data',  `season=eq.${encodeURIComponent(DISPLAY_SEASON)}&select=*`),
@@ -640,6 +646,7 @@ async function loadAllData() {
     applyFilters();
     renderLeagueTable();
     populatePickers();
+    renderHomeModules(rumourRows);
 
   } catch (err) {
     console.error(err);
@@ -882,7 +889,7 @@ function buildHeat(r) {
 }
 
 function itemTypeBadge(r) {
-  const news = r && r.item_type === 'news';
+  const news = itemKind(r) === 'news';
   return `<span class="item-type ${news ? 'news' : 'rumor'}">${news ? 'NEWS' : 'RUMOR'}</span>`;
 }
 
@@ -903,11 +910,12 @@ function buildRumoursPanel(club) {
       <div class="rumour-item" style="animation-delay:${i*55}ms">
         <div>
           <div class="r-dir ${r.direction==='in'?'in':'out'}">${r.direction==='in'?'▲ Incoming':'▼ Outgoing'}</div>${itemTypeBadge(r)}
+          ${r.status === 'denied' ? '<span class="denied-flag">Denied</span>' : ''}
           <div class="r-player">${r.player}</div>
           <div class="r-detail">${r.detail}</div>
           <span class="r-source">↗ ${r.source}</span>
         </div>
-        ${buildHeat(r)}
+        ${rumourBadge(r)}
       </div>`).join('');
     html += `<div class="rumour-list">${items}</div>`;
   }
@@ -1019,21 +1027,14 @@ function renderCard(club, delay) {
   const c = club.status;
   const rc = club.rumours ? club.rumours.length : 0;
   const id = club.name.replace(/\s+/g,'_');
-  const url = badgeUrl(club.name, club.league);
-  const colours = clubColours[club.name] || ['#1e1e2e','#0f0f1a'];
-  const grad = `linear-gradient(135deg, ${colours[0]}cc 0%, ${colours[1]}cc 100%)`;
   const leagueLabel = (club.league || '').replace(/-/g,' ').replace(/\b\w/g, l => l.toUpperCase());
+  const financeClass = c === 'green' ? 'green' : 'amber';
 
   return `
-  <div class="club-card ${c}" data-status="${c}" data-name="${club.name.toLowerCase()}" style="animation-delay:${delay}ms">
+  <div class="club-card ${financeClass}" data-status="${c}" data-name="${club.name.toLowerCase()}" style="animation-delay:${delay}ms">
 
     <div class="card-badge-wrap">
-      <div class="card-badge-bg" style="background:${grad}"></div>
-      <img class="card-badge-img"
-           src="${url}"
-           alt="${club.name} badge"
-           onerror="this.classList.add('errored')"
-           loading="lazy" />
+      ${crestHtml(club.name, 52, clubPageSlug(club.name))}
       <div style="position:relative;z-index:2;text-align:right">
         <div class="card-badge-name">${club.name}</div>
         <div class="card-badge-sub">${leagueLabel} · ${DISPLAY_SEASON}</div>
@@ -1095,33 +1096,47 @@ let currentFilter='all', currentSearch='';
 let wireActive = false;
 
 function filterCards(status,btn) {
-  if (wireActive) exitRumourWire();
   currentFilter=status;
   document.querySelectorAll('.filter-btn').forEach(b=>b.classList.remove('active'));
   btn.classList.add('active');
   applyFilters();
 }
 
-function toggleRumourWire(btn) {
-  if (wireActive) { exitRumourWire(); return; }
-  wireActive = true;
-  document.querySelectorAll('.filter-btn').forEach(b=>b.classList.remove('active'));
-  btn.classList.add('active');
-  document.getElementById('clubsGrid').classList.add('wire-hidden');
-  document.querySelector('.results-count').classList.add('wire-hidden');
-  document.querySelector('.legend').classList.add('wire-hidden');
-  document.getElementById('rumourWire').classList.remove('wire-hidden');
-  renderRumourWire();
+async function renderHomeModules(rumourRows) {
+  await loadCrestConfig();
+  const directory = await loadDirectory();
+  const rows = Array.isArray(rumourRows) ? rumourRows : [];
+  const news = rows.filter(r => itemKind(r) === 'news').slice(0, 3);
+  const rumors = rows.filter(r => itemKind(r) === 'rumor').slice(0, 4);
+  const rowHtml = (r) => {
+    const kind = itemKind(r);
+    const rel = reliabilityOf(r);
+    return `<div class="home-row ${kind} rel-${rel}"><span class="item-type ${kind}">${kind === 'news' ? 'News' : 'Rumor'}</span><span style="flex:1 1 220px;font-weight:600">${escapeHtml(r.detail || r.player)}</span>${kind === 'rumor' ? `<span class="rel-badge rel-${rel}">${reliabilityLabel(rel)}</span>` : ''}${r.status === 'denied' ? '<span class="denied-flag">Denied</span>' : ''}</div>`;
+  };
+  document.getElementById('latestNews').innerHTML = news.length ? news.map(rowHtml).join('') : '<p class="empty">No news items stored yet.</p>';
+  document.getElementById('latestRumors').innerHTML = rumors.length ? rumors.map(rowHtml).join('') : '<p class="empty">No rumors stored yet.</p>';
+  const fixtures = await sbFetchSoft('fixtures_with_clubs', 'select=fixture_id,league_id,kickoff_at,home_club_name,away_club_name,home_team_name,away_team_name&order=kickoff_at.asc');
+  const host = document.getElementById('weekMatchList');
+  if (!fixtures || !fixtures.length) {
+    host.innerHTML = '<div class="coming-soon"><strong>Fixtures coming soon</strong><p>Cached fixture tables are empty or unavailable.</p></div>';
+    return;
+  }
+  const featuredCfg = await fetch('/data/featured-matches.json').then(r => r.json()).catch(() => ({ matches: [] }));
+  const featured = [];
+  (featuredCfg.matches || []).forEach(m => {
+    const hit = fixtures.find(f => slugify(f.home_club_name || f.home_team_name) === slugify(m.home) && slugify(f.away_club_name || f.away_team_name) === slugify(m.away));
+    if (hit) featured.push(hit);
+  });
+  const show = (featured.length ? featured : fixtures).slice(0, 8);
+  host.innerHTML = `<div class="card-grid">${show.map(f => {
+    const local = formatKickoff(f.kickoff_at);
+    const home = f.home_club_name || f.home_team_name;
+    const away = f.away_club_name || f.away_team_name;
+    return `<a class="item-card" href="/matches/${f.fixture_id}" style="text-decoration:none;color:inherit"><div class="caption">${escapeHtml(local.day)} · ${escapeHtml(local.time)} · ${escapeHtml(leagueNameFromId(f.league_id))}</div><div>${crestHtml(home, 24, clubSlugFromName(home, directory))} <strong>${escapeHtml(home)}</strong> v ${crestHtml(away, 24, clubSlugFromName(away, directory))} <strong>${escapeHtml(away)}</strong></div></a>`;
+  }).join('')}</div>`;
 }
 
-function exitRumourWire() {
-  wireActive = false;
-  document.getElementById('wireBtn').classList.remove('active');
-  document.getElementById('clubsGrid').classList.remove('wire-hidden');
-  document.querySelector('.results-count').classList.remove('wire-hidden');
-  document.querySelector('.legend').classList.remove('wire-hidden');
-  document.getElementById('rumourWire').classList.add('wire-hidden');
-}
+function toggleRumourWire() {}
 
 function renderRumourWire() {
   const grid = document.getElementById('wireGrid');

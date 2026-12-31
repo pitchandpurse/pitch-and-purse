@@ -292,6 +292,18 @@
     "domesticCap": 85,
     "uefaCap": 70
   },
+  "scrEstimates": [
+    {
+      "pct": 70.9,
+      "season": "2026/27",
+      "asOf": "2026-12-31",
+      "label": "PSRwatch",
+      "href": "https://psrwatch.com/",
+      "note": "PSRwatch estimate, 31 Dec 2026, not official. Would sit just over the UEFA 70% cap.",
+      "domesticCap": 85,
+      "uefaCap": 70
+    }
+  ],
   "wageTrend": [
     {
       "season": "2016/17",

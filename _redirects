@@ -4,3 +4,8 @@
 /clubs/*          /club.html            200
 /rules            /rules.html           200
 /january-window   /january-window.html  200
+/news-rumors      /news-rumors.html     200
+/matches          /matches.html         200
+/matches/*        /match.html           200
+/compare          /compare.html         200
+/saved            /saved.html           200

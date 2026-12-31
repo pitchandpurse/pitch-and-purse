@@ -31,21 +31,6 @@ async function sbFetchSoft(table, params) {
   }
 }
 
-function rumourBadge(r) {
-  const tier = r.rq_tier || r.rqTier;
-  const score = r.rq_score ?? r.rqScore;
-  const stage = r.stage;
-  if (tier) {
-    return `<div class="rq-badge"><span class="rq-tier">${escapeHtml(tier)}${score != null && score !== '' ? ' · ' + escapeHtml(score) : ''}</span>${stage ? `<span class="rq-meta">${escapeHtml(stage)}</span>` : ''}</div>`;
-  }
-  if (r.status === 'confirmed' || r.status === 'denied') {
-    return `<div class="rq-badge"><span class="rq-tier">${r.status === 'confirmed' ? 'Confirmed' : 'Denied'}</span>${stage ? `<span class="rq-meta">${escapeHtml(stage)}</span>` : ''}</div>`;
-  }
-  const heat = r.heat ?? r.heat_override;
-  const label = heat === 3 ? 'Hot' : heat === 2 ? 'Warm' : heat === 1 ? 'Cool' : 'Reliability not rated';
-  return `<div class="rq-badge"><span class="rq-tier">${label}</span>${stage ? `<span class="rq-meta">${escapeHtml(stage)}</span>` : ''}</div>`;
-}
-
 function sourceLink(source) {
   const text = String(source || 'Source not listed');
   if (/^https?:\/\//i.test(text)) {
@@ -54,19 +39,245 @@ function sourceLink(source) {
   return escapeHtml(text);
 }
 
+function pitchMark(size) {
+  const s = size || 32;
+  return `<svg viewBox="0 0 64 64" width="${s}" height="${s}" role="img" aria-label="Pitch and coin mark"><rect x="4" y="10" width="56" height="44" rx="6" fill="none" stroke="#087A45" stroke-width="3"/><line x1="32" y1="10" x2="32" y2="54" stroke="#087A45" stroke-width="2"/><circle cx="32" cy="32" r="8" fill="none" stroke="#087A45" stroke-width="2"/><circle cx="48" cy="22" r="7" fill="#C4322A"/></svg>`;
+}
+
+function mountHeader(current) {
+  let header = document.querySelector('.site-header');
+  if (!header) {
+    header = document.createElement('header');
+    header.className = 'site-header';
+    const old = document.querySelector('header');
+    if (old) old.replaceWith(header);
+    else document.body.insertBefore(header, document.body.firstChild);
+  }
+  header.innerHTML = `
+    <a class="brand" href="/">${pitchMark(32)}<span>Pitch <span class="amp">&amp;</span> Purse</span></a>
+    <div class="site-search">
+      <label class="visually-hidden" for="siteSearch" style="position:absolute;left:-9999px">Search clubs, players and rumors</label>
+      <input id="siteSearch" type="search" placeholder="Search clubs, players and rumors" autocomplete="off">
+      <div class="search-results" id="searchResults" role="listbox"></div>
+    </div>
+    <nav class="site-nav" id="siteNav" aria-label="Site"></nav>`;
+  mountNav(current);
+  bindSearch();
+}
+
 function mountNav(current) {
   const host = document.getElementById('siteNav');
   if (!host) return;
   const items = [
-    ['rumours', 'Rumours', '/#rumours'],
+    ['news', 'News & Rumors', '/news-rumors'],
+    ['matches', 'Matches', '/matches'],
     ['january', 'January Window', '/january-window'],
     ['clubs', 'Clubs', '/clubs'],
     ['finance', 'Finance', '/#finance'],
-    ['rules', 'Rules', '/rules']
+    ['compare', 'Compare', '/compare'],
+    ['rules', 'Rules', '/rules'],
+    ['saved', 'Saved clubs', '/saved']
   ];
   host.innerHTML = items.map(([id, label, href]) =>
     `<a href="${href}"${current === id ? ' aria-current="page"' : ''}>${label}</a>`
   ).join('');
+}
+
+function mountBreadcrumbs(parts) {
+  let host = document.getElementById('breadcrumbs');
+  if (!host) {
+    host = document.createElement('nav');
+    host.id = 'breadcrumbs';
+    host.className = 'breadcrumbs';
+    host.setAttribute('aria-label', 'Breadcrumb');
+    const header = document.querySelector('.site-header');
+    if (header && header.nextSibling) header.parentNode.insertBefore(host, header.nextSibling);
+    else document.body.insertBefore(host, document.body.firstChild);
+  }
+  host.innerHTML = (parts || []).map((p, i) => {
+    const label = escapeHtml(p.label);
+    return p.href && i < parts.length - 1 ? `<a href="${escapeHtml(p.href)}">${label}</a>` : `<span>${label}</span>`;
+  }).join(' / ');
+}
+
+let crestConfig = { showCrests: true, cdn: 'https://media.api-sports.io/football/teams/{id}.png', clubs: {} };
+let directoryCache = null;
+
+async function loadCrestConfig() {
+  try {
+    const res = await fetch('/data/crest-config.json');
+    if (res.ok) crestConfig = await res.json();
+  } catch (err) {}
+  return crestConfig;
+}
+
+async function loadDirectory() {
+  if (directoryCache) return directoryCache;
+  directoryCache = await fetch('/data/club-directory.json').then(r => r.json()).catch(() => ({ clubs: [], aliases: {} }));
+  return directoryCache;
+}
+
+function clubSlugFromName(name, directory) {
+  const raw = slugify(name);
+  return (directory && directory.aliases && directory.aliases[raw]) || raw;
+}
+
+function monogram(name) {
+  const words = String(name || 'FC').replace(/[^A-Za-z0-9 ]/g, ' ').trim().split(/\s+/).filter(Boolean);
+  if (!words.length) return 'FC';
+  if (words.length === 1) return words[0].slice(0, 3).toUpperCase();
+  return words.map(w => w[0]).join('').slice(0, 3).toUpperCase();
+}
+
+function crestHtml(name, size, slug) {
+  const s = size || 24;
+  const radius = Math.max(4, Math.round(s * 0.18));
+  const club = (crestConfig.clubs && (crestConfig.clubs[slug] || crestConfig.clubs[slugify(name)])) || {};
+  const hide = crestConfig.showCrests === false || club.hideCrest;
+  const id = club.apiTeamId;
+  const src = !hide && id ? String(crestConfig.cdn || '').replace('{id}', id) : '';
+  const letters = monogram(name);
+  if (!src) {
+    return `<span class="crest" title="${escapeHtml(name)}" style="width:${s}px;height:${s}px;border-radius:${radius}px"><span class="mono" style="font-size:${Math.max(8, Math.round(s * 0.28))}px">${escapeHtml(letters)}</span></span>`;
+  }
+  return `<span class="crest" title="${escapeHtml(name)}" style="width:${s}px;height:${s}px;border-radius:${radius}px"><img src="${escapeHtml(src)}" alt="${escapeHtml(name)} crest" width="${s}" height="${s}" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'mono',textContent:'${letters}'}))"></span>`;
+}
+
+function itemKind(r) {
+  const stage = String((r && (r.stage || r.status || r.detail)) || '').toLowerCase();
+  const detail = String((r && r.detail) || '').toLowerCase();
+  const renewal = /renew|new contract|extends/.test(detail + ' ' + stage);
+  const announced = r && (r.status === 'confirmed' || r.item_type === 'news') && !/agreed|medical|pending/.test(stage);
+  if (renewal && r && r.status !== 'confirmed' && r.item_type !== 'news') return 'rumor';
+  if (renewal && r && r.status !== 'confirmed') return 'rumor';
+  if (/agreed|medical/.test(stage) && r && r.status !== 'confirmed') return 'rumor';
+  if (r && r.item_type === 'news' && announced) return 'news';
+  if (r && r.item_type === 'news' && r.status === 'confirmed') return 'news';
+  if (r && r.item_type === 'news' && /injur/.test(detail + stage)) return 'news';
+  return 'rumor';
+}
+
+function reliabilityOf(r) {
+  const score = r && (r.rq_score ?? r.rqScore);
+  if (score != null && score !== '') {
+    const n = Number(score);
+    if (n >= 8) return 'high';
+    if (n >= 5) return 'medium';
+    return 'low';
+  }
+  const tier = String((r && (r.rq_tier || r.rqTier)) || '').toUpperCase();
+  if (tier === 'T1') return 'high';
+  if (tier === 'T2') return 'medium';
+  if (tier === 'T3' || tier === 'T4') return 'low';
+  return 'pending';
+}
+
+function reliabilityLabel(rel) {
+  if (rel === 'high') return '◆ High';
+  if (rel === 'medium') return '● Medium';
+  if (rel === 'low') return '! Low';
+  return '○ Reliability pending';
+}
+
+function rumourBadge(r) {
+  const kind = itemKind(r);
+  const rel = reliabilityOf(r);
+  const denied = r && r.status === 'denied';
+  const stage = r && r.stage;
+  return `<div class="rq-badge">
+    <span class="item-type ${kind}">${kind === 'news' ? 'NEWS' : 'RUMOR'}</span>
+    ${kind === 'rumor' ? `<span class="rel-badge rel-${rel}">${reliabilityLabel(rel)}</span>` : `<span class="pill ${r && r.status === 'confirmed' ? 'news' : ''}">${r && r.status === 'confirmed' ? 'Official' : 'Reported'}</span>`}
+    ${denied ? '<span class="denied-flag">Denied</span>' : ''}
+    ${stage ? `<span class="rq-meta">${escapeHtml(stage)}</span>` : ''}
+  </div>`;
+}
+
+function itemCard(r, directory) {
+  const kind = itemKind(r);
+  const rel = reliabilityOf(r);
+  const slug = clubSlugFromName(r.club_name, directory);
+  const listed = ((directory && directory.clubs) || []).find(c => c.slug === slug);
+  const coming = listed && listed.page === 'placeholder' ? ' · Team page coming' : '';
+  return `<article class="item-card ${kind} rel-${rel}">
+    <div class="item-meta">
+      <span class="item-type ${kind}">${kind === 'news' ? 'NEWS' : 'RUMOR'}</span>
+      ${kind === 'rumor' ? `<span class="rel-badge rel-${rel}">${reliabilityLabel(rel)}</span>` : ''}
+      ${r.status === 'denied' ? '<span class="denied-flag">Denied</span>' : ''}
+      ${r.stage ? `<span class="status-pill">${escapeHtml(r.stage)}</span>` : ''}
+    </div>
+    <div class="item-headline">${escapeHtml(r.detail || r.player || 'Report')}</div>
+    <div class="item-meta">${crestHtml(r.club_name, 24, slug)} <a href="/clubs/${escapeHtml(slug)}">${escapeHtml(r.club_name || '')}${coming}</a> · ${escapeHtml(r.player || '')}</div>
+    <div class="item-meta">${sourceLink(r.source)} · ${escapeHtml(String(r.created_at || '').slice(0, 10))}</div>
+  </article>`;
+}
+
+async function bindSearch() {
+  const input = document.getElementById('siteSearch');
+  const box = document.getElementById('searchResults');
+  if (!input || !box) return;
+  const directory = await loadDirectory();
+  let rumours = [];
+  input.addEventListener('input', async () => {
+    const q = input.value.trim().toLowerCase();
+    if (q.length < 2) { box.classList.remove('open'); box.innerHTML = ''; return; }
+    if (!rumours.length) {
+      rumours = await sbFetchSoft('rumours_with_heat', 'select=*&order=created_at.desc') || [];
+    }
+    const clubs = (directory.clubs || []).filter(c => c.name.toLowerCase().includes(q)).slice(0, 6);
+    const players = [];
+    rumours.forEach(r => {
+      if (r.player && r.player.toLowerCase().includes(q) && !players.find(p => p.player === r.player)) players.push(r);
+    });
+    const rumorHits = rumours.filter(r => `${r.player || ''} ${r.detail || ''} ${r.club_name || ''}`.toLowerCase().includes(q)).slice(0, 6);
+    const html = [
+      ...clubs.map(c => `<a href="/clubs/${escapeHtml(c.slug)}">${escapeHtml(c.name)}<span class="kind">${c.page === 'placeholder' ? 'Team page coming' : 'Club'}</span></a>`),
+      ...players.slice(0, 6).map(r => `<a href="/news-rumors?q=${encodeURIComponent(r.player)}">${escapeHtml(r.player)}<span class="kind">Player</span></a>`),
+      ...rumorHits.map(r => `<a href="/news-rumors?q=${encodeURIComponent(r.player || q)}">${escapeHtml(r.detail || r.player)}<span class="kind">${itemKind(r) === 'news' ? 'News' : 'Rumor'}</span></a>`)
+    ].join('') || '<div class="search-empty">No matches.</div>';
+    box.innerHTML = html;
+    box.classList.add('open');
+  });
+  document.addEventListener('click', (e) => {
+    if (!e.target.closest('.site-search')) box.classList.remove('open');
+  });
+}
+
+function savedClubs() {
+  try { return JSON.parse(localStorage.getItem('pitch-and-purse-saved-clubs') || '[]'); } catch (err) { return []; }
+}
+function toggleSavedClub(slug) {
+  const list = savedClubs();
+  const next = list.includes(slug) ? list.filter(s => s !== slug) : list.concat(slug);
+  try { localStorage.setItem('pitch-and-purse-saved-clubs', JSON.stringify(next)); } catch (err) {}
+  return next;
+}
+
+const TZ_STORAGE = 'pitch-and-purse-time-zone';
+function detectZone() {
+  try {
+    const zone = Intl.DateTimeFormat().resolvedOptions().timeZone;
+    return zone || null;
+  } catch (err) { return null; }
+}
+function visitorZone() {
+  try {
+    const saved = localStorage.getItem(TZ_STORAGE);
+    if (saved) return saved;
+  } catch (err) {}
+  return detectZone() || 'UTC';
+}
+function formatKickoff(utc, zone) {
+  const d = new Date(utc);
+  const locale = (typeof navigator !== 'undefined' && navigator.language) || 'en-GB';
+  const z = zone || visitorZone();
+  const day = new Intl.DateTimeFormat(locale, { timeZone: z, weekday: 'short', day: 'numeric', month: 'short' }).format(d);
+  const time = new Intl.DateTimeFormat(locale, { timeZone: z, hour: 'numeric', minute: '2-digit' }).format(d);
+  const parts = new Intl.DateTimeFormat('en-CA', { timeZone: z, year: 'numeric', month: '2-digit', day: '2-digit' }).format(d);
+  return { day, time, date: parts, zone: z };
+}
+
+function leagueNameFromId(id) {
+  return ({ 39: 'Premier League', 140: 'La Liga', 135: 'Serie A', 78: 'Bundesliga', 61: 'Ligue 1', 94: 'Primeira Liga', 2: 'Champions League', 3: 'Europa League', 848: 'Conference League' })[id] || 'Competition';
 }
 
 const WINDOW_DATES = [

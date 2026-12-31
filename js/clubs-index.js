@@ -50,8 +50,9 @@ function render() {
       <div class="club-index">
         ${groups[league].sort((a, b) => a.name.localeCompare(b.name)).map(c => `
           <a href="/clubs/${escapeHtml(c.slug)}">
-            ${escapeHtml(c.name)}
-            <span class="meta">${escapeHtml(europeLabel(c.europe))} · Full page</span>
+            ${crestHtml(c.name, 40, c.slug)}
+            <span>${escapeHtml(c.name)}
+            <span class="meta">${escapeHtml(europeLabel(c.europe))} · ${c.page === 'placeholder' ? 'Team page coming' : 'Full page'}</span></span>
           </a>`).join('')}
       </div>
     </section>`).join('');
@@ -93,7 +94,8 @@ async function clubsFromFiles(directory) {
       slug: (listedClub && listedClub.slug) || slug,
       name: (listedClub && listedClub.name) || club.clubName || canonical,
       league: (listedClub && listedClub.league) || leagueFromClubFile(club),
-      europe: resolveEurope((listedClub && listedClub.slug) || slug, directory, listedClub)
+      europe: resolveEurope((listedClub && listedClub.slug) || slug, directory, listedClub),
+      page: (listedClub && listedClub.page) || 'full'
     };
   }));
   return files.filter(Boolean);
@@ -108,26 +110,29 @@ function clubsFromCompliance(compliance, directory) {
       slug: canonical,
       name: row.club_name,
       league: leagueLabel(row.league),
-      europe: resolveEurope(canonical, directory, listed)
+      europe: resolveEurope(canonical, directory, listed),
+      page: (listed && listed.page) || 'full'
     };
   });
 }
 
 function mergeDirectoryFullClubs(directory) {
   const seen = new Set(clubs.map(c => c.slug));
-  (directory.clubs || []).filter(c => c.page === 'full').forEach(c => {
+  (directory.clubs || []).forEach(c => {
     if (seen.has(c.slug)) return;
     clubs.push({
       slug: c.slug,
       name: c.name,
       league: c.league,
-      europe: resolveEurope(c.slug, directory, c)
+      europe: resolveEurope(c.slug, directory, c),
+      page: c.page || 'full'
     });
     seen.add(c.slug);
   });
 }
 
 async function boot() {
+  await loadCrestConfig();
   const directory = await fetch('/data/club-directory.json').then(r => r.json()).catch(() => ({ clubs: [], aliases: {}, europeBySlug: {} }));
   const compliance = await sbFetchSoft('compliance_data', 'season=eq.2025%2F26&select=club_name,league');
   if (Array.isArray(compliance) && compliance.length) {

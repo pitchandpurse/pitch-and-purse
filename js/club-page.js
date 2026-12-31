@@ -702,7 +702,10 @@ function renderSquadStrip() {
     const detail = orange
       ? 'Third-party estimate' + (scr.href ? '' : '')
       : (scr.label || 'Estimate, not official');
-    tiles.push({ label: (orange ? 'SCR · third-party estimate · ' : 'SCR · ') + (scr.season || ''), value: scr.pct + '%', detail: orange ? 'Third-party estimate, not a filed figure' : detail, href: scr.href || '', linkLabel: scr.label || 'Source' });
+    tiles.push({ label: (orange ? 'SCR · Orange Ledger · ' : 'SCR · ') + (scr.season || ''), value: scr.pct + '%', detail: orange ? 'Orange Ledger estimate, not a filed figure' : detail, href: scr.href || '', linkLabel: scr.label || 'Source' });
+    ((state.wage && state.wage.scrEstimates) || []).forEach(extra => {
+      tiles.push({ label: 'SCR · ' + (extra.label || 'second estimate') + ' · ' + (extra.season || ''), value: extra.pct + '%', detail: extra.note || 'Second estimate, not official', href: extra.href || '', linkLabel: extra.label || 'Source' });
+    });
     const moneyBase = scrMoneyBase(state.wage);
     if (scr.domesticCap != null) {
       const room = Math.round((scr.domesticCap - scr.pct) * 10) / 10;
@@ -781,7 +784,7 @@ function renderRumourCost() {
 }
 
 function itemTypeBadge(r) {
-  const news = r && r.item_type === 'news';
+  const news = itemKind(r) === 'news';
   return `<span class="item-type ${news ? 'news' : 'rumor'}">${news ? 'NEWS' : 'RUMOR'}</span>`;
 }
 
@@ -798,15 +801,16 @@ function rumourRow(r) {
 }
 
 function rumourColumns() {
-  const incoming = state.rumours.filter(r => r.direction === 'in');
-  const outgoing = state.rumours.filter(r => r.direction !== 'in');
   if (state.rumoursFailed) return '<p class="empty">Rumours could not be loaded.</p>';
   if (!state.rumours.length) return '<p class="empty">No news or rumours yet</p>';
-  const col = (title, rows) => `<div><div class="label" style="margin-bottom:8px">${title}</div>${
-    rows.length ? rows.map(rumourRow).join('') : '<p class="empty">No news or rumours yet</p>'
-  }</div>`;
+  const news = state.rumours.filter(r => itemKind(r) === 'news');
+  const rumors = state.rumours.filter(r => itemKind(r) === 'rumor');
   const stale = state.rumours.length && state.rumours.every(r => (Date.now() - new Date(r.created_at).getTime()) > 30 * 86400000);
-  return `${stale ? '<div class="notice">These stored reports are more than 30 days old and may no longer be current. The latest stored rumours date from 8 March 2026.</div>' : ''}<div class="cols">${col('Incoming', incoming)}${col('Outgoing', outgoing)}</div>`;
+  return `${stale ? '<div class="notice">These stored reports are more than 30 days old and may no longer be current. The latest stored rumours date from 8 March 2026.</div>' : ''}
+    <div class="cols">
+      <div class="news-block"><div class="label">News</div>${news.length ? news.map(r => itemCard(r, state.directory)).join('') : '<p class="empty">No news items stored.</p>'}</div>
+      <div class="rumors-block"><div class="label">Rumors</div>${rumors.length ? rumors.map(r => itemCard(r, state.directory)).join('') : '<p class="empty">No rumors stored.</p>'}</div>
+    </div>`;
 }
 
 function windowTracker(club) {
@@ -926,13 +930,17 @@ function fixturesBlock() {
   const fixtures = state.fixtures || [];
   const standing = state.standing;
   if (!fixtures.length && !standing) {
-    return usesComingSoon() ? comingSoon('Fixtures and standing') : '<p class="empty">No cached API-Football standings or fixtures are available for this club yet.</p>';
+    return '<div class="coming-soon"><strong>Fixtures coming soon</strong><p>Cached fixture tables are empty or unavailable, so no scores or kick-off times are shown.</p></div>';
   }
   const standingHtml = standing
-    ? `<p class="caption">Cached standing: rank ${escapeHtml(standing.rank ?? '—')}, ${escapeHtml(standing.points ?? '—')} points, played ${escapeHtml(standing.played ?? '—')}. API-Football season ${escapeHtml(standing.season ?? '2024')}.</p>`
+    ? `<p class="caption">Cached standing: rank ${escapeHtml(standing.rank ?? 'not available')}, ${escapeHtml(standing.points ?? 'not available')} points, played ${escapeHtml(standing.played ?? 'not available')}.</p>`
     : '<p class="empty">No cached standing for this club.</p>';
   const fixtureHtml = fixtures.length
-    ? fixtures.slice(0, 5).map(f => `<div class="caption">${escapeHtml(String(f.kickoff_at || '').slice(0, 10))} · ${escapeHtml(f.home_club_name || f.home_team_name || '')} ${f.goals_home ?? '–'}–${f.goals_away ?? '–'} ${escapeHtml(f.away_club_name || f.away_team_name || '')}</div>`).join('')
+    ? fixtures.slice(0, 8).map(f => {
+        const local = formatKickoff(f.kickoff_at);
+        const score = f.goals_home == null || f.goals_away == null ? '' : ` · ${f.goals_home}–${f.goals_away}`;
+        return `<div class="caption">${escapeHtml(local.day)} · ${escapeHtml(local.time)} · ${escapeHtml(f.home_club_name || f.home_team_name || '')} v ${escapeHtml(f.away_club_name || f.away_team_name || '')}${score}</div>`;
+      }).join('')
     : '<p class="empty">No cached fixtures for this club.</p>';
   return standingHtml + fixtureHtml;
 }
@@ -964,13 +972,12 @@ function sourcesMethod(club) {
 }
 
 function headerBlock(club, europe, pageType) {
-  const leagueSlug = club.leagueSlug || (state.compliance && state.compliance.league) || '';
-  const badge = club.onHomepage === false ? '' : badgeUrl(club.name, leagueSlug);
   const status = state.compliance && state.compliance.status_label
-    ? `<span class="status-badge ${['green','amber','red'].includes(state.compliance.status) ? state.compliance.status : ''}">${escapeHtml(state.compliance.status_label)}</span>`
+    ? `<span class="status-badge ${state.compliance.status === 'green' ? 'green' : 'amber'}">${escapeHtml(state.compliance.status_label)}</span>`
     : '';
-  return `<div class="club-hero">
-    ${badge ? `<img src="${badge}" alt="" onerror="this.style.display='none'">` : ''}
+  const saved = savedClubs().includes(club.slug);
+  return `<div class="club-header">
+    ${crestHtml(club.name, 64, club.slug)}
     <div>
       <h1>${escapeHtml(club.name)}</h1>
       <div class="chips">
@@ -981,9 +988,121 @@ function headerBlock(club, europe, pageType) {
         ${club.stub ? '<span class="placeholder-flag">Full-page stub</span>' : ''}
         ${fileNotesRelegation(state.wage) ? '<span class="chip">Relegated 2026/27</span>' : ''}
         ${status}
+        <button type="button" class="saved-btn" id="saveClubBtn">${saved ? 'Saved' : 'Save club'}</button>
       </div>
     </div>
+  </div>
+  <nav class="club-subnav" aria-label="Club">
+    <a href="#overview" aria-current="true">Overview</a>
+    <a href="#wages">Squad and contracts</a>
+    <a href="#depth">Squad building</a>
+    <a href="#academy">Academy</a>
+    <a href="#news">News &amp; Rumors</a>
+    <a href="#finance">Finance</a>
+    <a href="#fixtures">Fixtures</a>
+    <a href="/rules">Rules</a>
+    <a href="/compare">Compare</a>
+  </nav>`;
+}
+
+function clubSubnavBind(club) {
+  const btn = document.getElementById('saveClubBtn');
+  if (btn) btn.addEventListener('click', () => {
+    const next = toggleSavedClub(club.slug);
+    btn.textContent = next.includes(club.slug) ? 'Saved' : 'Save club';
+  });
+}
+
+function notifyForm(club) {
+  return `<div class="notify-box">
+    <div style="font-weight:600">Notify me when ${escapeHtml(club.name)}'s full page is ready</div>
+    <form name="notify-club-page" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+      <input type="hidden" name="form-name" value="notify-club-page">
+      <p hidden><label>Leave blank <input name="bot-field"></label></p>
+      <input type="hidden" name="club" value="${escapeHtml(club.name)}">
+      <input type="hidden" name="club-slug" value="${escapeHtml(club.slug)}">
+      <input type="email" name="email" required placeholder="Email address" aria-label="Email address">
+      <button type="submit">Notify me</button>
+    </form>
+    <p class="caption">One confirmation email, and a link to unsubscribe. Used only to say when this club's page is ready.</p>
+    <p class="caption" id="notifyStatus"></p>
   </div>`;
+}
+
+function bindNotifyForm() {
+  const form = document.querySelector('.notify-box form');
+  if (!form) return;
+  form.addEventListener('submit', (event) => {
+    event.preventDefault();
+    fetch('/', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+      body: new URLSearchParams(new FormData(form)).toString()
+    }).then(() => {
+      const status = document.getElementById('notifyStatus');
+      if (status) status.textContent = 'Thanks. We will email you when this page is ready.';
+    }).catch(() => {
+      const status = document.getElementById('notifyStatus');
+      if (status) status.textContent = 'The sign-up could not be sent. Please try again later.';
+    });
+  });
+}
+
+function depthChart() {
+  const players = (state.wage && state.wage.players) || [];
+  const academy = ((state.academy && state.academy.prospects) || (state.wage && (state.wage.academy || state.wage.prospects)) || []);
+  const groups = [
+    { id: 'ATT', label: 'Attack' },
+    { id: 'MID', label: 'Midfield' },
+    { id: 'DEF', label: 'Defence' },
+    { id: 'GK', label: 'Goalkeeper' }
+  ];
+  const rumors = state.rumours.filter(r => itemKind(r) === 'rumor');
+  const card = (g) => {
+    const current = players.filter(p => p.pos === g.id);
+    const prospects = academy.filter(a => {
+      const pos = String(a.position || a.pos || '').toUpperCase();
+      if (!pos) return false;
+      if (g.id === 'GK') return pos.includes('GK');
+      if (g.id === 'DEF') return /CB|FB|LB|RB|DEF|WB/.test(pos);
+      if (g.id === 'MID') return /DM|CM|AM|MID|W/.test(pos) && !/ST|ATT/.test(pos);
+      return /ST|ATT|W|AM/.test(pos);
+    });
+    return `<article class="pos-card">
+      <div style="font-family:var(--display);font-weight:700">${escapeHtml(g.label)}</div>
+      <div class="label">Current squad</div>
+      ${current.length ? current.map(p => `<div class="caption"><strong>${escapeHtml(p.name)}</strong> · Age ${escapeHtml(playerAge(p) ?? '—')} · to ${escapeHtml(contractEndText(p))} · ${p.wageK != null ? kfmt(p.wageK) : 'wage not available'}${p.loanFrom || p.loanClub ? ' · loan' : ''}</div>`).join('') : '<p class="empty">No players stored in this band.</p>'}
+      <div class="academy">
+        <div class="label">Academy pipeline</div>
+        ${prospects.length ? prospects.map(a => `<div class="prospect-card"><strong>${escapeHtml(a.name)}</strong> <span class="scout-estimate">Scout estimate</span><div class="caption">${escapeHtml(a.level || a.note || '')}</div></div>`).join('') : '<p class="empty">Academy data coming in a later update. Projected timelines will be labelled Scout estimate.</p>'}
+      </div>
+    </article>`;
+  };
+  const tableRows = groups.map(g => {
+    const current = players.filter(p => p.pos === g.id);
+    return `<tr><td>${escapeHtml(g.label)}</td><td>${current.map(p => escapeHtml(p.name)).join(', ') || '—'}</td><td>${rumors.filter(r => true).slice(0, 0).length ? '' : ''}${current.length}</td></tr>`;
+  }).join('');
+  return `<div class="pitch">
+      <div class="pitch-row cols-1">${card(groups[0])}</div>
+      <div class="pitch-row cols-1">${card(groups[1])}</div>
+      <div class="pitch-row cols-1">${card(groups[2])}</div>
+      <div class="pitch-row cols-1">${card(groups[3])}</div>
+    </div>
+    <div class="pos-table-wrap table-wrap"><table class="pos-table"><thead><tr><th>Position</th><th>Current squad</th><th>Count</th></tr></thead><tbody>${tableRows}</tbody></table></div>
+    <div class="rumors-block" style="margin-top:12px"><h2>Rumoured targets</h2>${rumors.length ? rumors.map(r => itemCard(r, state.directory)).join('') : '<p class="empty">No rumoured targets stored. Denied rumors stay listed and marked Denied when they exist.</p>'}</div>`;
+}
+
+function scrEstimatesBlock() {
+  const estimates = [];
+  const scr = state.wage && state.wage.scr;
+  if (scr && scr.pct != null) estimates.push(scr);
+  ((state.wage && state.wage.scrEstimates) || []).forEach(row => estimates.push(row));
+  if (!estimates.length) return '';
+  return `<div class="strip">${estimates.map(row => {
+    const over = row.uefaCap != null && row.pct > row.uefaCap;
+    const tight = row.uefaCap != null && (row.uefaCap - row.pct) <= 5;
+    return `<div class="tile"><div class="label">SCR estimate · ${escapeHtml(row.label || 'Estimate')}</div><div class="value">${escapeHtml(String(row.pct))}%</div><div class="detail">${escapeHtml(row.season || '')} · not official</div>${over || tight ? `<div class="pill finance-warn">${over ? 'Over cap · estimate only' : 'Tight'}</div>` : '<div class="pill finance-ok">Comfortable</div>'}</div>`;
+  }).join('')}</div>`;
 }
 
 function academyValue(value) {
@@ -1000,6 +1119,7 @@ function renderAcademy() {
       const prospect = byName[name] || { name };
       return `<article class="prospect-card">
         <h4 class="prospect-name">${escapeHtml(prospect.name || 'not assessed')}</h4>
+        <p class="scout-estimate">Scout estimate</p>
         <p class="prospect-meta">${escapeHtml(academyValue(prospect.position))} · ${escapeHtml(academyValue(prospect.age))}</p>
         <dl class="prospect-ratings">
           <div><dt>Current Level</dt><dd>${escapeHtml(academyValue(prospect.currentLevel))}</dd></div>
@@ -1044,14 +1164,15 @@ function renderFull(club, europe) {
     <section class="module" id="charts"><h2>Contracts and wage-bill trend</h2>${hasPlayers || (state.wage && state.wage.wageTrend && state.wage.wageTrend.length) ? '<div class="charts"><div>' + (hasPlayers ? renderExpiryChart() : (usesComingSoon() ? comingSoon('Contract data') : '<p class="empty">Contract data not yet available.</p>')) + '</div><div>' + renderWageTrend() + '</div></div>' : (usesComingSoon() ? comingSoon('Contracts and wage-bill trend') : '<p class="empty">Wage data not yet available.</p>')}</section>
   `;
   return `${headerBlock(club, europe, 'full')}
-    <section class="module"><h2>Money strip</h2>${moneyStrip()}</section>
+    <section class="module" id="overview"><h2>Money strip</h2>${moneyStrip()}${scrEstimatesBlock()}</section>
     <section class="module"><h2>January window tracker</h2>${windowTracker(club)}</section>
-    <section class="module"><h2>Rumours board</h2>${rumourColumns()}</section>
+    <section class="module" id="news"><h2>News &amp; rumors</h2>${rumourColumns()}</section>
+    <section class="module" id="depth"><h2>Squad building</h2><p class="caption">Desktop shows a pitch depth chart. Phones show a position table. Academy figures, when present, are labelled Scout estimate.</p>${depthChart()}</section>
     <section class="module"><h2>Can they afford it?</h2><p class="caption">Fee and wages are used only when a rumour reports them. Otherwise the page says not reported. SCR after a deal is not calculated without those figures.</p><div id="affordBlock">${affordBlock()}</div>    <div id="rumourCost" style="margin-top:14px">${renderRumourCost()}</div></section>
     ${wageBlock}
     ${renderAcademy()}
-    <section class="module"><h2>Finance breakdown</h2>${financeBreakdown()}${state.wage && state.wage.wageTrend && state.wage.wageTrend.length ? '<div style="margin-top:14px">' + renderWageTrend() + '</div>' : ''}</section>
-    <section class="module"><h2>Fixtures and standing</h2>${fixturesBlock()}</section>
+    <section class="module" id="finance"><h2>Finance breakdown</h2>${financeBreakdown()}${state.wage && state.wage.wageTrend && state.wage.wageTrend.length ? '<div style="margin-top:14px">' + renderWageTrend() + '</div>' : ''}</section>
+    <section class="module" id="fixtures"><h2>Fixtures and standing</h2>${fixturesBlock()}</section>
     <section class="module"><h2>Regulation notes</h2><p class="caption">${state.compliance ? escapeHtml(state.compliance.verdict || 'No verdict published.') : 'No compliance figures are stored for this club.'}</p><p class="caption">${europe && europe !== 'unknown' ? 'This club is in ' + escapeHtml(europe) + ' in 2026/27, so UEFA’s 70% squad-cost limit applies alongside the domestic framework. ' : europe === 'unknown' ? 'European status for this club is unknown, so UEFA applicability is not stated. ' : 'This club is not recorded in a 2026/27 UEFA league phase. '}Displayed compliance figures are from ${DISPLAY_SEASON}. <a href="/rules">SCR and UEFA explainer</a>.</p></section>
     <section class="module"><h2>Sources and method</h2>${sourcesMethod(club)}</section>`;
 }
@@ -1069,8 +1190,8 @@ function renderPlaceholder(club) {
     });
   });
   return `${headerBlock(club, null, 'placeholder')}
-    <section class="module"><h2>Why this page is a placeholder</h2><p class="caption">${escapeHtml(why)} A full page unlocks when the club is in a UEFA club competition.</p></section>
-    <section class="module"><h2>Rumours involving this club</h2>${rumourColumns()}</section>
+    <section class="module"><h2>Why this page is a placeholder</h2><p class="caption">${escapeHtml(why)} A full page unlocks when the club is in a UEFA club competition. News and rumors involving ${escapeHtml(club.name)} still appear on News &amp; Rumors.</p>${notifyForm(club)}</section>
+    <section class="module"><h2>News and rumors involving this club</h2>${rumourColumns()}</section>
     <section class="module"><h2>Links to full pages</h2>${
       counterparties.length
         ? counterparties.map(c => `<div><a href="/clubs/${c.slug}">${escapeHtml(c.name)}</a> · ${escapeHtml(c.comp)}</div>`).join('')
@@ -1273,8 +1394,9 @@ async function boot() {
 
   const europe = europeFor(canonical, directory, listed);
   const onSite = !!compliance;
-  const pageType = onSite ? 'full' : (listed && listed.page === 'full' ? 'full' : 'placeholder');
+  const pageType = (listed && listed.page === 'placeholder') ? 'placeholder' : (onSite || (listed && listed.page === 'full') ? 'full' : 'placeholder');
   const club = {
+    slug: canonical,
     name,
     league: (listed && listed.league) || (compliance && String(compliance.league || '').replace(/-/g, ' ')) || (clubRow && clubRow.league) || '',
     leagueSlug: (listed && listed.leagueSlug) || (compliance && compliance.league) || (clubRow && clubRow.league) || '',
@@ -1337,8 +1459,13 @@ async function boot() {
     state.wageOrigin = 'missing';
   }
 
+  await loadCrestConfig();
+  mountHeader('clubs');
+  mountBreadcrumbs([{ label: 'Home', href: '/' }, { label: 'Clubs', href: '/clubs' }, { label: club.league || 'League', href: '/clubs' }, { label: club.name }]);
   app.innerHTML = pageType === 'placeholder' ? renderPlaceholder(club) : renderFull(club, europe);
   bindWageControls();
+  clubSubnavBind(club);
+  bindNotifyForm();
 }
 
 boot().catch(() => {

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Matches · Pitch &amp; Purse</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/site.css">
+</head>
+<body>
+<main class="page-wrap">
+  <h1>Match calendar</h1>
+  <p class="page-lead">All top-league clubs, plus Primeira Liga and UEFA ties already covered. Kick-off times convert to your time zone. How-to-watch lines appear only when a sourced listing exists.</p>
+  <div class="filter-row">
+    <label>Date <select id="dayFilter"><option value="All">All</option></select></label>
+    <label>Competition <select id="compFilter"><option>All</option><option>Premier League</option><option>La Liga</option><option>Serie A</option><option>Bundesliga</option><option>Ligue 1</option><option>Primeira Liga</option><option>Champions League</option><option>Europa League</option><option>Conference League</option></select></label>
+    <label>Club <select id="clubFilter"><option value="All">All clubs</option></select></label>
+    <label>Region <select id="regionFilter"><option value="UK">United Kingdom</option><option value="US">United States</option><option value="CA">Canada</option><option value="ES">Spain</option><option value="DE">Germany</option><option value="IT">Italy</option><option value="FR">France</option><option value="PT">Portugal</option></select></label>
+  </div>
+  <div id="calendar"><p class="empty">Loading fixtures…</p></div>
+</main>
+<script src="/js/site.js"></script>
+<script src="/js/matches.js"></script>
+</body>
+</html>
