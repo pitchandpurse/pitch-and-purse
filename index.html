@@ -404,6 +404,7 @@ footer{position:relative;z-index:10;border-top:1px solid var(--border);padding:2
 </footer>
 
 <script src="/js/site.js"></script>
+<script src="/js/matches.js"></script>
 <script>
 mountHeader('');
 mountBreadcrumbs([{label:'Home'}]);
@@ -1119,25 +1120,7 @@ async function renderHomeModules(rumourRows) {
   };
   document.getElementById('latestNews').innerHTML = news.length ? news.map(rowHtml).join('') : '<p class="empty">No current news yet</p>';
   document.getElementById('latestRumors').innerHTML = rumors.length ? rumors.map(rowHtml).join('') : '<p class="empty">No current rumors yet</p>';
-  const fixtures = await sbFetchSoft('fixtures_with_clubs', 'select=fixture_id,league_id,kickoff_at,home_club_name,away_club_name,home_team_name,away_team_name&order=kickoff_at.asc');
-  const host = document.getElementById('weekMatchList');
-  if (!fixtures || !fixtures.length) {
-    host.innerHTML = '<div class="coming-soon"><strong>Fixtures coming soon</strong><p>Cached fixture tables are empty or unavailable.</p></div>';
-    return;
-  }
-  const featuredCfg = await fetch('/data/featured-matches.json').then(r => r.json()).catch(() => ({ matches: [] }));
-  const featured = [];
-  (featuredCfg.matches || []).forEach(m => {
-    const hit = fixtures.find(f => slugify(f.home_club_name || f.home_team_name) === slugify(m.home) && slugify(f.away_club_name || f.away_team_name) === slugify(m.away));
-    if (hit) featured.push(hit);
-  });
-  const show = (featured.length ? featured : fixtures).slice(0, 8);
-  host.innerHTML = `<div class="card-grid">${show.map(f => {
-    const local = formatKickoff(f.kickoff_at);
-    const home = f.home_club_name || f.home_team_name;
-    const away = f.away_club_name || f.away_team_name;
-    return `<a class="item-card" href="/matches/${f.fixture_id}" style="text-decoration:none;color:inherit"><div class="caption">${escapeHtml(local.day)} · ${escapeHtml(local.time)} · ${escapeHtml(leagueNameFromId(f.league_id))}</div><div>${crestHtml(home, 24, clubSlugFromName(home, directory))} <strong>${escapeHtml(home)}</strong> v ${crestHtml(away, 24, clubSlugFromName(away, directory))} <strong>${escapeHtml(away)}</strong></div></a>`;
-  }).join('')}</div>`;
+  await renderHomeMatches(directory);
 }
 
 function toggleRumourWire() {}
