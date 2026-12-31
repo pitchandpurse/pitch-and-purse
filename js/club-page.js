@@ -539,7 +539,8 @@ function filedEntityLabel(entry) {
   const raw = String(entry.entity || '');
   const group = /group|consolidated|holdings|plc/i.test(raw);
   const name = raw.replace(/\s*\(.*\)\s*$/, '').trim();
-  return name + (group ? ' group accounts, ' : ' accounts, ') + (entry.period || '');
+  const alreadyNamedGroup = /\bgroup\b/i.test(name);
+  return name + (group && !alreadyNamedGroup ? ' group accounts, ' : ' accounts, ') + (entry.period || '');
 }
 
 function conversionNote(figure) {
@@ -792,7 +793,7 @@ function renderRumourCost() {
   if (state.rumoursFailed) {
     live = '<p class="empty">Stored rumours could not be loaded. The cost line below uses the approved mockup example only.</p>';
   } else if (!incoming.length) {
-    live = '<p class="empty">No incoming rumours are stored for this club. The latest stored rumours on the site date from March 2026, so this board needs a fresh data pipeline.</p>';
+    live = '<p class="empty">No current rumors yet</p>';
   } else {
     live = incoming.map(r => `<div class="rumour">
       <div class="r-dir in">Incoming</div>${itemTypeBadge(r)}
@@ -858,14 +859,12 @@ function rumourRow(r) {
 
 function rumourColumns() {
   if (state.rumoursFailed) return '<p class="empty">Rumours could not be loaded.</p>';
-  if (!state.rumours.length) return '<p class="empty">No news or rumours yet</p>';
+  if (!state.rumours.length) return '<p class="empty">No current rumors yet</p>';
   const news = state.rumours.filter(r => itemKind(r) === 'news');
   const rumors = state.rumours.filter(r => itemKind(r) === 'rumor');
-  const stale = state.rumours.length && state.rumours.every(r => (Date.now() - new Date(r.created_at).getTime()) > 30 * 86400000);
-  return `${stale ? '<div class="notice">These stored reports are more than 30 days old and may no longer be current. The latest stored rumours date from 8 March 2026.</div>' : ''}
-    <div class="cols">
-      <div class="news-block"><div class="label">News</div>${news.length ? news.map(r => itemCard(r, state.directory)).join('') : '<p class="empty">No news items stored.</p>'}</div>
-      <div class="rumors-block"><div class="label">Rumors</div>${rumors.length ? rumors.map(r => itemCard(r, state.directory)).join('') : '<p class="empty">No rumors stored.</p>'}</div>
+  return `<div class="cols">
+      <div class="news-block"><div class="label">News</div>${news.length ? news.map(r => itemCard(r, state.directory)).join('') : '<p class="empty">No current news yet</p>'}</div>
+      <div class="rumors-block"><div class="label">Rumors</div>${rumors.length ? rumors.map(r => itemCard(r, state.directory)).join('') : '<p class="empty">No current rumors yet</p>'}</div>
     </div>`;
 }
 
@@ -946,7 +945,7 @@ function moneyStrip() {
     ${moneyStripHeadroom(c)}
     <div class="tile"><div class="label">Domestic limit used</div><div class="value">${c.domestic_limit_used == null ? '—' : '~' + c.domestic_limit_used + '%'}</div><div class="detail">${escapeHtml(c.compliance_framework || 'Domestic league rules')}. Premier League SCR cap is 85% from 2026/27.</div></div>
     <div class="tile"><div class="label">UEFA limit used</div><div class="value">${c.uefa_limit_used == null ? '—' : '~' + c.uefa_limit_used + '%'}</div><div class="detail">UEFA squad-cost cap: 70%</div></div>
-    <div class="tile"><div class="label">Revenue</div><div class="value">${fmtRev(c.revenue)}</div><div class="detail">Revenue, ${escapeHtml(DISPLAY_SEASON)}</div></div>
+    <div class="tile"><div class="label">Revenue</div><div class="value">${fmtRev(c.revenue)}</div><div class="detail">From the ${escapeHtml(DISPLAY_SEASON)} compliance figures</div></div>
     <div class="tile"><div class="label">Wage / revenue</div><div class="value">${escapeHtml(c.wage_ratio || '—')}</div><div class="detail">${statusCls ? `<span class="spend ${statusCls}">${escapeHtml(c.status_label || '')}</span>` : escapeHtml(c.status_label || '')}</div></div>
     <div class="tile"><div class="label">Confidence</div><div class="value" style="font-size:18px">${escapeHtml(confidence)}</div><div class="detail">${confidence === 'Not published' ? 'Not published for this club' : 'From the club compliance record'}</div></div>
   </div>`;
@@ -1366,7 +1365,7 @@ function assembleWageFromSupabase(wageRowsDb, contractRows, billRows, scrRows, f
     label: row.season_label || row.season,
     staffCostsM: Math.round((row.staff_costs_gbp / 1e6) * 10) / 10
   }));
-  const latest = (billRows || []).find(r => r.season === '2024/25');
+  const latest = (billRows || []).slice().sort((a, b) => String(b.season || '').localeCompare(String(a.season || '')))[0] || null;
   const scr = (scrRows && scrRows[0]) || null;
   return {
     ...fallback,
@@ -1406,7 +1405,7 @@ async function loadRumours(clubName) {
   const seen = new Set();
   const wanted = slugify(clubName);
   const wantedMapped = (state.directory && state.directory.aliases && state.directory.aliases[wanted]) || wanted;
-  state.rumours = rows.filter(r => {
+  state.rumours = filterCurrentRumours(rows, state.directory).filter(r => {
     const raw = slugify(r.club_name);
     const mapped = (state.directory && state.directory.aliases && state.directory.aliases[raw]) || raw;
     if (r.club_name !== clubName && mapped !== wantedMapped && raw !== wanted) return false;
@@ -1415,6 +1414,15 @@ async function loadRumours(clubName) {
     seen.add(id);
     return true;
   });
+}
+
+function renderOutOfScope(club) {
+  const name = (club && club.name) || 'This club';
+  return `<div class="club-header"><div>
+      <h1>Not in this season's top flight</h1>
+      <p class="caption">${escapeHtml(name)} is not covered for 2026/27. This club is not in a current top-five league on this site.</p>
+      <p><a href="/clubs">Back to clubs</a></p>
+    </div></div>`;
 }
 
 async function boot() {
@@ -1430,6 +1438,7 @@ async function boot() {
 
   const canonical = (directory.aliases && directory.aliases[slug]) || slug;
   let listed = resolveDirectoryClub(canonical, directory);
+  const blocked = outOfScopeClub(canonical, directory) || outOfScopeClub(slug, directory);
 
   const [complianceRows, clubRows, analyticsRows] = await Promise.all([
     sbFetchSoft('compliance_data', `season=eq.${encodeURIComponent(DISPLAY_SEASON)}&select=*`),
@@ -1451,16 +1460,25 @@ async function boot() {
     .sort((a, b) => String(a.financial_year || '').localeCompare(String(b.financial_year || '')));
   state.analytics = state.analyticsRows[state.analyticsRows.length - 1] || null;
 
+  if (blocked || (!listed && (compliance || clubRow))) {
+    const blockedClub = blocked || { name: (compliance && compliance.club_name) || (clubRow && clubRow.name) || slug };
+    await loadCrestConfig();
+    mountHeader('clubs');
+    mountBreadcrumbs([{ label: 'Home', href: '/' }, { label: 'Clubs', href: '/clubs' }, { label: blockedClub.name || 'Club' }]);
+    document.title = 'Not in this season\'s top flight · Pitch & Purse';
+    app.innerHTML = renderOutOfScope(blockedClub);
+    return;
+  }
+
   const name = (listed && listed.name) || (compliance && compliance.club_name) || (clubRow && clubRow.name);
   if (!name) {
-    app.innerHTML = `<p class="empty">No club page is published for “${escapeHtml(slug)}”.</p><p class="caption"><a href="/">Back to all clubs</a></p>`;
+    app.innerHTML = `<p class="empty">No club page is published for “${escapeHtml(slug)}”.</p><p class="caption"><a href="/clubs">Back to clubs</a></p>`;
     document.title = 'Club not found · Pitch & Purse';
     return;
   }
 
   const europe = europeFor(canonical, directory, listed);
-  const onSite = !!compliance;
-  const pageType = (listed && listed.page === 'placeholder') ? 'placeholder' : (onSite || (listed && listed.page === 'full') ? 'full' : 'placeholder');
+  const pageType = (listed && listed.page === 'placeholder') ? 'placeholder' : ((listed && listed.page === 'full') ? 'full' : 'placeholder');
   const club = {
     slug: canonical,
     name,

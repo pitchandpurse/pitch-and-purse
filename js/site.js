@@ -143,6 +143,70 @@ function crestHtml(name, size, slug) {
   return `<span class="crest" title="${escapeHtml(name)}" style="width:${s}px;height:${s}px;border-radius:${radius}px"><img src="${escapeHtml(src)}" alt="${escapeHtml(name)} crest" width="${s}" height="${s}" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'mono',textContent:'${letters}'}))"></span>`;
 }
 
+const RUMOR_MAX_AGE_DAYS = 45;
+const NEWS_MAX_AGE_DAYS = 120;
+
+function isTestRumour(r) {
+  if (!r) return true;
+  if (String(r.source || '').toLowerCase() === 'test') return true;
+  if (/^test player$/i.test(String(r.player || '').trim())) return true;
+  return false;
+}
+
+function rumourTimestamp(r) {
+  const created = r && r.created_at;
+  const updated = r && r.updated_at;
+  const stamp = updated && created && updated > created ? updated : (updated || created);
+  return Date.parse(stamp);
+}
+
+function isCurrentItem(r, now = Date.now()) {
+  if (!r || isTestRumour(r)) return false;
+  if (r.expires_at) {
+    const expires = Date.parse(r.expires_at);
+    if (Number.isFinite(expires) && expires < now) return false;
+  }
+  const t = rumourTimestamp(r);
+  if (!Number.isFinite(t)) return false;
+  const days = (now - t) / 86400000;
+  return days <= (itemKind(r) === 'news' ? NEWS_MAX_AGE_DAYS : RUMOR_MAX_AGE_DAYS);
+}
+
+function directoryClubByName(name, directory) {
+  if (!directory || !name) return null;
+  const raw = slugify(name);
+  const mapped = (directory.aliases && directory.aliases[raw]) || raw;
+  const listed = (directory.clubs || []).find(c => c.slug === mapped || slugify(c.name) === raw || c.slug === raw);
+  if (listed) return listed;
+  return (directory.outOfScope || []).find(c => c.slug === mapped || c.slug === raw || slugify(c.name) === raw) || null;
+}
+
+function isInScopeClub(name, directory) {
+  if (!name) return false;
+  const hit = directoryClubByName(name, directory);
+  if (!hit) return true;
+  if (hit.inScope === false) return false;
+  return !(directory.outOfScope || []).some(c => c.slug === hit.slug);
+}
+
+function isCurrentRumour(r, directory, now = Date.now()) {
+  return isCurrentItem(r, now) && isInScopeClub(r && r.club_name, directory);
+}
+
+function filterCurrentRumours(rows, directory, now = Date.now()) {
+  return (Array.isArray(rows) ? rows : []).filter(r => isCurrentRumour(r, directory, now));
+}
+
+function inScopeClubs(directory) {
+  return ((directory && directory.clubs) || []).filter(c => c && c.inScope !== false);
+}
+
+function outOfScopeClub(slug, directory) {
+  if (!directory || !slug) return null;
+  const canonical = (directory.aliases && directory.aliases[slug]) || slug;
+  return (directory.outOfScope || []).find(c => c.slug === canonical || c.slug === slug) || null;
+}
+
 function itemKind(r) {
   const stage = String((r && (r.stage || r.status || r.detail)) || '').toLowerCase();
   const detail = String((r && r.detail) || '').toLowerCase();
@@ -217,13 +281,16 @@ async function bindSearch() {
   if (!input || !box) return;
   const directory = await loadDirectory();
   let rumours = [];
+  let rumoursLoaded = false;
   input.addEventListener('input', async () => {
     const q = input.value.trim().toLowerCase();
     if (q.length < 2) { box.classList.remove('open'); box.innerHTML = ''; return; }
-    if (!rumours.length) {
-      rumours = await sbFetchSoft('rumours_with_heat', 'select=*&order=created_at.desc') || [];
+    if (!rumoursLoaded) {
+      const raw = await sbFetchSoft('rumours_with_heat', 'select=*&order=created_at.desc') || [];
+      rumours = filterCurrentRumours(raw, directory);
+      rumoursLoaded = true;
     }
-    const clubs = (directory.clubs || []).filter(c => c.name.toLowerCase().includes(q)).slice(0, 6);
+    const clubs = inScopeClubs(directory).filter(c => c.name.toLowerCase().includes(q)).slice(0, 6);
     const players = [];
     rumours.forEach(r => {
       if (r.player && r.player.toLowerCase().includes(q) && !players.find(p => p.player === r.player)) players.push(r);

@@ -1,7 +1,7 @@
 # Pitch & Purse — Claude Code Project Context
 
 ## What this is
-pitchandpurse.com — a European football finance platform covering the top five leagues (Premier League, Bundesliga, La Liga, Serie A, Ligue 1). 96 clubs, 2025/26 season.
+pitchandpurse.com — a European football finance platform covering the top five leagues (Premier League, Bundesliga, La Liga, Serie A, Ligue 1). 100 listed clubs for the 2026/27 season: the 96 top-five clubs plus Sporting CP, Porto, Benfica and Braga.
 
 ## Stack
 - Frontend: vanilla HTML/CSS/JS (no frameworks)

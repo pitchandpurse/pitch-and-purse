@@ -4,12 +4,12 @@ function leagueSlug(league) {
 
 async function boot() {
   const host = document.getElementById('windowPage');
-  const [compliance, active, confirmed] = await Promise.all([
-    sbFetchSoft('compliance_data', 'season=eq.2025%2F26&select=club_name,league'),
+  const directory = await loadDirectory();
+  const [active, confirmed] = await Promise.all([
     sbFetchSoft('rumours_with_heat', 'select=*&order=created_at.desc'),
     sbFetchSoft('rumours', 'select=*&status=eq.confirmed&order=created_at.desc')
   ]);
-  const rumours = [...(active || []), ...(confirmed || [])];
+  const rumours = filterCurrentRumours([...(active || []), ...(confirmed || [])], directory);
   const seen = new Set();
   const unique = rumours.filter(r => {
     const id = r.id ?? `${r.club_name}-${r.player}-${r.created_at}`;
@@ -29,11 +29,11 @@ async function boot() {
     </section>`).join('');
 
   const confirmedHtml = confirmedRows.length
-    ? confirmedRows.map(r => `<div class="rumour" style="display:grid;grid-template-columns:1fr auto;gap:10px;"><div><a href="/clubs/${slugify(r.club_name)}">${escapeHtml(r.club_name)}</a> · ${escapeHtml(r.player)} · ${r.direction === 'in' ? 'in' : 'out'}<div class="caption">${escapeHtml(r.detail || '')}</div><div class="caption">${sourceLink(r.source)} · ${escapeHtml(String(r.created_at || '').slice(0, 10))}</div></div>${rumourBadge(r)}</div>`).join('')
-    : '<p class="empty">No confirmed deals are stored. Confirmed moves appear here only when a deal is marked confirmed.</p>';
+    ? confirmedRows.map(r => `<div class="rumour" style="display:grid;grid-template-columns:1fr auto;gap:10px;"><div><a href="/clubs/${clubSlugFromName(r.club_name, directory)}">${escapeHtml(r.club_name)}</a> · ${escapeHtml(r.player)} · ${r.direction === 'in' ? 'in' : 'out'}<div class="caption">${escapeHtml(r.detail || '')}</div><div class="caption">${sourceLink(r.source)} · ${escapeHtml(String(r.created_at || '').slice(0, 10))}</div></div>${rumourBadge(r)}</div>`).join('')
+    : '<p class="empty">No current rumors yet</p>';
 
   const clubs = {};
-  (compliance || []).forEach(c => { clubs[c.club_name] = c.league; });
+  inScopeClubs(directory).forEach(c => { clubs[c.name] = c.league; });
   const byClub = {};
   confirmedRows.forEach(r => {
     if (!byClub[r.club_name]) byClub[r.club_name] = { fees: [], missing: 0 };
@@ -44,7 +44,7 @@ async function boot() {
     ? Object.keys(byClub).sort().map(name => {
         const row = byClub[name];
         const spend = row.fees.length && !row.missing ? row.fees.reduce((a, b) => a + b, 0) : null;
-        return `<div class="caption"><a href="/clubs/${slugify(name)}">${escapeHtml(name)}</a> · net spend ${spend == null ? 'not calculated, fee not reported' : '<span class="money">' + spend + '</span>'}</div>`;
+        return `<div class="caption"><a href="/clubs/${clubSlugFromName(name, directory)}">${escapeHtml(name)}</a> · net spend ${spend == null ? 'not calculated, fee not reported' : '<span class="money">' + spend + '</span>'}</div>`;
       }).join('')
     : '<p class="empty">No club has a confirmed deal with a stored fee, so net spend is not calculated.</p>';
 
@@ -55,8 +55,8 @@ async function boot() {
     stages[stage].push(r);
   });
   const stageHtml = Object.keys(stages).length
-    ? Object.keys(stages).sort().map(stage => `<section class="window-card"><h2>${escapeHtml(stage)}</h2>${stages[stage].map(r => `<div class="rumour" style="display:grid;grid-template-columns:1fr auto;gap:10px;"><div><a href="/clubs/${slugify(r.club_name)}">${escapeHtml(r.club_name)}</a> · ${escapeHtml(r.player)}<div class="caption">${escapeHtml(r.detail || '')}</div><div class="caption">${sourceLink(r.source)} · ${escapeHtml(String(r.created_at || '').slice(0, 10))}</div></div>${rumourBadge(r)}</div>`).join('')}</section>`).join('')
-    : '<p class="empty">No open rumours are stored.</p>';
+    ? Object.keys(stages).sort().map(stage => `<section class="window-card"><h2>${escapeHtml(stage)}</h2>${stages[stage].map(r => `<div class="rumour" style="display:grid;grid-template-columns:1fr auto;gap:10px;"><div><a href="/clubs/${clubSlugFromName(r.club_name, directory)}">${escapeHtml(r.club_name)}</a> · ${escapeHtml(r.player)}<div class="caption">${escapeHtml(r.detail || '')}</div><div class="caption">${sourceLink(r.source)} · ${escapeHtml(String(r.created_at || '').slice(0, 10))}</div></div>${rumourBadge(r)}</div>`).join('')}</section>`).join('')
+    : '<p class="empty">No current rumors yet</p>';
 
   host.innerHTML = `
     <h2 style="font-family:'Bricolage Grotesque','DM Sans',sans-serif;letter-spacing:-0.2px;margin:8px 0 12px;">Deadlines</h2>

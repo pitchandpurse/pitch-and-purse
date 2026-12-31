@@ -290,7 +290,8 @@
         "ss": 72,
         "sp": 60
       },
-      "fee": null
+      "fee": null,
+      "endUnverified": true
     },
     {
       "name": "David Affengruber",
