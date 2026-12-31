@@ -1,0 +1,195 @@
+{
+  "slug": "braga",
+  "sourceFile": "sc-braga-2026-12-31.md",
+  "sourceDate": "2026-12-31",
+  "club": "Sporting Clube de Braga (SC Braga)",
+  "academy": "SC Braga academy; SC Braga B (Campeonato de Portugal, fourth tier, per Transfermarkt); SC Braga U23 (Liga Revelação / Liga Next Gen)",
+  "reportDate": "31 December 2026",
+  "methodHref": "/academy-method.html",
+  "prospects": [
+    {
+      "name": "Romário Cunha",
+      "position": "GK",
+      "age": "18 (21/03/2008)",
+      "currentLevelText": "U23 / Braga B; List B",
+      "contract": "To 30 June 2027 (Transfermarkt)",
+      "currentLevel": "2",
+      "ceiling": "3",
+      "readiness": "C",
+      "timeline": "Debut: 2027-28 or later. Tiago Sá is contracted to 2027 (Transfermarkt).",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 3 · Tier C. Debut: 2027-28 or later. Tiago Sá is contracted to 2027 (Transfermarkt)."
+    },
+    {
+      "name": "Afonso Sousa",
+      "position": "CB",
+      "age": "19 (17/04/2007)",
+      "currentLevelText": "U23 / Braga B; List B",
+      "contract": "To 30 June 2029 (Transfermarkt)",
+      "currentLevel": "2",
+      "ceiling": "2",
+      "readiness": "C",
+      "timeline": "Debut: 2027-28 or later.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 2 · Tier C. Debut: 2027-28 or later."
+    },
+    {
+      "name": "Edgar Mota",
+      "position": "RB",
+      "age": "19 (08/03/2007)",
+      "currentLevelText": "U23; List B",
+      "contract": "To 30 June 2027 (Transfermarkt)",
+      "currentLevel": "2",
+      "ceiling": "2",
+      "readiness": "C",
+      "timeline": "Debut: 2027-28 or later.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 2 · Tier C. Debut: 2027-28 or later."
+    },
+    {
+      "name": "Matheus Araújo",
+      "position": "LB",
+      "age": "18 (17/07/2008)",
+      "currentLevelText": "U23 / Braga B; List B",
+      "contract": "To 30 June 2028 (Transfermarkt)",
+      "currentLevel": "2",
+      "ceiling": "2",
+      "readiness": "C",
+      "timeline": "Debut: 2028-29 or later.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 2 · Tier C. Debut: 2028-29 or later."
+    },
+    {
+      "name": "Luisinho (joined from Padroense, age about 15)",
+      "position": "CM",
+      "age": "18 (16/08/2008)",
+      "currentLevelText": "First-team squad list; debut 2026",
+      "contract": "Not found",
+      "currentLevel": "3",
+      "ceiling": "3",
+      "readiness": "B",
+      "timeline": "Debut: debuted April 2026. Regular squad player: 2027-28 to 2028-29. Starter: 2029-30 or later.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier B."
+    },
+    {
+      "name": "António Gil (joined from Sporting, age about 15)",
+      "position": "AM/W",
+      "age": "18 (08/01/2008)",
+      "currentLevelText": "U23; first-team debut 2026",
+      "contract": "To 2028 (O Digital)",
+      "currentLevel": "3",
+      "ceiling": "3",
+      "readiness": "B",
+      "timeline": "Debut: debuted 16 May 2026. Regular squad player: 2028-29. Starter: 2029-30 or later.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier B."
+    },
+    {
+      "name": "João Trovisco",
+      "position": "AM",
+      "age": "19 (23/10/2007)",
+      "currentLevelText": "Braga B / U23; first-team squad lists",
+      "contract": "To 30 June 2029 (Transfermarkt)",
+      "currentLevel": "3",
+      "ceiling": "3",
+      "readiness": "B",
+      "timeline": "Squad player: 2028-29. Starter: 2029-30 or later.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier B. Squad player: 2028-29. Starter: 2029-30 or later."
+    },
+    {
+      "name": "João Aragão",
+      "position": "W",
+      "age": "18 (24/03/2008)",
+      "currentLevelText": "Braga B / U23; first-team debut 2025",
+      "contract": "To 2027 (first pro deal, via Wikipedia)",
+      "currentLevel": "3",
+      "ceiling": "3",
+      "readiness": "B",
+      "timeline": "Debut: debuted 23 October 2025. Regular squad player: 2028-29. Starter: 2029-30 or later. Contract to 2027 is a renewal point.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier B."
+    },
+    {
+      "name": "Guilherme Moraes",
+      "position": "ST",
+      "age": "18 (11/03/2008)",
+      "currentLevelText": "U23 / Braga B",
+      "contract": "To 2029 (club announcement title; page did not load)",
+      "currentLevel": "2",
+      "ceiling": "3",
+      "readiness": "C",
+      "timeline": "Debut: 2027-28 (cup). Squad player: 2028-29 to 2029-30.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 3 · Tier C. Debut: 2027-28 (cup). Squad player: 2028-29 to 2029-30."
+    }
+  ],
+  "groups": [
+    {
+      "position": "Goalkeepers",
+      "prospects": [
+        "Romário Cunha"
+      ],
+      "note": null
+    },
+    {
+      "position": "Centre-backs",
+      "prospects": [
+        "Afonso Sousa"
+      ],
+      "note": null
+    },
+    {
+      "position": "Full-backs",
+      "prospects": [
+        "Edgar Mota",
+        "Matheus Araújo"
+      ],
+      "note": null
+    },
+    {
+      "position": "Defensive and central midfield",
+      "prospects": [
+        "Luisinho (joined from Padroense, age about 15)"
+      ],
+      "note": null
+    },
+    {
+      "position": "Attacking midfield and wings",
+      "prospects": [
+        "António Gil (joined from Sporting, age about 15)",
+        "João Trovisco",
+        "João Aragão"
+      ],
+      "note": null
+    },
+    {
+      "position": "Strikers",
+      "prospects": [
+        "Guilherme Moraes"
+      ],
+      "note": null
+    }
+  ],
+  "pathway": [
+    {
+      "title": "Graduates and pathway players",
+      "items": [
+        "Diego Rodrigues (CM, 21). Born 24 May 2005. Joined Braga in 2020 from Vitória de Guimarães. Wikipedia lists 30 Primeira Liga appearances for Braga and 55 first-team appearances in all competitions as of 19 October 2026 (Wikipedia). Pathway history.",
+        "Jónatas Noro (CB, 21) was on Braga's Conference League List B in September (Bola na Rede), but Wikipedia says he signed for Pafos on 9 September 2026 (Wikipedia). He is treated as having left."
+      ]
+    },
+    {
+      "title": "Promote vs buy",
+      "items": [
+        "Squad building: Braga presented a provisional 31-man squad for 2026-27 with seven new signings, including Jonas Wind, Gabriel Silva and Diogo Travassos, alongside academy players such as Jónatas Noro, António Gil and João Carvalho (PressNET, 19 Jul 2026).",
+        "Possible January exits: Record reports that Vítor Carvalho, Huseinbasic and Jonas Wind are negotiating exits and are no longer options for the coach (Record, 31 Dec 2026).",
+        "Academy restructure: in June 2026 Braga appointed José Violante as academy coordinator and changed the coaches of every age group from U23 to U14 except the B team. Tiago Veiga moved from the U17s to the U23s (Record, 19 Jun 2026).",
+        "B team: zerozero lists Braga B in the fourth tier in 2026-27, unbeaten after 12 games (7 wins, 5 draws) (zerozero.pt, Braga B season history, updated 25 Dec 2026), and Transfermarkt shows them top of Campeonato de Portugal Série A (Transfermarkt).",
+        "U23s: zerozero lists Braga's U23s with 4 wins, 6 draws and 6 defeats from 16 Liga Next Gen games (zerozero.pt).",
+        "European list: Braga registered a large List B, including Romário Cunha, Afonso Sousa, Edgar Mota, Matheus Araújo, João Trovisco, António Gil and João Aragão. Guilherme Moraes and Luisinho were not on it (Bola na Rede)."
+      ]
+    },
+    {
+      "title": "How the manager uses youth",
+      "items": [
+        "João Trovisco (19) is listed by Transfermarkt as a second-club player for the first team, and his match list includes first-team fixtures in the league and Conference League in November and December 2026 (Transfermarkt). Whether he played in those games is not shown.",
+        "António Gil debuted for the first team on the last day of 2025-26 (O Digital, 18 May 2026). Luisinho debuted in April 2026 (O Jogo, 28 Apr 2026).",
+        "Pathway verdict (Pitch & Purse assessment): Braga have a record of bringing academy players into the first team, with Diego Rodrigues now established and several teenagers given debuts in 2025-26. The B team plays in the fourth tier, though it is unbeaten and top of its group, and the U23s have 4 wins, 6 draws and 6 defeats from 16 Liga Next Gen games, so the step up to the first team is large. Braga signed seven players in summer 2026, and possible January exits in midfield and attack could open places."
+      ]
+    }
+  ],
+  "parseIssues": []
+}

@@ -1,0 +1,181 @@
+{
+  "slug": "como",
+  "sourceFile": "como-2026-12-31.md",
+  "sourceDate": "2026-12-31",
+  "club": "Como 1907",
+  "academy": "Como Academy (Head of Development Osian Roberts); Primavera, promoted to Primavera 1 at the end of 2025-26 and in the UEFA Youth League for the first time in 2026-27, coached by Gianluca Falsini (Como 1907 official site; Gianluca Di Marzio, 5 Nov 2026)",
+  "reportDate": "31 December 2026",
+  "methodHref": "/academy-method.html",
+  "prospects": [
+    {
+      "name": "Lorenzo Ginelli",
+      "position": "GK",
+      "age": "17 (20/08/2009)",
+      "currentLevelText": "Primavera; Champions League bench",
+      "contract": "Not found",
+      "currentLevel": "3",
+      "ceiling": "3",
+      "readiness": "B",
+      "timeline": "Debut: 2027-28 (cup), after time in the Primavera. Regular squad player: 2029-30 or later, most likely as a back-up at first. Starter: not projected before 2030-31.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier B."
+    },
+    {
+      "name": "Federico Grilli",
+      "position": "CB",
+      "age": "19 (18/04/2007)",
+      "currentLevelText": "Primavera 1 / Youth League; first-team group",
+      "contract": "First pro deal 7 Aug 2025; expiry not found",
+      "currentLevel": "2",
+      "ceiling": "2",
+      "readiness": "B",
+      "timeline": "Debut: 2027-28 (cup). Squad player: not projected before 2029-30. Starter: not projected.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 2 · Tier B. Debut: 2027-28 (cup). Squad player: not projected before 2029-30. Starter: not projected."
+    },
+    {
+      "name": "Cristiano De Paoli (joined from Udinese, age 16-17)",
+      "position": "CB",
+      "age": "18",
+      "currentLevelText": "Primavera 1 / Youth League",
+      "contract": "Not found",
+      "currentLevel": "2",
+      "ceiling": "3",
+      "readiness": "C",
+      "timeline": "Debut: 2027-28. Squad player: 2029-30 or later.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 3 · Tier C. Debut: 2027-28. Squad player: 2029-30 or later."
+    },
+    {
+      "name": "Matteo Albini (joined from Brescia, age 16)",
+      "position": "LB",
+      "age": "17 (04/03/2009)",
+      "currentLevelText": "Primavera 1 / Youth League",
+      "contract": "To 2029 (renewal reported 31 Dec 2026)",
+      "currentLevel": "2",
+      "ceiling": "3",
+      "readiness": "C",
+      "timeline": "Debut: 2027-28 to 2028-29. Squad player: 2029-30 or later.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 3 · Tier C. Debut: 2027-28 to 2028-29. Squad player: 2029-30 or later."
+    },
+    {
+      "name": "Lorenzo Bonsignori Goggi (joined from Atalanta, age 18)",
+      "position": "LB/LM",
+      "age": "19 (28/03/2007)",
+      "currentLevelText": "Primavera; 1 senior app (2025)",
+      "contract": "Not found",
+      "currentLevel": "3",
+      "ceiling": "3",
+      "readiness": "B",
+      "timeline": "Squad player: 2028-29 or later, possibly after a loan.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier B. Squad player: 2028-29 or later, possibly after a loan."
+    },
+    {
+      "name": "Riccardo Cassano",
+      "position": "DM/CM",
+      "age": "17 (18/03/2009)",
+      "currentLevelText": "Primavera; 2 Serie A call-ups",
+      "contract": "To 2029 (club, 30 Dec 2026)",
+      "currentLevel": "2",
+      "ceiling": "4",
+      "readiness": "B",
+      "timeline": "Debut: 2026-27 (late season) or 2027-28. Regular squad player: 2028-29. Starter: 2029-30 to 2030-31.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 4 · Tier B."
+    },
+    {
+      "name": "Matteo Papaccioli",
+      "position": "CM",
+      "age": "18 (09/05/2008)",
+      "currentLevelText": "First-team squad; 2 senior apps",
+      "contract": "First pro deal Oct 2024; expiry not confirmed",
+      "currentLevel": "3",
+      "ceiling": "3",
+      "readiness": "A",
+      "timeline": "Debut: debuted 4 November 2026. Regular squad player: 2028-29. Starter: 2029-30 or later.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier A."
+    },
+    {
+      "name": "Kevin Fustini (joined from Bologna, age not confirmed)",
+      "position": "ST",
+      "age": "17",
+      "currentLevelText": "Primavera",
+      "contract": "Not found",
+      "currentLevel": "2",
+      "ceiling": "3",
+      "readiness": "C",
+      "timeline": "Debut: 2028-29 or later.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 3 · Tier C. Debut: 2028-29 or later."
+    }
+  ],
+  "groups": [
+    {
+      "position": "Goalkeepers",
+      "prospects": [
+        "Lorenzo Ginelli"
+      ],
+      "note": null
+    },
+    {
+      "position": "Centre-backs",
+      "prospects": [
+        "Federico Grilli",
+        "Cristiano De Paoli (joined from Udinese, age 16-17)"
+      ],
+      "note": null
+    },
+    {
+      "position": "Full-backs",
+      "prospects": [
+        "Matteo Albini (joined from Brescia, age 16)",
+        "Lorenzo Bonsignori Goggi (joined from Atalanta, age 18)"
+      ],
+      "note": null
+    },
+    {
+      "position": "Defensive and central midfield",
+      "prospects": [
+        "Riccardo Cassano",
+        "Matteo Papaccioli"
+      ],
+      "note": null
+    },
+    {
+      "position": "Attacking midfield and wings",
+      "prospects": [],
+      "note": "No strong prospect identified with first-team exposure in the sources reviewed. Liberali plays in this area but is not a Como academy product."
+    },
+    {
+      "position": "Strikers",
+      "prospects": [
+        "Kevin Fustini (joined from Bologna, age not confirmed)"
+      ],
+      "note": null
+    }
+  ],
+  "pathway": [
+    {
+      "title": "Graduates and pathway players",
+      "items": [
+        "No established academy graduate is a first-team regular in 2026-27. The first-team squad is built almost entirely from signings: of the players listed on the season squad table, none is marked as coming from the Como youth sector (Wikipedia, 2026-27 Como season).",
+        "Mattia Liberali (AM, 19) is on the first-team squad but is an AC Milan academy product who joined Como from Catanzaro in July 2026, aged 19 (Wikipedia). He is not a Como academy prospect.",
+        "Adrian Lahdo (CM, 19) joined from Hammarby in February 2026, aged 18, and has 3 senior Como appearances (Wikipedia). He arrived as a first-team signing, not through the academy.",
+        "Matteo Papaccioli (CM, 18) made his senior debut and scored in the Champions League on 4 November 2026, and debuted in Serie A on 29 November 2026. He has 2 senior appearances (Wikipedia; season stats table lists 2 appearances and 1 goal, Wikipedia). He stays on the prospects list.",
+        "Lorenzo Bonsignori Goggi (LB, 19; joined from Atalanta, age 18) debuted for the first team in the Coppa Italia on 24 September 2025 (All Football, citing Quotidiano Sportivo, 26 Oct 2026)."
+      ]
+    },
+    {
+      "title": "Promote vs buy",
+      "items": [
+        "Spending: Como spent €125.9m in summer 2026, fifth-highest in Serie A, with a net balance of -€105.4m (All Football, citing TuttoMercatoWeb, 21 Dec 2026).",
+        "Academy strategy: the club says it wants \"to create a core group of Italian players who can one day play for the first team\" (Osian Roberts, Como 1907 official site). Seven Como players were called up by Italy's youth teams in the October 2026 international break, and only Atalanta, Inter, Juventus and Roma had more call-ups across the U17, U18 and U19 groups (same source).",
+        "Primavera coach Gianluca Falsini: \"Abbiamo tanti italiani e solo quattro stranieri nella rosa Under 20. Vogliamo giocatori adatti alla nostra filosofia, guardiamo se un ragazzo è pronto per poterlo sviluppare e darlo a Cesc\" (Gianluca Di Marzio, 5 Nov 2026)."
+      ]
+    },
+    {
+      "title": "How the head coach uses youth",
+      "items": [
+        "Fàbregas gave Papaccioli his debut, and a goal, at Lens; Grilli and Ginelli were added to the first-team group (Gianluca Di Marzio).",
+        "On the academy, Fàbregas said: \"Il merito non è mio, ma di tanta gente che sta lavorando. Osian Roberts e non solo\", and \"Si sta crescendo. Manca tanto, c'è bisogno di tempo e anni per una mentalità chiara. Io vedo tutte le partite della Primavera.\" (All Football, citing TuttoMercatoWeb, 14 Dec 2026)",
+        "Pathway verdict (Pitch & Purse assessment): Como are heavy buyers, but the academy is young and deliberately Italian-focused, and Fàbregas is giving Primavera players benches and one debut. The pathway is real but early: no academy player is yet a regular, so prospects should expect benches, cup minutes and loans before a squad role."
+      ]
+    }
+  ],
+  "parseIssues": []
+}

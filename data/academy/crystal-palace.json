@@ -1,0 +1,147 @@
+{
+  "slug": "crystal-palace",
+  "sourceFile": "crystal-palace-2026-12-31.md",
+  "sourceDate": "2026-12-31",
+  "club": "Crystal Palace FC",
+  "academy": "Category 1 academy; U21s (coach Darren Powell)",
+  "reportDate": "31 December 2026",
+  "methodHref": "/academy-method.html",
+  "prospects": [
+    {
+      "name": "George King",
+      "position": "CB",
+      "age": "19 (20/03/2007)",
+      "currentLevelText": "U21 captain; senior debutant; Europa League squads",
+      "contract": "First pro deal March 2025; expiry not found",
+      "currentLevel": "3",
+      "ceiling": "3",
+      "readiness": "B",
+      "timeline": "Debut: debuted 18 December 2025. Regular squad player: 2027-28 to 2028-29. Starter: 2029-30 or later. Richards is out of contract in 2027 (Football-Contracts).",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier B."
+    },
+    {
+      "name": "Charlie Walker-Smith",
+      "position": "CB/RB",
+      "age": "Not found",
+      "currentLevelText": "U21; Europa League squads",
+      "contract": "First pro deal 2024; expiry not found",
+      "currentLevel": "3",
+      "ceiling": "3",
+      "readiness": "B",
+      "timeline": "Debut: 2026-27 (Europe or cup) to 2027-28. Squad player: 2028-29.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier B. Debut: 2026-27 (Europe or cup) to 2027-28. Squad player: 2028-29."
+    },
+    {
+      "name": "Taha Majni (joined from Union Touarga, age 18)",
+      "position": "CB/RB",
+      "age": "18",
+      "currentLevelText": "U21",
+      "contract": "Not found",
+      "currentLevel": "2",
+      "ceiling": "3",
+      "readiness": "C",
+      "timeline": "Senior debut: 2027-28. Squad player: 2029-30 or later.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 3 · Tier C. Senior debut: 2027-28. Squad player: 2029-30 or later."
+    },
+    {
+      "name": "Dean Benamar",
+      "position": "LB",
+      "age": "18 (31/05/2008)",
+      "currentLevelText": "U21; senior debutant",
+      "contract": "First pro deal July 2025; expiry not found",
+      "currentLevel": "3",
+      "ceiling": "3",
+      "readiness": "B",
+      "timeline": "Debut: debuted 18 December 2025. Regular squad player: 2028-29. Tyrick Mitchell is out of contract in 2027 (Football-Contracts). Starter: 2029-30 or later.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier B."
+    },
+    {
+      "name": "Seb Williams",
+      "position": "CM",
+      "age": "Not found",
+      "currentLevelText": "U21; Europa League bench",
+      "contract": "First pro deal June 2025; expiry not found",
+      "currentLevel": "2",
+      "ceiling": "3",
+      "readiness": "B",
+      "timeline": "Debut: 2026-27 (Europe) to 2027-28. Squad player: 2028-29.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 3 · Tier B. Debut: 2026-27 (Europe) to 2027-28. Squad player: 2028-29."
+    },
+    {
+      "name": "Amaari Sealey (joined from AFC Wimbledon, age not confirmed)",
+      "position": "AM/LW",
+      "age": "Not found",
+      "currentLevelText": "U21",
+      "contract": "Not found",
+      "currentLevel": "2",
+      "ceiling": "3",
+      "readiness": "C",
+      "timeline": "Debut: 2027-28 or later.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 3 · Tier C. Debut: 2027-28 or later."
+    }
+  ],
+  "groups": [
+    {
+      "position": "Centre-backs",
+      "prospects": [
+        "George King",
+        "Charlie Walker-Smith",
+        "Taha Majni (joined from Union Touarga, age 18)"
+      ],
+      "note": null
+    },
+    {
+      "position": "Full-backs",
+      "prospects": [
+        "Dean Benamar"
+      ],
+      "note": null
+    },
+    {
+      "position": "Defensive and central midfield",
+      "prospects": [
+        "Seb Williams"
+      ],
+      "note": null
+    },
+    {
+      "position": "Attacking midfield and wings",
+      "prospects": [
+        "Amaari Sealey (joined from AFC Wimbledon, age not confirmed)"
+      ],
+      "note": null
+    },
+    {
+      "position": "Goalkeepers and strikers",
+      "prospects": [],
+      "note": "No strong prospect identified in the sources reviewed."
+    }
+  ],
+  "pathway": [
+    {
+      "title": "Graduates and pathway players",
+      "items": [
+        "Nathaniel Clyne and Tyrick Mitchell are academy graduates in the current squad. Since 2000, Palace's academy has produced over 50 players who have played competitively for the first team (cpfc.co.uk, academy graduates).",
+        "Adam Wharton (CM) is listed in the first-team squad, contracted to 2029 (Football-Contracts). Whether he is an academy graduate was not checked for this report.",
+        "In the Conference League against KuPS Kuopio in December 2025, George King, Dean Benamar and Joel Drakes-Thomas made senior debuts. It was \"the first time three Academy graduates had started a first-team match together, and the youngest Palace XI fielded since 1982\" (cpfc.co.uk)."
+      ]
+    },
+    {
+      "title": "Promote vs buy",
+      "items": [
+        "Spending: PSRwatch records 7 confirmed summer 2026 signings (£70m reported) and 6 sales (£109m reported), a reported-fee net sales balance of £38.6m (PSRwatch).",
+        "U21s: the U21s reached the Round of 32 of the EFL Trophy (Jersey Mike's Trophy) for the first time, having never previously progressed beyond the group stage (cpfc.co.uk, 21 Dec 2026).",
+        "Results: Palace are 19th in the Premier League, and lost 0-2 at home to Bournemouth in their last game of 2026 (Bournemouth Echo)."
+      ]
+    },
+    {
+      "title": "How the manager uses youth",
+      "items": [
+        "Walker-Smith has been included in Europa League matchday squads, and Williams has been named among the substitutes for all three Europa League home fixtures (cpfc.co.uk).",
+        "Frank took over in November 2026. No statement from him on academy players was found.",
+        "Pathway verdict (Pitch & Purse assessment): Palace have a long record of producing first-team players and gave three academy players debuts together in December 2025. Several U21 players are in Europa League squads this season, but none has yet become a regular. Poor league form and a new manager could create openings, or could make the club cautious."
+      ]
+    }
+  ],
+  "parseIssues": []
+}

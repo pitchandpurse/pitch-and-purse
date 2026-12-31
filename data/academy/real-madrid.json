@@ -1,0 +1,209 @@
+{
+  "slug": "real-madrid",
+  "sourceFile": "real-madrid-2026-12-31.md",
+  "sourceDate": "2026-12-31",
+  "club": "Real Madrid CF",
+  "academy": "La Fábrica (Ciudad Real Madrid, Valdebebas); Real Madrid Castilla (B team, Primera Federación, 8th in Group II after 17 games, per Transfermarkt); Real Madrid C; Juvenil A",
+  "reportDate": "31 December 2026",
+  "methodHref": "/academy-method.html",
+  "prospects": [
+    {
+      "name": "Javi Navarro",
+      "position": "GK",
+      "age": "19 (25/01/2007)",
+      "currentLevelText": "Castilla",
+      "contract": "To 30 June 2030 (Transfermarkt)",
+      "currentLevel": "2",
+      "ceiling": "3",
+      "readiness": "C",
+      "timeline": "Debut: 2027-28 (cup), at the earliest. Regular squad player: 2029-30 or later, most likely as a back-up. Starter: not projected before 2030-31. Courtois is out of contract in 2027 but Lunin (contract to 2030) is also in the squad (Pitch & Purse).",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 3 · Tier C."
+    },
+    {
+      "name": "Joan Martínez",
+      "position": "CB",
+      "age": "19 (20/08/2007)",
+      "currentLevelText": "Castilla; trained with first team in pre-season",
+      "contract": "To 30 June 2029 (Transfermarkt)",
+      "currentLevel": "2",
+      "ceiling": "4",
+      "readiness": "B",
+      "timeline": "Debut: 2026-27 (cup) or 2027-28. Regular squad player: 2028-29, possibly after a loan. Starter: 2029-30 or later. Rüdiger is out of contract in 2027 (Pitch & Purse), but the club has bought heavily in defence.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 4 · Tier B."
+    },
+    {
+      "name": "Diego Aguado",
+      "position": "CB",
+      "age": "19 (07/02/2007)",
+      "currentLevelText": "Castilla",
+      "contract": "To 30 June 2029 (Transfermarkt)",
+      "currentLevel": "2",
+      "ceiling": "3",
+      "readiness": "C",
+      "timeline": "Debut: 2027-28 (cup). Squad player: 2029-30 or later. Starter: not projected.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 3 · Tier C. Debut: 2027-28 (cup). Squad player: 2029-30 or later. Starter: not projected."
+    },
+    {
+      "name": "Jesús Fortea",
+      "position": "RB",
+      "age": "19 (26/03/2007)",
+      "currentLevelText": "Castilla",
+      "contract": "To 2029 (elgoldigital; Transfermarkt)",
+      "currentLevel": "2",
+      "ceiling": "3",
+      "readiness": "C",
+      "timeline": "Debut: 2027-28 (cup). Squad player: 2029-30 or later, or at another club. Starter: not projected at Real Madrid, where Alexander-Arnold, Dumfries and a converted Valverde are ahead of him (elgoldigital).",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 3 · Tier C. Debut: 2027-28 (cup). Squad player: 2029-30 or later, or at another club. Starter: not projected at Real Madrid, where Alexander-Arnold, Dumfries and a converted Valverde are ahead of him (elgoldigital)."
+    },
+    {
+      "name": "Jorge Cestero",
+      "position": "CM",
+      "age": "20 (24/03/2006)",
+      "currentLevelText": "Castilla",
+      "contract": "To 30 June 2028 (Transfermarkt)",
+      "currentLevel": "2",
+      "ceiling": "2",
+      "readiness": "C",
+      "timeline": "Debut: 2027-28 or later. Squad player: not projected before 2029-30.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 2 · Tier C. Debut: 2027-28 or later. Squad player: not projected before 2029-30."
+    },
+    {
+      "name": "Cherif Fofana (joined from México FC, age 14)",
+      "position": "CM/DM",
+      "age": "17 (20/11/2009)",
+      "currentLevelText": "Juvenil / Castilla",
+      "contract": "Not found",
+      "currentLevel": "2",
+      "ceiling": "3",
+      "readiness": "D",
+      "timeline": "Debut: 2028-29 or later. Squad player: not projected before 2030-31.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 3 · Tier D. Debut: 2028-29 or later. Squad player: not projected before 2030-31."
+    },
+    {
+      "name": "Pol Fortuny",
+      "position": "AM",
+      "age": "21 (11/03/2005)",
+      "currentLevelText": "Castilla",
+      "contract": "To 30 June 2028 (Transfermarkt)",
+      "currentLevel": "2",
+      "ceiling": "2",
+      "readiness": "C",
+      "timeline": "Debut: 2027-28 (cup). Squad player: not projected.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 2 · Tier C. Debut: 2027-28 (cup). Squad player: not projected."
+    },
+    {
+      "name": "Daniel Yáñez",
+      "position": "W",
+      "age": "19 (28/03/2007)",
+      "currentLevelText": "Castilla",
+      "contract": "To 30 June 2029 (Transfermarkt)",
+      "currentLevel": "2",
+      "ceiling": "3",
+      "readiness": "C",
+      "timeline": "Debut: 2027-28 (cup). Squad player: 2029-30 or later.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 3 · Tier C. Debut: 2027-28 (cup). Squad player: 2029-30 or later."
+    },
+    {
+      "name": "Alexis Ciria (joined from Sevilla, age 18)",
+      "position": "W",
+      "age": "18 (04/01/2008)",
+      "currentLevelText": "Castilla",
+      "contract": "To 30 June 2030 (Transfermarkt)",
+      "currentLevel": "2",
+      "ceiling": "3",
+      "readiness": "C",
+      "timeline": "Debut: 2027-28 (cup). Squad player: 2029-30 or later.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 3 · Tier C. Debut: 2027-28 (cup). Squad player: 2029-30 or later."
+    },
+    {
+      "name": "Ángel Carvajal",
+      "position": "ST",
+      "age": "22 (19/03/2004)",
+      "currentLevelText": "Castilla; senior cup debut",
+      "contract": "To 30 June 2029 (Transfermarkt)",
+      "currentLevel": "3",
+      "ceiling": "2",
+      "readiness": "A",
+      "timeline": "Debut: debuted 17 December 2026. Regular squad player: not projected at Real Madrid. Starter: not projected.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 2 · Tier A."
+    }
+  ],
+  "groups": [
+    {
+      "position": "Goalkeepers",
+      "prospects": [
+        "Javi Navarro"
+      ],
+      "note": null
+    },
+    {
+      "position": "Centre-backs",
+      "prospects": [
+        "Joan Martínez",
+        "Diego Aguado"
+      ],
+      "note": null
+    },
+    {
+      "position": "Full-backs",
+      "prospects": [
+        "Jesús Fortea"
+      ],
+      "note": "Left-back: no strong prospect identified in the Castilla squad reviewed."
+    },
+    {
+      "position": "Defensive and central midfield",
+      "prospects": [
+        "Jorge Cestero",
+        "Cherif Fofana (joined from México FC, age 14)"
+      ],
+      "note": null
+    },
+    {
+      "position": "Attacking midfield and wings",
+      "prospects": [
+        "Pol Fortuny",
+        "Daniel Yáñez",
+        "Alexis Ciria (joined from Sevilla, age 18)"
+      ],
+      "note": null
+    },
+    {
+      "position": "Strikers",
+      "prospects": [
+        "Ángel Carvajal"
+      ],
+      "note": null
+    }
+  ],
+  "pathway": [
+    {
+      "title": "Graduates and pathway players",
+      "items": [
+        "Thiago Pitarch (CM, 19). A Castilla midfielder who \"ha subido al primer equipo varias veces\" in 2025-26 (AS, 28 Jul 2026). Racing de Santander's announcement of his loan says he has played \"12 partidos en Primera y seis en Champions\" (El País, 29 Dec 2026, quoting Racing's post). That is past the 10-appearance threshold, so he is pathway history. This season he has played only 75 minutes in three games, and on 29 December 2026 Real Madrid announced his loan to Racing until the end of the season (El País). Contract: Pitch & Purse lists 2030 (Pitch & Purse).",
+        "Gonzalo García (ST). Came through the academy from infantil level and reached the first team in 2025-26 (AS). Sold to Fulham for a reported €40m in summer 2026 (PSRwatch). Pathway history (sold).",
+        "Manuel Ángel (CM, 21). Castilla captain who debuted for the first team in 2025-26 (AS). Sold to Fulham for a reported €4m (PSRwatch). Pathway history (sold).",
+        "Raúl Asencio (CB, 23) came through the youth ranks and Castilla but has not played an official game in 2026-27 because of injuries (Grada3, 30 Dec 2026). He is a first-team squad member (contract to 2029, Pitch & Purse), so he is pathway history.",
+        "Álvaro Carreras (LB, 23) was in Real Madrid's youth ranks from 2017 to 2020 and returned from Benfica in 2025; he has 564 minutes in 13 games this season (Grada3). Pathway history."
+      ]
+    },
+    {
+      "title": "Promote vs buy",
+      "items": [
+        "Spending: PSRwatch records 6 summer 2026 signings with €225.0m in stated or reported fees, including Yan Diomande (€125m, reported), Marc Cucurella (€55m, reported), Carlos Espí (€25m) and Denzel Dumfries (€20m), plus free transfers for Konaté and Bernardo Silva (PSRwatch).",
+        "Academy sales: AS reports that Real Madrid earned €214.5m from academy players in this summer's market, a club record, and that apart from Gonzalo and Fran García most of the sales were academy players who had never had a first-team squad place. The club kept a percentage or buy-back right on most of them (AS, 26 Sep 2026). Departures included Nico Paz (Como, €60m), César Palacios (Fulham, €10m), Víctor Valdepeñas (Fiorentina, €8m) and Fran González (Sevilla) (PSRwatch).",
+        "Minutes: Grada3, citing the club's official site and Transfermarkt, reports that the Castilla and La Fábrica players who have played for the first team this season share 656 minutes, while summer signing Cucurella alone has 1,669 (Grada3, 30 Dec 2026)."
+      ]
+    },
+    {
+      "title": "How the manager uses youth",
+      "items": [
+        "AS notes that in his first spell (2010-13) Mourinho gave official debuts to 20 academy players, including Nacho and Casemiro, and that on his return he called up 16 academy players for his first training session, among them Joan Martínez, \"quien se espera que debute esta temporada\", Mestre, Lamini Fati, Pol Fortuny and Cherif Fofana (AS, 16 Jul 2026).",
+        "In practice, the only academy debuts this season came in the Copa del Rey against Real Ávila on 17 December 2026, when Castilla players Ángel Carvajal (77') and Óscar Naasei (86') came on (Real Madrid official site, 17 Dec 2026).",
+        "Before Christmas Mourinho said of young players: \"Si no juega Thiago, tiene que marcharse. Si tienes 19, 20, 21 años, ¿no puedes estar en el banquillo...?\" Days later Pitarch was loaned out (El País).",
+        "Pathway verdict (Pitch & Purse assessment): La Fábrica produces valuable players, but in 2026 the club mostly sells them rather than promotes them: a record €214.5m in academy sales, against very few first-team minutes for current Castilla players. Debuts come mainly in the Copa del Rey. A Castilla player is more likely to be sold with a buy-back clause, or loaned, than to become a first-team regular."
+      ]
+    }
+  ],
+  "parseIssues": []
+}

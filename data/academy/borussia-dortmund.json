@@ -1,0 +1,206 @@
+{
+  "slug": "borussia-dortmund",
+  "sourceFile": "borussia-dortmund-2026-12-31.md",
+  "sourceDate": "2026-12-31",
+  "club": "Borussia Dortmund",
+  "academy": "BVB Nachwuchsleistungszentrum; U19 (U19 DFB-Nachwuchsliga and UEFA Youth League) and Borussia Dortmund II (Regionalliga West, fourth tier, 2nd on Transfermarkt) (Transfermarkt II; Transfermarkt UEFA U19)",
+  "reportDate": "31 December 2026",
+  "methodHref": "/academy-method.html",
+  "prospects": [
+    {
+      "name": "Aaron Held (joined from 1. FC Nürnberg, age 14)",
+      "position": "GK",
+      "age": "19 (27/09/2007)",
+      "currentLevelText": "Dortmund II",
+      "contract": "To 2028 (club)",
+      "currentLevel": "2",
+      "ceiling": "2",
+      "readiness": "C",
+      "timeline": "Debut: 2028-29 or later. Squad player: not projected before 2029-30. Starter: not projected. Kobel is contracted to 2028 (Pitch & Purse).",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 2 · Tier C. Debut: 2028-29 or later. Squad player: not projected before 2029-30. Starter: not projected. Kobel is contracted to 2028 (Pitch & Purse)."
+    },
+    {
+      "name": "Jan-Luca Riedl",
+      "position": "CB",
+      "age": "17",
+      "currentLevelText": "Dortmund II / U19; 2 senior apps",
+      "contract": "To 30 June 2029 (Transfermarkt)",
+      "currentLevel": "3",
+      "ceiling": "4",
+      "readiness": "A",
+      "timeline": "Debut: made. Regular squad player: 2027-28 or 2028-29. Starter: 2029-30 or later. Gadou (19) has established himself at centre-back (BVBWLD).",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 4 · Tier A. Debut: made. Regular squad player: 2027-28 or 2028-29. Starter: 2029-30 or later. Gadou (19) has established himself at centre-back (BVBWLD)."
+    },
+    {
+      "name": "Kauã Prates (joined from Cruzeiro, age 18)",
+      "position": "LB",
+      "age": "18 (12/08/2008)",
+      "currentLevelText": "U19 / first-team squad; winter loan reported",
+      "contract": "To 2031 (Bild)",
+      "currentLevel": "3",
+      "ceiling": "3",
+      "readiness": "B",
+      "timeline": "Debut: made. Regular squad player: 2028-29, after a loan. Starter: not projected before 2029-30.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier B. Debut: made. Regular squad player: 2028-29, after a loan. Starter: not projected before 2029-30."
+    },
+    {
+      "name": "Levin Vogt",
+      "position": "RB",
+      "age": "17",
+      "currentLevelText": "U19",
+      "contract": "To 30 June 2028 (Transfermarkt)",
+      "currentLevel": "2",
+      "ceiling": "2",
+      "readiness": "C",
+      "timeline": "Debut: 2028-29 or later. Squad player: not projected before 2029-30. Starter: not projected.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 2 · Tier C. Debut: 2028-29 or later. Squad player: not projected before 2029-30. Starter: not projected."
+    },
+    {
+      "name": "Mussa Kaba",
+      "position": "DM/CB",
+      "age": "18 (17/11/2008)",
+      "currentLevelText": "Dortmund II",
+      "contract": "Long-term pro contract (club, via Kicker); 30 June 2031 (Transfermarkt)",
+      "currentLevel": "2",
+      "ceiling": "4",
+      "readiness": "C",
+      "timeline": "Debut: 2027-28. Regular squad player: 2028-29. Starter: 2029-30 or later.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 4 · Tier C. Debut: 2027-28. Regular squad player: 2028-29. Starter: 2029-30 or later."
+    },
+    {
+      "name": "Luke Fahrenhorst",
+      "position": "DM",
+      "age": "18 (27/09/2008)",
+      "currentLevelText": "U19 captain; Dortmund II debut Aug 2026",
+      "contract": "To 30 June 2027 (Transfermarkt)",
+      "currentLevel": "2",
+      "ceiling": "3",
+      "readiness": "C",
+      "timeline": "Debut: 2027-28 or 2028-29. Regular squad player: 2029-30. Starter: not projected before 2030-31.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 3 · Tier C. Debut: 2027-28 or 2028-29. Regular squad player: 2029-30. Starter: not projected before 2030-31."
+    },
+    {
+      "name": "Enzo dos Santos (joined from Swift Hesperingen, age 15)",
+      "position": "CM",
+      "age": "17 (28/01/2009)",
+      "currentLevelText": "U19; first-team squad",
+      "contract": "Long-term contract Aug 2026 (club); 30 June 2029 (Transfermarkt)",
+      "currentLevel": "2",
+      "ceiling": "4",
+      "readiness": "C",
+      "timeline": "Debut: 2027-28. Regular squad player: 2028-29. Starter: 2029-30 or later.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 4 · Tier C. Debut: 2027-28. Regular squad player: 2028-29. Starter: 2029-30 or later."
+    },
+    {
+      "name": "Mathis Albert (joined from LA Galaxy, age 15)",
+      "position": "W",
+      "age": "17 (21/05/2009)",
+      "currentLevelText": "First-team squad; 7 senior apps",
+      "contract": "To 30 June 2027 (Transfermarkt)",
+      "currentLevel": "3",
+      "ceiling": "4",
+      "readiness": "A",
+      "timeline": "Debut: made. Regular squad player: 2027-28. Starter: 2028-29 or later.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 4 · Tier A. Debut: made. Regular squad player: 2027-28. Starter: 2028-29 or later."
+    },
+    {
+      "name": "Fadi Zarqelain",
+      "position": "W",
+      "age": "17 (03/01/2009)",
+      "currentLevelText": "Dortmund II",
+      "contract": "To 30 June 2027 (Fussball Europa)",
+      "currentLevel": "2",
+      "ceiling": "3",
+      "readiness": "C",
+      "timeline": "Debut: 2027-28 or 2028-29. Regular squad player: 2029-30. Starter: not projected before 2030-31.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 3 · Tier C. Debut: 2027-28 or 2028-29. Regular squad player: 2029-30. Starter: not projected before 2030-31."
+    },
+    {
+      "name": "Bjarki Garðarsson (joined from Stjarnan, age 16)",
+      "position": "ST",
+      "age": "16",
+      "currentLevelText": "U19",
+      "contract": "To 30 June 2029 (Transfermarkt)",
+      "currentLevel": "2",
+      "ceiling": "4",
+      "readiness": "C",
+      "timeline": "Debut: 2027-28 or 2028-29. Regular squad player: 2029-30. Starter: 2030-31 or later.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 4 · Tier C. Debut: 2027-28 or 2028-29. Regular squad player: 2029-30. Starter: 2030-31 or later."
+    }
+  ],
+  "groups": [
+    {
+      "position": "Goalkeepers",
+      "prospects": [
+        "Aaron Held (joined from 1. FC Nürnberg, age 14)"
+      ],
+      "note": null
+    },
+    {
+      "position": "Centre-backs",
+      "prospects": [
+        "Jan-Luca Riedl"
+      ],
+      "note": null
+    },
+    {
+      "position": "Full-backs",
+      "prospects": [
+        "Kauã Prates (joined from Cruzeiro, age 18)",
+        "Levin Vogt"
+      ],
+      "note": null
+    },
+    {
+      "position": "Defensive and central midfield",
+      "prospects": [
+        "Mussa Kaba",
+        "Luke Fahrenhorst",
+        "Enzo dos Santos (joined from Swift Hesperingen, age 15)"
+      ],
+      "note": null
+    },
+    {
+      "position": "Attacking midfield and wings",
+      "prospects": [
+        "Mathis Albert (joined from LA Galaxy, age 15)",
+        "Fadi Zarqelain"
+      ],
+      "note": null
+    },
+    {
+      "position": "Strikers",
+      "prospects": [
+        "Bjarki Garðarsson (joined from Stjarnan, age 16)"
+      ],
+      "note": null
+    }
+  ],
+  "pathway": [
+    {
+      "title": "Graduates and pathway players",
+      "items": [
+        "Samuele Inácio (AM/W, 18, born 2 Apr 2008; joined from Atalanta, age 16). 12 senior appearances in total (7 in 2025-26, 5 in 2026-27) as of 31 October 2026, and an Italy senior debut (Wikipedia). Pathway history under rule 2.",
+        "Luca Reggiani (CB, 18, born 9 Jan 2008; joined from Sassuolo, age 16). 11 senior appearances in total (9 in 2025-26, 2 in 2026-27) as of 5 September 2026, and an Italy senior cap (Wikipedia). Pathway history under rule 2.",
+        "Mathis Albert (W, 17) has 7 senior appearances in total (1 in 2025-26, 6 in 2026-27) as of 19 December 2026 (Wikipedia). He stays on the prospects list."
+      ]
+    },
+    {
+      "title": "Promote vs buy",
+      "items": [
+        "Spending: BVBWLD reports that Dortmund spent €108.5m on seven summer 2026 signings, its most expensive window since 2019: Karetsas, Konstantelias, Lerma, Nwaneri (loan), Gadou, Prates and Veerman (BVBWLD, 31 Dec 2026). Fussball Europa records a 2026/27 balance of −€70.0m as of 31 December 2026 (Fussball Europa).",
+        "Youth results: the U19s missed the UEFA Youth League knockout round after a 1-2 home defeat by Inter on 9 December 2026 (All Football, 9 Dec 2026). Bild reported on 23 December 2026 that Dortmund's youth side went out of the Premier League International Cup in the group stage, after winning it in May, and quoted academy head Paul Schaffran: \"Wir haben momentan eine Phase, in der wir für relativ wenig Aufwand des Gegners einfache Gegentore herschenken\" (Bild, 23 Dec 2026). Bild headlined the piece as Dortmund being in a \"Talente-Tief\" (talent slump).",
+        "Recruitment: Dortmund has signed young players from abroad, including Inácio, Reggiani, Albert, Enzo dos Santos, Garðarsson and, in summer 2026, Prates and Lerma."
+      ]
+    },
+    {
+      "title": "How the head coach uses youth",
+      "items": [
+        "Kovač gave 17-year-old Jan-Luca Riedl his Bundesliga debut in the derby at Schalke and brought him on against Inter in the Champions League in December 2026. Kovač said: \"Der Junge ist 17 Jahre alt und total unbekümmert\" (Sky Sport, 10 Dec 2026).",
+        "The club says Enzo dos Santos was called up to the professional squad for 2026-27, but the plan is for him to keep gaining experience at youth level and be brought up gradually (bvb.de).",
+        "Pathway verdict (Pitch & Purse assessment): Dortmund still produces and recruits young players who reach the first team, as Inácio, Reggiani, Albert and Riedl show. But the club spent heavily on young signings in summer 2026, and its youth teams had a weak autumn in Europe. The pathway is open, though buying remains the main way the squad is built."
+      ]
+    }
+  ],
+  "parseIssues": []
+}

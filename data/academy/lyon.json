@@ -1,0 +1,110 @@
+{
+  "slug": "lyon",
+  "sourceFile": "lyon-2026-12-31.md",
+  "sourceDate": "2026-12-31",
+  "club": "Olympique Lyonnais",
+  "academy": "OL Academy; U19 in Championnat National U19, Group B",
+  "reportDate": "31 December 2026",
+  "methodHref": "/academy-method.html",
+  "prospects": [
+    {
+      "name": "Steeve Kango",
+      "position": "RB",
+      "age": "20 (09/12/2006)",
+      "currentLevelText": "First-team squad, 3 apps in 2026-27",
+      "contract": "First pro deal to 30 June 2029 (club, 7 Jul 2026)",
+      "currentLevel": "3",
+      "ceiling": "3",
+      "readiness": "B",
+      "timeline": "Debut: debuted in 2025-26. Regular squad player: 2027-28. Starter: 2028-29 or later. Athekame (20 apps) is the current right-back.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier B."
+    },
+    {
+      "name": "Adil Hamdani (joined from Villejuif, age 13)",
+      "position": "LW/AM",
+      "age": "17",
+      "currentLevelText": "First-team squad, 1 app in 2026-27",
+      "contract": "Aspirant to end of season; pro deal to June 2030 plus option agreed, not yet signed (L'Équipe)",
+      "currentLevel": "3",
+      "ceiling": "4",
+      "readiness": "A",
+      "timeline": "Debut: debuted in 2025-26. Regular squad player: 2027-28. Starter: 2028-29 to 2029-30.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 4 · Tier A."
+    },
+    {
+      "name": "Alejandro Gomes Rodríguez (joined from Southampton, age 16)",
+      "position": "ST",
+      "age": "18 (11/03/2008)",
+      "currentLevelText": "First-team squad, 4 apps, 1 goal in 2026-27",
+      "contract": "To 2028 (Wikipedia, Pitch & Purse data); season squad list shows 2027",
+      "currentLevel": "3",
+      "ceiling": "4",
+      "readiness": "A",
+      "timeline": "Debut: debuted 4 May 2025. Regular squad player: 2027-28. Starter: 2028-29 to 2029-30.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 4 · Tier A."
+    }
+  ],
+  "groups": [
+    {
+      "position": "Goalkeepers",
+      "prospects": [],
+      "note": "No strong prospect identified. Justin Bengui (GK, 21) is an academy product with 0 appearances in 2026-27 (Wikipedia, 2026-27 Lyon season)."
+    },
+    {
+      "position": "Centre-backs",
+      "prospects": [],
+      "note": "No strong prospect identified at academy level. Noham Kamara joined at 19 and is excluded under rule 1."
+    },
+    {
+      "position": "Full-backs",
+      "prospects": [
+        "Steeve Kango"
+      ],
+      "note": null
+    },
+    {
+      "position": "Defensive and central midfield",
+      "prospects": [],
+      "note": "No strong prospect identified at academy level. Merah, the academy midfielder, is pathway history."
+    },
+    {
+      "position": "Attacking midfield and wingers",
+      "prospects": [
+        "Adil Hamdani (joined from Villejuif, age 13)"
+      ],
+      "note": null
+    },
+    {
+      "position": "Strikers",
+      "prospects": [
+        "Alejandro Gomes Rodríguez (joined from Southampton, age 16)"
+      ],
+      "note": null
+    }
+  ],
+  "pathway": [
+    {
+      "title": "Graduates and pathway players",
+      "items": [
+        "Khalis Merah (CM/AM, 19). Academy product with 33 league appearances for Lyon as of 13 December 2026, and 16 appearances in all competitions in 2026-27 as of 20 December (Wikipedia; Wikipedia, 2026-27 Lyon season). Pathway history.",
+        "Rémi Himbert (LW/CF, 18). Academy product. 19 senior appearances in his Lyon career, including 8 in 2026-27 as of 20 December (Wikipedia; Wikipedia, 2026-27 Lyon season). Pathway history under rule 2.",
+        "Noham Kamara (CB, 19) joined from PSG permanently in June 2026, aged 19 (Wikipedia). He joined after turning 18, so rule 1 excludes him from the prospects list. He has 1 appearance in 2026-27."
+      ]
+    },
+    {
+      "title": "Promote vs buy",
+      "items": [
+        "Summer 2026 arrivals included Noham Kamara (PSG, €4.1m), Kaïl Boudache (Nice), Mads Bidstrup (Salzburg, €10.5m), Julien Duranville (Dortmund, €5m), Mohamed Ouédraogo (Altach, €2.2m), Felix Bacher (Estoril, €4.3m) and Keito Nakamura (Reims). Afonso Moreira left for Bayer Leverkusen (€33.6m) (Wikipedia, 2026-27 Lyon season).",
+        "Academy players in the senior group: the season page lists Steeve Kango and Adil Hamdani among \"players from Olympique Lyonnais reserves and academy\" (Wikipedia, 2026-27 Lyon season)."
+      ]
+    },
+    {
+      "title": "How the manager uses youth",
+      "items": [
+        "Hamdani came off the bench once this season, in the Europa League against Union Saint-Gilloise on 10 December 2026. L'Équipe says the coming weeks \"should allow the young dribbler to get more playing time in a struggling Lyon attack, now that his contract situation is settled\" (L'Équipe, 29 Dec 2026).",
+        "Pathway verdict (Pitch & Purse assessment): Lyon have a strong recent record of promoting academy players: Merah and Himbert are established squad members. The club also buys young players from elsewhere, and the next wave (Hamdani, Gomes Rodríguez, Kango) has had limited minutes so far in 2026-27."
+      ]
+    }
+  ],
+  "parseIssues": []
+}

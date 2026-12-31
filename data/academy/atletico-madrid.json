@@ -1,0 +1,169 @@
+{
+  "slug": "atletico-madrid",
+  "sourceFile": "atletico-madrid-2026-12-31.md",
+  "sourceDate": "2026-12-31",
+  "club": "Club Atlético de Madrid",
+  "academy": "Atlético Academia (Majadahonda); Atlético Madrileño (B team, Primera Federación, 12th in Group II, per Transfermarkt and Canteranos Atléticos); Atlético C",
+  "reportDate": "31 December 2026",
+  "methodHref": "/academy-method.html",
+  "prospects": [
+    {
+      "name": "Diego Piqueras",
+      "position": "GK",
+      "age": "17 (2009)",
+      "currentLevelText": "Juvenil / Youth League",
+      "contract": "Not found",
+      "currentLevel": "1",
+      "ceiling": "2",
+      "readiness": "D",
+      "timeline": "Debut: not projected before 2029-30. Squad player: not projected.",
+      "estimate": "Pitch & Purse estimate: CL 1 · CE 2 · Tier D. Debut: not projected before 2029-30. Squad player: not projected."
+    },
+    {
+      "name": "Jorge Domínguez",
+      "position": "CB",
+      "age": "17 (21/12/2009)",
+      "currentLevelText": "First-team debutant; Atlético C for minutes",
+      "contract": "To 30 June 2028 (Transfermarkt)",
+      "currentLevel": "3",
+      "ceiling": "4",
+      "readiness": "A",
+      "timeline": "Debut: debuted 19 August 2026. Regular squad player: 2028-29. Starter: 2029-30 or later.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 4 · Tier A."
+    },
+    {
+      "name": "Romeo Hueso (joined from Valencia, age 16)",
+      "position": "RB",
+      "age": "19 (03/04/2007)",
+      "currentLevelText": "Atlético Madrileño",
+      "contract": "To 30 June 2029 (club)",
+      "currentLevel": "2",
+      "ceiling": "3",
+      "readiness": "C",
+      "timeline": "Debut: 2027 (cup). Squad player: 2028-29 to 2029-30. Starter: not projected before 2030.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 3 · Tier C. Debut: 2027 (cup). Squad player: 2028-29 to 2029-30. Starter: not projected before 2030."
+    },
+    {
+      "name": "Jorge Castillo",
+      "position": "CM",
+      "age": "20 (23/05/2006)",
+      "currentLevelText": "Atlético Madrileño; senior debut",
+      "contract": "To 30 June 2028 (Transfermarkt)",
+      "currentLevel": "3",
+      "ceiling": "3",
+      "readiness": "A",
+      "timeline": "Debut: debuted 16 December 2026. Regular squad player: 2027-28 to 2028-29. Koke's contract ends in 2027 (Pitch & Purse). Starter: 2029-30 or later.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier A."
+    },
+    {
+      "name": "Taufik Seidu",
+      "position": "CM",
+      "age": "18 (20/01/2008)",
+      "currentLevelText": "Atlético Madrileño",
+      "contract": "To 30 June 2029 (Transfermarkt)",
+      "currentLevel": "2",
+      "ceiling": "2",
+      "readiness": "C",
+      "timeline": "Debut: not projected before 2028-29. Squad player: not projected.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 2 · Tier C. Debut: not projected before 2028-29. Squad player: not projected."
+    },
+    {
+      "name": "Miguel Cubo",
+      "position": "ST",
+      "age": "18 (08/02/2008)",
+      "currentLevelText": "Atlético Madrileño; senior debut in 2025-26",
+      "contract": "To 30 June 2029 (Transfermarkt)",
+      "currentLevel": "3",
+      "ceiling": "3",
+      "readiness": "B",
+      "timeline": "Debut: debuted in 2025-26. Regular squad player: 2028-29. Starter: 2029-30 or later.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier B."
+    },
+    {
+      "name": "Sergio Esteban",
+      "position": "ST",
+      "age": "19 (20/03/2007)",
+      "currentLevelText": "Atlético Madrileño, returning from injury",
+      "contract": "To 30 June 2029 (Transfermarkt)",
+      "currentLevel": "2",
+      "ceiling": "2",
+      "readiness": "C",
+      "timeline": "Debut: 2027-28 or later. Squad player: not projected.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 2 · Tier C. Debut: 2027-28 or later. Squad player: not projected."
+    }
+  ],
+  "groups": [
+    {
+      "position": "Goalkeepers",
+      "prospects": [
+        "Diego Piqueras"
+      ],
+      "note": null
+    },
+    {
+      "position": "Centre-backs",
+      "prospects": [
+        "Jorge Domínguez"
+      ],
+      "note": null
+    },
+    {
+      "position": "Full-backs",
+      "prospects": [
+        "Romeo Hueso (joined from Valencia, age 16)"
+      ],
+      "note": null
+    },
+    {
+      "position": "Defensive and central midfield",
+      "prospects": [
+        "Jorge Castillo",
+        "Taufik Seidu"
+      ],
+      "note": null
+    },
+    {
+      "position": "Attacking midfield and wings",
+      "prospects": [],
+      "note": "No strong prospect identified in the Madrileño squad reviewed. Rayane Belaid, who played 134 league minutes for the first team in 2025-26 (AS), moved to Rayo Vallecano in September 2026 (Canteranos Atléticos)."
+    },
+    {
+      "position": "Strikers",
+      "prospects": [
+        "Miguel Cubo",
+        "Sergio Esteban"
+      ],
+      "note": null
+    }
+  ],
+  "pathway": [
+    {
+      "title": "Graduates and pathway players",
+      "items": [
+        "Koke (CM, 34) and Pablo Barrios (CM, 23) are academy graduates in the first team. They started together in midfield in the win at Getafe in November 2026 (Canteranos Atléticos, 23 Nov 2026). Koke is out of contract in 2027 (Pitch & Purse). Pathway history.",
+        "Giuliano Simeone (23) is an academy graduate and the only Atlético player to have played minutes in every official game of 2026-27 (Canteranos Atléticos, 28 Dec 2026). Pathway history.",
+        "Salvi Esquivel (GK, 21). On 1 September 2026 the club announced that he \"ya es jugador del primer equipo\", with a contract to 2029 (Atlético official site, 1 Sep 2026). He has no senior league appearances (Wikipedia). Contract verified to 2029 (Transfermarkt; Flashscore; Sofascore). He is treated as pathway history under rule 2's \"clearly in the first-team squad\" clause. This is a judgment call.",
+        "Dani Martínez (CB, 21-22; joined from Real Zaragoza, 2020). Debuted in April 2026 at Sevilla, started the league opener against Málaga, and was then confirmed as a first-team player with a contract to 2030 (Esto es Atleti, 11 Oct 2026). Statsbench lists 4 league appearances, all starts, and 221 minutes in 2026-27 (Statsbench, updated 22 Dec 2026). He is treated as pathway history because he is in the first-team squad. This is a judgment call. Contract verified to 2030: Atlético announced his promotion and extension on 1 September 2026 (Atlético Madrid, 1 Sep 2026; Transfermarkt; Mundo Deportivo, 3 Sep 2026)."
+      ]
+    },
+    {
+      "title": "Promote vs buy",
+      "items": [
+        "Spending: Atlético's summer 2026 signings included Alejandro Grimaldo (from Bayer Leverkusen, contract to June 2030), Kang-in Lee (to 2031), Cristian Romero, Morten Hjulmand and Jonathan David (SpainAgain, 26 Dec 2026, citing AS). A total spend figure was not found.",
+        "Academy sales and exits: Rayane Belaid moved to Rayo Vallecano (Canteranos Atléticos, 2 Sep 2026), and Julio Díaz is at Sevilla (Canteranos Atléticos, 3 Nov 2026). AS reported in July 2026 that 10 academy players made their debuts in 2025-26, and that several Madrileño players would leave to play at a higher level (AS, 15 Jul 2026).",
+        "B team: the Madrileño went from challenging for promotion to Segunda in June to 12th in Group II of Primera Federación at the end of 2026 (Canteranos Atléticos)."
+      ]
+    },
+    {
+      "title": "How the manager uses youth",
+      "items": [
+        "Simeone started the 2026-27 season with an XI that included debutants Arnau Ortiz and Jorge Domínguez. Domínguez became the youngest debutant in the club's history at 16 years and 241 days (Mundo Deportivo, 19 Aug 2026; Mundo Deportivo).",
+        "In July 2026 Simeone began pre-season with 17 players from the lower categories (AS).",
+        "On Domínguez, Simeone said in pre-season: \"Si sigue por este camino, podría convertirse en un jugador clave y llegar al máximo nivel. Pero no debemos apresurarlo; tenemos que protegerlo\" (All Football, 23 Dec 2026, citing Transfermarkt).",
+        "In the Copa del Rey against Arosa on 16 December 2026, Jorge Castillo made his debut and Arnau Ortiz scored four (El País, 16 Dec 2026).",
+        "Pathway verdict (Pitch & Purse assessment): Atlético has a steady record of bringing academy players into the first team (Koke, Barrios, Giuliano Simeone), and Simeone gave several academy players chances at the start of 2026-27. But young players often leave for minutes, and the summer spending went on established signings. The pathway is real but narrow."
+      ]
+    }
+  ],
+  "parseIssues": []
+}

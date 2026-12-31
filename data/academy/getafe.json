@@ -1,0 +1,165 @@
+{
+  "slug": "getafe",
+  "sourceFile": "getafe-2026-12-31.md",
+  "sourceDate": "2026-12-31",
+  "club": "Getafe Club de Fútbol",
+  "academy": "Ciudad Deportiva Fernando Santos de la Parra; Getafe B (Segunda Federación, fourth tier, 18th, per Transfermarkt); Juvenil A",
+  "reportDate": "31 December 2026",
+  "methodHref": "/academy-method.html",
+  "prospects": [
+    {
+      "name": "Diego Ferrer",
+      "position": "GK",
+      "age": "19 (17/04/2007)",
+      "currentLevelText": "Getafe B; first-team squads",
+      "contract": "To 30 June 2028 (Transfermarkt)",
+      "currentLevel": "3",
+      "ceiling": "2",
+      "readiness": "B",
+      "timeline": "Debut: 2027 (cup). Squad player: 2028-29 as a back-up. Starter: not projected.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 2 · Tier B. Debut: 2027 (cup). Squad player: 2028-29 as a back-up. Starter: not projected."
+    },
+    {
+      "name": "Hugo García (joined from Rayo Vallecano, age 16-17)",
+      "position": "CB",
+      "age": "19 (04/05/2007)",
+      "currentLevelText": "Getafe B",
+      "contract": "To 30 June 2028 (Transfermarkt)",
+      "currentLevel": "2",
+      "ceiling": "2",
+      "readiness": "C",
+      "timeline": "Debut: 2027-28 (cup). Squad player: not projected before 2029-30.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 2 · Tier C. Debut: 2027-28 (cup). Squad player: not projected before 2029-30."
+    },
+    {
+      "name": "Adrián Riquelme",
+      "position": "CM",
+      "age": "20 (27/02/2006)",
+      "currentLevelText": "Getafe B; first-team squads",
+      "contract": "To 30 June 2029 (Transfermarkt)",
+      "currentLevel": "3",
+      "ceiling": "2",
+      "readiness": "B",
+      "timeline": "Debut: 2027 (cup). Squad player: 2028-29 to 2029-30.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 2 · Tier B. Debut: 2027 (cup). Squad player: 2028-29 to 2029-30."
+    },
+    {
+      "name": "Omar Abou Taleb (joined from ZED, age 18)",
+      "position": "DM",
+      "age": "18 (born 2008)",
+      "currentLevelText": "Juvenil / U19",
+      "contract": "Not found",
+      "currentLevel": "1",
+      "ceiling": "2",
+      "readiness": "D",
+      "timeline": "Debut: 2028 or later. Squad player: not projected.",
+      "estimate": "Pitch & Purse estimate: CL 1 · CE 2 · Tier D. Debut: 2028 or later. Squad player: not projected."
+    },
+    {
+      "name": "Sebas Salazar",
+      "position": "W",
+      "age": "18 (12/06/2008)",
+      "currentLevelText": "Getafe B; senior cup debutant",
+      "contract": "To 2027 (AS)",
+      "currentLevel": "3",
+      "ceiling": "3",
+      "readiness": "A",
+      "timeline": "Debut: debuted October 2026 (Copa del Rey). Regular squad player: 2027-28 to 2028-29. Starter: 2029-30 or later. Contract risk: AS says his contract runs to 2027.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier A."
+    },
+    {
+      "name": "Ibrahima Danfakha",
+      "position": "ST",
+      "age": "18 (11/12/2008)",
+      "currentLevelText": "Getafe B; senior cup debutant",
+      "contract": "To 30 June 2029 (Transfermarkt)",
+      "currentLevel": "3",
+      "ceiling": "3",
+      "readiness": "B",
+      "timeline": "Debut: debuted October 2026 (Copa del Rey). Regular squad player: 2028-29. Starter: 2029-30 or later.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier B."
+    },
+    {
+      "name": "Marcos Pachón",
+      "position": "ST",
+      "age": "18",
+      "currentLevelText": "Juvenil A; senior cup debutant",
+      "contract": "Not found",
+      "currentLevel": "3",
+      "ceiling": "2",
+      "readiness": "B",
+      "timeline": "Debut: debuted 3 December 2026. Squad player: 2029-30 or later.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 2 · Tier B. Debut: debuted 3 December 2026. Squad player: 2029-30 or later."
+    }
+  ],
+  "groups": [
+    {
+      "position": "Goalkeepers",
+      "prospects": [
+        "Diego Ferrer"
+      ],
+      "note": null
+    },
+    {
+      "position": "Centre-backs",
+      "prospects": [
+        "Hugo García (joined from Rayo Vallecano, age 16-17)"
+      ],
+      "note": null
+    },
+    {
+      "position": "Full-backs",
+      "prospects": [],
+      "note": "No strong prospect.* Davinchi, the young left-back, is pathway history (see section 1). The Getafe B full-backs are 21 or older (Transfermarkt)."
+    },
+    {
+      "position": "Defensive and central midfield",
+      "prospects": [
+        "Adrián Riquelme",
+        "Omar Abou Taleb (joined from ZED, age 18)"
+      ],
+      "note": null
+    },
+    {
+      "position": "Attacking midfield and wings",
+      "prospects": [
+        "Sebas Salazar"
+      ],
+      "note": null
+    },
+    {
+      "position": "Strikers",
+      "prospects": [
+        "Ibrahima Danfakha",
+        "Marcos Pachón"
+      ],
+      "note": null
+    }
+  ],
+  "pathway": [
+    {
+      "title": "Graduates and pathway players",
+      "items": [
+        "Alberto Risco (AM, 21; joined from Real Madrid, age 14-15). Joined Getafe's youth sides from Real Madrid in 2020, after eight years in Real Madrid's academy (AS, 18 Dec 2026). AS reports 12 official first-team games this season (5 league, 2 cup, 5 Conference League), and says he \"forma parte de la dinámica habitual del vestuario azulón\" (AS). He scored his first first-team goal in the comeback at Ajax (Mundo Deportivo, 25 Dec 2026). Past the 10-appearance threshold, so pathway history.",
+        "Davinchi (LB, 19; joined from Recreativo, age 17). Signed on a three-year deal in July 2025 (Getafe CF). Wikipedia lists 14 league appearances for Getafe up to May 2026 (Wikipedia), and he trained with the first team on 31 December 2026 (FútbolFantasy). Past the threshold, so pathway history."
+      ]
+    },
+    {
+      "title": "Promote vs buy",
+      "items": [
+        "Spending: PSRwatch counts 15 summer 2026 signings, with €19.5m in stated or reported fees paid and €12.1m received (PSRwatch). AS reports that Getafe lost Milla, Arambarri, Juan Iglesias, Duarte and Nyom, and committed about €12m to purchase obligations (AS, 14 Dec 2026).",
+        "Context: AS describes a months-long conflict between Bordalás and the sporting direction over squad planning (AS)."
+      ]
+    },
+    {
+      "title": "How the manager uses youth",
+      "items": [
+        "Before the season, Bordalás said he had to use reserve players \"para conseguir entrenamientos de calidad\" because of a lack of players (AS).",
+        "For the Ajax game, Bordalás took five Getafe B players in a 23-man squad: Diego Ferrer, Alberto Risco, the Juvenil player Marcos Pachón, Sebas Salazar and Adrián Riquelme (Marca, 16 Dec 2026).",
+        "In the Copa del Rey tie at Lebrijana in October 2026, several young academy players debuted, including Sebas Salazar and Ibrahima Danfakha, who started (AS, 30 Oct 2026).",
+        "Pathway verdict (Pitch & Purse assessment): Getafe buys heavily and its reserve team plays in the fourth tier, so the pathway is narrow. Injuries and a thin squad have given academy players cup and European minutes, and Risco is the clearest recent example of a youth player reaching the first team."
+      ]
+    }
+  ],
+  "parseIssues": []
+}

@@ -1,0 +1,170 @@
+{
+  "slug": "benfica",
+  "sourceFile": "benfica-2026-12-31.md",
+  "sourceDate": "2026-12-31",
+  "club": "SL Benfica",
+  "academy": "Benfica Campus, Seixal; Benfica B (Liga Portugal 2); U23s (Liga Revelação / Liga Next Gen); U19s (UEFA Youth League)",
+  "reportDate": "31 December 2026",
+  "methodHref": "/academy-method.html",
+  "prospects": [
+    {
+      "name": "Diogo Ferreira",
+      "position": "GK",
+      "age": "19 (10/02/2007)",
+      "currentLevelText": "Benfica B; List B",
+      "contract": "To 30 June 2031 (Transfermarkt)",
+      "currentLevel": "3",
+      "ceiling": "3",
+      "readiness": "B",
+      "timeline": "Debut: 2027-28 (cup). Regular squad player: 2028-29 to 2029-30, as back-up. Trubin and Samuel Soares are contracted to 2028 (Transfermarkt). Starter: 2030 or later.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier B."
+    },
+    {
+      "name": "Gabriel Índio (joined from Athletic, age 18)",
+      "position": "CB",
+      "age": "18 (26/07/2008)",
+      "currentLevelText": "First-team squad list / Benfica B",
+      "contract": "To 2031 (Wikipedia)",
+      "currentLevel": "3",
+      "ceiling": "3",
+      "readiness": "C",
+      "timeline": "Debut: 2027-28. Squad player: 2028-29 or later.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier C. Debut: 2027-28. Squad player: 2028-29 or later."
+    },
+    {
+      "name": "Rui Silva",
+      "position": "CB",
+      "age": "19 (18/03/2007)",
+      "currentLevelText": "Benfica B; List B",
+      "contract": "To 30 June 2030 (Transfermarkt)",
+      "currentLevel": "3",
+      "ceiling": "2",
+      "readiness": "C",
+      "timeline": "Debut: 2027-28 or later.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 2 · Tier C. Debut: 2027-28 or later."
+    },
+    {
+      "name": "José Neto",
+      "position": "LB",
+      "age": "18 (19/04/2008)",
+      "currentLevelText": "Benfica B; one first-team app",
+      "contract": "To 30 June 2031 (Transfermarkt)",
+      "currentLevel": "3",
+      "ceiling": "4",
+      "readiness": "B",
+      "timeline": "Regular squad player: 2028-29. Starter: 2029-30 or later. A loan in January 2027 would push these dates back.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 4 · Tier B."
+    },
+    {
+      "name": "Miguel Figueiredo",
+      "position": "DM/CM",
+      "age": "18 (02/08/2008)",
+      "currentLevelText": "Benfica B / U23 / U19; first-team debut",
+      "contract": "Renewed Nov 2026; expiry not found",
+      "currentLevel": "3",
+      "ceiling": "3",
+      "readiness": "B",
+      "timeline": "Debut: debuted 23 July 2026. Regular squad player: 2028-29. Starter: 2029-30 or later.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier B."
+    },
+    {
+      "name": "Gonçalo Moreira",
+      "position": "AM",
+      "age": "20 (03/01/2006)",
+      "currentLevelText": "Benfica B; first-team debut",
+      "contract": "To 30 June 2029 (Transfermarkt)",
+      "currentLevel": "3",
+      "ceiling": "3",
+      "readiness": "B",
+      "timeline": "Debut: debuted 12 April 2026. Regular squad player: 2027-28 to 2028-29. Starter: 2029-30 or later.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier B."
+    },
+    {
+      "name": "Francisco Silva",
+      "position": "ST",
+      "age": "19 (14/09/2007)",
+      "currentLevelText": "Benfica B; List B",
+      "contract": "To 30 June 2030 (Transfermarkt)",
+      "currentLevel": "3",
+      "ceiling": "2",
+      "readiness": "C",
+      "timeline": "Debut: 2027-28 or later.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 2 · Tier C. Debut: 2027-28 or later."
+    }
+  ],
+  "groups": [
+    {
+      "position": "Goalkeepers",
+      "prospects": [
+        "Diogo Ferreira"
+      ],
+      "note": null
+    },
+    {
+      "position": "Centre-backs",
+      "prospects": [
+        "Gabriel Índio (joined from Athletic, age 18)",
+        "Rui Silva"
+      ],
+      "note": null
+    },
+    {
+      "position": "Full-backs",
+      "prospects": [
+        "José Neto"
+      ],
+      "note": "Right-back: no strong prospect beyond Banjaqui, who is pathway history."
+    },
+    {
+      "position": "Defensive and central midfield",
+      "prospects": [
+        "Miguel Figueiredo"
+      ],
+      "note": null
+    },
+    {
+      "position": "Attacking midfield and wings",
+      "prospects": [
+        "Gonçalo Moreira"
+      ],
+      "note": null
+    },
+    {
+      "position": "Strikers",
+      "prospects": [
+        "Francisco Silva"
+      ],
+      "note": null
+    }
+  ],
+  "pathway": [
+    {
+      "title": "Graduates and pathway players",
+      "items": [
+        "Anísio Cabral (ST, 18). Born 15 February 2008. At Benfica since 2016. Debuted on 25 January 2026 and scored with his first touch against Estrela da Amadora (Wikipedia). zerozero lists 10 senior games and 2 goals for Benfica across 2025-26 and 2026-27, plus 16 Benfica B games (zerozero.pt). He is on the first-team squad list (Transfermarkt). Pathway history under rule 2 (10 senior appearances). This season his first-team minutes have been short: SportAPI records substitute appearances of 13 minutes against Omonia and 5 against Rio Ave, and an assist against OFI (SportAPI).",
+        "Daniel Banjaqui (RB, 18). Born 24 March 2008. Joined Benfica in 2018. Debuted on 17 December 2025 in the Taça de Portugal and started his league debut on 25 January 2026, assisting Cabral (Wikipedia). Contract to June 2031. A Bola reports eight first-team games in 2026-27 (A Bola, 28 Dec 2026). Wikipedia's career table shows 3 first-team appearances in 2025-26 (Wikipedia). Pathway history under rule 2 (about 11 senior appearances across the two seasons). Scouting notes (attributed): A Bola reports that a CIES scouting report ranks Banjaqui first among under-20 full-backs outside the big five leagues for attacking potential, with 77.4 points, and estimates his value at €12.6m (A Bola, 28 Dec 2026). Wikipedia cites The Guardian calling him \"a true locomotive... a fast and powerful full-back\" (Wikipedia).",
+        "Tomás Araújo (CB, 24) is an established academy graduate in the first team (Transfermarkt). Pathway history."
+      ]
+    },
+    {
+      "title": "Promote vs buy",
+      "items": [
+        "Pre-season: Marco Silva's first session of 2026-27 included many players who had played for the B team the season before: goalkeeper Diogo Ferreira; defenders João Fonseca, Daniel Banjaqui, José Neto, Joshua Wynder and Rui Silva; midfielders Miguel Figueiredo, Gonçalo Moreira and João Rego; and forwards Jaden Umeh, Anísio Cabral and Peter Edokpolor (DN).",
+        "Academy sales: Benfica sold academy graduates Gustavo Varela (to Monza, about €2.5m) and Gonçalo Oliveira (to Rennes, €3.5m) in summer 2026, about €6m in total. JN reports Varela has 15 goals in 16 games for Monza (Jornal de Notícias, 27 Dec 2026).",
+        "Young signing: Gabriel Índio (CB, 18) joined from Athletic in July 2026 on a contract to 2031 (Wikipedia).",
+        "B team: Flashscore describes Benfica B as the youngest team in Portugal's professional leagues, with an average age of 19. After 12 Liga Portugal 2 games it had conceded 8 goals, the fewest in the division, and kept 6 clean sheets (Flashscore.pt). Benfica B lost 0-2 at home to Sporting B on 30 December 2026 and are third with 29 points (Diário do Distrito, 31 Dec 2026).",
+        "European list: Benfica's List B included Diogo Ferreira, Daniel Banjaqui, João Fonseca, Rui Silva, José Neto, Miguel Figueiredo, Gonçalo Moreira, Anísio Cabral and others (Bola na Rede)."
+      ]
+    },
+    {
+      "title": "How the manager uses youth",
+      "items": [
+        "Miguel Figueiredo started Benfica's first game of the season, the Europa League qualifier against St. Gallen on 23 July 2026 (A Bola, 6 Nov 2026).",
+        "A Bola reports that Banjaqui has played eight games for the first team in 2026-27 (A Bola, 28 Dec 2026).",
+        "José Neto has had only one first-team appearance this season, against Hearts in Europa League qualifying, and Levante have bid to take him on loan (O Jogo, 27 Dec 2026).",
+        "Pathway verdict (Pitch & Purse assessment): Benfica produce high-level young players: several of the 2025 U17 European and world champions are in the B team or on the edge of the first team. Banjaqui (about 11 senior appearances) and Cabral (10) have both passed the threshold into pathway history. The B team is competitive and defensively strong. But the club has also sold academy graduates, and some prospects, such as José Neto, are short of first-team minutes."
+      ]
+    }
+  ],
+  "parseIssues": []
+}

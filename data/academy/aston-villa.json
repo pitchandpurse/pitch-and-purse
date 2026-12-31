@@ -1,0 +1,154 @@
+{
+  "slug": "aston-villa",
+  "sourceFile": "aston-villa-2026-12-31.md",
+  "sourceDate": "2026-12-31",
+  "club": "Aston Villa FC",
+  "academy": "Bodymoor Heath; U21s and U18s",
+  "reportDate": "31 December 2026",
+  "methodHref": "/academy-method.html",
+  "prospects": [
+    {
+      "name": "Sam Lewis",
+      "position": "GK",
+      "age": "20 (18/01/2006)",
+      "currentLevelText": "U21",
+      "contract": "Not found",
+      "currentLevel": "2",
+      "ceiling": "2",
+      "readiness": "C",
+      "timeline": "Debut: not projected before 2027-28. Squad player: not projected.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 2 · Tier C. Debut: not projected before 2027-28. Squad player: not projected."
+    },
+    {
+      "name": "Leon Routh",
+      "position": "CB",
+      "age": "19 (30/11/2007)",
+      "currentLevelText": "U21",
+      "contract": "Not found",
+      "currentLevel": "2",
+      "ceiling": "2",
+      "readiness": "C",
+      "timeline": "Debut: not projected before 2027-28.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 2 · Tier C. Debut: not projected before 2027-28."
+    },
+    {
+      "name": "Travis Patterson",
+      "position": "LB",
+      "age": "21 (06/10/2005)",
+      "currentLevelText": "U21",
+      "contract": "Not found",
+      "currentLevel": "2",
+      "ceiling": "2",
+      "readiness": "C",
+      "timeline": "Debut: not projected before 2027-28.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 2 · Tier C. Debut: not projected before 2027-28."
+    },
+    {
+      "name": "Max Jenner",
+      "position": "CM",
+      "age": "18 (05/04/2008)",
+      "currentLevelText": "U21",
+      "contract": "Not found",
+      "currentLevel": "2",
+      "ceiling": "2",
+      "readiness": "C",
+      "timeline": "Debut: 2027-28 or later.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 2 · Tier C. Debut: 2027-28 or later."
+    },
+    {
+      "name": "Jamaldeen Jimoh-Aloba (joined from West Brom, age 16)",
+      "position": "AM",
+      "age": "20 (02/10/2006)",
+      "currentLevelText": "U21; senior debutant",
+      "contract": "To 2029 (reported, Football-Contracts)",
+      "currentLevel": "3",
+      "ceiling": "3",
+      "readiness": "B",
+      "timeline": "Debut: already debuted. Regular squad player: 2027-28 to 2028-29, probably after a loan. Starter: not projected before 2029-30.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier B."
+    },
+    {
+      "name": "Rory Wilson (joined from Rangers, age 16)",
+      "position": "ST",
+      "age": "20 (05/01/2006)",
+      "currentLevelText": "U21",
+      "contract": "Not found",
+      "currentLevel": "2",
+      "ceiling": "2",
+      "readiness": "C",
+      "timeline": "Debut: not projected before 2027-28. A further loan is more likely.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 2 · Tier C. Debut: not projected before 2027-28. A further loan is more likely."
+    }
+  ],
+  "groups": [
+    {
+      "position": "Goalkeepers",
+      "prospects": [
+        "Sam Lewis"
+      ],
+      "note": null
+    },
+    {
+      "position": "Centre-backs",
+      "prospects": [
+        "Leon Routh"
+      ],
+      "note": null
+    },
+    {
+      "position": "Full-backs",
+      "prospects": [
+        "Travis Patterson"
+      ],
+      "note": null
+    },
+    {
+      "position": "Defensive and central midfield",
+      "prospects": [
+        "Max Jenner"
+      ],
+      "note": null
+    },
+    {
+      "position": "Attacking midfield and wings",
+      "prospects": [
+        "Jamaldeen Jimoh-Aloba (joined from West Brom, age 16)"
+      ],
+      "note": null
+    },
+    {
+      "position": "Strikers",
+      "prospects": [
+        "Rory Wilson (joined from Rangers, age 16)"
+      ],
+      "note": null
+    }
+  ],
+  "pathway": [
+    {
+      "title": "Graduates and pathway players",
+      "items": [
+        "George Hemmings (CM/W, 19). Born 4 March 2007. Joined from Nottingham Forest in January 2024, aged 16. He has 18 senior appearances in total, including 14 in 2026-27, as of 26 December 2026 (Wikipedia). Sky Sports says he \"started all seven games to begin 2026/27 before a knee injury curtailed his progress\" and that he signed a new five-year deal (Sky Sports, 26 Nov 2026). Pathway history under rule 2.",
+        "Brian Madjo (ST, 17). Born 12 January 2009. Joined from Metz on 12 January 2026, aged 17, for a fee reported to be up to €12m. He had already played senior football for Metz, so he was not in youth football on arrival, and he is now a first-team player. He has 8 league appearances and 2 goals as of 30 December 2026, and became Villa's youngest Premier League scorer on 2 December 2026 (Wikipedia). Pathway history: clearly in the first-team squad, and not an academy prospect under rule 1.",
+        "Earlier academy output: Villa's U18s won the FA Youth Cup in 2024-25 (Wikipedia, George Hemmings)."
+      ]
+    },
+    {
+      "title": "Promote vs buy",
+      "items": [
+        "Spending: PSRwatch records 9 confirmed summer 2026 signings (£252m reported) and 10 sales (£307m reported), a reported-fee net sales balance of £54.6m (PSRwatch).",
+        "U21 level: Transfermarkt lists Villa U21 21st in Premier League 2 (Transfermarkt). The U21s lost 0-5 at home to Manchester United in PL2 on 12 December 2026 (avfc.co.uk).",
+        "Recruitment: Villa recruit teenagers from other clubs, including Hemmings (Forest), Jimoh-Aloba (West Brom), Wilson (Rangers) and Madjo (Metz)."
+      ]
+    },
+    {
+      "title": "How the head coach uses youth",
+      "items": [
+        "Emery gave Hemmings regular starts at the start of 2026-27 (Sky Sports).",
+        "On Madjo, Emery said: \"Brian Madjo is a young player and a potential talent… Now he's in his first stage for this process.\" (Express & Star, 21 Dec 2026)",
+        "Pathway verdict (Pitch & Purse assessment): Villa have promoted young players this season, but the two clearest examples, Hemmings and Madjo, were recruited as teenagers rather than developed from childhood at Bodymoor Heath. The current U21 group has little first-team exposure, and the U21s are near the bottom of PL2. The pathway is open to exceptional teenagers, but the prospect pool behind the first team looks thin."
+      ]
+    }
+  ],
+  "parseIssues": []
+}

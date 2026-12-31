@@ -1,0 +1,209 @@
+{
+  "slug": "rb-leipzig",
+  "sourceFile": "rb-leipzig-2026-12-31.md",
+  "sourceDate": "2026-12-31",
+  "club": "RB Leipzig (RasenBallsport Leipzig)",
+  "academy": "RB Leipzig Nachwuchsleistungszentrum; U19 (U19 DFB-Nachwuchsliga). No II team in 2026-27: a second team returns in 2027-28 in the sixth-tier Sachsenliga (Sport1, 5 Dec 2026)",
+  "reportDate": "31 December 2026",
+  "methodHref": "/academy-method.html",
+  "prospects": [
+    {
+      "name": "Franz Hantschmann",
+      "position": "GK",
+      "age": "18 (25/08/2008)",
+      "currentLevelText": "U19",
+      "contract": "To 30 June 2027 (Transfermarkt)",
+      "currentLevel": "2",
+      "ceiling": "2",
+      "readiness": "C",
+      "timeline": "Debut: 2028-29 or later. Squad player: not projected before 2029-30. Starter: not projected.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 2 · Tier C. Debut: 2028-29 or later. Squad player: not projected before 2029-30. Starter: not projected."
+    },
+    {
+      "name": "Warren Ngana",
+      "position": "CB",
+      "age": "17 (03/03/2009)",
+      "currentLevelText": "U19",
+      "contract": "To 30 June 2028 (Transfermarkt)",
+      "currentLevel": "2",
+      "ceiling": "2",
+      "readiness": "C",
+      "timeline": "Debut: 2027-28 or later. Squad player: not projected before 2029-30. Starter: not projected.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 2 · Tier C. Debut: 2027-28 or later. Squad player: not projected before 2029-30. Starter: not projected."
+    },
+    {
+      "name": "Joyeux Masanka Bungi (joined from KRC Genk, age 16)",
+      "position": "LB/FB",
+      "age": "19 (24/01/2007)",
+      "currentLevelText": "Loan, VfB Stuttgart II (3. Liga)",
+      "contract": "To 2028 (Pitch & Purse club data)",
+      "currentLevel": "3",
+      "ceiling": "3",
+      "readiness": "B",
+      "timeline": "Leipzig debut: 2027-28, if he returns from loan and Stuttgart does not use its reported option. Regular squad player: 2028-29 or later. Starter: not projected before 2029-30. Raum is under contract to 2027 and Finkgräfe is the back-up (Pitch & Purse).",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier B."
+    },
+    {
+      "name": "Benno Kaltefleiter",
+      "position": "DM",
+      "age": "18 (14/02/2008)",
+      "currentLevelText": "U19; occasional first-team squad",
+      "contract": "First pro deal to 2029 (club)",
+      "currentLevel": "2",
+      "ceiling": "3",
+      "readiness": "B",
+      "timeline": "Debut: 2026-27 (cup) or 2027-28. Regular squad player: 2028-29. Starter: 2029-30 or later.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 3 · Tier B."
+    },
+    {
+      "name": "Viggo Gebel",
+      "position": "AM",
+      "age": "19 (22/11/2007)",
+      "currentLevelText": "First-team squad / U19; winter loan planned",
+      "contract": "To 2027 (Pitch & Purse club data)",
+      "currentLevel": "3",
+      "ceiling": "3",
+      "readiness": "B",
+      "timeline": "Debut: debuted 17 August 2024. Regular squad player: 2028-29, after a loan. Starter: not projected before 2029-30.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier B."
+    },
+    {
+      "name": "Manuel Abbey",
+      "position": "AM",
+      "age": "17 (12/02/2009)",
+      "currentLevelText": "U19",
+      "contract": "To 30 June 2028 (Transfermarkt)",
+      "currentLevel": "2",
+      "ceiling": "2",
+      "readiness": "C",
+      "timeline": "Debut: 2027-28 or later. Squad player: not projected before 2029-30.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 2 · Tier C. Debut: 2027-28 or later. Squad player: not projected before 2029-30."
+    },
+    {
+      "name": "Patrik Tørset Johnsen (joined from Rosenborg, age 15-16)",
+      "position": "W",
+      "age": "17 (20/05/2009)",
+      "currentLevelText": "U19",
+      "contract": "To 30 June 2028 (Transfermarkt)",
+      "currentLevel": "2",
+      "ceiling": "3",
+      "readiness": "C",
+      "timeline": "Debut: 2027-28 (cup). Regular squad player: 2029-30 or later. Starter: not projected.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 3 · Tier C."
+    },
+    {
+      "name": "Samba Konaté (joined from Cavigal Nice, age 16)",
+      "position": "ST",
+      "age": "17 (27/02/2009)",
+      "currentLevelText": "First-team squad; 3 senior apps",
+      "contract": "To 2028 (Bild)",
+      "currentLevel": "3",
+      "ceiling": "4",
+      "readiness": "A",
+      "timeline": "Debut: debuted 6 December 2025. Regular squad player: 2028-29. Starter: 2029-30 or later.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 4 · Tier A."
+    },
+    {
+      "name": "Israel Ogette",
+      "position": "ST",
+      "age": "17 (25/11/2009)",
+      "currentLevelText": "U19",
+      "contract": "To 30 June 2028 (Fussball Europa)",
+      "currentLevel": "2",
+      "ceiling": "2",
+      "readiness": "C",
+      "timeline": "Debut: 2028-29 or later. Squad player: not projected before 2029-30.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 2 · Tier C. Debut: 2028-29 or later. Squad player: not projected before 2029-30."
+    },
+    {
+      "name": "Dino Klapija (joined from NK Kustošija, age 17)",
+      "position": "ST/AM",
+      "age": "19 (05/01/2007)",
+      "currentLevelText": "U19; possible winter exit",
+      "contract": "To 2027 (Pitch & Purse club data)",
+      "currentLevel": "2",
+      "ceiling": "2",
+      "readiness": "C",
+      "timeline": "Leipzig debut: unlikely; a sale or loan away is reported as possible. Squad player: not projected.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 2 · Tier C. Leipzig debut: unlikely; a sale or loan away is reported as possible. Squad player: not projected."
+    }
+  ],
+  "groups": [
+    {
+      "position": "Goalkeepers",
+      "prospects": [
+        "Franz Hantschmann"
+      ],
+      "note": null
+    },
+    {
+      "position": "Centre-backs",
+      "prospects": [
+        "Warren Ngana"
+      ],
+      "note": null
+    },
+    {
+      "position": "Full-backs",
+      "prospects": [
+        "Joyeux Masanka Bungi (joined from KRC Genk, age 16)"
+      ],
+      "note": null
+    },
+    {
+      "position": "Defensive and central midfield",
+      "prospects": [
+        "Benno Kaltefleiter"
+      ],
+      "note": null
+    },
+    {
+      "position": "Attacking midfield and wings",
+      "prospects": [
+        "Viggo Gebel",
+        "Manuel Abbey",
+        "Patrik Tørset Johnsen (joined from Rosenborg, age 15-16)"
+      ],
+      "note": null
+    },
+    {
+      "position": "Strikers",
+      "prospects": [
+        "Samba Konaté (joined from Cavigal Nice, age 16)",
+        "Israel Ogette",
+        "Dino Klapija (joined from NK Kustošija, age 17)"
+      ],
+      "note": null
+    }
+  ],
+  "pathway": [
+    {
+      "title": "Graduates and pathway players",
+      "items": [
+        "Tidiam Gomis (W/ST, 20). Signed from Caen in February 2025 as a first-team player, not an academy product. 53 senior appearances for Leipzig in total, including 23 in 2026-27 (14 league, 3 DFB-Pokal, 6 Champions League) as of 19 December 2026 (Wikipedia). Not an academy graduate; listed only as context.",
+        "Viggo Gebel (AM, 19) is the academy's most advanced product, but he has only 4 senior appearances in total (all in 2024-25) and none in 2026-27 (Wikipedia). He stays on the prospects list.",
+        "Samba Konaté (ST, 17) has 3 senior appearances in total (Wikipedia). He stays on the prospects list."
+      ]
+    },
+    {
+      "title": "Promote vs buy",
+      "items": [
+        "Academy record: RBLive reported in August 2025 that in almost ten Bundesliga years \"noch kein Talent aus dem Nachwuchs von RB Leipzig einen Spieler des Profikaders auf die Bank verdrängt\" (no academy talent had pushed a first-team squad player out of the team). Academy head David Wagner said he wants a graduate who makes \"100, 150 oder 200 Einsätze\" for Leipzig (RBLive, 9 Aug 2025).",
+        "Second team: Leipzig disbanded its reserve team in 2017. It will bring back a second team in 2027-28 in the Sachsenliga, which sporting director Marcel Schäfer called a \"notwendige zusätzliche Entwicklungsstufe\" between the U19s and the professionals (Sport1, 5 Dec 2026; rbleipzig.com).",
+        "Spending: Fussball Europa records €67.5m spent and €182.8m received in 2026/27 transfers, a balance of +€115.3m, as of 31 December 2026 (Fussball Europa). Summer 2026 first-team arrivals included Maxime Estève (Burnley) and Rocco Reitz (Mönchengladbach); Yan Diomande left for Real Madrid (Sportschau, 1 Sep 2026).",
+        "Red Bull network: Sky Sport reported on 21 December 2026 that Leipzig is tracking five talents from the Red Bull network for summer 2027, including Bartosz Mazurek (Salzburg) and Ryan Augusto (Bragantino), to avoid another \"Fall Gadou\" (Sky Sport).",
+        "U19 form: the U19s are 2nd in U19 DFB-Nachwuchsliga preliminary group C (Transfermarkt). In the UEFA Youth League they went out with one point from six games, 34th of 36 (RBLive, 8 Dec 2026; fussballtransfers.com)."
+      ]
+    },
+    {
+      "title": "How the head coach uses youth",
+      "items": [
+        "Onetz reported in September 2026 that Benno Kaltefleiter \"auch ab und an im Bundesliga-Kader von Trainer Martin Demichelis auftaucht\" (appears in Demichelis's Bundesliga squad now and then) (Onetz, 15 Sep 2026).",
+        "Konaté made two Bundesliga appearances this season, totalling 12 minutes, according to Roundtable (Roundtable, 27 Dec 2026).",
+        "Sporting director Sebastian Schuppan said in November 2026 that Leipzig must look \"im Winter eine Lösung\" for Gebel so he gets regular minutes (WELT/dpa, 13 Nov 2026).",
+        "Pathway verdict (Pitch & Purse assessment): Leipzig's academy has not yet produced a first-team regular, and the club has relied on buying young players, including from the Red Bull network. The return of a second team in 2027-28 is an attempt to fix the step between the U19s and the first team. The most advanced academy players, Gebel and Konaté, have had only brief senior minutes, and loans are the club's main development route for now."
+      ]
+    }
+  ],
+  "parseIssues": []
+}

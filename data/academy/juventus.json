@@ -1,0 +1,181 @@
+{
+  "slug": "juventus",
+  "sourceFile": "juventus-2026-12-31.md",
+  "sourceDate": "2026-12-31",
+  "club": "Juventus",
+  "academy": "Juventus youth sector; Under 20 / Primavera (coach Simone Padoin, Juventus official site, 21 Aug 2026); Juventus Next Gen reserve team in Serie C (coach Massimo Brambilla, TifoJuventus, 27 Dec 2026)",
+  "reportDate": "31 December 2026",
+  "methodHref": "/academy-method.html",
+  "prospects": [
+    {
+      "name": "Riccardo Radu",
+      "position": "GK",
+      "age": "19 (07/08/2007)",
+      "currentLevelText": "Next Gen (Serie C)",
+      "contract": "To 30 June 2028 (Transfermarkt)",
+      "currentLevel": "3",
+      "ceiling": "2",
+      "readiness": "C",
+      "timeline": "Debut: 2028-29 or later. No strong goalkeeping prospect is closer to the first team.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 2 · Tier C. Debut: 2028-29 or later. No strong goalkeeping prospect is closer to the first team."
+    },
+    {
+      "name": "Alfonso Montero (joined from Defensor Sporting, age 15-16)",
+      "position": "CB",
+      "age": "19 (23/02/2007)",
+      "currentLevelText": "Next Gen (Serie C)",
+      "contract": "To 2028 (renewed 7 Aug 2026)",
+      "currentLevel": "3",
+      "ceiling": "3",
+      "readiness": "B",
+      "timeline": "Debut: 2027-28. Squad player: 2028-29 to 2029-30.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier B. Debut: 2027-28. Squad player: 2028-29 to 2029-30."
+    },
+    {
+      "name": "Filippo Pagnucco",
+      "position": "LB",
+      "age": "20 (09/02/2006)",
+      "currentLevelText": "Next Gen; 2 senior apps",
+      "contract": "To 2028 (season squad list)",
+      "currentLevel": "3",
+      "ceiling": "3",
+      "readiness": "A",
+      "timeline": "Debut: already debuted. Squad player: 2027-28 to 2028-29. Starter: not projected before 2029-30.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier A. Debut: already debuted. Squad player: 2027-28 to 2028-29. Starter: not projected before 2029-30."
+    },
+    {
+      "name": "Stefano Turco",
+      "position": "RB",
+      "age": "21 (24/01/2005)",
+      "currentLevelText": "Next Gen; 2 senior apps",
+      "contract": "To 2028 (season squad list)",
+      "currentLevel": "3",
+      "ceiling": "2",
+      "readiness": "A",
+      "timeline": "Debut: already debuted. Squad player: 2028-29 or later.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 2 · Tier A. Debut: already debuted. Squad player: 2028-29 or later."
+    },
+    {
+      "name": "Augusto Owusu",
+      "position": "CM/DM",
+      "age": "21 (28/01/2005)",
+      "currentLevelText": "Next Gen; 1 senior app",
+      "contract": "To 2031 (club, 19 Nov 2026)",
+      "currentLevel": "3",
+      "ceiling": "3",
+      "readiness": "A",
+      "timeline": "Debut: already debuted. Squad player: 2027-28 to 2028-29.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier A. Debut: already debuted. Squad player: 2027-28 to 2028-29."
+    },
+    {
+      "name": "Destiny Elimoghale",
+      "position": "LW/ST",
+      "age": "17 (23/04/2009)",
+      "currentLevelText": "Next Gen (Serie C); Europa League bench",
+      "contract": "To 30 June 2029 (club, 3 Nov 2026)",
+      "currentLevel": "3",
+      "ceiling": "4",
+      "readiness": "B",
+      "timeline": "Debut: 2027-28. Regular squad player: 2028-29 to 2029-30. Starter: 2030-31 or later.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 4 · Tier B."
+    },
+    {
+      "name": "Antonio Stefano Merola",
+      "position": "LW",
+      "age": "19 (05/01/2007)",
+      "currentLevelText": "Next Gen (Serie C)",
+      "contract": "To 30 June 2028 (Transfermarkt)",
+      "currentLevel": "3",
+      "ceiling": "3",
+      "readiness": "C",
+      "timeline": "Debut: 2027-28 or later.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier C. Debut: 2027-28 or later."
+    },
+    {
+      "name": "Arman Durmiši (joined from Koper, age 16)",
+      "position": "ST",
+      "age": "18 (25/06/2008)",
+      "currentLevelText": "Next Gen (Serie C); first-team bench",
+      "contract": "To 30 June 2028 (extended 9 Apr 2026)",
+      "currentLevel": "3",
+      "ceiling": "3",
+      "readiness": "B",
+      "timeline": "Debut: 2027-28. Squad player: 2028-29 to 2029-30.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier B. Debut: 2027-28. Squad player: 2028-29 to 2029-30."
+    }
+  ],
+  "groups": [
+    {
+      "position": "Goalkeepers",
+      "prospects": [
+        "Riccardo Radu"
+      ],
+      "note": null
+    },
+    {
+      "position": "Centre-backs",
+      "prospects": [
+        "Alfonso Montero (joined from Defensor Sporting, age 15-16)"
+      ],
+      "note": null
+    },
+    {
+      "position": "Full-backs",
+      "prospects": [
+        "Filippo Pagnucco",
+        "Stefano Turco"
+      ],
+      "note": null
+    },
+    {
+      "position": "Defensive and central midfield",
+      "prospects": [
+        "Augusto Owusu"
+      ],
+      "note": null
+    },
+    {
+      "position": "Attacking midfield and wings",
+      "prospects": [
+        "Destiny Elimoghale",
+        "Antonio Stefano Merola"
+      ],
+      "note": null
+    },
+    {
+      "position": "Strikers",
+      "prospects": [
+        "Arman Durmiši (joined from Koper, age 16)"
+      ],
+      "note": null
+    }
+  ],
+  "pathway": [
+    {
+      "title": "Graduates and pathway players",
+      "items": [
+        "Kenan Yıldız (AM, 21). Listed as coming from the Youth Sector; 133 senior appearances and 27 goals in total on the season squad list (Wikipedia, 2026-27 Juventus season). Pathway history.",
+        "Fabio Miretti (CM/AM, 23). Listed as coming from the Youth Sector; 106 senior appearances and 3 goals in total. On loan at Beşiktaş until June 2027 (Wikipedia, 2026-27 Juventus season). Pathway history.",
+        "Filippo Pagnucco (LB, 20), Stefano Turco (RB, 21) and Augusto Owusu (CM, 21). All listed as coming from the Youth Sector. In 2026-27 Pagnucco has 2 Europa League appearances, Turco 2 and Owusu 1, all as substitutes (Wikipedia, 2026-27 Juventus season). All three are below 10 senior appearances and play mainly for Next Gen, so they stay on the prospects list.",
+        "Destiny Elimoghale, Arman Durmiši and Alfonso Montero have no senior Juventus appearance recorded. They stay on the prospects list."
+      ]
+    },
+    {
+      "title": "Promote vs buy",
+      "items": [
+        "Spending: Juventus led Serie A summer 2026 spending at €168.3m, with the lowest net balance at -€126.4m (All Football, citing TuttoMercatoWeb, 21 Dec 2026). Summer arrivals included Kerim Alajbegović from Bayer Leverkusen (€32m) and Jeff Ekhator from Genoa (€16.4m) (Wikipedia, 2026-27 Juventus season).",
+        "Next Gen: 10th in Serie C after 19 games, with 23 points, 6 wins, 5 draws and 8 defeats (TifoJuventus, 27 Dec 2026).",
+        "Youth-sector message: chief executive Giovanni Carnevali told shareholders on 3 November 2026 that the club must bring its youth sector back to the level of recent years, and called for a single project covering the first team, the Next Gen and the youth sector (Juvefc.com, 4 Nov 2026)."
+      ]
+    },
+    {
+      "title": "How the head coach uses youth",
+      "items": [
+        "For the Europa League opener against NEC, Spalletti named three Next Gen players, Pagnucco, Owusu and Elimoghale, because the first team was hit by injuries. All three were in a European squad for the first time, and Elimoghale stayed an unused substitute (Juvefc.com).",
+        "Durmiši was an unused first-team substitute against Genoa on 28 October 2026 and against Omonia in the Europa League on 26 November 2026 (Wikipedia).",
+        "Pathway verdict (Pitch & Purse assessment): Juventus has produced established first-team players from its academy (Yıldız, Miretti), but the current first team is built mainly by spending, and the club spent more than any other Serie A side last summer. The Next Gen gives teenagers professional minutes in Serie C. First-team chances for academy players in 2026-27 have mostly been benches and a few substitute appearances."
+      ]
+    }
+  ],
+  "parseIssues": []
+}
