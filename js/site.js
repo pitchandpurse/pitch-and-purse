@@ -47,7 +47,7 @@ function rumourBadge(r) {
 }
 
 function sourceLink(source) {
-  const text = String(source || 'Source not stored');
+  const text = String(source || 'Source not listed');
   if (/^https?:\/\//i.test(text)) {
     return `<a href="${escapeHtml(text)}" target="_blank" rel="noreferrer">${escapeHtml(text)}</a>`;
   }

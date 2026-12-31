@@ -321,7 +321,7 @@
         "detail": "SalaryLeaks: €18,500/wk, shown as ≈£16k (example conversion)"
       }
     ],
-    "note": "Worked example from the approved mockup. Not a row in the stored rumours table. SCR impact is not calculated: the Orange Ledger does not publish the squad-cost and revenue amounts behind its 69.1% estimate, and a new Liverpool wage for Camara is not reported. Contract length is an example input, not a reported term."
+    "note": "Worked example from the approved mockup. Not a live rumour. SCR impact is not calculated: the Orange Ledger does not publish the squad-cost and revenue amounts behind its 69.1% estimate, and a new Liverpool wage for Camara is not reported. Contract length is an example input, not a reported term."
   },
   "players": [
     {

@@ -26,7 +26,7 @@ function resolveEurope(slug, directory, listed) {
 }
 
 function leagueLabel(league) {
-  return String(league || 'League not stored').replace(/-/g, ' ').replace(/\b\w/g, ch => ch.toUpperCase());
+  return String(league || 'League not listed').replace(/-/g, ' ').replace(/\b\w/g, ch => ch.toUpperCase());
 }
 
 function render() {
@@ -40,7 +40,7 @@ function render() {
   }
   const groups = {};
   shown.forEach(c => {
-    const league = c.league || 'League not stored';
+    const league = c.league || 'League not listed';
     if (!groups[league]) groups[league] = [];
     groups[league].push(c);
   });

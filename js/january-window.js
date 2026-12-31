@@ -44,7 +44,7 @@ async function boot() {
     ? Object.keys(byClub).sort().map(name => {
         const row = byClub[name];
         const spend = row.fees.length && !row.missing ? row.fees.reduce((a, b) => a + b, 0) : null;
-        return `<div class="caption"><a href="/clubs/${slugify(name)}">${escapeHtml(name)}</a> · net spend ${spend == null ? 'not calculated, fee not stored' : '<span class="money">' + spend + '</span>'}</div>`;
+        return `<div class="caption"><a href="/clubs/${slugify(name)}">${escapeHtml(name)}</a> · net spend ${spend == null ? 'not calculated, fee not reported' : '<span class="money">' + spend + '</span>'}</div>`;
       }).join('')
     : '<p class="empty">No club has a confirmed deal with a stored fee, so net spend is not calculated.</p>';
 
