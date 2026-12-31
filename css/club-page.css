@@ -32,6 +32,9 @@ a{color:var(--subtext2);}
 .tile{background:var(--surface2);border:1px solid var(--border);border-radius:10px;padding:12px;}
 .tile .value{margin-top:6px;font-family:'DM Mono',monospace;font-size:22px;}
 .tile .detail{font-size:12px;color:var(--subtext2);margin-top:4px;line-height:1.4;}
+.finance-more{margin-top:6px;}
+.finance-more summary{cursor:pointer;color:var(--subtext2);}
+.finance-analyst{margin-top:4px;font-size:11px;color:var(--subtext);}
 .tile .spend{font-size:12px;margin-top:4px;font-weight:600;}
 .tile .spend.green{color:var(--green);}
 .tile .spend.amber{color:var(--amber);}
