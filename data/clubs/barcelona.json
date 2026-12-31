@@ -49,7 +49,33 @@
         "href": "https://footycap.com/blog/barcelona-real-madrid-salary-cap-la-liga-2026-27/"
       }
     ],
-    "notes": "2025/26 cuentas anuales approved Sep 2026 reported record €1,060m revenue, €1,022m total expenses, €18m net loss, and a 7% rise in sporting wage bill; exact total staff-cost line item not broken out in the press summary, so 2024/25 audited figures (€964.2m revenue / €510.0m staff costs) are shown in the structured fields. Original 2024/25 filed accounts in EUR: revenue €964.2m, staff costs €510m. Converted to GBP at ECB 30 Dec 2026 rate (1 EUR = £0.83448). 2026/27 LaLiga LCPD ceiling (Sep 2026): €582.76m (Primera)."
+    "notes": "2025/26 cuentas anuales approved Sep 2026 reported record €1,060m revenue, €1,022m total expenses, €18m net loss, and a 7% rise in sporting wage bill; exact total staff-cost line item not broken out in the press summary, so 2024/25 audited figures (€964.2m revenue / €510.0m staff costs) are shown in the structured fields. Original 2024/25 filed accounts in EUR: revenue €964.2m, staff costs €510m. Converted to GBP at ECB 30 Dec 2026 rate (1 EUR = £0.83448). 2026/27 LaLiga LCPD ceiling (Sep 2026): €582.76m (Primera).",
+    "entity": "EFE / Infobae: FC Barcelona 2025/26 accounts (7 Sep 2026)",
+    "period": "2024/25",
+    "entityLabel": "EFE / Infobae: FC Barcelona 2025/26 accounts (7 Sep 2026), 2024/25",
+    "filingHref": "https://www.infobae.com/america/agencias/2026/09/07/el-barcelona-cierra-el-ejercicio-economico-con-un-record-de-ingresos-de-1060-millones/",
+    "figures": [
+      {
+        "metric": "staffCosts",
+        "displayM": 425.5,
+        "label": "EFE / Infobae: FC Barcelona 2025/26 accounts (7 Sep 2026), 2024/25",
+        "period": "2024/25",
+        "kind": "club",
+        "markers": "",
+        "href": "https://www.infobae.com/america/agencias/2026/09/07/el-barcelona-cierra-el-ejercicio-economico-con-un-record-de-ingresos-de-1060-millones/",
+        "linkLabel": "Filed accounts"
+      },
+      {
+        "metric": "revenue",
+        "displayM": 804.6,
+        "label": "EFE / Infobae: FC Barcelona 2025/26 accounts (7 Sep 2026), 2024/25",
+        "period": "2024/25",
+        "kind": "club",
+        "markers": "",
+        "href": "https://www.infobae.com/america/agencias/2026/09/07/el-barcelona-cierra-el-ejercicio-economico-con-un-record-de-ingresos-de-1060-millones/",
+        "linkLabel": "Filed accounts"
+      }
+    ]
   },
   "scr": {
     "pct": null,

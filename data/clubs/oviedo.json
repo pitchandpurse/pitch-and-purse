@@ -36,7 +36,33 @@
         "href": "https://www.eldesmarque.com/futbol/liga-2a-division/20260910/limites-salariales-laliga-hypermotion-desvelados-clasificacion_18_020138976.html"
       }
     ],
-    "notes": "Original 2024/25 filed accounts in EUR: revenue €23.2m, staff costs €19.6m. Converted to GBP at ECB 30 Dec 2026 rate (1 EUR = £0.83448). 2026/27 LaLiga LCPD ceiling (Sep 2026): €20.7m (Segunda)."
+    "notes": "Original 2024/25 filed accounts in EUR: revenue €23.2m, staff costs €19.6m. Converted to GBP at ECB 30 Dec 2026 rate (1 EUR = £0.83448). 2026/27 LaLiga LCPD ceiling (Sep 2026): €20.7m (Segunda).",
+    "entity": "Salary Sport: Oviedo finances and accounts (2024/25 filed accounts)",
+    "period": "2024/25",
+    "entityLabel": "Salary Sport: Oviedo finances and accounts (2024/25 filed accounts), 2024/25",
+    "filingHref": "https://salarysport.com/football/la-liga-2/oviedo/finances/",
+    "figures": [
+      {
+        "metric": "staffCosts",
+        "displayM": 16.4,
+        "label": "Salary Sport: Oviedo finances and accounts (2024/25 filed accounts), 2024/25",
+        "period": "2024/25",
+        "kind": "club",
+        "markers": "",
+        "href": "https://salarysport.com/football/la-liga-2/oviedo/finances/",
+        "linkLabel": "Filed accounts"
+      },
+      {
+        "metric": "revenue",
+        "displayM": 19.3,
+        "label": "Salary Sport: Oviedo finances and accounts (2024/25 filed accounts), 2024/25",
+        "period": "2024/25",
+        "kind": "club",
+        "markers": "",
+        "href": "https://salarysport.com/football/la-liga-2/oviedo/finances/",
+        "linkLabel": "Filed accounts"
+      }
+    ]
   },
   "scr": {
     "pct": null,

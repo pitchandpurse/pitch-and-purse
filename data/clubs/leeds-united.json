@@ -38,7 +38,7 @@
     "priorStaffCostsDisplayM": null,
     "sources": [
       {
-        "label": "Companies House: Leeds United filed accounts",
+        "label": "Leeds United Football Club Limited accounts, 2024/25",
         "href": "https://find-and-update.company-information.service.gov.uk/company/06233875/filing-history/MzU2MTM1MDM2OWFkaXF6a2N4/document?format=pdf&download=0"
       },
       {
@@ -48,6 +48,42 @@
       {
         "label": "Dragon Football: Leeds United finances 2024/25",
         "href": "https://dragonfootball.co.uk/football-finance/club/leeds-united/"
+      }
+    ],
+    "entity": "Leeds United Football Club Limited",
+    "period": "2024/25",
+    "entityLabel": "Leeds United Football Club Limited accounts, 2024/25",
+    "filingHref": "https://find-and-update.company-information.service.gov.uk/company/06233875/filing-history/MzU2MTM1MDM2OWFkaXF6a2N4/document?format=pdf&download=0",
+    "figures": [
+      {
+        "metric": "staffCosts",
+        "displayM": 103,
+        "label": "Leeds United Football Club Limited accounts, 2024/25",
+        "period": "2024/25",
+        "kind": "club",
+        "markers": "",
+        "href": "https://find-and-update.company-information.service.gov.uk/company/06233875/filing-history/MzU2MTM1MDM2OWFkaXF6a2N4/document?format=pdf&download=0",
+        "linkLabel": "Filed accounts"
+      },
+      {
+        "metric": "revenue",
+        "displayM": 137,
+        "label": "Leeds United Football Club Limited accounts, 2024/25",
+        "period": "2024/25",
+        "kind": "club",
+        "markers": "",
+        "href": "https://find-and-update.company-information.service.gov.uk/company/06233875/filing-history/MzU2MTM1MDM2OWFkaXF6a2N4/document?format=pdf&download=0",
+        "linkLabel": "Filed accounts"
+      },
+      {
+        "metric": "amortisation",
+        "displayM": 46,
+        "label": "Leeds United Football Club Limited accounts, 2024/25",
+        "period": "2024/25",
+        "kind": "club",
+        "markers": "",
+        "href": "https://find-and-update.company-information.service.gov.uk/company/06233875/filing-history/MzU2MTM1MDM2OWFkaXF6a2N4/document?format=pdf&download=0",
+        "linkLabel": "Filed accounts"
       }
     ]
   },

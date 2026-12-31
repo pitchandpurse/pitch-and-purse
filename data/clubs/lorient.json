@@ -32,6 +32,42 @@
         "label": "Salary Sport: Lorient finances (from DNCG annual filings)",
         "href": "https://salarysport.com/football/ligue-1/fc-lorient/finances/"
       }
+    ],
+    "entity": "Salary Sport: Lorient finances (from DNCG annual filings)",
+    "period": "2024/25",
+    "entityLabel": "Salary Sport: Lorient finances (from DNCG annual filings), 2024/25",
+    "filingHref": "https://salarysport.com/football/ligue-1/fc-lorient/finances/",
+    "figures": [
+      {
+        "metric": "staffCosts",
+        "displayM": 22,
+        "label": "Salary Sport: Lorient finances (from DNCG annual filings), 2024/25",
+        "period": "2024/25",
+        "kind": "club",
+        "markers": "",
+        "href": "https://salarysport.com/football/ligue-1/fc-lorient/finances/",
+        "linkLabel": "Filed accounts"
+      },
+      {
+        "metric": "revenue",
+        "displayM": 14.3,
+        "label": "Salary Sport: Lorient finances (from DNCG annual filings), 2024/25",
+        "period": "2024/25",
+        "kind": "club",
+        "markers": "",
+        "href": "https://salarysport.com/football/ligue-1/fc-lorient/finances/",
+        "linkLabel": "Filed accounts"
+      },
+      {
+        "metric": "amortisation",
+        "displayM": 13.3,
+        "label": "Salary Sport: Lorient finances (from DNCG annual filings), 2024/25",
+        "period": "2024/25",
+        "kind": "club",
+        "markers": "",
+        "href": "https://salarysport.com/football/ligue-1/fc-lorient/finances/",
+        "linkLabel": "Filed accounts"
+      }
     ]
   },
   "scr": {

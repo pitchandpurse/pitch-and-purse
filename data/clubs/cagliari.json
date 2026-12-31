@@ -38,7 +38,43 @@
         "href": "https://www.calcioefinanza.it/2026/01/16/cagliari-bilancio-2025-calcio-fatturato-costi-debiti"
       }
     ],
-    "note": "Latest publicly detailed filed bilancio (to 30 Jun 2025): total revenue €70.8m (prior €78.6m), staff costs €39.0m (prior €44.9m), amortisation & write-downs €18.0m, net loss ~€7m. Converted at 1 EUR = £0.8345. Calcio e Finanza 2026/27 estimated gross player wage bill: €30.75m."
+    "note": "Latest publicly detailed filed bilancio (to 30 Jun 2025): total revenue €70.8m (prior €78.6m), staff costs €39.0m (prior €44.9m), amortisation & write-downs €18.0m, net loss ~€7m. Converted at 1 EUR = £0.8345. Calcio e Finanza 2026/27 estimated gross player wage bill: €30.75m.",
+    "entity": "Calcio e Finanza: Cagliari bilancio 2025 (to 30 June 2025)",
+    "period": "2024/25",
+    "entityLabel": "Calcio e Finanza: Cagliari bilancio 2025 (to 30 June 2025), 2024/25",
+    "filingHref": "https://www.calcioefinanza.it/2026/01/16/cagliari-bilancio-2025-calcio-fatturato-costi-debiti",
+    "figures": [
+      {
+        "metric": "staffCosts",
+        "displayM": 32.5,
+        "label": "Calcio e Finanza: Cagliari bilancio 2025 (to 30 June 2025), 2024/25",
+        "period": "2024/25",
+        "kind": "club",
+        "markers": "",
+        "href": "https://www.calcioefinanza.it/2026/01/16/cagliari-bilancio-2025-calcio-fatturato-costi-debiti",
+        "linkLabel": "Filed accounts"
+      },
+      {
+        "metric": "revenue",
+        "displayM": 59.1,
+        "label": "Calcio e Finanza: Cagliari bilancio 2025 (to 30 June 2025), 2024/25",
+        "period": "2024/25",
+        "kind": "club",
+        "markers": "",
+        "href": "https://www.calcioefinanza.it/2026/01/16/cagliari-bilancio-2025-calcio-fatturato-costi-debiti",
+        "linkLabel": "Filed accounts"
+      },
+      {
+        "metric": "amortisation",
+        "displayM": 15,
+        "label": "Calcio e Finanza: Cagliari bilancio 2025 (to 30 June 2025), 2024/25",
+        "period": "2024/25",
+        "kind": "club",
+        "markers": "",
+        "href": "https://www.calcioefinanza.it/2026/01/16/cagliari-bilancio-2025-calcio-fatturato-costi-debiti",
+        "linkLabel": "Filed accounts"
+      }
+    ]
   },
   "scr": {
     "pct": null,

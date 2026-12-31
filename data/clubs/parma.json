@@ -38,7 +38,43 @@
         "href": "https://www.calcioefinanza.it/2026/04/19/parma-bilancio-2025-fatturato-costi-plusvalenze-bonny"
       }
     ],
-    "note": "Filed bilancio to 31 Dec 2025 (calendar year-end): total revenue €125.6m (prior €41.5m), staff costs €61.1m (prior €49.4m), amortisation & write-downs €24.5m. Converted at 1 EUR = £0.8345. Calcio e Finanza 2026/27 estimated gross player wage bill: €25.66m."
+    "note": "Filed bilancio to 31 Dec 2025 (calendar year-end): total revenue €125.6m (prior €41.5m), staff costs €61.1m (prior €49.4m), amortisation & write-downs €24.5m. Converted at 1 EUR = £0.8345. Calcio e Finanza 2026/27 estimated gross player wage bill: €25.66m.",
+    "entity": "Calcio e Finanza: Parma bilancio 2025 (calendar year to 31 Dec 2025)",
+    "period": "2025",
+    "entityLabel": "Calcio e Finanza: Parma bilancio 2025 (calendar year to 31 Dec 2025), 2025",
+    "filingHref": "https://www.calcioefinanza.it/2026/04/19/parma-bilancio-2025-fatturato-costi-plusvalenze-bonny",
+    "figures": [
+      {
+        "metric": "staffCosts",
+        "displayM": 51,
+        "label": "Calcio e Finanza: Parma bilancio 2025 (calendar year to 31 Dec 2025), 2025",
+        "period": "2025",
+        "kind": "club",
+        "markers": "",
+        "href": "https://www.calcioefinanza.it/2026/04/19/parma-bilancio-2025-fatturato-costi-plusvalenze-bonny",
+        "linkLabel": "Filed accounts"
+      },
+      {
+        "metric": "revenue",
+        "displayM": 104.8,
+        "label": "Calcio e Finanza: Parma bilancio 2025 (calendar year to 31 Dec 2025), 2025",
+        "period": "2025",
+        "kind": "club",
+        "markers": "",
+        "href": "https://www.calcioefinanza.it/2026/04/19/parma-bilancio-2025-fatturato-costi-plusvalenze-bonny",
+        "linkLabel": "Filed accounts"
+      },
+      {
+        "metric": "amortisation",
+        "displayM": 20.4,
+        "label": "Calcio e Finanza: Parma bilancio 2025 (calendar year to 31 Dec 2025), 2025",
+        "period": "2025",
+        "kind": "club",
+        "markers": "",
+        "href": "https://www.calcioefinanza.it/2026/04/19/parma-bilancio-2025-fatturato-costi-plusvalenze-bonny",
+        "linkLabel": "Filed accounts"
+      }
+    ]
   },
   "scr": {
     "pct": null,

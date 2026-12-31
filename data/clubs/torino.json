@@ -42,7 +42,33 @@
         "href": "https://www.calcioefinanza.it/2026/04/17/torino-bilancio-2025-fatturato-costi-risultato-netto/"
       }
     ],
-    "note": "Filed bilancio to 31 Dec 2025 (calendar year-end): value of production €122.5m (prior €134.5m; core operating €78.4m), total staff costs €68.9m (prior €58.9m; salaries €63.7m), total costs €135.0m, net loss €13m. Converted at 1 EUR = £0.8345. Calcio e Finanza 2026/27 estimated gross player wage bill: €48.51m."
+    "note": "Filed bilancio to 31 Dec 2025 (calendar year-end): value of production €122.5m (prior €134.5m; core operating €78.4m), total staff costs €68.9m (prior €58.9m; salaries €63.7m), total costs €135.0m, net loss €13m. Converted at 1 EUR = £0.8345. Calcio e Finanza 2026/27 estimated gross player wage bill: €48.51m.",
+    "entity": "TorinoPost: Torino FC accounts to 31 Dec 2025",
+    "period": "2025",
+    "entityLabel": "TorinoPost: Torino FC accounts to 31 Dec 2025, 2025",
+    "filingHref": "https://www.torinopost.it/articolo/economia/torino-i-conti-tornano-in-rosso-13-milioni-di-perdita-e-160-milioni-di-debiti-3330",
+    "figures": [
+      {
+        "metric": "staffCosts",
+        "displayM": 57.5,
+        "label": "TorinoPost: Torino FC accounts to 31 Dec 2025, 2025",
+        "period": "2025",
+        "kind": "club",
+        "markers": "",
+        "href": "https://www.torinopost.it/articolo/economia/torino-i-conti-tornano-in-rosso-13-milioni-di-perdita-e-160-milioni-di-debiti-3330",
+        "linkLabel": "Filed accounts"
+      },
+      {
+        "metric": "revenue",
+        "displayM": 102.2,
+        "label": "TorinoPost: Torino FC accounts to 31 Dec 2025, 2025",
+        "period": "2025",
+        "kind": "club",
+        "markers": "",
+        "href": "https://www.torinopost.it/articolo/economia/torino-i-conti-tornano-in-rosso-13-milioni-di-perdita-e-160-milioni-di-debiti-3330",
+        "linkLabel": "Filed accounts"
+      }
+    ]
   },
   "scr": {
     "pct": null,

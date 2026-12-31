@@ -38,12 +38,38 @@
     "priorStaffCostsDisplayM": 114.4,
     "sources": [
       {
-        "label": "Companies House: Brentford filed accounts",
+        "label": "Brentford FC Limited accounts, 2024/25",
         "href": "https://find-and-update.company-information.service.gov.uk/company/03642327/filing-history/MzU1MDU4NzcwNWFkaXF6a2N4/document?format=pdf&download=0"
       },
       {
         "label": "Salary Sport: Brentford finances and accounts",
         "href": "https://salarysport.com/football/premier-league/brentford/finances/"
+      }
+    ],
+    "entity": "Brentford FC Limited",
+    "period": "2024/25",
+    "entityLabel": "Brentford FC Limited accounts, 2024/25",
+    "filingHref": "https://find-and-update.company-information.service.gov.uk/company/03642327/filing-history/MzU1MDU4NzcwNWFkaXF6a2N4/document?format=pdf&download=0",
+    "figures": [
+      {
+        "metric": "staffCosts",
+        "displayM": 130.8,
+        "label": "Brentford FC Limited accounts, 2024/25",
+        "period": "2024/25",
+        "kind": "club",
+        "markers": "",
+        "href": "https://find-and-update.company-information.service.gov.uk/company/03642327/filing-history/MzU1MDU4NzcwNWFkaXF6a2N4/document?format=pdf&download=0",
+        "linkLabel": "Filed accounts"
+      },
+      {
+        "metric": "revenue",
+        "displayM": 173.1,
+        "label": "Brentford FC Limited accounts, 2024/25",
+        "period": "2024/25",
+        "kind": "club",
+        "markers": "",
+        "href": "https://find-and-update.company-information.service.gov.uk/company/03642327/filing-history/MzU1MDU4NzcwNWFkaXF6a2N4/document?format=pdf&download=0",
+        "linkLabel": "Filed accounts"
       }
     ]
   },

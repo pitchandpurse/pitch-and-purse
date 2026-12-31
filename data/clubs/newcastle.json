@@ -33,7 +33,7 @@
     "priorStaffCostsDisplayM": 218.7,
     "sources": [
       {
-        "label": "Companies House: Newcastle Full accounts made up to 30 June 2025",
+        "label": "Newcastle United Football Company Limited accounts, YE 30 Jun 2025",
         "href": "https://find-and-update.company-information.service.gov.uk/company/00031014/filing-history/MzU2MDQyOTIyMmFkaXF6a2N4/document?format=pdf&download=0"
       },
       {
@@ -43,6 +43,42 @@
       {
         "label": "Dragon Football: Newcastle finances 2024/25",
         "href": "https://dragonfootball.co.uk/football-finance/club/newcastle-united/"
+      }
+    ],
+    "entity": "Newcastle United Football Company Limited",
+    "period": "YE 30 Jun 2025",
+    "entityLabel": "Newcastle United Football Company Limited accounts, YE 30 Jun 2025",
+    "filingHref": "https://find-and-update.company-information.service.gov.uk/company/00031014/filing-history/MzU2MDQyOTIyMmFkaXF6a2N4/document?format=pdf&download=0",
+    "figures": [
+      {
+        "metric": "staffCosts",
+        "displayM": 241,
+        "label": "Newcastle United Football Company Limited accounts, YE 30 Jun 2025",
+        "period": "YE 30 Jun 2025",
+        "kind": "club",
+        "markers": "",
+        "href": "https://find-and-update.company-information.service.gov.uk/company/00031014/filing-history/MzU2MDQyOTIyMmFkaXF6a2N4/document?format=pdf&download=0",
+        "linkLabel": "Filed accounts"
+      },
+      {
+        "metric": "revenue",
+        "displayM": 323,
+        "label": "Newcastle United Football Company Limited accounts, YE 30 Jun 2025",
+        "period": "YE 30 Jun 2025",
+        "kind": "club",
+        "markers": "",
+        "href": "https://find-and-update.company-information.service.gov.uk/company/00031014/filing-history/MzU2MDQyOTIyMmFkaXF6a2N4/document?format=pdf&download=0",
+        "linkLabel": "Filed accounts"
+      },
+      {
+        "metric": "amortisation",
+        "displayM": 99,
+        "label": "Newcastle United Football Company Limited accounts, YE 30 Jun 2025",
+        "period": "YE 30 Jun 2025",
+        "kind": "club",
+        "markers": "",
+        "href": "https://find-and-update.company-information.service.gov.uk/company/00031014/filing-history/MzU2MDQyOTIyMmFkaXF6a2N4/document?format=pdf&download=0",
+        "linkLabel": "Filed accounts"
       }
     ]
   },

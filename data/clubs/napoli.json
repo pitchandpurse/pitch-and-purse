@@ -42,7 +42,33 @@
         "href": "https://www.gazzetta.it/Calcio/Serie-A/Napoli/16-11-2026/napoli-bilancio-2026-fatturato-costi-utile-debiti.shtml"
       }
     ],
-    "note": "Filed bilancio to 30 Jun 2026: record revenue €384.3m, playing/registered staff salaries €161.9m (prior €132.9m), returned to net profit. Converted at 1 EUR = £0.8345. Calcio e Finanza 2026/27 estimated gross player wage bill: €109.72m (3rd in Serie A)."
+    "note": "Filed bilancio to 30 Jun 2026: record revenue €384.3m, playing/registered staff salaries €161.9m (prior €132.9m), returned to net profit. Converted at 1 EUR = £0.8345. Calcio e Finanza 2026/27 estimated gross player wage bill: €109.72m (3rd in Serie A).",
+    "entity": "Il Napolista (citing Calcio e Finanza): Napoli accounts to 30 June 2026",
+    "period": "2025/26",
+    "entityLabel": "Il Napolista (citing Calcio e Finanza): Napoli accounts to 30 June 2026, 2025/26",
+    "filingHref": "https://www.ilnapolista.it/2026/11/napoli-bilancio-in-attivo-e-fatturato-record-di-3843-milioni-aumentati-anche-gli-introiti-da-stadio/",
+    "figures": [
+      {
+        "metric": "staffCosts",
+        "displayM": 135.1,
+        "label": "Il Napolista (citing Calcio e Finanza): Napoli accounts to 30 June 2026, 2025/26",
+        "period": "2025/26",
+        "kind": "club",
+        "markers": "",
+        "href": "https://www.ilnapolista.it/2026/11/napoli-bilancio-in-attivo-e-fatturato-record-di-3843-milioni-aumentati-anche-gli-introiti-da-stadio/",
+        "linkLabel": "Filed accounts"
+      },
+      {
+        "metric": "revenue",
+        "displayM": 320.7,
+        "label": "Il Napolista (citing Calcio e Finanza): Napoli accounts to 30 June 2026, 2025/26",
+        "period": "2025/26",
+        "kind": "club",
+        "markers": "",
+        "href": "https://www.ilnapolista.it/2026/11/napoli-bilancio-in-attivo-e-fatturato-record-di-3843-milioni-aumentati-anche-gli-introiti-da-stadio/",
+        "linkLabel": "Filed accounts"
+      }
+    ]
   },
   "scr": {
     "pct": null,

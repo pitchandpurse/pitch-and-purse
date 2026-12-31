@@ -42,6 +42,42 @@
         "label": "Statarena: DNCG 2024/25 Ligue 1 club accounts",
         "href": "https://statarena.fr/comptes/"
       }
+    ],
+    "entity": "Salary Sport: Brest finances (from DNCG annual filings)",
+    "period": "2024/25",
+    "entityLabel": "Salary Sport: Brest finances (from DNCG annual filings), 2024/25",
+    "filingHref": "https://salarysport.com/football/ligue-1/stade-brestois-29/finances/",
+    "figures": [
+      {
+        "metric": "staffCosts",
+        "displayM": 36.7,
+        "label": "Salary Sport: Brest finances (from DNCG annual filings), 2024/25",
+        "period": "2024/25",
+        "kind": "club",
+        "markers": "",
+        "href": "https://salarysport.com/football/ligue-1/stade-brestois-29/finances/",
+        "linkLabel": "Filed accounts"
+      },
+      {
+        "metric": "revenue",
+        "displayM": 79.2,
+        "label": "Salary Sport: Brest finances (from DNCG annual filings), 2024/25",
+        "period": "2024/25",
+        "kind": "club",
+        "markers": "",
+        "href": "https://salarysport.com/football/ligue-1/stade-brestois-29/finances/",
+        "linkLabel": "Filed accounts"
+      },
+      {
+        "metric": "amortisation",
+        "displayM": 7,
+        "label": "Salary Sport: Brest finances (from DNCG annual filings), 2024/25",
+        "period": "2024/25",
+        "kind": "club",
+        "markers": "",
+        "href": "https://salarysport.com/football/ligue-1/stade-brestois-29/finances/",
+        "linkLabel": "Filed accounts"
+      }
     ]
   },
   "scr": {

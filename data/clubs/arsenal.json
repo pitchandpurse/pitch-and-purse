@@ -62,12 +62,49 @@
     "priorStaffCostsDisplayM": 327.8,
     "sources": [
       {
-        "label": "Companies House: Arsenal Full accounts made up to 31 May 2025",
-        "href": "https://find-and-update.company-information.service.gov.uk/company/00109244/filing-history/MzU1NDAwOTcyMmFkaXF6a2N4/document?format=pdf&download=0"
+        "label": "Arsenal Holdings Limited accounts, YE 31 May 2025",
+        "href": "https://find-and-update.company-information.service.gov.uk/company/04250459/filing-history/MzUwNzE0ODU1NmFkaXF6a2N4/document?format=pdf&download=0"
       },
       {
         "label": "Salary Sport: Arsenal finances and accounts",
         "href": "https://salarysport.com/football/premier-league/arsenal-f.c./finances/"
+      }
+    ],
+    "entity": "Arsenal Holdings Limited",
+    "period": "YE 31 May 2025",
+    "entityLabel": "Arsenal Holdings Limited accounts, YE 31 May 2025",
+    "filingHref": "https://find-and-update.company-information.service.gov.uk/company/04250459/filing-history/MzUwNzE0ODU1NmFkaXF6a2N4/document?format=pdf&download=0",
+    "figures": [
+      {
+        "metric": "staffCosts",
+        "displayM": 346.8,
+        "label": "Arsenal Holdings Limited accounts, YE 31 May 2025",
+        "period": "YE 31 May 2025",
+        "kind": "group",
+        "markers": "",
+        "href": "https://find-and-update.company-information.service.gov.uk/company/04250459/filing-history/MzUwNzE0ODU1NmFkaXF6a2N4/document?format=pdf&download=0",
+        "linkLabel": "Filed accounts"
+      },
+      {
+        "metric": "revenue",
+        "displayM": 691,
+        "label": "Arsenal Holdings Limited accounts, YE 31 May 2025",
+        "period": "YE 31 May 2025",
+        "kind": "group",
+        "markers": "",
+        "href": "https://find-and-update.company-information.service.gov.uk/company/04250459/filing-history/MzUwNzE0ODU1NmFkaXF6a2N4/document?format=pdf&download=0",
+        "linkLabel": "Filed accounts"
+      },
+      {
+        "metric": "amortisation",
+        "displayM": 171.6,
+        "label": "Arsenal Holdings Limited accounts, YE 31 May 2025",
+        "period": "YE 31 May 2025",
+        "kind": "group",
+        "markers": "",
+        "href": "https://find-and-update.company-information.service.gov.uk/company/04250459/filing-history/MzUwNzE0ODU1NmFkaXF6a2N4/document?format=pdf&download=0",
+        "linkLabel": "Filed accounts",
+        "title": "Amortisation of player registrations, 2024/25, filed accounts (Arsenal Holdings Ltd, note 4, p.32)"
       }
     ]
   },
@@ -647,7 +684,7 @@
       "end": null,
       "src": {},
       "fee": null,
-      "note": "Position, age and contract from Transfermarkt. Named on the Premier League squad list or club squad page. Wage and fee not available. Contract end is not listed.",
+      "note": "Transfermarkt. Wage and fee not available. Contract end not listed.",
       "endLabel": "not available"
     }
   ]

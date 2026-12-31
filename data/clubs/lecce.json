@@ -38,7 +38,43 @@
         "href": "https://www.calcioefinanza.it/2026/01/23/lecce-bilancio-2025-fatturato-utile-plusvalenze"
       }
     ],
-    "note": "Latest publicly detailed filed bilancio (to 30 Jun 2025): total revenue €107.9m (prior €85.3m, incl. €52.5m player trading gains), staff costs €42.1m (prior €37.5m), amortisation & write-downs €14.7m (€12.5m players). Converted at 1 EUR = £0.8345. Calcio e Finanza 2026/27 estimated gross player wage bill: €16.18m."
+    "note": "Latest publicly detailed filed bilancio (to 30 Jun 2025): total revenue €107.9m (prior €85.3m, incl. €52.5m player trading gains), staff costs €42.1m (prior €37.5m), amortisation & write-downs €14.7m (€12.5m players). Converted at 1 EUR = £0.8345. Calcio e Finanza 2026/27 estimated gross player wage bill: €16.18m.",
+    "entity": "Calcio e Finanza: Lecce bilancio 2025 (to 30 June 2025)",
+    "period": "2024/25",
+    "entityLabel": "Calcio e Finanza: Lecce bilancio 2025 (to 30 June 2025), 2024/25",
+    "filingHref": "https://www.calcioefinanza.it/2026/01/23/lecce-bilancio-2025-fatturato-utile-plusvalenze",
+    "figures": [
+      {
+        "metric": "staffCosts",
+        "displayM": 35.1,
+        "label": "Calcio e Finanza: Lecce bilancio 2025 (to 30 June 2025), 2024/25",
+        "period": "2024/25",
+        "kind": "club",
+        "markers": "",
+        "href": "https://www.calcioefinanza.it/2026/01/23/lecce-bilancio-2025-fatturato-utile-plusvalenze",
+        "linkLabel": "Filed accounts"
+      },
+      {
+        "metric": "revenue",
+        "displayM": 90,
+        "label": "Calcio e Finanza: Lecce bilancio 2025 (to 30 June 2025), 2024/25",
+        "period": "2024/25",
+        "kind": "club",
+        "markers": "",
+        "href": "https://www.calcioefinanza.it/2026/01/23/lecce-bilancio-2025-fatturato-utile-plusvalenze",
+        "linkLabel": "Filed accounts"
+      },
+      {
+        "metric": "amortisation",
+        "displayM": 12.3,
+        "label": "Calcio e Finanza: Lecce bilancio 2025 (to 30 June 2025), 2024/25",
+        "period": "2024/25",
+        "kind": "club",
+        "markers": "",
+        "href": "https://www.calcioefinanza.it/2026/01/23/lecce-bilancio-2025-fatturato-utile-plusvalenze",
+        "linkLabel": "Filed accounts"
+      }
+    ]
   },
   "scr": {
     "pct": null,

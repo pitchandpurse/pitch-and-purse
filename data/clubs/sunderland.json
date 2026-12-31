@@ -38,12 +38,48 @@
     "priorStaffCostsDisplayM": 30.5,
     "sources": [
       {
-        "label": "Companies House: Sunderland Full accounts made up to 31 July 2026",
-        "href": "https://find-and-update.company-information.service.gov.uk/company/00049116/filing-history/MzU2MTE5MjQ3NWFkaXF6a2N4/document?format=pdf&download=0"
+        "label": "The Sunderland Association Football Club, Limited accounts, YE 31 Jul 2025",
+        "href": "https://find-and-update.company-information.service.gov.uk/company/00049116/filing-history/MzUxMTY4MzQ2MGFkaXF6a2N4/document?format=pdf&download=0"
       },
       {
         "label": "Salary Sport: Sunderland finances and accounts",
         "href": "https://salarysport.com/football/premier-league/sunderland/finances/"
+      }
+    ],
+    "entity": "The Sunderland Association Football Club, Limited",
+    "period": "YE 31 Jul 2025",
+    "entityLabel": "The Sunderland Association Football Club, Limited accounts, YE 31 Jul 2025",
+    "filingHref": "https://find-and-update.company-information.service.gov.uk/company/00049116/filing-history/MzUxMTY4MzQ2MGFkaXF6a2N4/document?format=pdf&download=0",
+    "figures": [
+      {
+        "metric": "staffCosts",
+        "displayM": 52.9,
+        "label": "The Sunderland Association Football Club, Limited accounts, YE 31 Jul 2025",
+        "period": "YE 31 Jul 2025",
+        "kind": "club",
+        "markers": "",
+        "href": "https://find-and-update.company-information.service.gov.uk/company/00049116/filing-history/MzUxMTY4MzQ2MGFkaXF6a2N4/document?format=pdf&download=0",
+        "linkLabel": "Filed accounts"
+      },
+      {
+        "metric": "revenue",
+        "displayM": 39.4,
+        "label": "The Sunderland Association Football Club, Limited accounts, YE 31 Jul 2025",
+        "period": "YE 31 Jul 2025",
+        "kind": "club",
+        "markers": "",
+        "href": "https://find-and-update.company-information.service.gov.uk/company/00049116/filing-history/MzUxMTY4MzQ2MGFkaXF6a2N4/document?format=pdf&download=0",
+        "linkLabel": "Filed accounts"
+      },
+      {
+        "metric": "amortisation",
+        "displayM": 10.4,
+        "label": "The Sunderland Association Football Club, Limited accounts, YE 31 Jul 2025",
+        "period": "YE 31 Jul 2025",
+        "kind": "club",
+        "markers": "",
+        "href": "https://find-and-update.company-information.service.gov.uk/company/00049116/filing-history/MzUxMTY4MzQ2MGFkaXF6a2N4/document?format=pdf&download=0",
+        "linkLabel": "Filed accounts"
       }
     ]
   },

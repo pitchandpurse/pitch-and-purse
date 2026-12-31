@@ -42,6 +42,42 @@
         "label": "Statarena: DNCG 2024/25 Ligue 1 club accounts",
         "href": "https://statarena.fr/comptes/"
       }
+    ],
+    "entity": "Salary Sport: Auxerre finances (from DNCG annual filings)",
+    "period": "2024/25",
+    "entityLabel": "Salary Sport: Auxerre finances (from DNCG annual filings), 2024/25",
+    "filingHref": "https://salarysport.com/football/ligue-1/auxerre/finances/",
+    "figures": [
+      {
+        "metric": "staffCosts",
+        "displayM": 31.7,
+        "label": "Salary Sport: Auxerre finances (from DNCG annual filings), 2024/25",
+        "period": "2024/25",
+        "kind": "club",
+        "markers": "",
+        "href": "https://salarysport.com/football/ligue-1/auxerre/finances/",
+        "linkLabel": "Filed accounts"
+      },
+      {
+        "metric": "revenue",
+        "displayM": 32.8,
+        "label": "Salary Sport: Auxerre finances (from DNCG annual filings), 2024/25",
+        "period": "2024/25",
+        "kind": "club",
+        "markers": "",
+        "href": "https://salarysport.com/football/ligue-1/auxerre/finances/",
+        "linkLabel": "Filed accounts"
+      },
+      {
+        "metric": "amortisation",
+        "displayM": 2.5,
+        "label": "Salary Sport: Auxerre finances (from DNCG annual filings), 2024/25",
+        "period": "2024/25",
+        "kind": "club",
+        "markers": "",
+        "href": "https://salarysport.com/football/ligue-1/auxerre/finances/",
+        "linkLabel": "Filed accounts"
+      }
     ]
   },
   "scr": {

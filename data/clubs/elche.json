@@ -36,7 +36,33 @@
         "href": "https://www.laligaschedule.com/blog/la-liga-salary-caps-2026-27"
       }
     ],
-    "notes": "Original 2024/25 filed accounts in EUR: revenue €14.5m, staff costs €18.7m. Converted to GBP at ECB 30 Dec 2026 rate (1 EUR = £0.83448). 2026/27 LaLiga LCPD ceiling (Sep 2026): €60.1m (Primera)."
+    "notes": "Original 2024/25 filed accounts in EUR: revenue €14.5m, staff costs €18.7m. Converted to GBP at ECB 30 Dec 2026 rate (1 EUR = £0.83448). 2026/27 LaLiga LCPD ceiling (Sep 2026): €60.1m (Primera).",
+    "entity": "Salary Sport: Elche finances and accounts (2024/25 filed accounts)",
+    "period": "2024/25",
+    "entityLabel": "Salary Sport: Elche finances and accounts (2024/25 filed accounts), 2024/25",
+    "filingHref": "https://salarysport.com/football/la-liga/elche/finances/",
+    "figures": [
+      {
+        "metric": "staffCosts",
+        "displayM": 15.6,
+        "label": "Salary Sport: Elche finances and accounts (2024/25 filed accounts), 2024/25",
+        "period": "2024/25",
+        "kind": "club",
+        "markers": "",
+        "href": "https://salarysport.com/football/la-liga/elche/finances/",
+        "linkLabel": "Filed accounts"
+      },
+      {
+        "metric": "revenue",
+        "displayM": 12.1,
+        "label": "Salary Sport: Elche finances and accounts (2024/25 filed accounts), 2024/25",
+        "period": "2024/25",
+        "kind": "club",
+        "markers": "",
+        "href": "https://salarysport.com/football/la-liga/elche/finances/",
+        "linkLabel": "Filed accounts"
+      }
+    ]
   },
   "scr": {
     "pct": null,

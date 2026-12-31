@@ -38,7 +38,43 @@
         "href": "https://www.siamolaroma.it/2026/12/07/roma-aumentano-costi-e-passivo-i-dettagli-del-bilancio-al-30-giugno-2026/"
       }
     ],
-    "note": "Filed bilancio to 30 Jun 2026: revenue €282.2m (prior €270.2m), total staff costs €188.1m (prior €152.7m; playing/technical staff €163.4m), total amortisation & write-downs €59.53m (€53.24m player registrations), net loss €93.4m. Converted at 1 EUR = £0.8345. Calcio e Finanza 2026/27 estimated gross player wage bill: €92.70m."
+    "note": "Filed bilancio to 30 Jun 2026: revenue €282.2m (prior €270.2m), total staff costs €188.1m (prior €152.7m; playing/technical staff €163.4m), total amortisation & write-downs €59.53m (€53.24m player registrations), net loss €93.4m. Converted at 1 EUR = £0.8345. Calcio e Finanza 2026/27 estimated gross player wage bill: €92.70m.",
+    "entity": "Siamo la Roma (citing Calcio e Finanza): AS Roma accounts to 30 June 2026",
+    "period": "2025/26",
+    "entityLabel": "Siamo la Roma (citing Calcio e Finanza): AS Roma accounts to 30 June 2026, 2025/26",
+    "filingHref": "https://www.siamolaroma.it/2026/12/07/roma-aumentano-costi-e-passivo-i-dettagli-del-bilancio-al-30-giugno-2026/",
+    "figures": [
+      {
+        "metric": "staffCosts",
+        "displayM": 157,
+        "label": "Siamo la Roma (citing Calcio e Finanza): AS Roma accounts to 30 June 2026, 2025/26",
+        "period": "2025/26",
+        "kind": "club",
+        "markers": "",
+        "href": "https://www.siamolaroma.it/2026/12/07/roma-aumentano-costi-e-passivo-i-dettagli-del-bilancio-al-30-giugno-2026/",
+        "linkLabel": "Filed accounts"
+      },
+      {
+        "metric": "revenue",
+        "displayM": 235.5,
+        "label": "Siamo la Roma (citing Calcio e Finanza): AS Roma accounts to 30 June 2026, 2025/26",
+        "period": "2025/26",
+        "kind": "club",
+        "markers": "",
+        "href": "https://www.siamolaroma.it/2026/12/07/roma-aumentano-costi-e-passivo-i-dettagli-del-bilancio-al-30-giugno-2026/",
+        "linkLabel": "Filed accounts"
+      },
+      {
+        "metric": "amortisation",
+        "displayM": 49.7,
+        "label": "Siamo la Roma (citing Calcio e Finanza): AS Roma accounts to 30 June 2026, 2025/26",
+        "period": "2025/26",
+        "kind": "club",
+        "markers": "",
+        "href": "https://www.siamolaroma.it/2026/12/07/roma-aumentano-costi-e-passivo-i-dettagli-del-bilancio-al-30-giugno-2026/",
+        "linkLabel": "Filed accounts"
+      }
+    ]
   },
   "scr": {
     "pct": null,

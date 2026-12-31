@@ -38,7 +38,43 @@
         "href": "https://www.calcioefinanza.it/2026/04/18/sassuolo-bilancio-2025-rosso-38-milioni-fatturato-costi"
       }
     ],
-    "note": "Filed bilancio to 31 Dec 2025 (calendar year-end): total revenue €70.7m (prior €102.1m; incl. €23m Mapei sponsorship), total staff costs €59.1m (€52.4m playing staff), amortisation & write-downs €26.6m (€25.8m players), net loss ~€38m. Converted at 1 EUR = £0.8345. Calcio e Finanza 2026/27 estimated gross player wage bill: €38.43m."
+    "note": "Filed bilancio to 31 Dec 2025 (calendar year-end): total revenue €70.7m (prior €102.1m; incl. €23m Mapei sponsorship), total staff costs €59.1m (€52.4m playing staff), amortisation & write-downs €26.6m (€25.8m players), net loss ~€38m. Converted at 1 EUR = £0.8345. Calcio e Finanza 2026/27 estimated gross player wage bill: €38.43m.",
+    "entity": "Calcio e Finanza: Sassuolo bilancio 2025 (calendar year to 31 Dec 2025)",
+    "period": "2025",
+    "entityLabel": "Calcio e Finanza: Sassuolo bilancio 2025 (calendar year to 31 Dec 2025), 2025",
+    "filingHref": "https://www.calcioefinanza.it/2026/04/18/sassuolo-bilancio-2025-rosso-38-milioni-fatturato-costi",
+    "figures": [
+      {
+        "metric": "staffCosts",
+        "displayM": 49.3,
+        "label": "Calcio e Finanza: Sassuolo bilancio 2025 (calendar year to 31 Dec 2025), 2025",
+        "period": "2025",
+        "kind": "club",
+        "markers": "",
+        "href": "https://www.calcioefinanza.it/2026/04/18/sassuolo-bilancio-2025-rosso-38-milioni-fatturato-costi",
+        "linkLabel": "Filed accounts"
+      },
+      {
+        "metric": "revenue",
+        "displayM": 59,
+        "label": "Calcio e Finanza: Sassuolo bilancio 2025 (calendar year to 31 Dec 2025), 2025",
+        "period": "2025",
+        "kind": "club",
+        "markers": "",
+        "href": "https://www.calcioefinanza.it/2026/04/18/sassuolo-bilancio-2025-rosso-38-milioni-fatturato-costi",
+        "linkLabel": "Filed accounts"
+      },
+      {
+        "metric": "amortisation",
+        "displayM": 22.2,
+        "label": "Calcio e Finanza: Sassuolo bilancio 2025 (calendar year to 31 Dec 2025), 2025",
+        "period": "2025",
+        "kind": "club",
+        "markers": "",
+        "href": "https://www.calcioefinanza.it/2026/04/18/sassuolo-bilancio-2025-rosso-38-milioni-fatturato-costi",
+        "linkLabel": "Filed accounts"
+      }
+    ]
   },
   "scr": {
     "pct": null,

@@ -51,6 +51,42 @@
         "label": "DFL Finanzkennzahlen 2. Bundesliga 2026/27 (FY2025)",
         "href": "https://report.dfl.de/2425/de/_assets/downloads/clubs-der-2-bundesliga-2026-2027-geschaeftsjahresende-2025.pdf"
       }
+    ],
+    "entity": "DFL Finanzkennzahlen 2. Bundesliga 2026/27 (FY2025)",
+    "period": "2024/25",
+    "entityLabel": "DFL Finanzkennzahlen 2. Bundesliga 2026/27 (FY2025), 2024/25",
+    "filingHref": "https://report.dfl.de/2425/de/_assets/downloads/clubs-der-2-bundesliga-2026-2027-geschaeftsjahresende-2025.pdf",
+    "figures": [
+      {
+        "metric": "staffCosts",
+        "displayM": 100.1,
+        "label": "DFL Finanzkennzahlen 2. Bundesliga 2026/27 (FY2025), 2024/25",
+        "period": "2024/25",
+        "kind": "club",
+        "markers": "",
+        "href": "https://report.dfl.de/2425/de/_assets/downloads/clubs-der-2-bundesliga-2026-2027-geschaeftsjahresende-2025.pdf",
+        "linkLabel": "Filed accounts"
+      },
+      {
+        "metric": "revenue",
+        "displayM": 199,
+        "label": "DFL Finanzkennzahlen 2. Bundesliga 2026/27 (FY2025), 2024/25",
+        "period": "2024/25",
+        "kind": "club",
+        "markers": "",
+        "href": "https://report.dfl.de/2425/de/_assets/downloads/clubs-der-2-bundesliga-2026-2027-geschaeftsjahresende-2025.pdf",
+        "linkLabel": "Filed accounts"
+      },
+      {
+        "metric": "amortisation",
+        "displayM": 46.3,
+        "label": "DFL Finanzkennzahlen 2. Bundesliga 2026/27 (FY2025), 2024/25",
+        "period": "2024/25",
+        "kind": "club",
+        "markers": "",
+        "href": "https://report.dfl.de/2425/de/_assets/downloads/clubs-der-2-bundesliga-2026-2027-geschaeftsjahresende-2025.pdf",
+        "linkLabel": "Filed accounts"
+      }
     ]
   },
   "scr": {

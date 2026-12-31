@@ -49,7 +49,33 @@
         "href": "https://www.laligaschedule.com/blog/la-liga-salary-caps-2026-27"
       }
     ],
-    "notes": "2025/26 cuentas anuales (reported Dec 2026) showed record revenue (+€47m YoY) and a €41m pre-tax loss (after a €5.99m loss in 2024/25); full staff-cost line item from the 2024/25 and 2025/26 PDFs was not extracted, so 2023/24 audited figures (€395.1m revenue / €267.7m staff costs) are shown in the structured fields. Original 2023/24 filed accounts in EUR: revenue €395.1m, staff costs €267.7m. Converted to GBP at ECB 30 Dec 2026 rate (1 EUR = £0.83448). 2026/27 LaLiga LCPD ceiling (Sep 2026): €361.2m (Primera)."
+    "notes": "2025/26 cuentas anuales (reported Dec 2026) showed record revenue (+€47m YoY) and a €41m pre-tax loss (after a €5.99m loss in 2024/25); full staff-cost line item from the 2024/25 and 2025/26 PDFs was not extracted, so 2023/24 audited figures (€395.1m revenue / €267.7m staff costs) are shown in the structured fields. Original 2023/24 filed accounts in EUR: revenue €395.1m, staff costs €267.7m. Converted to GBP at ECB 30 Dec 2026 rate (1 EUR = £0.83448). 2026/27 LaLiga LCPD ceiling (Sep 2026): €361.2m (Primera).",
+    "entity": "Mundo Deportivo: Atlético Madrid 2025/26 accounts (5 Dec 2026)",
+    "period": "2023/24",
+    "entityLabel": "Mundo Deportivo: Atlético Madrid 2025/26 accounts (5 Dec 2026), 2023/24",
+    "filingHref": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261205/1004259414/record-ingresos-25-26-peor-balance-perdidas-pandemia.html",
+    "figures": [
+      {
+        "metric": "staffCosts",
+        "displayM": 223.4,
+        "label": "Mundo Deportivo: Atlético Madrid 2025/26 accounts (5 Dec 2026), 2023/24",
+        "period": "2023/24",
+        "kind": "club",
+        "markers": "",
+        "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261205/1004259414/record-ingresos-25-26-peor-balance-perdidas-pandemia.html",
+        "linkLabel": "Filed accounts"
+      },
+      {
+        "metric": "revenue",
+        "displayM": 329.7,
+        "label": "Mundo Deportivo: Atlético Madrid 2025/26 accounts (5 Dec 2026), 2023/24",
+        "period": "2023/24",
+        "kind": "club",
+        "markers": "",
+        "href": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261205/1004259414/record-ingresos-25-26-peor-balance-perdidas-pandemia.html",
+        "linkLabel": "Filed accounts"
+      }
+    ]
   },
   "scr": {
     "pct": null,

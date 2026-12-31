@@ -38,7 +38,43 @@
         "href": "https://www.buoncalcioatutti.it/2026/12/27/genoa-il-resoconto-completo-dellassemblea-che-cosa-e-emerso/"
       }
     ],
-    "note": "AGM report on bilancio to 30 Jun 2026: first-team playing staff costs €39.8m (prior €44.6m), amortisation & write-downs €31.1m, FIGC weighted revenue + player trading base ~€122.6m (FIGC squad-cost ratio 0.54 vs 0.70 cap), net loss €40.1m. Converted at 1 EUR = £0.8345. Calcio e Finanza 2026/27 estimated gross player wage bill: €34.10m."
+    "note": "AGM report on bilancio to 30 Jun 2026: first-team playing staff costs €39.8m (prior €44.6m), amortisation & write-downs €31.1m, FIGC weighted revenue + player trading base ~€122.6m (FIGC squad-cost ratio 0.54 vs 0.70 cap), net loss €40.1m. Converted at 1 EUR = £0.8345. Calcio e Finanza 2026/27 estimated gross player wage bill: €34.10m.",
+    "entity": "BuonCalcioATutti: Genoa AGM full report on accounts to 30 June 2026",
+    "period": "2025/26",
+    "entityLabel": "BuonCalcioATutti: Genoa AGM full report on accounts to 30 June 2026, 2025/26",
+    "filingHref": "https://www.buoncalcioatutti.it/2026/12/27/genoa-il-resoconto-completo-dellassemblea-che-cosa-e-emerso/",
+    "figures": [
+      {
+        "metric": "staffCosts",
+        "displayM": 33.2,
+        "label": "BuonCalcioATutti: Genoa AGM full report on accounts to 30 June 2026, 2025/26",
+        "period": "2025/26",
+        "kind": "club",
+        "markers": "",
+        "href": "https://www.buoncalcioatutti.it/2026/12/27/genoa-il-resoconto-completo-dellassemblea-che-cosa-e-emerso/",
+        "linkLabel": "Filed accounts"
+      },
+      {
+        "metric": "revenue",
+        "displayM": 102.3,
+        "label": "BuonCalcioATutti: Genoa AGM full report on accounts to 30 June 2026, 2025/26",
+        "period": "2025/26",
+        "kind": "club",
+        "markers": "",
+        "href": "https://www.buoncalcioatutti.it/2026/12/27/genoa-il-resoconto-completo-dellassemblea-che-cosa-e-emerso/",
+        "linkLabel": "Filed accounts"
+      },
+      {
+        "metric": "amortisation",
+        "displayM": 26,
+        "label": "BuonCalcioATutti: Genoa AGM full report on accounts to 30 June 2026, 2025/26",
+        "period": "2025/26",
+        "kind": "club",
+        "markers": "",
+        "href": "https://www.buoncalcioatutti.it/2026/12/27/genoa-il-resoconto-completo-dellassemblea-che-cosa-e-emerso/",
+        "linkLabel": "Filed accounts"
+      }
+    ]
   },
   "scr": {
     "pct": 54,
