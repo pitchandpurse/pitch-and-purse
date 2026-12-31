@@ -33,7 +33,7 @@
     "priorStaffCostsDisplayM": 159,
     "sources": [
       {
-        "label": "Companies House: West Ham Full accounts made up to 31 May 2025",
+        "label": "West Ham United Football Club Limited accounts, YE 31 May 2025",
         "href": "https://find-and-update.company-information.service.gov.uk/company/00066516/filing-history/MzU2MDExMjEzN2FkaXF6a2N4/document?format=pdf&download=0"
       },
       {
@@ -43,6 +43,42 @@
       {
         "label": "Dragon Football: West Ham finances 2024/25",
         "href": "https://dragonfootball.co.uk/football-finance/club/west-ham-united/"
+      }
+    ],
+    "entity": "West Ham United Football Club Limited",
+    "period": "YE 31 May 2025",
+    "entityLabel": "West Ham United Football Club Limited accounts, YE 31 May 2025",
+    "filingHref": "https://find-and-update.company-information.service.gov.uk/company/00066516/filing-history/MzU2MDExMjEzN2FkaXF6a2N4/document?format=pdf&download=0",
+    "figures": [
+      {
+        "metric": "staffCosts",
+        "displayM": 173,
+        "label": "West Ham United Football Club Limited accounts, YE 31 May 2025",
+        "period": "YE 31 May 2025",
+        "kind": "club",
+        "markers": "",
+        "href": "https://find-and-update.company-information.service.gov.uk/company/00066516/filing-history/MzU2MDExMjEzN2FkaXF6a2N4/document?format=pdf&download=0",
+        "linkLabel": "Filed accounts"
+      },
+      {
+        "metric": "revenue",
+        "displayM": 226.1,
+        "label": "West Ham United Football Club Limited accounts, YE 31 May 2025",
+        "period": "YE 31 May 2025",
+        "kind": "club",
+        "markers": "",
+        "href": "https://find-and-update.company-information.service.gov.uk/company/00066516/filing-history/MzU2MDExMjEzN2FkaXF6a2N4/document?format=pdf&download=0",
+        "linkLabel": "Filed accounts"
+      },
+      {
+        "metric": "amortisation",
+        "displayM": 99.4,
+        "label": "West Ham United Football Club Limited accounts, YE 31 May 2025",
+        "period": "YE 31 May 2025",
+        "kind": "club",
+        "markers": "",
+        "href": "https://find-and-update.company-information.service.gov.uk/company/00066516/filing-history/MzU2MDExMjEzN2FkaXF6a2N4/document?format=pdf&download=0",
+        "linkLabel": "Filed accounts"
       }
     ]
   },

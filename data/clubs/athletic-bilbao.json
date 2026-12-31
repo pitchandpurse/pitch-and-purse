@@ -49,7 +49,33 @@
         "href": "https://www.laligaschedule.com/blog/la-liga-salary-caps-2026-27"
       }
     ],
-    "notes": "Official 2025/26 cuentas anuales: €192.9m revenue, €38.1m EBITDA, €20.6m net profit. Total staff costs fell €3.1m vs 2024/25 (€122.1m to ~€119.0m), of which €93.0m was sporting squad payroll. Converted from EUR to GBP at ECB 30 Dec 2026 rate (1 EUR = £0.83448). 2026/27 LaLiga LCPD ceiling (Sep 2026): €139.2m (Primera)."
+    "notes": "Official 2025/26 cuentas anuales: €192.9m revenue, €38.1m EBITDA, €20.6m net profit. Total staff costs fell €3.1m vs 2024/25 (€122.1m to ~€119.0m), of which €93.0m was sporting squad payroll. Converted from EUR to GBP at ECB 30 Dec 2026 rate (1 EUR = £0.83448). 2026/27 LaLiga LCPD ceiling (Sep 2026): €139.2m (Primera).",
+    "entity": "Athletic Club: 2025/26 Annual Accounts release (27 Sep 2026)",
+    "period": "2025/26",
+    "entityLabel": "Athletic Club: 2025/26 Annual Accounts release (27 Sep 2026), 2025/26",
+    "filingHref": "https://www.athletic-club.eus/noticias/2026/09/27/el-athletic-cierra-la-temporada-2025-26-con-un-record-de-ingresos-de-193-millones-y-21-millones-de-beneficio-neto/",
+    "figures": [
+      {
+        "metric": "staffCosts",
+        "displayM": 99.3,
+        "label": "Athletic Club: 2025/26 Annual Accounts release (27 Sep 2026), 2025/26",
+        "period": "2025/26",
+        "kind": "club",
+        "markers": "",
+        "href": "https://www.athletic-club.eus/noticias/2026/09/27/el-athletic-cierra-la-temporada-2025-26-con-un-record-de-ingresos-de-193-millones-y-21-millones-de-beneficio-neto/",
+        "linkLabel": "Filed accounts"
+      },
+      {
+        "metric": "revenue",
+        "displayM": 161,
+        "label": "Athletic Club: 2025/26 Annual Accounts release (27 Sep 2026), 2025/26",
+        "period": "2025/26",
+        "kind": "club",
+        "markers": "",
+        "href": "https://www.athletic-club.eus/noticias/2026/09/27/el-athletic-cierra-la-temporada-2025-26-con-un-record-de-ingresos-de-193-millones-y-21-millones-de-beneficio-neto/",
+        "linkLabel": "Filed accounts"
+      }
+    ]
   },
   "scr": {
     "pct": null,

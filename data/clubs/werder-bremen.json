@@ -55,6 +55,32 @@
         "label": "Salary Sport: Werder Bremen finances and accounts",
         "href": "https://salarysport.com/football/bundesliga/sv-werder-bremen/finances/"
       }
+    ],
+    "entity": "DFL Finanzkennzahlen Bundesliga 2026/27 (FY2025)",
+    "period": "2024/25",
+    "entityLabel": "DFL Finanzkennzahlen Bundesliga 2026/27 (FY2025), 2024/25",
+    "filingHref": "https://report.dfl.de/2425/de/_assets/downloads/clubs-der-bundesliga-2026-2027-geschaeftsjahresende-2025.pdf",
+    "figures": [
+      {
+        "metric": "staffCosts",
+        "displayM": 62.2,
+        "label": "DFL Finanzkennzahlen Bundesliga 2026/27 (FY2025), 2024/25",
+        "period": "2024/25",
+        "kind": "club",
+        "markers": "",
+        "href": "https://report.dfl.de/2425/de/_assets/downloads/clubs-der-bundesliga-2026-2027-geschaeftsjahresende-2025.pdf",
+        "linkLabel": "Filed accounts"
+      },
+      {
+        "metric": "revenue",
+        "displayM": 110.1,
+        "label": "DFL Finanzkennzahlen Bundesliga 2026/27 (FY2025), 2024/25",
+        "period": "2024/25",
+        "kind": "club",
+        "markers": "",
+        "href": "https://report.dfl.de/2425/de/_assets/downloads/clubs-der-bundesliga-2026-2027-geschaeftsjahresende-2025.pdf",
+        "linkLabel": "Filed accounts"
+      }
     ]
   },
   "scr": {

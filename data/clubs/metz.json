@@ -37,6 +37,42 @@
         "label": "Salary Sport: Metz finances (from DNCG annual filings)",
         "href": "https://salarysport.com/football/ligue-2/fc-metz/finances/"
       }
+    ],
+    "entity": "Salary Sport: Metz finances (from DNCG annual filings)",
+    "period": "2024/25",
+    "entityLabel": "Salary Sport: Metz finances (from DNCG annual filings), 2024/25",
+    "filingHref": "https://salarysport.com/football/ligue-2/fc-metz/finances/",
+    "figures": [
+      {
+        "metric": "staffCosts",
+        "displayM": 16.7,
+        "label": "Salary Sport: Metz finances (from DNCG annual filings), 2024/25",
+        "period": "2024/25",
+        "kind": "club",
+        "markers": "",
+        "href": "https://salarysport.com/football/ligue-2/fc-metz/finances/",
+        "linkLabel": "Filed accounts"
+      },
+      {
+        "metric": "revenue",
+        "displayM": 19.6,
+        "label": "Salary Sport: Metz finances (from DNCG annual filings), 2024/25",
+        "period": "2024/25",
+        "kind": "club",
+        "markers": "",
+        "href": "https://salarysport.com/football/ligue-2/fc-metz/finances/",
+        "linkLabel": "Filed accounts"
+      },
+      {
+        "metric": "amortisation",
+        "displayM": 4.3,
+        "label": "Salary Sport: Metz finances (from DNCG annual filings), 2024/25",
+        "period": "2024/25",
+        "kind": "club",
+        "markers": "",
+        "href": "https://salarysport.com/football/ligue-2/fc-metz/finances/",
+        "linkLabel": "Filed accounts"
+      }
     ]
   },
   "scr": {

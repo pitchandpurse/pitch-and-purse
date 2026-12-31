@@ -53,7 +53,55 @@
         "href": "https://www.sporting.pt"
       }
     ],
-    "notes": "Filed consolidated accounts: operating income excluding player trading €187.7m; staff costs €101.9m; player amortisation €51.2m; squad book value €236.6m. Shown in euro as filed."
+    "notes": "Filed consolidated accounts: operating income excluding player trading €187.7m; staff costs €101.9m; player amortisation €51.2m; squad book value €236.6m. Shown in euro as filed.",
+    "entityLabel": "Sporting Clube de Portugal – Futebol, SAD, 1 Jul 2025 to 30 Jun 2026",
+    "filingHref": "https://filings.xbrl.org/529900VEXUYO06HWF729/2026-06-30/ESEF/PT/0/529900VEXUYO06HWF729-2026-06-30/reports/529900VEXUYO06HWF729-2026-06-30.xhtml",
+    "figures": [
+      {
+        "metric": "staffCosts",
+        "displayM": 101.9,
+        "label": "Sporting Clube de Portugal – Futebol, SAD, 1 Jul 2025 to 30 Jun 2026",
+        "period": "1 Jul 2025 to 30 Jun 2026",
+        "kind": "club",
+        "markers": "",
+        "href": "https://filings.xbrl.org/529900VEXUYO06HWF729/2026-06-30/ESEF/PT/0/529900VEXUYO06HWF729-2026-06-30/reports/529900VEXUYO06HWF729-2026-06-30.xhtml",
+        "linkLabel": "Filed accounts",
+        "currency": "EUR"
+      },
+      {
+        "metric": "revenue",
+        "displayM": 187.7,
+        "label": "Sporting Clube de Portugal – Futebol, SAD, 1 Jul 2025 to 30 Jun 2026",
+        "period": "1 Jul 2025 to 30 Jun 2026",
+        "kind": "club",
+        "markers": "",
+        "href": "https://filings.xbrl.org/529900VEXUYO06HWF729/2026-06-30/ESEF/PT/0/529900VEXUYO06HWF729-2026-06-30/reports/529900VEXUYO06HWF729-2026-06-30.xhtml",
+        "linkLabel": "Filed accounts",
+        "currency": "EUR"
+      },
+      {
+        "metric": "amortisation",
+        "displayM": 51.2,
+        "label": "Sporting Clube de Portugal – Futebol, SAD, 1 Jul 2025 to 30 Jun 2026",
+        "period": "1 Jul 2025 to 30 Jun 2026",
+        "kind": "club",
+        "markers": "",
+        "href": "https://filings.xbrl.org/529900VEXUYO06HWF729/2026-06-30/ESEF/PT/0/529900VEXUYO06HWF729-2026-06-30/reports/529900VEXUYO06HWF729-2026-06-30.xhtml",
+        "linkLabel": "Filed accounts",
+        "currency": "EUR"
+      },
+      {
+        "metric": "squadBookValue",
+        "displayM": 236.6,
+        "label": "Sporting Clube de Portugal – Futebol, SAD, 1 Jul 2025 to 30 Jun 2026",
+        "period": "1 Jul 2025 to 30 Jun 2026",
+        "kind": "club",
+        "markers": "",
+        "href": "https://filings.xbrl.org/529900VEXUYO06HWF729/2026-06-30/ESEF/PT/0/529900VEXUYO06HWF729-2026-06-30/reports/529900VEXUYO06HWF729-2026-06-30.xhtml",
+        "linkLabel": "Filed accounts",
+        "currency": "EUR"
+      }
+    ]
   },
   "scr": null,
   "wageTrend": [

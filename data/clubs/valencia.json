@@ -40,7 +40,33 @@
         "href": "https://www.laligaschedule.com/blog/la-liga-salary-caps-2026-27"
       }
     ],
-    "notes": "Official 2024/25 accounts preview (17 Nov 2025) reported €103.7m revenue and €2.2m pre-tax profit; 2026/27 budget projects €70.8m total staff cost on €105.7m revenue. Structured fields show 2023/24 audited breakdown (€106.9m revenue / €70.2m staff costs). Original 2023/24 filed accounts in EUR: revenue €106.9m, staff costs €70.2m. Converted to GBP at ECB 30 Dec 2026 rate (1 EUR = £0.83448). 2026/27 LaLiga LCPD ceiling (Sep 2026): €98.8m (Primera)."
+    "notes": "Official 2024/25 accounts preview (17 Nov 2025) reported €103.7m revenue and €2.2m pre-tax profit; 2026/27 budget projects €70.8m total staff cost on €105.7m revenue. Structured fields show 2023/24 audited breakdown (€106.9m revenue / €70.2m staff costs). Original 2023/24 filed accounts in EUR: revenue €106.9m, staff costs €70.2m. Converted to GBP at ECB 30 Dec 2026 rate (1 EUR = £0.83448). 2026/27 LaLiga LCPD ceiling (Sep 2026): €98.8m (Primera).",
+    "entity": "Valencia CF: 2024/25 accounts preview (17 Nov 2025)",
+    "period": "2023/24",
+    "entityLabel": "Valencia CF: 2024/25 accounts preview (17 Nov 2025), 2023/24",
+    "filingHref": "https://www.valenciacf.com/en/17633688971022080",
+    "figures": [
+      {
+        "metric": "staffCosts",
+        "displayM": 58.6,
+        "label": "Valencia CF: 2024/25 accounts preview (17 Nov 2025), 2023/24",
+        "period": "2023/24",
+        "kind": "club",
+        "markers": "",
+        "href": "https://www.valenciacf.com/en/17633688971022080",
+        "linkLabel": "Filed accounts"
+      },
+      {
+        "metric": "revenue",
+        "displayM": 89.2,
+        "label": "Valencia CF: 2024/25 accounts preview (17 Nov 2025), 2023/24",
+        "period": "2023/24",
+        "kind": "club",
+        "markers": "",
+        "href": "https://www.valenciacf.com/en/17633688971022080",
+        "linkLabel": "Filed accounts"
+      }
+    ]
   },
   "scr": {
     "pct": null,

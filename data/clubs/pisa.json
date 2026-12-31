@@ -32,7 +32,33 @@
         "href": "https://www.sestaporta.news/in-primo-piano/pisa-ecco-il-bilancio-2026-i-soci-coprono-3725-milioni-di-perdite/"
       }
     ],
-    "note": "Filed bilancio to 30 Jun 2026: value of production €46.75m, staff costs €43.75m (prior €28.39m), total costs €82.93m, net loss €37.25m (covered by shareholders). Relegated to Serie B for 2026/27 (Salary Sport lists squad under /football/serie-b/pisa/). Converted at 1 EUR = £0.8345."
+    "note": "Filed bilancio to 30 Jun 2026: value of production €46.75m, staff costs €43.75m (prior €28.39m), total costs €82.93m, net loss €37.25m (covered by shareholders). Relegated to Serie B for 2026/27 (Salary Sport lists squad under /football/serie-b/pisa/). Converted at 1 EUR = £0.8345.",
+    "entity": "SestaPorta News: Pisa Sporting Club accounts to 30 June 2026",
+    "period": "2025/26",
+    "entityLabel": "SestaPorta News: Pisa Sporting Club accounts to 30 June 2026, 2025/26",
+    "filingHref": "https://www.sestaporta.news/in-primo-piano/pisa-ecco-il-bilancio-2026-i-soci-coprono-3725-milioni-di-perdite/",
+    "figures": [
+      {
+        "metric": "staffCosts",
+        "displayM": 36.5,
+        "label": "SestaPorta News: Pisa Sporting Club accounts to 30 June 2026, 2025/26",
+        "period": "2025/26",
+        "kind": "club",
+        "markers": "",
+        "href": "https://www.sestaporta.news/in-primo-piano/pisa-ecco-il-bilancio-2026-i-soci-coprono-3725-milioni-di-perdite/",
+        "linkLabel": "Filed accounts"
+      },
+      {
+        "metric": "revenue",
+        "displayM": 39,
+        "label": "SestaPorta News: Pisa Sporting Club accounts to 30 June 2026, 2025/26",
+        "period": "2025/26",
+        "kind": "club",
+        "markers": "",
+        "href": "https://www.sestaporta.news/in-primo-piano/pisa-ecco-il-bilancio-2026-i-soci-coprono-3725-milioni-di-perdite/",
+        "linkLabel": "Filed accounts"
+      }
+    ]
   },
   "scr": {
     "pct": null,

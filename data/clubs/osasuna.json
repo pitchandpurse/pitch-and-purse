@@ -40,7 +40,33 @@
         "href": "https://www.laligaschedule.com/blog/la-liga-salary-caps-2026-27"
       }
     ],
-    "notes": "2025/26 official accounts (4 Dec 2026) reported €73.2m ordinary turnover (+€5.3m YoY) and €5.6m net profit; full staff-cost line item not in press release, so 2023/24 audited figures (€71.2m revenue / €46.9m staff costs) are shown in the structured fields. Original 2023/24 filed accounts in EUR: revenue €71.2m, staff costs €46.9m. Converted to GBP at ECB 30 Dec 2026 rate (1 EUR = £0.83448). 2026/27 LaLiga LCPD ceiling (Sep 2026): €55.3m (Primera)."
+    "notes": "2025/26 official accounts (4 Dec 2026) reported €73.2m ordinary turnover (+€5.3m YoY) and €5.6m net profit; full staff-cost line item not in press release, so 2023/24 audited figures (€71.2m revenue / €46.9m staff costs) are shown in the structured fields. Original 2023/24 filed accounts in EUR: revenue €71.2m, staff costs €46.9m. Converted to GBP at ECB 30 Dec 2026 rate (1 EUR = £0.83448). 2026/27 LaLiga LCPD ceiling (Sep 2026): €55.3m (Primera).",
+    "entity": "CA Osasuna: 2025/26 accounts release (4 Dec 2026)",
+    "period": "2023/24",
+    "entityLabel": "CA Osasuna: 2025/26 accounts release (4 Dec 2026), 2023/24",
+    "filingHref": "https://www.osasuna.es/osasuna-temporada2526-millones-beneficio",
+    "figures": [
+      {
+        "metric": "staffCosts",
+        "displayM": 39.2,
+        "label": "CA Osasuna: 2025/26 accounts release (4 Dec 2026), 2023/24",
+        "period": "2023/24",
+        "kind": "club",
+        "markers": "",
+        "href": "https://www.osasuna.es/osasuna-temporada2526-millones-beneficio",
+        "linkLabel": "Filed accounts"
+      },
+      {
+        "metric": "revenue",
+        "displayM": 59.4,
+        "label": "CA Osasuna: 2025/26 accounts release (4 Dec 2026), 2023/24",
+        "period": "2023/24",
+        "kind": "club",
+        "markers": "",
+        "href": "https://www.osasuna.es/osasuna-temporada2526-millones-beneficio",
+        "linkLabel": "Filed accounts"
+      }
+    ]
   },
   "scr": {
     "pct": null,

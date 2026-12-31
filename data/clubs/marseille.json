@@ -47,6 +47,42 @@
         "label": "Statarena: DNCG 2024/25 Ligue 1 club accounts",
         "href": "https://statarena.fr/comptes/"
       }
+    ],
+    "entity": "Salary Sport: Marseille finances (from DNCG annual filings)",
+    "period": "2024/25",
+    "entityLabel": "Salary Sport: Marseille finances (from DNCG annual filings), 2024/25",
+    "filingHref": "https://salarysport.com/football/ligue-1/olympique-de-marseille/finances/",
+    "figures": [
+      {
+        "metric": "staffCosts",
+        "displayM": 128.2,
+        "label": "Salary Sport: Marseille finances (from DNCG annual filings), 2024/25",
+        "period": "2024/25",
+        "kind": "club",
+        "markers": "",
+        "href": "https://salarysport.com/football/ligue-1/olympique-de-marseille/finances/",
+        "linkLabel": "Filed accounts"
+      },
+      {
+        "metric": "revenue",
+        "displayM": 157.5,
+        "label": "Salary Sport: Marseille finances (from DNCG annual filings), 2024/25",
+        "period": "2024/25",
+        "kind": "club",
+        "markers": "",
+        "href": "https://salarysport.com/football/ligue-1/olympique-de-marseille/finances/",
+        "linkLabel": "Filed accounts"
+      },
+      {
+        "metric": "amortisation",
+        "displayM": 35.2,
+        "label": "Salary Sport: Marseille finances (from DNCG annual filings), 2024/25",
+        "period": "2024/25",
+        "kind": "club",
+        "markers": "",
+        "href": "https://salarysport.com/football/ligue-1/olympique-de-marseille/finances/",
+        "linkLabel": "Filed accounts"
+      }
     ]
   },
   "scr": {

@@ -36,7 +36,33 @@
         "href": "https://www.laligaschedule.com/blog/la-liga-salary-caps-2026-27"
       }
     ],
-    "notes": "Original 2022/23 filed accounts in EUR: revenue €76.8m, staff costs €62.2m. Converted to GBP at ECB 30 Dec 2026 rate (1 EUR = £0.83448). 2026/27 LaLiga LCPD ceiling (Sep 2026): €61.7m (Primera)."
+    "notes": "Original 2022/23 filed accounts in EUR: revenue €76.8m, staff costs €62.2m. Converted to GBP at ECB 30 Dec 2026 rate (1 EUR = £0.83448). 2026/27 LaLiga LCPD ceiling (Sep 2026): €61.7m (Primera).",
+    "entity": "Salary Sport: Espanyol finances and accounts (2022/23 filed accounts)",
+    "period": "2022/23",
+    "entityLabel": "Salary Sport: Espanyol finances and accounts (2022/23 filed accounts), 2022/23",
+    "filingHref": "https://salarysport.com/football/la-liga/espanyol/finances/",
+    "figures": [
+      {
+        "metric": "staffCosts",
+        "displayM": 51.9,
+        "label": "Salary Sport: Espanyol finances and accounts (2022/23 filed accounts), 2022/23",
+        "period": "2022/23",
+        "kind": "club",
+        "markers": "",
+        "href": "https://salarysport.com/football/la-liga/espanyol/finances/",
+        "linkLabel": "Filed accounts"
+      },
+      {
+        "metric": "revenue",
+        "displayM": 64.1,
+        "label": "Salary Sport: Espanyol finances and accounts (2022/23 filed accounts), 2022/23",
+        "period": "2022/23",
+        "kind": "club",
+        "markers": "",
+        "href": "https://salarysport.com/football/la-liga/espanyol/finances/",
+        "linkLabel": "Filed accounts"
+      }
+    ]
   },
   "scr": {
     "pct": null,

@@ -40,7 +40,33 @@
         "href": "https://www.laligaschedule.com/blog/la-liga-salary-caps-2026-27"
       }
     ],
-    "notes": "2025/26 AGM accounts (10 Dec 2026) approved with €27m net loss (halved vs prior year); full staff-cost breakdown not in press release, so 2024/25 audited figures (€115.2m revenue / €114.0m staff costs) are shown in the structured fields. Original 2024/25 filed accounts in EUR: revenue €115.2m, staff costs €114m. Converted to GBP at ECB 30 Dec 2026 rate (1 EUR = £0.83448). 2026/27 LaLiga LCPD ceiling (Sep 2026): €20.1m (Primera)."
+    "notes": "2025/26 AGM accounts (10 Dec 2026) approved with €27m net loss (halved vs prior year); full staff-cost breakdown not in press release, so 2024/25 audited figures (€115.2m revenue / €114.0m staff costs) are shown in the structured fields. Original 2024/25 filed accounts in EUR: revenue €115.2m, staff costs €114m. Converted to GBP at ECB 30 Dec 2026 rate (1 EUR = £0.83448). 2026/27 LaLiga LCPD ceiling (Sep 2026): €20.1m (Primera).",
+    "entity": "Sevilla FC: 2025/26 AGM accounts release (10 Dec 2026)",
+    "period": "2024/25",
+    "entityLabel": "Sevilla FC: 2025/26 AGM accounts release (10 Dec 2026), 2024/25",
+    "filingHref": "https://sevillafc.es/es/actualidad/noticias/aprobadas-cuentas-sevilla-fc-ejercicio-2025-26-junta-accionistas-2026",
+    "figures": [
+      {
+        "metric": "staffCosts",
+        "displayM": 95.1,
+        "label": "Sevilla FC: 2025/26 AGM accounts release (10 Dec 2026), 2024/25",
+        "period": "2024/25",
+        "kind": "club",
+        "markers": "",
+        "href": "https://sevillafc.es/es/actualidad/noticias/aprobadas-cuentas-sevilla-fc-ejercicio-2025-26-junta-accionistas-2026",
+        "linkLabel": "Filed accounts"
+      },
+      {
+        "metric": "revenue",
+        "displayM": 96.1,
+        "label": "Sevilla FC: 2025/26 AGM accounts release (10 Dec 2026), 2024/25",
+        "period": "2024/25",
+        "kind": "club",
+        "markers": "",
+        "href": "https://sevillafc.es/es/actualidad/noticias/aprobadas-cuentas-sevilla-fc-ejercicio-2025-26-junta-accionistas-2026",
+        "linkLabel": "Filed accounts"
+      }
+    ]
   },
   "scr": {
     "pct": null,

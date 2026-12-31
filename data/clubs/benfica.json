@@ -51,7 +51,44 @@
         "href": "https://www.slbenfica.pt/pt-pt/agora/noticias/2026/09/08/clube-benfica-sad-relatorio-e-contas-exercicio-2025-26-comunicacao-cmvm"
       }
     ],
-    "notes": "Filed SAD accounts: operating income excluding player rights €214.4m; staff costs €126.4m; amortisation of player rights €48.1m. Squad book value was not extracted as a single filed total on this pass, so it is left undisclosed. Shown in euro as filed."
+    "notes": "Filed SAD accounts: operating income excluding player rights €214.4m; staff costs €126.4m; amortisation of player rights €48.1m. Squad book value was not extracted as a single filed total on this pass, so it is left undisclosed. Shown in euro as filed.",
+    "entityLabel": "Sport Lisboa e Benfica – Futebol, SAD, 1 Jul 2025 to 30 Jun 2026",
+    "filingHref": "https://filings.xbrl.org/213800EDIKU4Z4I1R529/2026-06-30/ESEF/PT/0/213800EDIKU4Z4I1R529-2026-06-30/reports/213800EDIKU4Z4I1R529-2026-06-30.xhtml",
+    "figures": [
+      {
+        "metric": "staffCosts",
+        "displayM": 126.4,
+        "label": "Sport Lisboa e Benfica – Futebol, SAD, 1 Jul 2025 to 30 Jun 2026",
+        "period": "1 Jul 2025 to 30 Jun 2026",
+        "kind": "club",
+        "markers": "",
+        "href": "https://filings.xbrl.org/213800EDIKU4Z4I1R529/2026-06-30/ESEF/PT/0/213800EDIKU4Z4I1R529-2026-06-30/reports/213800EDIKU4Z4I1R529-2026-06-30.xhtml",
+        "linkLabel": "Filed accounts",
+        "currency": "EUR"
+      },
+      {
+        "metric": "revenue",
+        "displayM": 214.4,
+        "label": "Sport Lisboa e Benfica – Futebol, SAD, 1 Jul 2025 to 30 Jun 2026",
+        "period": "1 Jul 2025 to 30 Jun 2026",
+        "kind": "club",
+        "markers": "",
+        "href": "https://filings.xbrl.org/213800EDIKU4Z4I1R529/2026-06-30/ESEF/PT/0/213800EDIKU4Z4I1R529-2026-06-30/reports/213800EDIKU4Z4I1R529-2026-06-30.xhtml",
+        "linkLabel": "Filed accounts",
+        "currency": "EUR"
+      },
+      {
+        "metric": "amortisation",
+        "displayM": 48.1,
+        "label": "Sport Lisboa e Benfica – Futebol, SAD, 1 Jul 2025 to 30 Jun 2026",
+        "period": "1 Jul 2025 to 30 Jun 2026",
+        "kind": "club",
+        "markers": "",
+        "href": "https://filings.xbrl.org/213800EDIKU4Z4I1R529/2026-06-30/ESEF/PT/0/213800EDIKU4Z4I1R529-2026-06-30/reports/213800EDIKU4Z4I1R529-2026-06-30.xhtml",
+        "linkLabel": "Filed accounts",
+        "currency": "EUR"
+      }
+    ]
   },
   "scr": null,
   "wageTrend": [

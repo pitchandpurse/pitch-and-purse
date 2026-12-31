@@ -43,7 +43,55 @@
         "href": "https://assets.scbraga.pt/RC-2025-26-SAD.pdf"
       }
     ],
-    "notes": "Filed SAD accounts: operating income excluding player rights €48.0m; staff costs €45.7m; amortisation of player registration rights €16.3m; squad book value €62.8m. Shown in euro as filed."
+    "notes": "Filed SAD accounts: operating income excluding player rights €48.0m; staff costs €45.7m; amortisation of player registration rights €16.3m; squad book value €62.8m. Shown in euro as filed.",
+    "entityLabel": "Sporting Clube de Braga – Futebol, SAD, 1 Jul 2025 to 30 Jun 2026",
+    "filingHref": "https://assets.scbraga.pt/RC-2025-26-SAD.pdf",
+    "figures": [
+      {
+        "metric": "staffCosts",
+        "displayM": 45.7,
+        "label": "Sporting Clube de Braga – Futebol, SAD, 1 Jul 2025 to 30 Jun 2026",
+        "period": "1 Jul 2025 to 30 Jun 2026",
+        "kind": "club",
+        "markers": "",
+        "href": "https://assets.scbraga.pt/RC-2025-26-SAD.pdf",
+        "linkLabel": "Filed accounts",
+        "currency": "EUR"
+      },
+      {
+        "metric": "revenue",
+        "displayM": 48.0,
+        "label": "Sporting Clube de Braga – Futebol, SAD, 1 Jul 2025 to 30 Jun 2026",
+        "period": "1 Jul 2025 to 30 Jun 2026",
+        "kind": "club",
+        "markers": "",
+        "href": "https://assets.scbraga.pt/RC-2025-26-SAD.pdf",
+        "linkLabel": "Filed accounts",
+        "currency": "EUR"
+      },
+      {
+        "metric": "amortisation",
+        "displayM": 16.3,
+        "label": "Sporting Clube de Braga – Futebol, SAD, 1 Jul 2025 to 30 Jun 2026",
+        "period": "1 Jul 2025 to 30 Jun 2026",
+        "kind": "club",
+        "markers": "",
+        "href": "https://assets.scbraga.pt/RC-2025-26-SAD.pdf",
+        "linkLabel": "Filed accounts",
+        "currency": "EUR"
+      },
+      {
+        "metric": "squadBookValue",
+        "displayM": 62.8,
+        "label": "Sporting Clube de Braga – Futebol, SAD, 1 Jul 2025 to 30 Jun 2026",
+        "period": "1 Jul 2025 to 30 Jun 2026",
+        "kind": "club",
+        "markers": "",
+        "href": "https://assets.scbraga.pt/RC-2025-26-SAD.pdf",
+        "linkLabel": "Filed accounts",
+        "currency": "EUR"
+      }
+    ]
   },
   "scr": null,
   "wageTrend": [

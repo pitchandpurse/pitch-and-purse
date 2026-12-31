@@ -49,7 +49,43 @@
         "href": "https://www.laligaschedule.com/blog/la-liga-salary-caps-2026-27"
       }
     ],
-    "notes": "Audited 2025/26 cuentas anuales submitted to AGM on 10 Dec 2026: €162.91m revenue, €114.05m total staff costs (€93.90m sporting squad), €37.82m amortisation (up from €27.26m), €15.19m net loss. Converted from EUR to GBP at ECB 30 Dec 2026 rate (1 EUR = £0.83448). 2026/27 LaLiga LCPD ceiling (Sep 2026): €142.8m (Primera)."
+    "notes": "Audited 2025/26 cuentas anuales submitted to AGM on 10 Dec 2026: €162.91m revenue, €114.05m total staff costs (€93.90m sporting squad), €37.82m amortisation (up from €27.26m), €15.19m net loss. Converted from EUR to GBP at ECB 30 Dec 2026 rate (1 EUR = £0.83448). 2026/27 LaLiga LCPD ceiling (Sep 2026): €142.8m (Primera).",
+    "entity": "Marca: Real Betis 2025/26 cuentas anuales (10 Dec 2026)",
+    "period": "2025/26",
+    "entityLabel": "Marca: Real Betis 2025/26 cuentas anuales (10 Dec 2026), 2025/26",
+    "filingHref": "https://www.marca.com/futbol/betis/2026/12/10/betis-presentara-15-2-millones-perdidas-pese-elevar-facturacion-163-millones.html",
+    "figures": [
+      {
+        "metric": "staffCosts",
+        "displayM": 95.2,
+        "label": "Marca: Real Betis 2025/26 cuentas anuales (10 Dec 2026), 2025/26",
+        "period": "2025/26",
+        "kind": "club",
+        "markers": "",
+        "href": "https://www.marca.com/futbol/betis/2026/12/10/betis-presentara-15-2-millones-perdidas-pese-elevar-facturacion-163-millones.html",
+        "linkLabel": "Filed accounts"
+      },
+      {
+        "metric": "revenue",
+        "displayM": 135.9,
+        "label": "Marca: Real Betis 2025/26 cuentas anuales (10 Dec 2026), 2025/26",
+        "period": "2025/26",
+        "kind": "club",
+        "markers": "",
+        "href": "https://www.marca.com/futbol/betis/2026/12/10/betis-presentara-15-2-millones-perdidas-pese-elevar-facturacion-163-millones.html",
+        "linkLabel": "Filed accounts"
+      },
+      {
+        "metric": "amortisation",
+        "displayM": 31.6,
+        "label": "Marca: Real Betis 2025/26 cuentas anuales (10 Dec 2026), 2025/26",
+        "period": "2025/26",
+        "kind": "club",
+        "markers": "",
+        "href": "https://www.marca.com/futbol/betis/2026/12/10/betis-presentara-15-2-millones-perdidas-pese-elevar-facturacion-163-millones.html",
+        "linkLabel": "Filed accounts"
+      }
+    ]
   },
   "scr": {
     "pct": null,

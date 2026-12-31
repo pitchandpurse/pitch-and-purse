@@ -38,12 +38,48 @@
     "priorStaffCostsDisplayM": 132.4,
     "sources": [
       {
-        "label": "Companies House: Crystal Palace Full accounts made up to 30 June 2025",
-        "href": "https://find-and-update.company-information.service.gov.uk/company/07270793/filing-history/MzUzMjgzMjc0MGFkaXF6a2N4/document?format=pdf&download=0"
+        "label": "CPFC Limited accounts, YE 30 Jun 2025",
+        "href": "https://find-and-update.company-information.service.gov.uk/company/07270793/filing-history/MzUxMzkxNjM3NWFkaXF6a2N4/document?format=pdf&download=0"
       },
       {
         "label": "Salary Sport: Crystal Palace finances and accounts",
         "href": "https://salarysport.com/football/premier-league/crystal-palace/finances/"
+      }
+    ],
+    "entity": "CPFC Limited",
+    "period": "YE 30 Jun 2025",
+    "entityLabel": "CPFC Limited accounts, YE 30 Jun 2025",
+    "filingHref": "https://find-and-update.company-information.service.gov.uk/company/07270793/filing-history/MzUxMzkxNjM3NWFkaXF6a2N4/document?format=pdf&download=0",
+    "figures": [
+      {
+        "metric": "staffCosts",
+        "displayM": 145.5,
+        "label": "CPFC Limited accounts, YE 30 Jun 2025",
+        "period": "YE 30 Jun 2025",
+        "kind": "club",
+        "markers": "",
+        "href": "https://find-and-update.company-information.service.gov.uk/company/07270793/filing-history/MzUxMzkxNjM3NWFkaXF6a2N4/document?format=pdf&download=0",
+        "linkLabel": "Filed accounts"
+      },
+      {
+        "metric": "revenue",
+        "displayM": 195.3,
+        "label": "CPFC Limited accounts, YE 30 Jun 2025",
+        "period": "YE 30 Jun 2025",
+        "kind": "club",
+        "markers": "",
+        "href": "https://find-and-update.company-information.service.gov.uk/company/07270793/filing-history/MzUxMzkxNjM3NWFkaXF6a2N4/document?format=pdf&download=0",
+        "linkLabel": "Filed accounts"
+      },
+      {
+        "metric": "amortisation",
+        "displayM": 54,
+        "label": "CPFC Limited accounts, YE 30 Jun 2025",
+        "period": "YE 30 Jun 2025",
+        "kind": "club",
+        "markers": "",
+        "href": "https://find-and-update.company-information.service.gov.uk/company/07270793/filing-history/MzUxMzkxNjM3NWFkaXF6a2N4/document?format=pdf&download=0",
+        "linkLabel": "Filed accounts"
       }
     ]
   },

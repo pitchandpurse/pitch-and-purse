@@ -33,8 +33,8 @@
     "priorStaffCostsDisplayM": 145.6,
     "sources": [
       {
-        "label": "Companies House: Brighton Full accounts made up to 30 June 2025",
-        "href": "https://find-and-update.company-information.service.gov.uk/company/00081077/filing-history/MzU1ODMxOTAzNWFkaXF6a2N4/document?format=pdf&download=0"
+        "label": "The Brighton and Hove Albion Football Club, Limited accounts, YE 30 Jun 2025",
+        "href": "https://find-and-update.company-information.service.gov.uk/company/00081077/filing-history/MzUxMTQ4Nzk1NmFkaXF6a2N4/document?format=pdf&download=0"
       },
       {
         "label": "Salary Sport: Brighton finances and accounts",
@@ -43,6 +43,32 @@
       {
         "label": "Dragon Football: Brighton finances 2024/25",
         "href": "https://dragonfootball.co.uk/football-finance/club/brighton-hove-albion/"
+      }
+    ],
+    "entity": "The Brighton and Hove Albion Football Club, Limited",
+    "period": "YE 30 Jun 2025",
+    "entityLabel": "The Brighton and Hove Albion Football Club, Limited accounts, YE 30 Jun 2025",
+    "filingHref": "https://find-and-update.company-information.service.gov.uk/company/00081077/filing-history/MzUxMTQ4Nzk1NmFkaXF6a2N4/document?format=pdf&download=0",
+    "figures": [
+      {
+        "metric": "staffCosts",
+        "displayM": 159,
+        "label": "The Brighton and Hove Albion Football Club, Limited accounts, YE 30 Jun 2025",
+        "period": "YE 30 Jun 2025",
+        "kind": "club",
+        "markers": "",
+        "href": "https://find-and-update.company-information.service.gov.uk/company/00081077/filing-history/MzUxMTQ4Nzk1NmFkaXF6a2N4/document?format=pdf&download=0",
+        "linkLabel": "Filed accounts"
+      },
+      {
+        "metric": "revenue",
+        "displayM": 221,
+        "label": "The Brighton and Hove Albion Football Club, Limited accounts, YE 30 Jun 2025",
+        "period": "YE 30 Jun 2025",
+        "kind": "club",
+        "markers": "",
+        "href": "https://find-and-update.company-information.service.gov.uk/company/00081077/filing-history/MzUxMTQ4Nzk1NmFkaXF6a2N4/document?format=pdf&download=0",
+        "linkLabel": "Filed accounts"
       }
     ]
   },

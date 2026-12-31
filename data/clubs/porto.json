@@ -41,7 +41,55 @@
         "href": "https://filings.xbrl.org/549300H3W4IIDNIV6I38/2026-06-30/ESEF/PT/0/549300H3W4IIDNIV6I38-2026-06-30/reports/549300H3W4IIDNIV6I38-2026-06-30.xhtml"
       }
     ],
-    "notes": "Filed consolidated accounts: operating income excluding player trading €150.3m; staff costs €102.6m; amortisation and impairment of player registrations €47.5m; squad book value €118.9m. Shown in euro as filed."
+    "notes": "Filed consolidated accounts: operating income excluding player trading €150.3m; staff costs €102.6m; amortisation and impairment of player registrations €47.5m; squad book value €118.9m. Shown in euro as filed.",
+    "entityLabel": "Futebol Clube do Porto – Futebol, SAD (consolidated), 1 Jul 2025 to 30 Jun 2026",
+    "filingHref": "https://filings.xbrl.org/549300H3W4IIDNIV6I38/2026-06-30/ESEF/PT/0/549300H3W4IIDNIV6I38-2026-06-30/reports/549300H3W4IIDNIV6I38-2026-06-30.xhtml",
+    "figures": [
+      {
+        "metric": "staffCosts",
+        "displayM": 102.6,
+        "label": "Futebol Clube do Porto – Futebol, SAD (consolidated), 1 Jul 2025 to 30 Jun 2026",
+        "period": "1 Jul 2025 to 30 Jun 2026",
+        "kind": "club",
+        "markers": "",
+        "href": "https://filings.xbrl.org/549300H3W4IIDNIV6I38/2026-06-30/ESEF/PT/0/549300H3W4IIDNIV6I38-2026-06-30/reports/549300H3W4IIDNIV6I38-2026-06-30.xhtml",
+        "linkLabel": "Filed accounts",
+        "currency": "EUR"
+      },
+      {
+        "metric": "revenue",
+        "displayM": 150.3,
+        "label": "Futebol Clube do Porto – Futebol, SAD (consolidated), 1 Jul 2025 to 30 Jun 2026",
+        "period": "1 Jul 2025 to 30 Jun 2026",
+        "kind": "club",
+        "markers": "",
+        "href": "https://filings.xbrl.org/549300H3W4IIDNIV6I38/2026-06-30/ESEF/PT/0/549300H3W4IIDNIV6I38-2026-06-30/reports/549300H3W4IIDNIV6I38-2026-06-30.xhtml",
+        "linkLabel": "Filed accounts",
+        "currency": "EUR"
+      },
+      {
+        "metric": "amortisation",
+        "displayM": 47.5,
+        "label": "Futebol Clube do Porto – Futebol, SAD (consolidated), 1 Jul 2025 to 30 Jun 2026",
+        "period": "1 Jul 2025 to 30 Jun 2026",
+        "kind": "club",
+        "markers": "",
+        "href": "https://filings.xbrl.org/549300H3W4IIDNIV6I38/2026-06-30/ESEF/PT/0/549300H3W4IIDNIV6I38-2026-06-30/reports/549300H3W4IIDNIV6I38-2026-06-30.xhtml",
+        "linkLabel": "Filed accounts",
+        "currency": "EUR"
+      },
+      {
+        "metric": "squadBookValue",
+        "displayM": 118.9,
+        "label": "Futebol Clube do Porto – Futebol, SAD (consolidated), 1 Jul 2025 to 30 Jun 2026",
+        "period": "1 Jul 2025 to 30 Jun 2026",
+        "kind": "club",
+        "markers": "",
+        "href": "https://filings.xbrl.org/549300H3W4IIDNIV6I38/2026-06-30/ESEF/PT/0/549300H3W4IIDNIV6I38-2026-06-30/reports/549300H3W4IIDNIV6I38-2026-06-30.xhtml",
+        "linkLabel": "Filed accounts",
+        "currency": "EUR"
+      }
+    ]
   },
   "scr": null,
   "wageTrend": [

@@ -42,7 +42,43 @@
         "href": "https://www.calcioefinanza.it/2026/12/07/como-bilancio-2026-ricavi-costo-perdita/"
       }
     ],
-    "note": "Filed bilancio to 30 Jun 2026: revenue €86.3m (prior €55.4m), staff costs €130.8m (prior €85.7m), amortisation & write-downs €68.5m, net loss €174m. Converted at 1 EUR = £0.8345. Calcio e Finanza 2026/27 estimated gross player wage bill: €62.45m."
+    "note": "Filed bilancio to 30 Jun 2026: revenue €86.3m (prior €55.4m), staff costs €130.8m (prior €85.7m), amortisation & write-downs €68.5m, net loss €174m. Converted at 1 EUR = £0.8345. Calcio e Finanza 2026/27 estimated gross player wage bill: €62.45m.",
+    "entity": "CalcioComo: Como 2025/26 accounts breakdown",
+    "period": "2025/26",
+    "entityLabel": "CalcioComo: Como 2025/26 accounts breakdown, 2025/26",
+    "filingHref": "https://www.calciocomo.it/como-bilancio-in-rosso-di-174-milioni-gli-hartono-hanno-investito-5509-milioni-dal-2019/",
+    "figures": [
+      {
+        "metric": "staffCosts",
+        "displayM": 109.2,
+        "label": "CalcioComo: Como 2025/26 accounts breakdown, 2025/26",
+        "period": "2025/26",
+        "kind": "club",
+        "markers": "",
+        "href": "https://www.calciocomo.it/como-bilancio-in-rosso-di-174-milioni-gli-hartono-hanno-investito-5509-milioni-dal-2019/",
+        "linkLabel": "Filed accounts"
+      },
+      {
+        "metric": "revenue",
+        "displayM": 72,
+        "label": "CalcioComo: Como 2025/26 accounts breakdown, 2025/26",
+        "period": "2025/26",
+        "kind": "club",
+        "markers": "",
+        "href": "https://www.calciocomo.it/como-bilancio-in-rosso-di-174-milioni-gli-hartono-hanno-investito-5509-milioni-dal-2019/",
+        "linkLabel": "Filed accounts"
+      },
+      {
+        "metric": "amortisation",
+        "displayM": 57.2,
+        "label": "CalcioComo: Como 2025/26 accounts breakdown, 2025/26",
+        "period": "2025/26",
+        "kind": "club",
+        "markers": "",
+        "href": "https://www.calciocomo.it/como-bilancio-in-rosso-di-174-milioni-gli-hartono-hanno-investito-5509-milioni-dal-2019/",
+        "linkLabel": "Filed accounts"
+      }
+    ]
   },
   "scr": {
     "pct": null,

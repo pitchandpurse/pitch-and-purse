@@ -45,7 +45,33 @@
         "href": "https://www.laligaschedule.com/blog/la-liga-salary-caps-2026-27"
       }
     ],
-    "notes": "Original 2024/25 filed accounts in EUR: revenue €126.5m, staff costs €97.6m. Converted to GBP at ECB 30 Dec 2026 rate (1 EUR = £0.83448). 2026/27 LaLiga LCPD ceiling (Sep 2026): €137.1m (Primera)."
+    "notes": "Original 2024/25 filed accounts in EUR: revenue €126.5m, staff costs €97.6m. Converted to GBP at ECB 30 Dec 2026 rate (1 EUR = £0.83448). 2026/27 LaLiga LCPD ceiling (Sep 2026): €137.1m (Primera).",
+    "entity": "Salary Sport: Real Sociedad finances and accounts (2024/25 filed accounts)",
+    "period": "2024/25",
+    "entityLabel": "Salary Sport: Real Sociedad finances and accounts (2024/25 filed accounts), 2024/25",
+    "filingHref": "https://salarysport.com/football/la-liga/real-sociedad/finances/",
+    "figures": [
+      {
+        "metric": "staffCosts",
+        "displayM": 81.4,
+        "label": "Salary Sport: Real Sociedad finances and accounts (2024/25 filed accounts), 2024/25",
+        "period": "2024/25",
+        "kind": "club",
+        "markers": "",
+        "href": "https://salarysport.com/football/la-liga/real-sociedad/finances/",
+        "linkLabel": "Filed accounts"
+      },
+      {
+        "metric": "revenue",
+        "displayM": 105.6,
+        "label": "Salary Sport: Real Sociedad finances and accounts (2024/25 filed accounts), 2024/25",
+        "period": "2024/25",
+        "kind": "club",
+        "markers": "",
+        "href": "https://salarysport.com/football/la-liga/real-sociedad/finances/",
+        "linkLabel": "Filed accounts"
+      }
+    ]
   },
   "scr": {
     "pct": null,

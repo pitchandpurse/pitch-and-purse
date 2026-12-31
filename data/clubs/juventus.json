@@ -42,7 +42,43 @@
         "href": "https://www.tuttomercatoweb.com/serie-a/juventus-l-analisi-dei-costi-stipendi-scesi-a-220-3-milioni-di-euro-valore-rosa-a-323-5-milioni-2157636"
       }
     ],
-    "note": "Listed-club consolidated bilancio to 30 Jun 2026: total revenue €474.7m (prior €529.6m; operating €416.9m), playing staff costs €209.8m (down €10.5m from €220.3m in 2024/25), net amortisation & provisions €150.5m, consolidated net loss €66.0m. Converted at 1 EUR = £0.8345. Calcio e Finanza 2026/27 estimated gross player wage bill: €145.52m."
+    "note": "Listed-club consolidated bilancio to 30 Jun 2026: total revenue €474.7m (prior €529.6m; operating €416.9m), playing staff costs €209.8m (down €10.5m from €220.3m in 2024/25), net amortisation & provisions €150.5m, consolidated net loss €66.0m. Converted at 1 EUR = £0.8345. Calcio e Finanza 2026/27 estimated gross player wage bill: €145.52m.",
+    "entity": "Calcio e Finanza: Juventus consolidated accounts to 30 June 2026 (listed on Borsa Italiana)",
+    "period": "2025/26",
+    "entityLabel": "Calcio e Finanza: Juventus consolidated accounts to 30 June 2026 (listed on Borsa Italiana), 2025/26",
+    "filingHref": "https://www.calcioefinanza.it/2026/09/29/juventus-bilancio-2026-risultato-netto/",
+    "figures": [
+      {
+        "metric": "staffCosts",
+        "displayM": 175.1,
+        "label": "Calcio e Finanza: Juventus consolidated accounts to 30 June 2026 (listed on Borsa Italiana), 2025/26",
+        "period": "2025/26",
+        "kind": "club",
+        "markers": "",
+        "href": "https://www.calcioefinanza.it/2026/09/29/juventus-bilancio-2026-risultato-netto/",
+        "linkLabel": "Filed accounts"
+      },
+      {
+        "metric": "revenue",
+        "displayM": 396.1,
+        "label": "Calcio e Finanza: Juventus consolidated accounts to 30 June 2026 (listed on Borsa Italiana), 2025/26",
+        "period": "2025/26",
+        "kind": "club",
+        "markers": "",
+        "href": "https://www.calcioefinanza.it/2026/09/29/juventus-bilancio-2026-risultato-netto/",
+        "linkLabel": "Filed accounts"
+      },
+      {
+        "metric": "amortisation",
+        "displayM": 125.6,
+        "label": "Calcio e Finanza: Juventus consolidated accounts to 30 June 2026 (listed on Borsa Italiana), 2025/26",
+        "period": "2025/26",
+        "kind": "club",
+        "markers": "",
+        "href": "https://www.calcioefinanza.it/2026/09/29/juventus-bilancio-2026-risultato-netto/",
+        "linkLabel": "Filed accounts"
+      }
+    ]
   },
   "scr": {
     "pct": null,

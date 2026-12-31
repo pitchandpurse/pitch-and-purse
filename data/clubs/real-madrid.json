@@ -49,7 +49,33 @@
         "href": "https://footycap.com/blog/barcelona-real-madrid-salary-cap-la-liga-2026-27/"
       }
     ],
-    "notes": "Official 2025/26 cuentas anuales: €1,221m operating revenue (+3.1%), 46% staff-to-revenue ratio (~€561.7m), €618m total sporting squad cost (staff + amortisation, 50.6% of revenue), €287.4m EBITDA, €26m net profit. Exact 2024/25 audited staff costs were €505.7m on €1,159.1m revenue. Converted from EUR to GBP at ECB 30 Dec 2026 rate (1 EUR = £0.83448). 2026/27 LaLiga LCPD ceiling (Sep 2026): €832.78m (Primera)."
+    "notes": "Official 2025/26 cuentas anuales: €1,221m operating revenue (+3.1%), 46% staff-to-revenue ratio (~€561.7m), €618m total sporting squad cost (staff + amortisation, 50.6% of revenue), €287.4m EBITDA, €26m net profit. Exact 2024/25 audited staff costs were €505.7m on €1,159.1m revenue. Converted from EUR to GBP at ECB 30 Dec 2026 rate (1 EUR = £0.83448). 2026/27 LaLiga LCPD ceiling (Sep 2026): €832.78m (Primera).",
+    "entity": "Real Madrid CF: 2025/26 Annual Accounts release (28 Jul 2026)",
+    "period": "2025/26",
+    "entityLabel": "Real Madrid CF: 2025/26 Annual Accounts release (28 Jul 2026), 2025/26",
+    "filingHref": "https://www.realmadrid.com/es-ES/noticias/club/actualidad/el-real-madrid-cierra-la-temporada-2025-2026-con-los-mayores-ingresos-y-el-mayor-ebitda-de-su-historia-28-07-2026",
+    "figures": [
+      {
+        "metric": "staffCosts",
+        "displayM": 468.7,
+        "label": "Real Madrid CF: 2025/26 Annual Accounts release (28 Jul 2026), 2025/26",
+        "period": "2025/26",
+        "kind": "club",
+        "markers": "",
+        "href": "https://www.realmadrid.com/es-ES/noticias/club/actualidad/el-real-madrid-cierra-la-temporada-2025-2026-con-los-mayores-ingresos-y-el-mayor-ebitda-de-su-historia-28-07-2026",
+        "linkLabel": "Filed accounts"
+      },
+      {
+        "metric": "revenue",
+        "displayM": 1018.9,
+        "label": "Real Madrid CF: 2025/26 Annual Accounts release (28 Jul 2026), 2025/26",
+        "period": "2025/26",
+        "kind": "club",
+        "markers": "",
+        "href": "https://www.realmadrid.com/es-ES/noticias/club/actualidad/el-real-madrid-cierra-la-temporada-2025-2026-con-los-mayores-ingresos-y-el-mayor-ebitda-de-su-historia-28-07-2026",
+        "linkLabel": "Filed accounts"
+      }
+    ]
   },
   "scr": {
     "pct": 50.6,
