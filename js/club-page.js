@@ -536,6 +536,19 @@ function windowDays() {
   return 'The January 2027 window dates have passed';
 }
 
+function moneyStripHeadroom(c) {
+  const scr = state.wage && state.wage.scr;
+  const cap = scr && scr.pct != null ? (scr.domesticCap != null ? scr.domesticCap : scr.uefaCap) : null;
+  if (scr && scr.pct != null && cap != null) {
+    const room = Math.round((cap - scr.pct) * 10) / 10;
+    const source = scr.href ? extLink(scr.href, scr.label || 'Source') : escapeHtml(scr.label || 'Source not stored');
+    const thirdParty = isOrangeLedger(scr) ? 'third-party estimate · ' : '';
+    return `<div class="tile"><div class="label">SCR headroom 2026/27</div><div class="value">${room} pts</div><div class="detail">${escapeHtml(String(cap))} − ${escapeHtml(String(scr.pct))} · ${thirdParty}${source}</div></div>`;
+  }
+  const premierLeague = /premier league/i.test(c.league || '');
+  return `<div class="tile"><div class="label">2025/26 PSR headroom (last season)</div><div class="value" style="font-size:18px">${escapeHtml(c.spend_range || '—')}</div><div class="detail">${premierLeague ? 'Superseded by SCR from 2026/27' : escapeHtml(DISPLAY_SEASON) + ' compliance row'}</div></div>`;
+}
+
 function moneyStrip() {
   const c = state.compliance;
   if (!c) {
@@ -544,7 +557,7 @@ function moneyStrip() {
   const statusCls = ['green','amber','red'].includes(c.status) ? c.status : '';
   const confidence = c.confidence || c.confidence_tier || 'Not stored';
   return `<div class="strip">
-    <div class="tile"><div class="label">Est. transfer headroom</div><div class="value" style="font-size:18px">${escapeHtml(c.spend_range || '—')}</div><div class="detail">${escapeHtml(DISPLAY_SEASON)} compliance row</div></div>
+    ${moneyStripHeadroom(c)}
     <div class="tile"><div class="label">Domestic limit used</div><div class="value">${c.domestic_limit_used == null ? '—' : '~' + c.domestic_limit_used + '%'}</div><div class="detail">${escapeHtml(c.compliance_framework || 'Domestic league rules')}. Premier League SCR cap is 85% from 2026/27.</div></div>
     <div class="tile"><div class="label">UEFA limit used</div><div class="value">${c.uefa_limit_used == null ? '—' : '~' + c.uefa_limit_used + '%'}</div><div class="detail">UEFA squad-cost cap: 70%</div></div>
     <div class="tile"><div class="label">Revenue</div><div class="value">${fmtRev(c.revenue)}</div><div class="detail">compliance_data, raw EUR</div></div>
