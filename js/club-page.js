@@ -318,7 +318,7 @@ function renderRumourCost() {
     live = '<p class="empty">No incoming rumours are stored for this club. The latest stored rumours on the site date from March 2026, so this board needs a fresh data pipeline.</p>';
   } else {
     live = incoming.map(r => `<div class="rumour">
-      <div class="r-dir in">Incoming</div>
+      <div class="r-dir in">Incoming</div>${itemTypeBadge(r)}
       <div style="font-weight:600">${escapeHtml(r.player)}</div>
       <div class="caption">${escapeHtml(r.detail || '')}</div>
       <div class="caption">Source: ${escapeHtml(r.source || 'Not stored')} · ${escapeHtml(r.status || 'open')}</div>
@@ -362,10 +362,15 @@ function renderRumourCost() {
   return live + worked;
 }
 
+function itemTypeBadge(r) {
+  const news = r && r.item_type === 'news';
+  return `<span class="item-type ${news ? 'news' : 'rumor'}">${news ? 'NEWS' : 'RUMOR'}</span>`;
+}
+
 function rumourRow(r) {
   return `<div class="rumour" style="display:grid;grid-template-columns:1fr auto;gap:10px;">
     <div>
-      <div class="r-dir ${r.direction==='in'?'in':'out'}">${r.direction==='in'?'Incoming':'Outgoing'}</div>
+      <div class="r-dir ${r.direction==='in'?'in':'out'}">${r.direction==='in'?'Incoming':'Outgoing'}</div>${itemTypeBadge(r)}
       <div style="font-weight:600">${escapeHtml(r.player)}</div>
       <div class="caption">${escapeHtml(r.detail || '')}</div>
       <div class="caption">Stage: ${escapeHtml(r.stage || 'not stored')} · ${sourceLink(r.source)}${r.created_at ? ' · ' + escapeHtml(String(r.created_at).slice(0,10)) : ''}</div>

@@ -183,6 +183,14 @@ body{background:var(--bg);color:var(--text);font-family:'DM Sans',sans-serif;min
         </select>
       </div>
       <div class="form-group">
+        <label class="form-label">Type</label>
+        <select class="form-select" id="r-item-type">
+          <option value="rumor" selected>RUMOR</option>
+          <option value="news">NEWS</option>
+        </select>
+        <span class="form-hint">NEWS = completed deals, official renewals or signings, and injuries. RUMOR = anything not completed.</span>
+      </div>
+      <div class="form-group">
         <label class="form-label">Expires At <span style="color:var(--subtext);font-weight:400;letter-spacing:0;text-transform:none;font-size:10px;">(optional)</span></label>
         <input class="form-input" type="datetime-local" id="r-expires"/>
         <span class="form-hint">Leave blank = never auto-expires</span>
@@ -489,7 +497,7 @@ async function loadRumours() {
         <td class="r-detail-cell" style="max-width:200px;font-size:11px;line-height:1.4;">${r.detail}</td>
         <td style="font-size:11px;">${r.source}</td>
         <td>${flames} ${r.heat_override ? '<span style="font-size:9px;color:var(--amber)">locked</span>' : '<span style="font-size:9px;color:var(--subtext)">auto</span>'}</td>
-        <td><span class="status-pip ${r.status}"></span>${r.status}</td>
+        <td><span class="status-pip ${r.status}"></span>${r.status}<div style="font-size:10px;letter-spacing:1px;margin-top:4px;">${r.item_type === 'news' ? 'NEWS' : 'RUMOR'}</div></td>
         <td style="font-family:'DM Mono',monospace;font-size:11px;white-space:nowrap;">${daysAgo(r.created_at)}</td>
         <td>
           <div class="actions-cell">
@@ -515,6 +523,7 @@ async function addRumour() {
     sources_count: parseInt(document.getElementById('r-sources-count').value) || 1,
     heat_override: document.getElementById('r-heat').value || null,
     status:        document.getElementById('r-status').value,
+    item_type:     document.getElementById('r-item-type').value === 'news' ? 'news' : 'rumor',
     expires_at:    document.getElementById('r-expires').value || null
   };
   if (!payload.player || !payload.detail || !payload.source) {
@@ -529,6 +538,7 @@ async function addRumour() {
     document.getElementById('r-sources-count').value = '1';
     document.getElementById('r-heat').value = '';
     document.getElementById('r-status').value = 'active';
+    document.getElementById('r-item-type').value = 'rumor';
     loadRumours();
   } catch(e) {
     toast('Error: ' + e.message, 'error');
@@ -567,6 +577,13 @@ async function editRumour(id) {
           </select>
         </div>
         <div>
+          <div class="form-label" style="margin-bottom:4px;">Type</div>
+          <select class="form-select" id="edit-item-type-${id}" style="font-size:12px;">
+            <option value="rumor" ${r.item_type!=='news'?'selected':''}>RUMOR</option>
+            <option value="news" ${r.item_type==='news'?'selected':''}>NEWS</option>
+          </select>
+        </div>
+        <div>
           <div class="form-label" style="margin-bottom:4px;">Heat Override</div>
           <select class="form-select" id="edit-heat-${id}" style="font-size:12px;">
             <option value="" ${!r.heat_override?'selected':''}>Auto (age-decay)</option>
@@ -595,6 +612,7 @@ async function saveRumourEdit(id) {
   try {
     await sbWrite('PATCH', 'rumours', {
       status:        document.getElementById(`edit-status-${id}`).value,
+      item_type:     document.getElementById(`edit-item-type-${id}`).value === 'news' ? 'news' : 'rumor',
       heat_override: document.getElementById(`edit-heat-${id}`).value || null,
       sources_count: parseInt(document.getElementById(`edit-src-${id}`).value) || 1,
       detail:        document.getElementById(`edit-detail-${id}`).value.trim()

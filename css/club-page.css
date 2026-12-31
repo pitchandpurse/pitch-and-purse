@@ -61,6 +61,9 @@ tr.player-row.open{background:var(--surface2);}
 .r-dir{display:inline-flex;font-size:9px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;padding:2px 7px;border-radius:3px;margin-bottom:5px;}
 .r-dir.in{background:rgba(0,230,118,.1);color:var(--green);}
 .r-dir.out{background:rgba(255,61,87,.1);color:var(--red);}
+.item-type{display:inline-flex;align-items:center;font-size:9px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;padding:2px 7px;border-radius:3px;margin-bottom:5px;margin-left:6px;}
+.item-type.news{background:rgba(68,138,255,.12);color:var(--blue);}
+.item-type.rumor{background:rgba(255,171,0,.1);color:var(--amber);}
 .cols{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
 .method{font-size:12px;color:var(--subtext2);line-height:1.6;}
 .method li{margin:0 0 8px 18px;}
