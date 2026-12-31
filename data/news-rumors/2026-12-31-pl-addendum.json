@@ -1,0 +1,328 @@
+{
+  "approved_on": "2026-12-31",
+  "queued_on": "2026-12-31",
+  "publish_status": "approved: publish with the 29 once Supabase is connected",
+  "approved_by": "Hamilton Bolduc (card answer in Chief of Staff chat, 10:39 AM: Yes, publish them too)",
+  "items": [
+    {
+      "id": "2026-12-31-pl-01",
+      "type": "news",
+      "label": "NEWS",
+      "player": "JJ Gabriel",
+      "from_club": "Manchester United",
+      "to_club": "Real Madrid",
+      "clubs": [
+        "Manchester United",
+        "Real Madrid"
+      ],
+      "summary": "Man Utd confirmed his move to Real Madrid, subject to international clearance and registration; United secured a sell-on clause on top of £300k compensation.",
+      "sources": [
+        "https://x.com/ManUtd/status/2138683519643918410",
+        "https://x.com/FabrizioRomano/status/2138683966789955906",
+        "https://x.com/JacobsBen/status/2138678354949669085",
+        "https://x.com/ChrisWheelerDM/status/2138683359198925249"
+      ],
+      "date": "2026-12-31"
+    },
+    {
+      "id": "2026-12-31-pl-02",
+      "type": "news",
+      "label": "NEWS",
+      "player": "Max Dowman",
+      "from_club": null,
+      "to_club": null,
+      "clubs": [
+        "Arsenal"
+      ],
+      "summary": "Signed his first professional contract, to June 2029 with an option to 2031.",
+      "sources": [
+        "https://x.com/Arsenal/status/2138606140082512079",
+        "https://x.com/FabrizioRomano/status/2138607123479351421"
+      ],
+      "date": "2026-12-31"
+    },
+    {
+      "id": "2026-12-31-pl-03",
+      "type": "news",
+      "label": "NEWS",
+      "player": "Daniel Farke",
+      "from_club": null,
+      "to_club": null,
+      "clubs": [
+        "Leeds United"
+      ],
+      "summary": "Signed a new contract as Leeds manager through 2029.",
+      "sources": [
+        "https://x.com/LUFC/status/2138636302245580896",
+        "https://x.com/SkySportsNews/status/2138636543015485940"
+      ],
+      "date": "2026-12-31"
+    },
+    {
+      "id": "2026-12-31-pl-04",
+      "type": "news",
+      "label": "NEWS",
+      "player": "Jacob Knightbridge",
+      "from_club": null,
+      "to_club": null,
+      "clubs": [
+        "Tottenham"
+      ],
+      "summary": "Signed a new Tottenham contract.",
+      "sources": [
+        "https://x.com/SpursOfficial/status/2138643938210730267"
+      ],
+      "date": "2026-12-31"
+    },
+    {
+      "id": "2026-12-31-pl-05",
+      "type": "news",
+      "label": "NEWS",
+      "player": "Josh Stephenson",
+      "from_club": "Brentford",
+      "to_club": "Crewe Alexandra",
+      "clubs": [
+        "Brentford"
+      ],
+      "summary": "Joins Crewe on loan for the rest of the season.",
+      "sources": [
+        "https://x.com/BrentfordFC/status/2138637627624710412"
+      ],
+      "date": "2026-12-31"
+    },
+    {
+      "id": "2026-12-31-pl-06",
+      "type": "rumor",
+      "label": "RUMOR",
+      "player": "Jesse Derry",
+      "from_club": "Sporting CP",
+      "to_club": "Chelsea",
+      "clubs": [
+        "Chelsea"
+      ],
+      "summary": "Sporting loan reported as being cancelled; returning to Chelsea. Reported, not yet official.",
+      "sources": [
+        "https://x.com/FabrizioRomano/status/2138345870265634918",
+        "https://x.com/JacobsBen/status/2138350150137303138"
+      ],
+      "date": "2026-12-31"
+    },
+    {
+      "id": "2026-12-31-pl-07",
+      "type": "rumor",
+      "label": "RUMOR",
+      "player": "Lamine Camara",
+      "from_club": "Monaco",
+      "to_club": "Liverpool",
+      "clubs": [
+        "Monaco",
+        "Liverpool"
+      ],
+      "summary": "Liverpool in talks with Monaco and his agents; January or summer timing undecided. TEAMtalk says personal terms broadly agreed.",
+      "sources": [
+        "https://x.com/TEAMtalk/status/2138571399144845600",
+        "https://x.com/KopFever/status/2138570344005071149"
+      ],
+      "date": "2026-12-31"
+    },
+    {
+      "id": "2026-12-31-pl-08",
+      "type": "rumor",
+      "label": "RUMOR",
+      "player": "Alex Scott",
+      "from_club": "Bournemouth",
+      "to_club": "Arsenal",
+      "clubs": [
+        "Bournemouth",
+        "Arsenal",
+        "Chelsea",
+        "Liverpool"
+      ],
+      "summary": "Arsenal emerging as a serious contender; Bournemouth plan to keep him this winter unless a significant offer arrives. Chelsea rate him for 2027.",
+      "sources": [
+        "https://x.com/JacobsBen/status/2138596227004727689"
+      ],
+      "date": "2026-12-31"
+    },
+    {
+      "id": "2026-12-31-pl-09",
+      "type": "rumor",
+      "label": "RUMOR",
+      "player": "Rio Ngumoha",
+      "from_club": "Liverpool",
+      "to_club": "Bayern Munich",
+      "clubs": [
+        "Liverpool",
+        "Bayern Munich"
+      ],
+      "summary": "Disputed: Plettenberg says Bayern and Liverpool are in direct contact; Jacobs says there had been no contact as of Thursday afternoon and Liverpool wouldn't welcome a January approach.",
+      "sources": [
+        "https://x.com/Plettigoal/status/2138660253344620633",
+        "https://x.com/JacobsBen/status/2138664137140158971"
+      ],
+      "date": "2026-12-31"
+    },
+    {
+      "id": "2026-12-31-pl-10",
+      "type": "rumor",
+      "label": "RUMOR",
+      "player": "Julio Enciso",
+      "from_club": "Ipswich Town",
+      "to_club": "Fenerbahçe",
+      "clubs": [],
+      "summary": "Fenerbahçe reported to have made an official offer; Ipswich haven't responded publicly.",
+      "sources": [
+        "https://x.com/yagosabuncuoglu/status/2138310332305252364"
+      ],
+      "date": "2026-12-31"
+    },
+    {
+      "id": "2026-12-31-pl-11",
+      "type": "rumor",
+      "label": "RUMOR",
+      "player": "Lamare Bogarde",
+      "from_club": "Aston Villa",
+      "to_club": null,
+      "clubs": [
+        "Aston Villa"
+      ],
+      "summary": "Villa approved a loan move to a club in France, the Netherlands or Spain; destination not yet picked.",
+      "sources": [
+        "https://x.com/FabrizioRomano/status/2138325348500783392"
+      ],
+      "date": "2026-12-31"
+    },
+    {
+      "id": "2026-12-31-pl-12",
+      "type": "rumor",
+      "label": "RUMOR",
+      "player": "Max Aarons",
+      "from_club": "Bournemouth",
+      "to_club": null,
+      "clubs": [
+        "Bournemouth"
+      ],
+      "summary": "Several Championship clubs including West Brom interested; Bournemouth open to him leaving.",
+      "sources": [
+        "https://x.com/JacobsBen/status/2138643845374222447"
+      ],
+      "date": "2026-12-31"
+    },
+    {
+      "id": "2026-12-31-pl-13",
+      "type": "rumor",
+      "label": "RUMOR",
+      "player": "Levi Colwill",
+      "from_club": null,
+      "to_club": null,
+      "clubs": [
+        "Chelsea"
+      ],
+      "summary": "Talks on an improved Chelsea contract are on hold; deal runs to 2029 and Chelsea expected to trigger a one-year option. Other clubs watching.",
+      "sources": [
+        "https://x.com/SkySportsNews/status/2138625290901299538"
+      ],
+      "date": "2026-12-31"
+    },
+    {
+      "id": "2026-12-31-pl-14",
+      "type": "rumor",
+      "label": "RUMOR",
+      "player": "Danny Welbeck",
+      "from_club": null,
+      "to_club": null,
+      "clubs": [
+        "Chelsea"
+      ],
+      "summary": "Chelsea have no plans to sell him in January; both sides expect him to stay.",
+      "sources": [
+        "https://x.com/Matt_Law_DT/status/2138621429692457144"
+      ],
+      "date": "2026-12-31"
+    },
+    {
+      "id": "2026-12-31-pl-15",
+      "type": "rumor",
+      "label": "RUMOR",
+      "player": "Marcus Rashford",
+      "from_club": null,
+      "to_club": null,
+      "clubs": [
+        "Manchester United",
+        "Bayern Munich"
+      ],
+      "summary": "Pochettino says United see Rashford as their player; nothing agreed with Bayern.",
+      "sources": [
+        "https://x.com/FabrizioRomano/status/2138400753874092059",
+        "https://x.com/sistoney67/status/2138400551243051369",
+        "https://x.com/sistoney67/status/2138550365767282982"
+      ],
+      "date": "2026-12-31"
+    },
+    {
+      "id": "2026-12-31-pl-16",
+      "type": "rumor",
+      "label": "RUMOR",
+      "player": "Giovanni Leoni",
+      "from_club": null,
+      "to_club": null,
+      "clubs": [
+        "Liverpool"
+      ],
+      "summary": "January loan ruled out.",
+      "sources": [
+        "https://x.com/FabrizioRomano/status/2138409794029400378"
+      ],
+      "date": "2026-12-31"
+    },
+    {
+      "id": "2026-12-31-pl-17",
+      "type": "rumor",
+      "label": "RUMOR",
+      "player": "Jeremie Frimpong",
+      "from_club": null,
+      "to_club": null,
+      "clubs": [
+        "Liverpool"
+      ],
+      "summary": "Plans to stay in January despite interest from several top clubs.",
+      "sources": [
+        "https://x.com/Plettigoal/status/2138357812573163528"
+      ],
+      "date": "2026-12-31"
+    },
+    {
+      "id": "2026-12-31-pl-18",
+      "type": "rumor",
+      "label": "RUMOR",
+      "player": "Everton sale process",
+      "from_club": null,
+      "to_club": null,
+      "clubs": [
+        "Everton"
+      ],
+      "summary": "The Friedkin Group aims to sell Everton by summer 2027; talks with a shortlist of buyers are next.",
+      "sources": [
+        "https://x.com/GiuliaBould/status/2138681613084938665",
+        "https://x.com/_pauljoyce/status/2138681600971784257"
+      ],
+      "date": "2026-12-31"
+    },
+    {
+      "id": "2026-12-31-pl-19",
+      "type": "rumor",
+      "label": "RUMOR",
+      "player": "Álvaro Arbeloa",
+      "from_club": null,
+      "to_club": null,
+      "clubs": [
+        "Fulham"
+      ],
+      "summary": "Expected to stay in charge for Saturday's trip to Forest after the 2-1 home loss to Arsenal.",
+      "sources": [
+        "https://x.com/SkySportsNews/status/2138612603450474651"
+      ],
+      "date": "2026-12-31"
+    }
+  ]
+}

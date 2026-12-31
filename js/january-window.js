@@ -5,11 +5,7 @@ function leagueSlug(league) {
 async function boot() {
   const host = document.getElementById('windowPage');
   const directory = await loadDirectory();
-  const [active, confirmed] = await Promise.all([
-    sbFetchSoft('rumours_with_heat', 'select=*&order=created_at.desc'),
-    sbFetchSoft('rumours', 'select=*&status=eq.confirmed&order=created_at.desc')
-  ]);
-  const rumours = filterCurrentRumours([...(active || []), ...(confirmed || [])], directory);
+  const rumours = (await loadMergedNewsRumors(directory)).rows || [];
   const seen = new Set();
   const unique = rumours.filter(r => {
     const id = r.id ?? `${r.club_name}-${r.player}-${r.created_at}`;

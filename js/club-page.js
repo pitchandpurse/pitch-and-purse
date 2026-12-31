@@ -1394,21 +1394,15 @@ function assembleWageFromSupabase(wageRowsDb, contractRows, billRows, scrRows, f
 }
 
 async function loadRumours(clubName) {
-  const active = await sbFetchSoft('rumours_with_heat', 'select=*&order=created_at.desc');
-  const confirmed = await sbFetchSoft('rumours', 'select=*&status=eq.confirmed&order=created_at.desc');
-  if (!active && !confirmed) {
+  const feed = await loadMergedNewsRumors(state.directory);
+  if (feed.failed) {
     state.rumoursFailed = true;
     state.rumours = [];
     return;
   }
-  const rows = [...(active || []), ...(confirmed || [])];
   const seen = new Set();
-  const wanted = slugify(clubName);
-  const wantedMapped = (state.directory && state.directory.aliases && state.directory.aliases[wanted]) || wanted;
-  state.rumours = filterCurrentRumours(rows, state.directory).filter(r => {
-    const raw = slugify(r.club_name);
-    const mapped = (state.directory && state.directory.aliases && state.directory.aliases[raw]) || raw;
-    if (r.club_name !== clubName && mapped !== wantedMapped && raw !== wanted) return false;
+  state.rumours = (feed.rows || []).filter(r => {
+    if (!rumourTouchesClub(r, clubName, state.directory)) return false;
     const id = r.id ?? `${r.player}-${r.created_at}`;
     if (seen.has(id)) return false;
     seen.add(id);

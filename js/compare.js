@@ -19,7 +19,7 @@ async function bootCompare() {
   document.getElementById('cmpC').innerHTML = '<option value="">None</option>' + opts;
   if (clubs[0]) document.getElementById('cmpA').value = clubs.find(c => c.slug === 'arsenal')?.slug || clubs[0].slug;
   if (clubs[1]) document.getElementById('cmpB').value = clubs.find(c => c.slug === 'paris-saint-germain')?.slug || clubs[1].slug;
-  const rumours = filterCurrentRumours(await sbFetchSoft('rumours_with_heat', 'select=*&order=created_at.desc') || [], directory);
+  const rumours = (await loadMergedNewsRumors(directory)).rows || [];
 
   async function render() {
     const slugs = ['cmpA', 'cmpB', 'cmpC'].map(id => document.getElementById(id).value).filter(Boolean);
@@ -28,7 +28,7 @@ async function bootCompare() {
       const data = await clubFinance(slug);
       const a = data && data.accounts;
       const scr = data && data.scr;
-      const related = rumours.filter(r => clubSlugFromName(r.club_name, directory) === slug).slice(0, 3);
+      const related = rumours.filter(r => rumourTouchesClub(r, listed.name, directory)).slice(0, 3);
       return `<article class="module">
         <div class="club-header">${crestHtml(listed.name, 40, slug)}<h2>${escapeHtml(listed.name)}</h2></div>
         ${tile('Wage bill', a && a.staffCostsDisplayM != null ? ((a.currency === 'EUR' ? '€' : '£') + a.staffCostsDisplayM + 'm') : 'not available', a && a.entityLabel || '')}

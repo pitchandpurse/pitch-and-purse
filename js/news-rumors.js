@@ -1,18 +1,7 @@
 async function loadAllRumours() {
-  const [active, confirmed] = await Promise.all([
-    sbFetchSoft('rumours_with_heat', 'select=*&order=created_at.desc'),
-    sbFetchSoft('rumours', 'select=*&status=eq.confirmed&order=created_at.desc')
-  ]);
-  if (!active && !confirmed) return { failed: true, rows: [] };
-  const seen = new Set();
-  const rows = [...(active || []), ...(confirmed || [])].filter(r => {
-    const id = r.id ?? `${r.club_name}-${r.player}-${r.created_at}`;
-    if (seen.has(id)) return false;
-    seen.add(id);
-    return true;
-  });
   const directory = await loadDirectory();
-  return { failed: false, rows: filterCurrentRumours(rows, directory) };
+  const feed = await loadMergedNewsRumors(directory);
+  return { failed: feed.failed, rows: feed.rows || [] };
 }
 
 function rumourFilters() {
@@ -25,6 +14,14 @@ function rumourFilters() {
   };
 }
 
+function itemLeagues(row, directory) {
+  if (Array.isArray(row.leagues) && row.leagues.length) return row.leagues;
+  return rumourClubNames(row).map(name => {
+    const hit = directoryClubByName(name, directory);
+    return hit && hit.league;
+  }).filter(Boolean);
+}
+
 function renderNewsRumors(rows, directory) {
   const f = rumourFilters();
   const filtered = rows.filter(r => {
@@ -32,9 +29,10 @@ function renderNewsRumors(rows, directory) {
     const rel = reliabilityOf(r);
     if (f.kind === 'News' && kind !== 'news') return false;
     if (f.kind === 'Rumors' && kind !== 'rumor') return false;
-    if (f.club !== 'All' && r.club_name !== f.club) return false;
+    if (f.club !== 'All' && !rumourTouchesClub(r, f.club, directory)) return false;
+    if (f.league !== 'All' && !itemLeagues(r, directory).includes(f.league)) return false;
     if (f.rel !== 'All' && rel !== f.rel) return false;
-    if (f.q && !`${r.player || ''} ${r.detail || ''} ${r.club_name || ''}`.toLowerCase().includes(f.q)) return false;
+    if (f.q && !`${r.player || ''} ${r.detail || ''} ${r.club_name || ''} ${(r.clubs || []).join(' ')}`.toLowerCase().includes(f.q)) return false;
     return true;
   });
   const news = filtered.filter(r => itemKind(r) === 'news');
@@ -57,7 +55,7 @@ async function bootNewsRumors() {
     host.innerHTML = '<p class="empty">News and rumors could not be loaded.</p>';
     return;
   }
-  const clubs = Array.from(new Set(rows.map(r => r.club_name).filter(Boolean))).sort();
+  const clubs = Array.from(new Set(rows.flatMap(r => rumourClubNames(r)).filter(Boolean))).sort();
   const clubSelect = document.getElementById('clubFilter');
   clubSelect.innerHTML = '<option value="All">All clubs</option>' + clubs.map(c => `<option>${escapeHtml(c)}</option>`).join('');
   const q = new URLSearchParams(location.search).get('q');

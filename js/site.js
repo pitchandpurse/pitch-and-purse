@@ -34,9 +34,27 @@ async function sbFetchSoft(table, params) {
 function sourceLink(source) {
   const text = String(source || 'Source not listed');
   if (/^https?:\/\//i.test(text)) {
-    return `<a href="${escapeHtml(text)}" target="_blank" rel="noreferrer">${escapeHtml(text)}</a>`;
+    let label = text;
+    try {
+      const host = new URL(text).hostname.replace(/^www\./, '');
+      label = host === 'x.com' || host === 'twitter.com' ? 'Source on X' : host;
+    } catch (err) {}
+    return `<a href="${escapeHtml(text)}" target="_blank" rel="noreferrer">${escapeHtml(label)}</a>`;
   }
   return escapeHtml(text);
+}
+
+function sourceLinks(row) {
+  const urls = [];
+  const add = (value) => {
+    const text = String(value || '').trim();
+    if (text && !urls.includes(text)) urls.push(text);
+  };
+  if (Array.isArray(row && row.source_urls)) row.source_urls.forEach(add);
+  if (Array.isArray(row && row.sources) && row.sources.every(s => typeof s === 'string')) row.sources.forEach(add);
+  add(row && row.source);
+  if (!urls.length) return sourceLink('');
+  return urls.map(sourceLink).join(' · ');
 }
 
 function pitchMark(size) {
@@ -189,8 +207,37 @@ function isInScopeClub(name, directory) {
   return !(directory.outOfScope || []).some(c => c.slug === hit.slug);
 }
 
+function rumourClubNames(r) {
+  const names = [];
+  const add = (value) => {
+    String(value || '').split('/').map(part => part.trim()).filter(Boolean).forEach(part => {
+      if (!names.includes(part)) names.push(part);
+    });
+  };
+  add(r && r.club_name);
+  ((r && r.clubs) || []).forEach(add);
+  add(r && r.from_club);
+  add(r && r.to_club);
+  return names;
+}
+
+function rumourTouchesClub(r, clubName, directory) {
+  if (!r || !clubName) return false;
+  const wanted = slugify(clubName);
+  const wantedMapped = (directory && directory.aliases && directory.aliases[wanted]) || wanted;
+  return rumourClubNames(r).some(name => {
+    if (name === clubName) return true;
+    const raw = slugify(name);
+    const mapped = (directory && directory.aliases && directory.aliases[raw]) || raw;
+    return raw === wanted || mapped === wantedMapped;
+  });
+}
+
 function isCurrentRumour(r, directory, now = Date.now()) {
-  return isCurrentItem(r, now) && isInScopeClub(r && r.club_name, directory);
+  if (!isCurrentItem(r, now)) return false;
+  const names = rumourClubNames(r);
+  if (!names.length) return true;
+  return names.some(name => isInScopeClub(name, directory));
 }
 
 function filterCurrentRumours(rows, directory, now = Date.now()) {
@@ -208,6 +255,7 @@ function outOfScopeClub(slug, directory) {
 }
 
 function itemKind(r) {
+  if (r && r.feed_source === 'file') return r.item_type === 'news' ? 'news' : 'rumor';
   const stage = String((r && (r.stage || r.status || r.detail)) || '').toLowerCase();
   const detail = String((r && r.detail) || '').toLowerCase();
   const renewal = /renew|new contract|extends/.test(detail + ' ' + stage);
@@ -221,19 +269,33 @@ function itemKind(r) {
   return 'rumor';
 }
 
+function parseRq(value) {
+  const match = String(value || '').toUpperCase().match(/T\s*([1-4])\s*\/\s*(\d{1,2})/);
+  if (!match) return null;
+  return { tier: 'T' + match[1], score: Number(match[2]), label: 'T' + match[1] + '/' + match[2] };
+}
+
 function reliabilityOf(r) {
-  const score = r && (r.rq_score ?? r.rqScore);
+  const parsed = parseRq(r && (r.rq || r.rq_label));
+  const score = r && (r.rq_score ?? r.rqScore ?? (parsed && parsed.score));
   if (score != null && score !== '') {
     const n = Number(score);
     if (n >= 8) return 'high';
     if (n >= 5) return 'medium';
     return 'low';
   }
-  const tier = String((r && (r.rq_tier || r.rqTier)) || '').toUpperCase();
+  const tier = String((r && (r.rq_tier || r.rqTier || (parsed && parsed.tier))) || '').toUpperCase();
   if (tier === 'T1') return 'high';
   if (tier === 'T2') return 'medium';
   if (tier === 'T3' || tier === 'T4') return 'low';
   return 'pending';
+}
+
+function reliabilityTierLabel(r) {
+  const parsed = parseRq(r && (r.rq || r.rq_label));
+  if (parsed) return parsed.label;
+  if (r && r.rq_tier && r.rq_score != null && r.rq_score !== '') return `${r.rq_tier}/${r.rq_score}`;
+  return '';
 }
 
 function reliabilityLabel(rel) {
@@ -248,9 +310,10 @@ function rumourBadge(r) {
   const rel = reliabilityOf(r);
   const denied = r && r.status === 'denied';
   const stage = r && r.stage;
+  const tier = reliabilityTierLabel(r);
   return `<div class="rq-badge">
     <span class="item-type ${kind}">${kind === 'news' ? 'NEWS' : 'RUMOR'}</span>
-    ${kind === 'rumor' ? `<span class="rel-badge rel-${rel}">${reliabilityLabel(rel)}</span>` : `<span class="pill ${r && r.status === 'confirmed' ? 'news' : ''}">${r && r.status === 'confirmed' ? 'Official' : 'Reported'}</span>`}
+    ${kind === 'rumor' ? `<span class="rel-badge rel-${rel}">${reliabilityLabel(rel)}${tier ? ' · ' + escapeHtml(tier) : ''}</span>` : `<span class="pill ${r && r.status === 'confirmed' ? 'news' : ''}">${r && r.status === 'confirmed' ? 'Official' : 'Reported'}</span>`}
     ${denied ? '<span class="denied-flag">Denied</span>' : ''}
     ${stage ? `<span class="rq-meta">${escapeHtml(stage)}</span>` : ''}
   </div>`;
@@ -262,17 +325,137 @@ function itemCard(r, directory) {
   const slug = clubSlugFromName(r.club_name, directory);
   const listed = ((directory && directory.clubs) || []).find(c => c.slug === slug);
   const coming = listed && listed.page === 'placeholder' ? ' · Team page coming' : '';
+  const tier = reliabilityTierLabel(r);
+  const clubBit = r.club_name
+    ? `${crestHtml(r.club_name, 24, slug)} <a href="/clubs/${escapeHtml(slug)}">${escapeHtml(r.club_name)}${coming}</a>`
+    : '';
   return `<article class="item-card ${kind} rel-${rel}">
     <div class="item-meta">
       <span class="item-type ${kind}">${kind === 'news' ? 'NEWS' : 'RUMOR'}</span>
-      ${kind === 'rumor' ? `<span class="rel-badge rel-${rel}">${reliabilityLabel(rel)}</span>` : ''}
+      ${kind === 'rumor' ? `<span class="rel-badge rel-${rel}">${reliabilityLabel(rel)}${tier ? ' · ' + escapeHtml(tier) : ''}</span>` : ''}
       ${r.status === 'denied' ? '<span class="denied-flag">Denied</span>' : ''}
       ${r.stage ? `<span class="status-pill">${escapeHtml(r.stage)}</span>` : ''}
     </div>
     <div class="item-headline">${escapeHtml(r.detail || r.player || 'Report')}</div>
-    <div class="item-meta">${crestHtml(r.club_name, 24, slug)} <a href="/clubs/${escapeHtml(slug)}">${escapeHtml(r.club_name || '')}${coming}</a> · ${escapeHtml(r.player || '')}</div>
-    <div class="item-meta">${sourceLink(r.source)} · ${escapeHtml(String(r.created_at || '').slice(0, 10))}</div>
+    <div class="item-meta">${clubBit}${clubBit ? ' · ' : ''}${escapeHtml(r.player || '')}</div>
+    <div class="item-meta">${sourceLinks(r)} · ${escapeHtml(String(r.created_at || '').slice(0, 10))}</div>
   </article>`;
+}
+
+let newsFeedCache = null;
+
+function fileItemDate(item, fallback) {
+  const fromId = String((item && item.id) || '').match(/^(20\d{2}-\d{2}-\d{2})/);
+  if (fromId) return fromId[1];
+  if (item && item.date) return String(item.date).slice(0, 10);
+  return fallback || '';
+}
+
+function fileItemKind(item) {
+  const type = String((item && item.type) || '').toLowerCase();
+  const label = String((item && item.label) || '').toUpperCase();
+  if (type === 'news' || type === 'official' || label === 'NEWS') return 'news';
+  return 'rumor';
+}
+
+function primaryClubName(item, directory) {
+  const names = rumourClubNames(item);
+  const inScope = names.find(name => {
+    const hit = directoryClubByName(name, directory);
+    return hit && hit.inScope !== false && !(directory.outOfScope || []).some(c => c.slug === hit.slug);
+  });
+  return inScope || names[0] || item.club_name || '';
+}
+
+function normalizeFileItem(item, batchDate, directory) {
+  const date = fileItemDate(item, batchDate);
+  const kind = fileItemKind(item);
+  const parsed = parseRq(item.rq);
+  const clubs = rumourClubNames(item);
+  const clubName = primaryClubName({ ...item, clubs }, directory);
+  const sources = Array.isArray(item.sources) ? item.sources.filter(Boolean) : [];
+  return {
+    id: item.id,
+    feed_source: 'file',
+    item_type: kind,
+    status: kind === 'news' ? 'confirmed' : 'reported',
+    player: item.player || '',
+    club_name: clubName,
+    clubs,
+    from_club: item.from_club || null,
+    to_club: item.to_club || null,
+    leagues: item.leagues || [],
+    detail: item.summary || item.detail || '',
+    source: sources[0] || '',
+    source_urls: sources,
+    created_at: date ? `${date}T12:00:00Z` : '',
+    updated_at: date ? `${date}T12:00:00Z` : '',
+    rq: parsed ? parsed.label : (item.rq || ''),
+    rq_tier: parsed ? parsed.tier : (item.rq_tier || null),
+    rq_score: parsed ? parsed.score : (item.rq_score ?? null),
+    direction: item.to_club && clubName && slugify(item.to_club) === slugify(clubName) ? 'in' : 'out'
+  };
+}
+
+function rumourDedupeKey(row) {
+  if (row && row.id != null && row.id !== '') return 'id:' + String(row.id);
+  return ['row', row && row.player, row && row.club_name, row && row.created_at, row && row.detail].join('|');
+}
+
+async function loadFileNewsRumors(directory) {
+  try {
+    const manifestRes = await fetch('/data/news-rumors/current.json');
+    if (!manifestRes.ok) return [];
+    const manifest = await manifestRes.json();
+    const files = Array.isArray(manifest.files) ? manifest.files : [];
+    const batches = await Promise.all(files.map(async entry => {
+      const file = typeof entry === 'string' ? entry : entry.file;
+      const fallback = (typeof entry === 'object' && entry.date) || '';
+      const res = await fetch(file);
+      if (!res.ok) return [];
+      const payload = await res.json();
+      const date = payload.approved_on || payload.date || fallback;
+      return (payload.items || []).map(item => normalizeFileItem(item, date, directory));
+    }));
+    return batches.flat();
+  } catch (err) {
+    return [];
+  }
+}
+
+async function loadSupabaseRumours() {
+  const [active, confirmed] = await Promise.all([
+    sbFetchSoft('rumours_with_heat', 'select=*&order=created_at.desc'),
+    sbFetchSoft('rumours', 'select=*&status=eq.confirmed&order=created_at.desc')
+  ]);
+  return {
+    failed: !active && !confirmed,
+    rows: [...(active || []), ...(confirmed || [])]
+  };
+}
+
+async function loadMergedNewsRumors(directory) {
+  if (newsFeedCache) return newsFeedCache;
+  const dir = directory || await loadDirectory();
+  const [fileRows, supabase] = await Promise.all([
+    loadFileNewsRumors(dir),
+    loadSupabaseRumours()
+  ]);
+  const seen = new Set();
+  const merged = [];
+  [...fileRows, ...supabase.rows].forEach(row => {
+    const key = rumourDedupeKey(row);
+    const loose = [row.player, row.club_name, String(row.created_at || '').slice(0, 10), row.detail || row.summary].join('|').toLowerCase();
+    if (seen.has(key) || seen.has(loose)) return;
+    seen.add(key);
+    seen.add(loose);
+    merged.push(row);
+  });
+  const rows = filterCurrentRumours(merged, dir).sort((a, b) =>
+    (Date.parse(b.created_at) || 0) - (Date.parse(a.created_at) || 0)
+  );
+  newsFeedCache = { failed: supabase.failed && !fileRows.length, rows, fileCount: fileRows.length };
+  return newsFeedCache;
 }
 
 async function bindSearch() {
@@ -286,8 +469,8 @@ async function bindSearch() {
     const q = input.value.trim().toLowerCase();
     if (q.length < 2) { box.classList.remove('open'); box.innerHTML = ''; return; }
     if (!rumoursLoaded) {
-      const raw = await sbFetchSoft('rumours_with_heat', 'select=*&order=created_at.desc') || [];
-      rumours = filterCurrentRumours(raw, directory);
+      const feed = await loadMergedNewsRumors(directory);
+      rumours = feed.rows || [];
       rumoursLoaded = true;
     }
     const clubs = inScopeClubs(directory).filter(c => c.name.toLowerCase().includes(q)).slice(0, 6);
@@ -331,16 +514,26 @@ function visitorZone() {
     const saved = localStorage.getItem(TZ_STORAGE);
     if (saved) return saved;
   } catch (err) {}
-  return detectZone() || 'UTC';
+  return detectZone() || 'Europe/London';
+}
+function parseKickoffMs(utc) {
+  if (!utc) return NaN;
+  if (utc instanceof Date) return utc.getTime();
+  const raw = String(utc).trim();
+  if (/^\d{4}-\d{2}-\d{2}$/.test(raw)) return Date.parse(raw + 'T12:00:00Z');
+  const ms = Date.parse(raw);
+  return Number.isFinite(ms) ? ms : NaN;
 }
 function formatKickoff(utc, zone) {
-  const d = new Date(utc);
-  const locale = (typeof navigator !== 'undefined' && navigator.language) || 'en-GB';
+  const ms = parseKickoffMs(utc);
   const z = zone || visitorZone();
+  if (!Number.isFinite(ms)) return { day: 'Date TBC', time: '', date: '', zone: z, ms: NaN };
+  const d = new Date(ms);
+  const locale = (typeof navigator !== 'undefined' && navigator.language) || 'en-GB';
   const day = new Intl.DateTimeFormat(locale, { timeZone: z, weekday: 'short', day: 'numeric', month: 'short' }).format(d);
   const time = new Intl.DateTimeFormat(locale, { timeZone: z, hour: 'numeric', minute: '2-digit' }).format(d);
   const parts = new Intl.DateTimeFormat('en-CA', { timeZone: z, year: 'numeric', month: '2-digit', day: '2-digit' }).format(d);
-  return { day, time, date: parts, zone: z };
+  return { day, time, date: parts, zone: z, ms };
 }
 
 function leagueNameFromId(id) {
