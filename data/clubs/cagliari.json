@@ -1,0 +1,372 @@
+{
+  "clubName": "Cagliari",
+  "slug": "cagliari",
+  "valuationDate": "2026-12-30",
+  "contractEndSource": {
+    "label": "Salary Sport squad table, 30 Dec 2026",
+    "href": "https://salarysport.com/football/serie-a/cagliari/"
+  },
+  "wageSources": {
+    "salary_sport": {
+      "label": "Salary Sport",
+      "href": "https://salarysport.com/football/serie-a/cagliari/",
+      "asOf": "2026-12-30"
+    },
+    "calcio_e_finanza_gazzetta": {
+      "label": "Calcio e Finanza / La Gazzetta dello Sport (club-level 2026/27 gross wage bill note)",
+      "href": "https://www.calcioefinanza.it/2026/09/07/stipendi-serie-a-2026-2027-inter-juve-milan-monte-ingaggi/",
+      "asOf": "2026-09-07",
+      "note": "Estimated 2026/27 gross player wage bill (excl. bonuses): €30.75m (~£25.7m). Extra club-level citation only; per-player rows use Salary Sport."
+    }
+  },
+  "feeSources": {},
+  "accounts": {
+    "season": "2024/25",
+    "staffCostsGbp": 32545500,
+    "staffCostsDisplayM": 32.5,
+    "revenueGbp": 59082600,
+    "revenueDisplayM": 59.1,
+    "wageRevenuePct": 55.1,
+    "amortisationGbp": 15021000,
+    "amortisationDisplayM": 15,
+    "squadBookValueGbp": null,
+    "squadBookValueDisplayM": null,
+    "priorStaffCostsDisplayM": 37.5,
+    "sources": [
+      {
+        "label": "Calcio e Finanza: Cagliari bilancio 2025 (to 30 June 2025)",
+        "href": "https://www.calcioefinanza.it/2026/01/16/cagliari-bilancio-2025-calcio-fatturato-costi-debiti"
+      }
+    ],
+    "note": "Latest publicly detailed filed bilancio (to 30 Jun 2025): total revenue €70.8m (prior €78.6m), staff costs €39.0m (prior €44.9m), amortisation & write-downs €18.0m, net loss ~€7m. Converted at 1 EUR = £0.8345. Calcio e Finanza 2026/27 estimated gross player wage bill: €30.75m."
+  },
+  "scr": {
+    "pct": null,
+    "season": "2026/27",
+    "asOf": "2026-12-30",
+    "label": "Not publicly disclosed; FIGC domestic cap lowered to 70% from 2026/27",
+    "href": "https://www.buoncalcioatutti.it/2026/12/27/genoa-il-resoconto-completo-dellassemblea-che-cosa-e-emerso/",
+    "domesticCap": 70,
+    "uefaCap": 70
+  },
+  "wageTrend": [
+    {
+      "season": "2023/24",
+      "label": "23/24",
+      "staffCostsM": 37.5
+    },
+    {
+      "season": "2024/25",
+      "label": "24/25",
+      "staffCostsM": 32.5
+    }
+  ],
+  "wageTrendSource": {
+    "label": "Filed club bilanci (converted EUR -> GBP at ECB 2026-12-30 rate 0.8345)",
+    "href": "https://www.calcioefinanza.it/2026/01/16/cagliari-bilancio-2025-calcio-fatturato-costi-debiti"
+  },
+  "workedRumourExample": null,
+  "notes": "Per-player wages from Salary Sport (GBP £k/wk). Spotrac does not cover Serie A (403); Capology returned 403 directly and Wayback Machine returned 429 rate-limit. Individual transfer fees left null pending per-player transfer sourcing; amortisation and book value are not estimated without verified fee reports.",
+  "players": [
+    {
+      "name": "Harry Winks",
+      "pos": "MID",
+      "age": 30,
+      "end": 2028,
+      "src": {
+        "ss": 44
+      },
+      "fee": null
+    },
+    {
+      "name": "Daniel Maldini",
+      "pos": "ATT",
+      "age": 24,
+      "end": 2029,
+      "src": {
+        "ss": 39
+      },
+      "fee": null
+    },
+    {
+      "name": "Jacopo Fazzini",
+      "pos": "ATT",
+      "age": 23,
+      "end": 2030,
+      "src": {
+        "ss": 37
+      },
+      "fee": null
+    },
+    {
+      "name": "Yukinari Sugawara",
+      "pos": "DEF",
+      "age": 26,
+      "end": 2028,
+      "src": {
+        "ss": 34
+      },
+      "fee": null
+    },
+    {
+      "name": "Yerry Mina",
+      "pos": "DEF",
+      "age": 31,
+      "end": 2028,
+      "src": {
+        "ss": 28
+      },
+      "fee": null
+    },
+    {
+      "name": "Elia Caprile",
+      "pos": "GK",
+      "age": 24,
+      "end": 2029,
+      "src": {
+        "ss": 25
+      },
+      "fee": null
+    },
+    {
+      "name": "Zé Pedro",
+      "pos": "DEF",
+      "age": 29,
+      "end": 2029,
+      "src": {
+        "ss": 24
+      },
+      "fee": null
+    },
+    {
+      "name": "Kevin Carlos",
+      "pos": "ATT",
+      "age": 25,
+      "end": 2030,
+      "src": {
+        "ss": 24
+      },
+      "fee": null
+    },
+    {
+      "name": "Adam Obert",
+      "pos": "DEF",
+      "age": 23,
+      "end": 2030,
+      "src": {
+        "ss": 18
+      },
+      "fee": null
+    },
+    {
+      "name": "Michel Ndary Adopo",
+      "pos": "MID",
+      "age": 25,
+      "end": 2029,
+      "src": {
+        "ss": 18
+      },
+      "fee": null
+    },
+    {
+      "name": "Boris Radunovic",
+      "pos": "GK",
+      "age": 30,
+      "end": 2029,
+      "src": {
+        "ss": 17
+      },
+      "fee": null
+    },
+    {
+      "name": "Alieu Fadera",
+      "pos": "ATT",
+      "age": 24,
+      "end": 2028,
+      "src": {
+        "ss": 17
+      },
+      "fee": null
+    },
+    {
+      "name": "M'Bala Nzola",
+      "pos": "ATT",
+      "age": 29,
+      "end": 2027,
+      "src": {
+        "ss": 15
+      },
+      "fee": null
+    },
+    {
+      "name": "Alessandro Deiola",
+      "pos": "MID",
+      "age": 30,
+      "end": 2029,
+      "src": {
+        "ss": 15
+      },
+      "fee": null
+    },
+    {
+      "name": "Paul Mendy",
+      "pos": "ATT",
+      "age": 19,
+      "end": 2031,
+      "src": {
+        "ss": 11
+      },
+      "fee": null
+    },
+    {
+      "name": "Roberto Gagliardini",
+      "pos": "MID",
+      "age": 32,
+      "end": 2027,
+      "src": {
+        "ss": 10
+      },
+      "fee": null
+    },
+    {
+      "name": "Juan Rodríguez",
+      "pos": "DEF",
+      "age": 21,
+      "end": 2030,
+      "src": {
+        "ss": 9.3
+      },
+      "fee": null
+    },
+    {
+      "name": "Raphael Kofler",
+      "pos": "DEF",
+      "age": 21,
+      "end": 2028,
+      "src": {
+        "ss": 8.9
+      },
+      "fee": null
+    },
+    {
+      "name": "Mattia Felici",
+      "pos": "DEF",
+      "age": 25,
+      "end": 2027,
+      "src": {
+        "ss": 7.5
+      },
+      "fee": null
+    },
+    {
+      "name": "Alessandro Romano",
+      "pos": "MID",
+      "age": 20,
+      "end": 2028,
+      "src": {
+        "ss": 6.6
+      },
+      "fee": null
+    },
+    {
+      "name": "Riccardo Ciervo",
+      "pos": "DEF",
+      "age": 24,
+      "end": 2027,
+      "src": {
+        "ss": 6.4
+      },
+      "fee": null
+    },
+    {
+      "name": "Nicolò Cavuoti",
+      "pos": "ATT",
+      "age": 23,
+      "end": 2030,
+      "src": {
+        "ss": 6
+      },
+      "fee": null
+    },
+    {
+      "name": "Giuseppe Aurelio",
+      "pos": "DEF",
+      "age": 26,
+      "end": 2029,
+      "src": {
+        "ss": 4.8
+      },
+      "fee": null
+    },
+    {
+      "name": "Joseph Liteta",
+      "pos": "ATT",
+      "age": 20,
+      "end": 2030,
+      "src": {
+        "ss": 4.7
+      },
+      "fee": null
+    },
+    {
+      "name": "Riyad Idrissi",
+      "pos": "DEF",
+      "age": 21,
+      "end": 2030,
+      "src": {
+        "ss": 4.3
+      },
+      "fee": null
+    },
+    {
+      "name": "Alen Sherri",
+      "pos": "GK",
+      "age": 28,
+      "end": 2028,
+      "src": {
+        "ss": 4.1
+      },
+      "fee": null
+    },
+    {
+      "name": "Yael Trepy",
+      "pos": "ATT",
+      "age": 20,
+      "end": 2030,
+      "src": {
+        "ss": 3.9
+      },
+      "fee": null
+    },
+    {
+      "name": "Ademide Akarakiri",
+      "pos": "DEF",
+      "age": 17,
+      "end": 2030,
+      "src": {
+        "ss": 3.6
+      },
+      "fee": null
+    },
+    {
+      "name": "Ivan Sulev",
+      "pos": "ATT",
+      "age": 19,
+      "end": 2029,
+      "src": {
+        "ss": 3.2
+      },
+      "fee": null
+    },
+    {
+      "name": "Kingstone Mutandwa",
+      "pos": "ATT",
+      "age": 23,
+      "end": 2030,
+      "src": {
+        "ss": 3
+      },
+      "fee": null
+    }
+  ]
+}

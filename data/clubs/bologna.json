@@ -1,0 +1,371 @@
+{
+  "clubName": "Bologna",
+  "slug": "bologna",
+  "valuationDate": "2026-12-30",
+  "contractEndSource": {
+    "label": "Salary Sport squad table, 30 Dec 2026",
+    "href": "https://salarysport.com/football/serie-a/bologna-fc-1909/"
+  },
+  "wageSources": {
+    "salary_sport": {
+      "label": "Salary Sport",
+      "href": "https://salarysport.com/football/serie-a/bologna-fc-1909/",
+      "asOf": "2026-12-30"
+    },
+    "calcio_e_finanza_gazzetta": {
+      "label": "Calcio e Finanza / La Gazzetta dello Sport (club-level 2026/27 gross wage bill note)",
+      "href": "https://www.calcioefinanza.it/2026/09/07/stipendi-serie-a-2026-2027-inter-juve-milan-monte-ingaggi/",
+      "asOf": "2026-09-07",
+      "note": "Estimated 2026/27 gross player wage bill (excl. bonuses): €65.00m (~£54.2m). Extra club-level citation only; per-player rows use Salary Sport."
+    }
+  },
+  "feeSources": {},
+  "accounts": {
+    "season": "2025/26",
+    "staffCostsGbp": null,
+    "staffCostsDisplayM": null,
+    "revenueGbp": 175245000,
+    "revenueDisplayM": 175.2,
+    "wageRevenuePct": null,
+    "amortisationGbp": 38220100,
+    "amortisationDisplayM": 38.2,
+    "squadBookValueGbp": 83116200,
+    "squadBookValueDisplayM": 83.1,
+    "priorStaffCostsDisplayM": 70.2,
+    "sources": [
+      {
+        "label": "Bologna FC official: Approved accounts to 30 June 2026",
+        "href": "https://www.bolognafc.it/approvato-il-bilancio-al-30-giugno-2026/"
+      },
+      {
+        "label": "Calcio e Finanza: Bologna bilancio 2025 (2024/25 staff costs €84.1m)",
+        "href": "https://www.calcioefinanza.it/2025/10/28/bilancio-bologna-2025-utile-ricavi-costi/"
+      }
+    ],
+    "note": "Official press release for bilancio to 30 Jun 2026: total revenue >€210m (operating €127.9m), total costs €186.8m, amortisation & write-downs €45.8m, player registration book value €99.6m, net profit >€17m. 2025/26 staff cost line not broken out in the press release (2024/25 filed staff costs were €84.1m on €224m+ revenue). Converted at 1 EUR = £0.8345. Calcio e Finanza 2026/27 estimated gross player wage bill: €65.00m (Money.it cites €46.30m)."
+  },
+  "scr": {
+    "pct": null,
+    "season": "2026/27",
+    "asOf": "2026-12-30",
+    "label": "Not publicly disclosed; FIGC domestic cap lowered to 70% from 2026/27",
+    "href": "https://www.buoncalcioatutti.it/2026/12/27/genoa-il-resoconto-completo-dellassemblea-che-cosa-e-emerso/",
+    "domesticCap": 70,
+    "uefaCap": 70
+  },
+  "wageTrend": [
+    {
+      "season": "2024/25",
+      "label": "24/25",
+      "staffCostsM": 70.2
+    }
+  ],
+  "wageTrendSource": {
+    "label": "Filed club bilanci (converted EUR -> GBP at ECB 2026-12-30 rate 0.8345)",
+    "href": "https://www.bolognafc.it/approvato-il-bilancio-al-30-giugno-2026/"
+  },
+  "workedRumourExample": null,
+  "notes": "Per-player wages from Salary Sport (GBP £k/wk). Spotrac does not cover Serie A (403); Capology returned 403 directly and Wayback Machine returned 429 rate-limit. Individual transfer fees left null pending per-player transfer sourcing; amortisation and book value are not estimated without verified fee reports.",
+  "players": [
+    {
+      "name": "Artem Dovbyk",
+      "pos": "ATT",
+      "age": 29,
+      "end": 2029,
+      "src": {
+        "ss": 95
+      },
+      "fee": null
+    },
+    {
+      "name": "Riccardo Orsolini",
+      "pos": "ATT",
+      "age": 29,
+      "end": 2031,
+      "src": {
+        "ss": 74
+      },
+      "fee": null
+    },
+    {
+      "name": "Arthur Theate",
+      "pos": "DEF",
+      "age": 26,
+      "end": 2029,
+      "src": {
+        "ss": 64
+      },
+      "fee": null
+    },
+    {
+      "name": "Federico Bernardeschi",
+      "pos": "ATT",
+      "age": 32,
+      "end": 2027,
+      "src": {
+        "ss": 57
+      },
+      "fee": null
+    },
+    {
+      "name": "Roberto Piccoli",
+      "pos": "ATT",
+      "age": 25,
+      "end": 2030,
+      "src": {
+        "ss": 47
+      },
+      "fee": null
+    },
+    {
+      "name": "Juan Miranda",
+      "pos": "DEF",
+      "age": 26,
+      "end": 2028,
+      "src": {
+        "ss": 43
+      },
+      "fee": null
+    },
+    {
+      "name": "Lukasz Skorupski",
+      "pos": "GK",
+      "age": 35,
+      "end": 2027,
+      "src": {
+        "ss": 37
+      },
+      "fee": null
+    },
+    {
+      "name": "Nicolò Casale",
+      "pos": "DEF",
+      "age": 28,
+      "end": 2028,
+      "src": {
+        "ss": 30
+      },
+      "fee": null
+    },
+    {
+      "name": "Tommaso Pobega",
+      "pos": "MID",
+      "age": 26,
+      "end": 2028,
+      "src": {
+        "ss": 28
+      },
+      "fee": null
+    },
+    {
+      "name": "Jesper Karlsson",
+      "pos": "ATT",
+      "age": 27,
+      "end": 2028,
+      "src": {
+        "ss": 27
+      },
+      "fee": null
+    },
+    {
+      "name": "Jens Odgaard",
+      "pos": "ATT",
+      "age": 27,
+      "end": 2029,
+      "src": {
+        "ss": 25
+      },
+      "fee": null
+    },
+    {
+      "name": "Matteo Darmian",
+      "pos": "DEF",
+      "age": 36,
+      "end": 2027,
+      "src": {
+        "ss": 24
+      },
+      "fee": null
+    },
+    {
+      "name": "Nadir Zortea",
+      "pos": "DEF",
+      "age": 27,
+      "end": 2029,
+      "src": {
+        "ss": 24
+      },
+      "fee": null
+    },
+    {
+      "name": "Samuel Kinduelu Mbangula",
+      "pos": "ATT",
+      "age": 22,
+      "end": 2030,
+      "src": {
+        "ss": 22
+      },
+      "fee": null
+    },
+    {
+      "name": "Lewis Ferguson",
+      "pos": "MID",
+      "age": 26,
+      "end": 2028,
+      "src": {
+        "ss": 21
+      },
+      "fee": null
+    },
+    {
+      "name": "Nikola Moro",
+      "pos": "MID",
+      "age": 28,
+      "end": 2027,
+      "src": {
+        "ss": 20
+      },
+      "fee": null
+    },
+    {
+      "name": "Emil Holm",
+      "pos": "DEF",
+      "age": 26,
+      "end": 2028,
+      "src": {
+        "ss": 19
+      },
+      "fee": null
+    },
+    {
+      "name": "Martin Vitík",
+      "pos": "DEF",
+      "age": 23,
+      "end": 2029,
+      "src": {
+        "ss": 18
+      },
+      "fee": null
+    },
+    {
+      "name": "Nicolò Cambiaghi",
+      "pos": "ATT",
+      "age": 25,
+      "end": 2029,
+      "src": {
+        "ss": 17
+      },
+      "fee": null
+    },
+    {
+      "name": "Torbjørn Heggem",
+      "pos": "DEF",
+      "age": 27,
+      "end": 2029,
+      "src": {
+        "ss": 14
+      },
+      "fee": null
+    },
+    {
+      "name": "Eivind Helland",
+      "pos": "DEF",
+      "age": 21,
+      "end": 2030,
+      "src": {
+        "ss": 14
+      },
+      "fee": null
+    },
+    {
+      "name": "Jay Enem",
+      "pos": "ATT",
+      "age": 23,
+      "end": 2030,
+      "src": {
+        "ss": 13
+      },
+      "fee": null
+    },
+    {
+      "name": "Mikel Amondarain",
+      "pos": "MID",
+      "age": 21,
+      "end": 2031,
+      "src": {
+        "ss": 10
+      },
+      "fee": null
+    },
+    {
+      "name": "Oussama El Azzouzi",
+      "pos": "MID",
+      "age": 25,
+      "end": 2027,
+      "src": {
+        "ss": 9.4
+      },
+      "fee": null
+    },
+    {
+      "name": "Abdel Rahim Alhassane",
+      "pos": "DEF",
+      "age": 24,
+      "end": 2030,
+      "src": {
+        "ss": 8.1
+      },
+      "fee": null
+    },
+    {
+      "name": "Joaquín Sosa",
+      "pos": "DEF",
+      "age": 24,
+      "end": 2027,
+      "src": {
+        "ss": 7.7
+      },
+      "fee": null
+    },
+    {
+      "name": "Lorenzo De Silvestri",
+      "pos": "DEF",
+      "age": 38,
+      "end": 2027,
+      "src": {
+        "ss": 6.1
+      },
+      "fee": null
+    },
+    {
+      "name": "Massimo Pessina",
+      "pos": "GK",
+      "age": 18,
+      "end": 2029,
+      "src": {
+        "ss": 4.5
+      },
+      "fee": null
+    },
+    {
+      "name": "Nicola Bagnolini",
+      "pos": "GK",
+      "age": 22,
+      "end": 2027,
+      "src": {
+        "ss": 2.7
+      },
+      "fee": null
+    },
+    {
+      "name": "Ukko Happonen",
+      "pos": "GK",
+      "age": 19,
+      "end": 2027,
+      "src": {
+        "ss": 2.6
+      },
+      "fee": null
+    }
+  ]
+}

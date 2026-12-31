@@ -1,0 +1,371 @@
+{
+  "clubName": "Monaco",
+  "slug": "monaco",
+  "valuationDate": "2026-12-30",
+  "contractEndSource": {
+    "label": "Salary Sport (as of 30 Dec 2026)",
+    "href": "https://salarysport.com/football/ligue-1/as-monaco/"
+  },
+  "wageSources": {
+    "salary_sport": {
+      "label": "Salary Sport",
+      "href": "https://salarysport.com/football/ligue-1/as-monaco/",
+      "asOf": "2026-12-30"
+    },
+    "capology": {
+      "label": "Capology",
+      "href": "https://web.archive.org/web/20250424213714/https://www.capology.com/club/monaco/salaries",
+      "asOf": "2025-04-24",
+      "note": "Archived copy dated 2025-04-24; later arrivals or contract renewals are missing."
+    }
+  },
+  "feeSources": {
+    "ss_l1_tr": {
+      "label": "Salary Sport: Ligue 1 transfers",
+      "href": "https://salarysport.com/football/ligue-1/transfers/"
+    }
+  },
+  "accounts": {
+    "season": "2024/25",
+    "staffCostsGbp": 91298788,
+    "staffCostsDisplayM": 91.3,
+    "revenueGbp": 97549043,
+    "revenueDisplayM": 97.5,
+    "wageRevenuePct": 93.6,
+    "amortisationGbp": 51786160,
+    "amortisationDisplayM": 51.8,
+    "squadBookValueGbp": null,
+    "squadBookValueDisplayM": null,
+    "priorStaffCostsDisplayM": 87.5,
+    "currencyNote": "Filed in EUR with DNCG (2024/25: revenue €116.9m, staff costs €109.4m, player amortisation €62.1m). Converted to GBP at the ECB 30 Dec 2026 reference rate (1 EUR = 0.83448 GBP).",
+    "sources": [
+      {
+        "label": "Salary Sport: Monaco finances (from DNCG annual filings)",
+        "href": "https://salarysport.com/football/ligue-1/as-monaco/finances/"
+      },
+      {
+        "label": "Statarena: DNCG 2024/25 Ligue 1 club accounts",
+        "href": "https://statarena.fr/comptes/"
+      }
+    ]
+  },
+  "scr": {
+    "pct": null,
+    "season": "2026/27",
+    "asOf": "2026-12-30",
+    "label": "Not published (DNCG monitors club budgets and net equity individually)",
+    "href": null,
+    "domesticCap": null,
+    "uefaCap": 70
+  },
+  "wageTrend": [
+    {
+      "season": "2020/21",
+      "label": "20/21",
+      "staffCostsM": 99.5
+    },
+    {
+      "season": "2021/22",
+      "label": "21/22",
+      "staffCostsM": 98.4
+    },
+    {
+      "season": "2022/23",
+      "label": "22/23",
+      "staffCostsM": 94.3
+    },
+    {
+      "season": "2023/24",
+      "label": "23/24",
+      "staffCostsM": 87.5
+    },
+    {
+      "season": "2024/25",
+      "label": "24/25",
+      "staffCostsM": 91.3
+    }
+  ],
+  "wageTrendSource": {
+    "label": "Salary Sport finances page, from DNCG filings (EUR converted to GBP at 0.83448)",
+    "href": "https://salarysport.com/football/ligue-1/as-monaco/finances/"
+  },
+  "workedRumourExample": null,
+  "notes": "Spotrac does not cover French Ligue 1; omitted. Sportune/Capology (27 Dec 2026) estimates Monaco's 2026/27 average gross annual squad salary at 2,14 M€ (https://sportune.20minutes.fr/sport-business/football/ligue-1-le-salaire-moyen-de-chaque-club-le-psg-15-fois-devant-le-mans-420031). L'Équipe's annual Ligue 1 salary list (March 2026, https://www.lequipe.fr/Football/Actualites/Les-salaires-de-la-ligue-1-2026-qui-sont-les-30-joueurs-les-mieux-payes/1664346) is paywalled; cited for context alongside Salary Sport and archived Capology.",
+  "players": [
+    {
+      "name": "Ansu Fati",
+      "pos": "ATT",
+      "age": 23,
+      "end": 2030,
+      "src": {
+        "ss": 138
+      },
+      "fee": null
+    },
+    {
+      "name": "Denis Zakaria",
+      "pos": "MID",
+      "age": 29,
+      "end": 2028,
+      "src": {
+        "ss": 78,
+        "cap": 65
+      },
+      "fee": null
+    },
+    {
+      "name": "Alexandr Golovin",
+      "pos": "ATT",
+      "age": 30,
+      "end": 2029,
+      "src": {
+        "ss": 75,
+        "cap": 65
+      },
+      "fee": null
+    },
+    {
+      "name": "Takumi Minamino",
+      "pos": "ATT",
+      "age": 31,
+      "end": 2027,
+      "src": {
+        "ss": 69,
+        "cap": 65
+      },
+      "fee": null
+    },
+    {
+      "name": "Eric Dier",
+      "pos": "DEF",
+      "age": 32,
+      "end": 2028,
+      "src": {
+        "ss": 66
+      },
+      "fee": null
+    },
+    {
+      "name": "Folarin Balogun",
+      "pos": "ATT",
+      "age": 25,
+      "end": 2028,
+      "src": {
+        "ss": 55,
+        "cap": 47
+      },
+      "fee": null
+    },
+    {
+      "name": "Mohammed Salisu",
+      "pos": "DEF",
+      "age": 27,
+      "end": 2028,
+      "src": {
+        "ss": 53,
+        "cap": 51
+      },
+      "fee": null
+    },
+    {
+      "name": "Vanderson",
+      "pos": "DEF",
+      "age": 25,
+      "end": 2028,
+      "src": {
+        "ss": 50,
+        "cap": 50
+      },
+      "fee": null
+    },
+    {
+      "name": "Mika Biereth",
+      "pos": "ATT",
+      "age": 23,
+      "end": 2030,
+      "src": {
+        "ss": 47,
+        "cap": 19
+      },
+      "fee": {
+        "amount": 11.1,
+        "start": "2025-01-11",
+        "end": "2030-06-30",
+        "source": "ss_l1_tr",
+        "contractSource": "salary_sport",
+        "extensions": [],
+        "detail": "Signed from Sportklub Sturm Graz (2024/25 window) for £11.1m per Salary Sport transfers table."
+      }
+    },
+    {
+      "name": "Jordan Teze",
+      "pos": "DEF",
+      "age": 26,
+      "end": 2029,
+      "src": {
+        "ss": 36,
+        "cap": 32
+      },
+      "fee": null
+    },
+    {
+      "name": "Philipp Köhn",
+      "pos": "GK",
+      "age": 28,
+      "end": 2028,
+      "src": {
+        "ss": 27,
+        "cap": 18
+      },
+      "fee": null
+    },
+    {
+      "name": "Lukás Hrádecký",
+      "pos": "GK",
+      "age": 36,
+      "end": 2027,
+      "src": {
+        "ss": 24
+      },
+      "fee": null
+    },
+    {
+      "name": "Christian Mawissa",
+      "pos": "DEF",
+      "age": 21,
+      "end": 2029,
+      "src": {
+        "ss": 23,
+        "cap": 9.6
+      },
+      "fee": {
+        "amount": 13.7,
+        "start": "2024-08-11",
+        "end": "2029-06-30",
+        "source": "ss_l1_tr",
+        "contractSource": "salary_sport",
+        "extensions": [],
+        "detail": "Signed from Toulouse FC (2024/25 window) for £13.7m per Salary Sport transfers table."
+      }
+    },
+    {
+      "name": "Lamine Camara",
+      "pos": "MID",
+      "age": 22,
+      "end": 2029,
+      "src": {
+        "ss": 22,
+        "cap": 15
+      },
+      "fee": {
+        "amount": 12.9,
+        "start": "2024-07-30",
+        "end": "2029-06-30",
+        "source": "ss_l1_tr",
+        "contractSource": "salary_sport",
+        "extensions": [],
+        "detail": "Signed from FC Metz (2024/25 window) for £12.9m per Salary Sport transfers table."
+      }
+    },
+    {
+      "name": "Radoslaw Majecki",
+      "pos": "GK",
+      "age": 26,
+      "end": 2028,
+      "src": {
+        "ss": 20,
+        "cap": 22
+      },
+      "fee": null
+    },
+    {
+      "name": "Matthis Abline",
+      "pos": "ATT",
+      "age": 23,
+      "end": 2031,
+      "src": {
+        "ss": 14
+      },
+      "fee": {
+        "amount": 21.4,
+        "start": "2026-07-01",
+        "end": "2031-06-30",
+        "source": "ss_l1_tr",
+        "contractSource": "salary_sport",
+        "extensions": [],
+        "detail": "Signed from FC Nantes (2026/27 window) for £21.4m per Salary Sport transfers table."
+      }
+    },
+    {
+      "name": "Stanis Idumbo Muzambo",
+      "pos": "ATT",
+      "age": 21,
+      "end": 2030,
+      "src": {
+        "ss": 11
+      },
+      "fee": null
+    },
+    {
+      "name": "Edan Diop",
+      "pos": "ATT",
+      "age": 21,
+      "end": 2028,
+      "src": {
+        "ss": 9.7,
+        "cap": 9.4
+      },
+      "fee": null
+    },
+    {
+      "name": "Mamadou Coulibaly",
+      "pos": "MID",
+      "age": 22,
+      "end": 2028,
+      "src": {
+        "ss": 9.3
+      },
+      "fee": null
+    },
+    {
+      "name": "Mathys Detourbet",
+      "pos": "ATT",
+      "age": 19,
+      "end": 2031,
+      "src": {
+        "ss": 9
+      },
+      "fee": null
+    },
+    {
+      "name": "Paris Brunner",
+      "pos": "ATT",
+      "age": 20,
+      "end": 2028,
+      "src": {
+        "ss": 8.3
+      },
+      "fee": null
+    },
+    {
+      "name": "Sadibou Sané",
+      "pos": "DEF",
+      "age": 22,
+      "end": 2031,
+      "src": {
+        "ss": 4.6
+      },
+      "fee": null
+    },
+    {
+      "name": "Flávio Nazinho",
+      "pos": "DEF",
+      "age": 22,
+      "end": 2030,
+      "src": {
+        "ss": 3.3
+      },
+      "fee": null
+    }
+  ]
+}

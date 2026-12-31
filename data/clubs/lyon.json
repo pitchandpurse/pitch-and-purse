@@ -1,0 +1,378 @@
+{
+  "clubName": "Lyon",
+  "slug": "lyon",
+  "valuationDate": "2026-12-30",
+  "contractEndSource": {
+    "label": "Salary Sport (as of 30 Dec 2026)",
+    "href": "https://salarysport.com/football/ligue-1/olympique-lyonnais/"
+  },
+  "wageSources": {
+    "salary_sport": {
+      "label": "Salary Sport",
+      "href": "https://salarysport.com/football/ligue-1/olympique-lyonnais/",
+      "asOf": "2026-12-30"
+    },
+    "capology": {
+      "label": "Capology",
+      "href": "https://web.archive.org/web/20260410032314/https://www.capology.com/club/lyon/salaries/",
+      "asOf": "2026-04-10",
+      "note": "Archived copy dated 2026-04-10; later arrivals or contract renewals are missing."
+    }
+  },
+  "feeSources": {
+    "ss_l1_tr": {
+      "label": "Salary Sport: Ligue 1 transfers",
+      "href": "https://salarysport.com/football/ligue-1/transfers/"
+    }
+  },
+  "accounts": {
+    "season": "2024/25",
+    "staffCostsGbp": 129446207,
+    "staffCostsDisplayM": 129.4,
+    "revenueGbp": 132689830,
+    "revenueDisplayM": 132.7,
+    "wageRevenuePct": 97.6,
+    "amortisationGbp": 54709343,
+    "amortisationDisplayM": 54.7,
+    "squadBookValueGbp": null,
+    "squadBookValueDisplayM": null,
+    "priorStaffCostsDisplayM": 135.1,
+    "currencyNote": "Filed in EUR with DNCG (2024/25: revenue €159.0m, staff costs €155.1m, player amortisation €65.6m). Converted to GBP at the ECB 30 Dec 2026 reference rate (1 EUR = 0.83448 GBP).",
+    "sources": [
+      {
+        "label": "Salary Sport: Lyon finances (from DNCG annual filings)",
+        "href": "https://salarysport.com/football/ligue-1/olympique-lyonnais/finances/"
+      },
+      {
+        "label": "Statarena: DNCG 2024/25 Ligue 1 club accounts",
+        "href": "https://statarena.fr/comptes/"
+      }
+    ]
+  },
+  "scr": {
+    "pct": null,
+    "season": "2026/27",
+    "asOf": "2026-12-30",
+    "label": "Not published (DNCG monitors club budgets and net equity individually)",
+    "href": null,
+    "domesticCap": null,
+    "uefaCap": 70
+  },
+  "wageTrend": [
+    {
+      "season": "2020/21",
+      "label": "20/21",
+      "staffCostsM": 111.9
+    },
+    {
+      "season": "2021/22",
+      "label": "21/22",
+      "staffCostsM": 82.9
+    },
+    {
+      "season": "2022/23",
+      "label": "22/23",
+      "staffCostsM": 130.8
+    },
+    {
+      "season": "2023/24",
+      "label": "23/24",
+      "staffCostsM": 135.1
+    },
+    {
+      "season": "2024/25",
+      "label": "24/25",
+      "staffCostsM": 129.4
+    }
+  ],
+  "wageTrendSource": {
+    "label": "Salary Sport finances page, from DNCG filings (EUR converted to GBP at 0.83448)",
+    "href": "https://salarysport.com/football/ligue-1/olympique-lyonnais/finances/"
+  },
+  "workedRumourExample": null,
+  "notes": "Spotrac does not cover French Ligue 1; omitted. Sportune/Capology (27 Dec 2026) estimates Lyon's 2026/27 average gross annual squad salary at 1,87 M€ (https://sportune.20minutes.fr/sport-business/football/ligue-1-le-salaire-moyen-de-chaque-club-le-psg-15-fois-devant-le-mans-420031). L'Équipe's annual Ligue 1 salary list (March 2026, https://www.lequipe.fr/Football/Actualites/Les-salaires-de-la-ligue-1-2026-qui-sont-les-30-joueurs-les-mieux-payes/1664346) is paywalled; cited for context alongside Salary Sport and archived Capology.",
+  "players": [
+    {
+      "name": "Loïs Openda",
+      "pos": "ATT",
+      "age": 26,
+      "end": 2030,
+      "src": {
+        "ss": 122
+      },
+      "fee": null
+    },
+    {
+      "name": "Corentin Tolisso",
+      "pos": "MID",
+      "age": 31,
+      "end": 2029,
+      "src": {
+        "ss": 92,
+        "cap": 106
+      },
+      "fee": null
+    },
+    {
+      "name": "Moussa Niakhaté",
+      "pos": "DEF",
+      "age": 30,
+      "end": 2028,
+      "src": {
+        "ss": 89,
+        "cap": 90
+      },
+      "fee": {
+        "amount": 27.3,
+        "start": "2024-07-04",
+        "end": "2028-06-30",
+        "source": "ss_l1_tr",
+        "contractSource": "salary_sport",
+        "extensions": [],
+        "detail": "Signed from Nottingham Forest (2024/25 window) for £27.3m per Salary Sport transfers table."
+      }
+    },
+    {
+      "name": "Ernest Nuamah",
+      "pos": "ATT",
+      "age": 22,
+      "end": 2028,
+      "src": {
+        "ss": 65,
+        "cap": 63
+      },
+      "fee": {
+        "amount": 24.4,
+        "start": "2024-07-07",
+        "end": "2028-06-30",
+        "source": "ss_l1_tr",
+        "contractSource": "salary_sport",
+        "extensions": [],
+        "detail": "Signed from RWDM Brussels (2024/25 window) for £24.4m per Salary Sport transfers table."
+      }
+    },
+    {
+      "name": "Nicolás Tagliafico",
+      "pos": "DEF",
+      "age": 33,
+      "end": 2027,
+      "src": {
+        "ss": 53,
+        "cap": 54
+      },
+      "fee": null
+    },
+    {
+      "name": "Tanner Tessmann",
+      "pos": "MID",
+      "age": 24,
+      "end": 2029,
+      "src": {
+        "ss": 45,
+        "cap": 48
+      },
+      "fee": null
+    },
+    {
+      "name": "Abner Vinicius",
+      "pos": "DEF",
+      "age": 26,
+      "end": 2029,
+      "src": {
+        "ss": 45
+      },
+      "fee": null
+    },
+    {
+      "name": "Pavel Šulc",
+      "pos": "ATT",
+      "age": 25,
+      "end": 2029,
+      "src": {
+        "ss": 44,
+        "cap": 45
+      },
+      "fee": null
+    },
+    {
+      "name": "Clinton Mata",
+      "pos": "DEF",
+      "age": 33,
+      "end": 2028,
+      "src": {
+        "ss": 38,
+        "cap": 36
+      },
+      "fee": null
+    },
+    {
+      "name": "Julien Duranville",
+      "pos": "ATT",
+      "age": 20,
+      "end": 2031,
+      "src": {
+        "ss": 33
+      },
+      "fee": null
+    },
+    {
+      "name": "Dominik Greif",
+      "pos": "GK",
+      "age": 29,
+      "end": 2029,
+      "src": {
+        "ss": 32,
+        "cap": 30
+      },
+      "fee": null
+    },
+    {
+      "name": "Zachary Athekame",
+      "pos": "DEF",
+      "age": 21,
+      "end": 2030,
+      "src": {
+        "ss": 31
+      },
+      "fee": null
+    },
+    {
+      "name": "Rémy Descamps",
+      "pos": "GK",
+      "age": 30,
+      "end": 2029,
+      "src": {
+        "ss": 25,
+        "cap": 27
+      },
+      "fee": null
+    },
+    {
+      "name": "Mads Bidstrup",
+      "pos": "MID",
+      "age": 25,
+      "end": 2031,
+      "src": {
+        "ss": 19
+      },
+      "fee": null
+    },
+    {
+      "name": "Tyler Morton",
+      "pos": "MID",
+      "age": 23,
+      "end": 2030,
+      "src": {
+        "ss": 18,
+        "cap": 21
+      },
+      "fee": null
+    },
+    {
+      "name": "Ruben Kluivert",
+      "pos": "DEF",
+      "age": 25,
+      "end": 2030,
+      "src": {
+        "ss": 16,
+        "cap": 18
+      },
+      "fee": null
+    },
+    {
+      "name": "Khalis Merah",
+      "pos": "MID",
+      "age": 19,
+      "end": 2029,
+      "src": {
+        "ss": 15,
+        "cap": 15
+      },
+      "fee": null
+    },
+    {
+      "name": "Keito Nakamura",
+      "pos": "ATT",
+      "age": 25,
+      "end": 2030,
+      "src": {
+        "ss": 15
+      },
+      "fee": null
+    },
+    {
+      "name": "Noah Nartey",
+      "pos": "MID",
+      "age": 20,
+      "end": 2030,
+      "src": {
+        "ss": 13,
+        "cap": 14
+      },
+      "fee": null
+    },
+    {
+      "name": "Paul Akouokou",
+      "pos": "MID",
+      "age": 28,
+      "end": 2027,
+      "src": {
+        "ss": 11
+      },
+      "fee": null
+    },
+    {
+      "name": "Alejandro Gomes Rodríguez",
+      "pos": "ATT",
+      "age": 18,
+      "end": 2028,
+      "src": {
+        "ss": 6.4
+      },
+      "fee": null
+    },
+    {
+      "name": "Noham Kamara",
+      "pos": "DEF",
+      "age": 19,
+      "end": 2030,
+      "src": {
+        "ss": 5.8,
+        "cap": 6
+      },
+      "fee": null
+    },
+    {
+      "name": "Lassine Diarra",
+      "pos": "GK",
+      "age": 23,
+      "end": 2028,
+      "src": {
+        "ss": 4.4,
+        "cap": 4.5
+      },
+      "fee": null
+    },
+    {
+      "name": "Rémi Himbert",
+      "pos": "ATT",
+      "age": 18,
+      "end": 2028,
+      "src": {
+        "ss": 4.1,
+        "cap": 4.5
+      },
+      "fee": null
+    },
+    {
+      "name": "Felix Bacher",
+      "pos": "DEF",
+      "age": 25,
+      "end": 2031,
+      "src": {
+        "ss": 2.3
+      },
+      "fee": null
+    }
+  ]
+}

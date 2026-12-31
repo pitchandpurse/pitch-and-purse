@@ -1,0 +1,372 @@
+{
+  "clubName": "Lecce",
+  "slug": "lecce",
+  "valuationDate": "2026-12-30",
+  "contractEndSource": {
+    "label": "Salary Sport squad table, 30 Dec 2026",
+    "href": "https://salarysport.com/football/serie-a/lecce/"
+  },
+  "wageSources": {
+    "salary_sport": {
+      "label": "Salary Sport",
+      "href": "https://salarysport.com/football/serie-a/lecce/",
+      "asOf": "2026-12-30"
+    },
+    "calcio_e_finanza_gazzetta": {
+      "label": "Calcio e Finanza / La Gazzetta dello Sport (club-level 2026/27 gross wage bill note)",
+      "href": "https://www.calcioefinanza.it/2026/09/07/stipendi-serie-a-2026-2027-inter-juve-milan-monte-ingaggi/",
+      "asOf": "2026-09-07",
+      "note": "Estimated 2026/27 gross player wage bill (excl. bonuses): €16.18m (~£13.5m). Extra club-level citation only; per-player rows use Salary Sport."
+    }
+  },
+  "feeSources": {},
+  "accounts": {
+    "season": "2024/25",
+    "staffCostsGbp": 35132450,
+    "staffCostsDisplayM": 35.1,
+    "revenueGbp": 90042550,
+    "revenueDisplayM": 90,
+    "wageRevenuePct": 39,
+    "amortisationGbp": 12267150,
+    "amortisationDisplayM": 12.3,
+    "squadBookValueGbp": null,
+    "squadBookValueDisplayM": null,
+    "priorStaffCostsDisplayM": 31.3,
+    "sources": [
+      {
+        "label": "Calcio e Finanza: Lecce bilancio 2025 (to 30 June 2025)",
+        "href": "https://www.calcioefinanza.it/2026/01/23/lecce-bilancio-2025-fatturato-utile-plusvalenze"
+      }
+    ],
+    "note": "Latest publicly detailed filed bilancio (to 30 Jun 2025): total revenue €107.9m (prior €85.3m, incl. €52.5m player trading gains), staff costs €42.1m (prior €37.5m), amortisation & write-downs €14.7m (€12.5m players). Converted at 1 EUR = £0.8345. Calcio e Finanza 2026/27 estimated gross player wage bill: €16.18m."
+  },
+  "scr": {
+    "pct": null,
+    "season": "2026/27",
+    "asOf": "2026-12-30",
+    "label": "Not publicly disclosed; FIGC domestic cap lowered to 70% from 2026/27",
+    "href": "https://www.buoncalcioatutti.it/2026/12/27/genoa-il-resoconto-completo-dellassemblea-che-cosa-e-emerso/",
+    "domesticCap": 70,
+    "uefaCap": 70
+  },
+  "wageTrend": [
+    {
+      "season": "2023/24",
+      "label": "23/24",
+      "staffCostsM": 31.3
+    },
+    {
+      "season": "2024/25",
+      "label": "24/25",
+      "staffCostsM": 35.1
+    }
+  ],
+  "wageTrendSource": {
+    "label": "Filed club bilanci (converted EUR -> GBP at ECB 2026-12-30 rate 0.8345)",
+    "href": "https://www.calcioefinanza.it/2026/01/23/lecce-bilancio-2025-fatturato-utile-plusvalenze"
+  },
+  "workedRumourExample": null,
+  "notes": "Per-player wages from Salary Sport (GBP £k/wk). Spotrac does not cover Serie A (403); Capology returned 403 directly and Wayback Machine returned 429 rate-limit. Individual transfer fees left null pending per-player transfer sourcing; amortisation and book value are not estimated without verified fee reports.",
+  "players": [
+    {
+      "name": "Ivan Ilic",
+      "pos": "MID",
+      "age": 25,
+      "end": 2027,
+      "src": {
+        "ss": 26
+      },
+      "fee": null
+    },
+    {
+      "name": "Joël Monteiro",
+      "pos": "MID",
+      "age": 26,
+      "end": 2029,
+      "src": {
+        "ss": 22
+      },
+      "fee": null
+    },
+    {
+      "name": "Willem Geubbels",
+      "pos": "ATT",
+      "age": 24,
+      "end": 2030,
+      "src": {
+        "ss": 21
+      },
+      "fee": null
+    },
+    {
+      "name": "Antonino Gallo",
+      "pos": "DEF",
+      "age": 26,
+      "end": 2029,
+      "src": {
+        "ss": 21
+      },
+      "fee": null
+    },
+    {
+      "name": "Nikola Štulić",
+      "pos": "ATT",
+      "age": 24,
+      "end": 2029,
+      "src": {
+        "ss": 17
+      },
+      "fee": null
+    },
+    {
+      "name": "Omri Gandelman",
+      "pos": "ATT",
+      "age": 26,
+      "end": 2029,
+      "src": {
+        "ss": 17
+      },
+      "fee": null
+    },
+    {
+      "name": "Jamil Siebert",
+      "pos": "DEF",
+      "age": 24,
+      "end": 2028,
+      "src": {
+        "ss": 16
+      },
+      "fee": null
+    },
+    {
+      "name": "Wladimiro Falcone",
+      "pos": "GK",
+      "age": 31,
+      "end": 2029,
+      "src": {
+        "ss": 15
+      },
+      "fee": null
+    },
+    {
+      "name": "Youssef Maleh",
+      "pos": "MID",
+      "age": 27,
+      "end": 2027,
+      "src": {
+        "ss": 14
+      },
+      "fee": null
+    },
+    {
+      "name": "Lassana Coulibaly",
+      "pos": "MID",
+      "age": 30,
+      "end": 2027,
+      "src": {
+        "ss": 12
+      },
+      "fee": null
+    },
+    {
+      "name": "Gaby Jean",
+      "pos": "DEF",
+      "age": 26,
+      "end": 2027,
+      "src": {
+        "ss": 12
+      },
+      "fee": null
+    },
+    {
+      "name": "Ali Dembélé",
+      "pos": "DEF",
+      "age": 22,
+      "end": 2028,
+      "src": {
+        "ss": 9.8
+      },
+      "fee": null
+    },
+    {
+      "name": "Kialonda Gaspar",
+      "pos": "DEF",
+      "age": 28,
+      "end": 2027,
+      "src": {
+        "ss": 9.7
+      },
+      "fee": null
+    },
+    {
+      "name": "Konan N'Dri",
+      "pos": "ATT",
+      "age": 25,
+      "end": 2028,
+      "src": {
+        "ss": 9.3
+      },
+      "fee": null
+    },
+    {
+      "name": "Santiago Pierotti",
+      "pos": "DEF",
+      "age": 25,
+      "end": 2027,
+      "src": {
+        "ss": 8.9
+      },
+      "fee": null
+    },
+    {
+      "name": "Danilo Veiga",
+      "pos": "DEF",
+      "age": 23,
+      "end": 2027,
+      "src": {
+        "ss": 7.9
+      },
+      "fee": null
+    },
+    {
+      "name": "Medon Berisha",
+      "pos": "MID",
+      "age": 22,
+      "end": 2028,
+      "src": {
+        "ss": 6
+      },
+      "fee": null
+    },
+    {
+      "name": "Corrie Ndaba",
+      "pos": "DEF",
+      "age": 26,
+      "end": 2028,
+      "src": {
+        "ss": 5.9
+      },
+      "fee": null
+    },
+    {
+      "name": "Tiago Gabriel",
+      "pos": "DEF",
+      "age": 21,
+      "end": 2030,
+      "src": {
+        "ss": 5.7
+      },
+      "fee": null
+    },
+    {
+      "name": "Oumar Ngom",
+      "pos": "MID",
+      "age": 22,
+      "end": 2029,
+      "src": {
+        "ss": 5.3
+      },
+      "fee": null
+    },
+    {
+      "name": "Mohamed Kaba",
+      "pos": "MID",
+      "age": 24,
+      "end": 2027,
+      "src": {
+        "ss": 5.2
+      },
+      "fee": null
+    },
+    {
+      "name": "Amar Fatah",
+      "pos": "ATT",
+      "age": 22,
+      "end": 2029,
+      "src": {
+        "ss": 5.1
+      },
+      "fee": null
+    },
+    {
+      "name": "Sadik Fofana",
+      "pos": "DEF",
+      "age": 23,
+      "end": 2029,
+      "src": {
+        "ss": 5.1
+      },
+      "fee": null
+    },
+    {
+      "name": "Marco Bleve",
+      "pos": "GK",
+      "age": 30,
+      "end": 2028,
+      "src": {
+        "ss": 4.5
+      },
+      "fee": null
+    },
+    {
+      "name": "Elijah Scott",
+      "pos": "DEF",
+      "age": 20,
+      "end": 2027,
+      "src": {
+        "ss": 3.6
+      },
+      "fee": null
+    },
+    {
+      "name": "Alexandru Borbei",
+      "pos": "GK",
+      "age": 23,
+      "end": 2028,
+      "src": {
+        "ss": 3.6
+      },
+      "fee": null
+    },
+    {
+      "name": "Sebastian Esposito",
+      "pos": "DEF",
+      "age": 21,
+      "end": 2028,
+      "src": {
+        "ss": 3.2
+      },
+      "fee": null
+    },
+    {
+      "name": "Matías Pérez",
+      "pos": "DEF",
+      "age": 21,
+      "end": 2028,
+      "src": {
+        "ss": 3
+      },
+      "fee": null
+    },
+    {
+      "name": "Marlon Ubani",
+      "pos": "DEF",
+      "age": 21,
+      "end": 2029,
+      "src": {
+        "ss": 3
+      },
+      "fee": null
+    },
+    {
+      "name": "Niko Kovac",
+      "pos": "MID",
+      "age": 21,
+      "end": 2029,
+      "src": {
+        "ss": 2.7
+      },
+      "fee": null
+    }
+  ]
+}

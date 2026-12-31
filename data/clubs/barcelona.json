@@ -1,0 +1,408 @@
+{
+  "clubName": "Barcelona",
+  "slug": "barcelona",
+  "valuationDate": "2026-12-30",
+  "contractEndSource": {
+    "label": "Salary Sport (Barcelona)",
+    "href": "https://salarysport.com/football/la-liga/barcelona/"
+  },
+  "wageSources": {
+    "salary_sport": {
+      "label": "Salary Sport",
+      "href": "https://salarysport.com/football/la-liga/barcelona/",
+      "asOf": "2026-12-30"
+    }
+  },
+  "feeSources": {
+    "ss_transfers": {
+      "label": "Salary Sport La Liga Transfers",
+      "href": "https://salarysport.com/football/la-liga/transfers/"
+    },
+    "ss_club": {
+      "label": "Salary Sport: Barcelona",
+      "href": "https://salarysport.com/football/la-liga/barcelona/"
+    }
+  },
+  "accounts": {
+    "season": "2024/25",
+    "staffCostsGbp": 425547248,
+    "staffCostsDisplayM": 425.5,
+    "revenueGbp": 804608119,
+    "revenueDisplayM": 804.6,
+    "wageRevenuePct": 52.9,
+    "amortisationGbp": null,
+    "amortisationDisplayM": null,
+    "squadBookValueGbp": null,
+    "squadBookValueDisplayM": null,
+    "priorStaffCostsDisplayM": 393.7,
+    "sources": [
+      {
+        "label": "EFE / Infobae: FC Barcelona 2025/26 accounts (7 Sep 2026)",
+        "href": "https://www.infobae.com/america/agencias/2026/09/07/el-barcelona-cierra-el-ejercicio-economico-con-un-record-de-ingresos-de-1060-millones/"
+      },
+      {
+        "label": "Salary Sport: Barcelona finances and accounts (2024/25 filed accounts)",
+        "href": "https://salarysport.com/football/la-liga/barcelona/finances/"
+      },
+      {
+        "label": "LaLiga 2026/27 Squad Cost Limit (LCPD): €582.76m (Primera, Sep 2026)",
+        "href": "https://footycap.com/blog/barcelona-real-madrid-salary-cap-la-liga-2026-27/"
+      }
+    ],
+    "notes": "2025/26 cuentas anuales approved Sep 2026 reported record €1,060m revenue, €1,022m total expenses, €18m net loss, and a 7% rise in sporting wage bill; exact total staff-cost line item not broken out in the press summary, so 2024/25 audited figures (€964.2m revenue / €510.0m staff costs) are shown in the structured fields. Original 2024/25 filed accounts in EUR: revenue €964.2m, staff costs €510m. Converted to GBP at ECB 30 Dec 2026 rate (1 EUR = £0.83448). 2026/27 LaLiga LCPD ceiling (Sep 2026): €582.76m (Primera)."
+  },
+  "scr": {
+    "pct": null,
+    "season": "2026/27",
+    "asOf": "2026-12-30",
+    "label": "LaLiga 2026/27 LCPD ceiling: €582.76m (Primera, Sep 2026); actual SCR % not published",
+    "href": "https://footycap.com/blog/barcelona-real-madrid-salary-cap-la-liga-2026-27/",
+    "domesticCap": null,
+    "uefaCap": 70,
+    "note": "LaLiga enforces a club-specific Squad Cost Limit (LCPD) rather than a fixed % cap and does not publish actual squad cost usage. Barcelona's Sep 2026 LCPD ceiling is €582.76m (Primera)."
+  },
+  "wageTrend": [
+    {
+      "season": "2020/21",
+      "label": "20/21",
+      "staffCostsM": 408.6
+    },
+    {
+      "season": "2021/22",
+      "label": "21/22",
+      "staffCostsM": 381.6
+    },
+    {
+      "season": "2022/23",
+      "label": "22/23",
+      "staffCostsM": 522.2
+    },
+    {
+      "season": "2023/24",
+      "label": "23/24",
+      "staffCostsM": 393.7
+    },
+    {
+      "season": "2024/25",
+      "label": "24/25",
+      "staffCostsM": 425.5
+    }
+  ],
+  "wageTrendSource": {
+    "label": "Salary Sport finances page (EUR converted to GBP at ECB 30 Dec 2026 rate 0.83448)",
+    "href": "https://salarysport.com/football/la-liga/barcelona/finances/"
+  },
+  "workedRumourExample": null,
+  "players": [
+    {
+      "name": "Rodri",
+      "pos": "DEF",
+      "age": 30,
+      "end": 2030,
+      "src": {
+        "ss": 430
+      },
+      "fee": {
+        "amount": 51.4,
+        "start": "2026-07-01",
+        "end": "2030-06-30",
+        "source": "ss_transfers",
+        "contractSource": "ss_club",
+        "extensions": [],
+        "detail": "Reported £51.4m transfer from Manchester City (2026/27 window, per Salary Sport transfers table). Start date approximated to 1 July of transfer season."
+      }
+    },
+    {
+      "name": "Lamine Yamal",
+      "pos": "ATT",
+      "age": 19,
+      "end": 2031,
+      "src": {
+        "ss": 344
+      },
+      "fee": null
+    },
+    {
+      "name": "Raphinha",
+      "pos": "MID",
+      "age": 29,
+      "end": 2030,
+      "src": {
+        "ss": 329
+      },
+      "fee": null
+    },
+    {
+      "name": "Anthony Gordon",
+      "pos": "ATT",
+      "age": 25,
+      "end": 2031,
+      "src": {
+        "ss": 230
+      },
+      "fee": {
+        "amount": 68.6,
+        "start": "2026-07-01",
+        "end": "2031-06-30",
+        "source": "ss_transfers",
+        "contractSource": "ss_club",
+        "extensions": [],
+        "detail": "Reported £68.6m transfer from Newcastle United (2026/27 window, per Salary Sport transfers table). Start date approximated to 1 July of transfer season."
+      }
+    },
+    {
+      "name": "Jules Koundé",
+      "pos": "DEF",
+      "age": 27,
+      "end": 2030,
+      "src": {
+        "ss": 223
+      },
+      "fee": null
+    },
+    {
+      "name": "Frenkie de Jong",
+      "pos": "MID",
+      "age": 29,
+      "end": 2029,
+      "src": {
+        "ss": 223
+      },
+      "fee": null
+    },
+    {
+      "name": "Gabriel Jesus",
+      "pos": "ATT",
+      "age": 29,
+      "end": 2029,
+      "src": {
+        "ss": 215
+      },
+      "fee": null
+    },
+    {
+      "name": "Karim Adeyemi",
+      "pos": "MID",
+      "age": 24,
+      "end": 2031,
+      "src": {
+        "ss": 206
+      },
+      "fee": {
+        "amount": 18.9,
+        "start": "2026-07-01",
+        "end": "2031-06-30",
+        "source": "ss_transfers",
+        "contractSource": "ss_club",
+        "extensions": [],
+        "detail": "Reported £18.9m transfer from Borussia Dortmund (2026/27 window, per Salary Sport transfers table). Start date approximated to 1 July of transfer season."
+      }
+    },
+    {
+      "name": "Pedri",
+      "pos": "MID",
+      "age": 23,
+      "end": 2030,
+      "src": {
+        "ss": 206
+      },
+      "fee": null
+    },
+    {
+      "name": "Dani Olmo",
+      "pos": "MID",
+      "age": 28,
+      "end": 2030,
+      "src": {
+        "ss": 206
+      },
+      "fee": {
+        "amount": 52.3,
+        "start": "2024-07-01",
+        "end": "2030-06-30",
+        "source": "ss_transfers",
+        "contractSource": "ss_club",
+        "extensions": [],
+        "detail": "Reported £52.3m transfer from RB Leipzig (2024/25 window, per Salary Sport transfers table). Start date approximated to 1 July of transfer season."
+      }
+    },
+    {
+      "name": "João Cancelo",
+      "pos": "DEF",
+      "age": 32,
+      "end": 2029,
+      "src": {
+        "ss": 163
+      },
+      "fee": null
+    },
+    {
+      "name": "Gavi (Pablo Páez)",
+      "pos": "MID",
+      "age": 21,
+      "end": 2030,
+      "src": {
+        "ss": 155
+      },
+      "fee": null
+    },
+    {
+      "name": "Eric García",
+      "pos": "DEF",
+      "age": 25,
+      "end": 2031,
+      "src": {
+        "ss": 132
+      },
+      "fee": null
+    },
+    {
+      "name": "Fermín",
+      "pos": "MID",
+      "age": 23,
+      "end": 2031,
+      "src": {
+        "ss": 124
+      },
+      "fee": null
+    },
+    {
+      "name": "Pau Cubarsí",
+      "pos": "DEF",
+      "age": 19,
+      "end": 2029,
+      "src": {
+        "ss": 112
+      },
+      "fee": null
+    },
+    {
+      "name": "Alejandro Balde",
+      "pos": "DEF",
+      "age": 22,
+      "end": 2028,
+      "src": {
+        "ss": 110
+      },
+      "fee": null
+    },
+    {
+      "name": "Joan García",
+      "pos": "GK",
+      "age": 25,
+      "end": 2031,
+      "src": {
+        "ss": 103
+      },
+      "fee": {
+        "amount": 21.4,
+        "start": "2025-07-01",
+        "end": "2031-06-30",
+        "source": "ss_transfers",
+        "contractSource": "ss_club",
+        "extensions": [],
+        "detail": "Reported £21.4m transfer from Espanyol (2025/26 window, per Salary Sport transfers table). Start date approximated to 1 July of transfer season."
+      }
+    },
+    {
+      "name": "Andreas Christensen",
+      "pos": "DEF",
+      "age": 30,
+      "end": 2028,
+      "src": {
+        "ss": 102
+      },
+      "fee": null
+    },
+    {
+      "name": "Wojciech Szczesny",
+      "pos": "GK",
+      "age": 36,
+      "end": 2027,
+      "src": {
+        "ss": 48
+      },
+      "fee": null
+    },
+    {
+      "name": "Dominik Livaković",
+      "pos": "GK",
+      "age": 31,
+      "end": 2030,
+      "src": {
+        "ss": 35
+      },
+      "fee": null
+    },
+    {
+      "name": "Gerard Martín",
+      "pos": "DEF",
+      "age": 24,
+      "end": 2028,
+      "src": {
+        "ss": 24
+      },
+      "fee": null
+    },
+    {
+      "name": "Marc Bernal",
+      "pos": "MID",
+      "age": 19,
+      "end": 2029,
+      "src": {
+        "ss": 22
+      },
+      "fee": null
+    },
+    {
+      "name": "Roony Bardghji",
+      "pos": "ATT",
+      "age": 20,
+      "end": 2029,
+      "src": {
+        "ss": 21
+      },
+      "fee": null
+    },
+    {
+      "name": "Xavi Espart",
+      "pos": "DEF",
+      "age": 19,
+      "end": 2030,
+      "src": {
+        "ss": 16
+      },
+      "fee": null
+    },
+    {
+      "name": "Hamza Abdelkarim",
+      "pos": "ATT",
+      "age": 18,
+      "end": 2030,
+      "src": {
+        "ss": 12
+      },
+      "fee": null
+    },
+    {
+      "name": "Jesse Bisiwu",
+      "pos": "ATT",
+      "age": 18,
+      "end": 2031,
+      "src": {
+        "ss": 11
+      },
+      "fee": null
+    },
+    {
+      "name": "Brian Fariñas",
+      "pos": "MID",
+      "age": 20,
+      "end": 2028,
+      "src": {
+        "ss": 8.7
+      },
+      "fee": null
+    }
+  ]
+}

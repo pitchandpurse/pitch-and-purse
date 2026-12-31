@@ -1,0 +1,433 @@
+{
+  "clubName": "Brentford",
+  "slug": "brentford",
+  "valuationDate": "2026-12-30",
+  "contractEndSource": {
+    "label": "Spotrac, 30 Dec 2026",
+    "href": "https://www.spotrac.com/epl/brentford-fc/payroll/"
+  },
+  "wageSources": {
+    "salary_sport": {
+      "label": "Salary Sport",
+      "href": "https://salarysport.com/football/premier-league/brentford/",
+      "asOf": "2026-12-30"
+    },
+    "spotrac": {
+      "label": "Spotrac",
+      "href": "https://www.spotrac.com/epl/brentford-fc/payroll/",
+      "asOf": "2026-12-30"
+    }
+  },
+  "feeSources": {
+    "wk2627": {
+      "label": "Wikipedia: 2026–27 Brentford season",
+      "href": "https://en.wikipedia.org/wiki/2026–27_Brentford_F.C._season"
+    }
+  },
+  "accounts": {
+    "season": "2024/25",
+    "staffCostsGbp": 130778000,
+    "staffCostsDisplayM": 130.8,
+    "revenueGbp": 173076000,
+    "revenueDisplayM": 173.1,
+    "wageRevenuePct": 75.6,
+    "amortisationGbp": null,
+    "amortisationDisplayM": null,
+    "squadBookValueGbp": null,
+    "squadBookValueDisplayM": null,
+    "priorStaffCostsDisplayM": 114.4,
+    "sources": [
+      {
+        "label": "Companies House: Brentford filed accounts",
+        "href": "https://find-and-update.company-information.service.gov.uk/company/03642327/filing-history/MzU1MDU4NzcwNWFkaXF6a2N4/document?format=pdf&download=0"
+      },
+      {
+        "label": "Salary Sport: Brentford finances and accounts",
+        "href": "https://salarysport.com/football/premier-league/brentford/finances/"
+      }
+    ]
+  },
+  "scr": {
+    "pct": 78.9,
+    "season": "2026/27",
+    "asOf": "2026-12-28",
+    "label": "Orange Ledger estimate, not official",
+    "href": "https://theorangeledger.com/clubs/premier-league/",
+    "domesticCap": 85,
+    "uefaCap": 70
+  },
+  "wageTrend": [
+    {
+      "season": "2021/22",
+      "label": "21/22",
+      "staffCostsM": 68.2
+    },
+    {
+      "season": "2022/23",
+      "label": "22/23",
+      "staffCostsM": 98.8
+    },
+    {
+      "season": "2023/24",
+      "label": "23/24",
+      "staffCostsM": 114.4
+    },
+    {
+      "season": "2024/25",
+      "label": "24/25",
+      "staffCostsM": 130.8
+    }
+  ],
+  "wageTrendSource": {
+    "label": "Salary Sport finances page, from Companies House filings",
+    "href": "https://salarysport.com/football/premier-league/brentford/finances/"
+  },
+  "workedRumourExample": null,
+  "players": [
+    {
+      "name": "Thiago",
+      "pos": "ATT",
+      "age": 25,
+      "end": 2032,
+      "src": {
+        "ss": 77,
+        "sp": 110
+      },
+      "fee": null
+    },
+    {
+      "name": "Mikkel Damsgaard",
+      "pos": "MID",
+      "age": 26,
+      "end": 2030,
+      "src": {
+        "ss": 79,
+        "sp": 90
+      },
+      "fee": null
+    },
+    {
+      "name": "Dango Ouattara",
+      "pos": "ATT",
+      "age": 24,
+      "end": 2031,
+      "src": {
+        "ss": 87,
+        "sp": 80
+      },
+      "fee": null
+    },
+    {
+      "name": "Caoimhin Kelleher",
+      "pos": "GK",
+      "age": 27,
+      "end": 2030,
+      "src": {
+        "ss": 75,
+        "sp": 80
+      },
+      "fee": null
+    },
+    {
+      "name": "Mamadou Sangaré",
+      "pos": "MID",
+      "age": 24,
+      "end": 2031,
+      "src": {
+        "ss": 54,
+        "sp": 100
+      },
+      "fee": null
+    },
+    {
+      "name": "Michael Kayode",
+      "pos": "DEF",
+      "age": 22,
+      "end": 2032,
+      "src": {
+        "ss": 74,
+        "sp": 70
+      },
+      "fee": null
+    },
+    {
+      "name": "Kristoffer Ajer",
+      "pos": "DEF",
+      "age": 28,
+      "end": 2030,
+      "src": {
+        "ss": 60,
+        "sp": 80
+      },
+      "fee": null
+    },
+    {
+      "name": "Aaron Hickey",
+      "pos": "DEF",
+      "age": 24,
+      "end": 2028,
+      "src": {
+        "ss": 63,
+        "sp": 70
+      },
+      "fee": null
+    },
+    {
+      "name": "Keane Lewis-Potter",
+      "pos": "DEF",
+      "age": 25,
+      "end": 2031,
+      "src": {
+        "ss": 60,
+        "sp": 70
+      },
+      "fee": null
+    },
+    {
+      "name": "Mathias Jensen",
+      "pos": "MID",
+      "age": 30,
+      "end": 2028,
+      "src": {
+        "ss": 49,
+        "sp": 80
+      },
+      "fee": null
+    },
+    {
+      "name": "Jaidon Anthony",
+      "pos": "ATT",
+      "age": 26,
+      "end": 2031,
+      "src": {
+        "ss": 55,
+        "sp": 70
+      },
+      "fee": null
+    },
+    {
+      "name": "Vitaly Janelt",
+      "pos": "MID",
+      "age": 28,
+      "end": 2030,
+      "src": {
+        "ss": 57,
+        "sp": 50
+      },
+      "fee": null
+    },
+    {
+      "name": "El Hadji Malick Diouf",
+      "pos": "DEF",
+      "age": 21,
+      "end": 2031,
+      "src": {
+        "ss": 57,
+        "sp": 50
+      },
+      "fee": null
+    },
+    {
+      "name": "Fábio Carvalho",
+      "pos": "MID",
+      "age": 24,
+      "end": 2029,
+      "src": {
+        "ss": 57,
+        "sp": 45
+      },
+      "fee": null
+    },
+    {
+      "name": "Rico Henry",
+      "pos": "DEF",
+      "age": 29,
+      "end": 2027,
+      "src": {
+        "ss": 48,
+        "sp": 50
+      },
+      "fee": null
+    },
+    {
+      "name": "Nathan Collins",
+      "pos": "DEF",
+      "age": 25,
+      "end": 2031,
+      "src": {
+        "ss": 54,
+        "sp": 40
+      },
+      "fee": null
+    },
+    {
+      "name": "Antoni Milambo",
+      "pos": "MID",
+      "age": 21,
+      "end": 2031,
+      "src": {
+        "ss": 53,
+        "sp": 35
+      },
+      "fee": null
+    },
+    {
+      "name": "Callum Wilson",
+      "pos": "ATT",
+      "age": 34,
+      "end": 2027,
+      "src": {
+        "ss": 25,
+        "sp": 60
+      },
+      "fee": {
+        "amount": 0,
+        "start": "2026-07-09",
+        "end": "2027-06-30",
+        "source": "wk2627",
+        "contractSource": "wk2627",
+        "extensions": [],
+        "detail": "Free transfer; no transfer fee to amortise.",
+        "kind": "Free transfer"
+      }
+    },
+    {
+      "name": "Kevin Schade",
+      "pos": "MID",
+      "age": 24,
+      "end": 2028,
+      "src": {
+        "ss": 50,
+        "sp": 35
+      },
+      "fee": null
+    },
+    {
+      "name": "Sepp van den Berg",
+      "pos": "DEF",
+      "age": 24,
+      "end": 2029,
+      "src": {
+        "ss": 40,
+        "sp": 40
+      },
+      "fee": null
+    },
+    {
+      "name": "Jannik Schuster",
+      "pos": "DEF",
+      "age": 20,
+      "end": 2031,
+      "src": {
+        "ss": 30,
+        "sp": 35
+      },
+      "fee": null
+    },
+    {
+      "name": "Gustavo Nunes",
+      "pos": "MID",
+      "age": 20,
+      "end": 2032,
+      "src": {
+        "ss": 34,
+        "sp": 30
+      },
+      "fee": null
+    },
+    {
+      "name": "Hákon Rafn Valdimarsson",
+      "pos": "GK",
+      "age": 24,
+      "end": 2032,
+      "src": {
+        "ss": 41,
+        "sp": 20
+      },
+      "fee": null
+    },
+    {
+      "name": "Josh Da Silva",
+      "pos": "MID",
+      "age": 27,
+      "end": 2027,
+      "src": {
+        "sp": 30
+      },
+      "fee": null
+    },
+    {
+      "name": "Yegor Yarmolyuk",
+      "pos": "MID",
+      "age": 22,
+      "end": 2031,
+      "src": {
+        "sp": 30
+      },
+      "fee": null
+    },
+    {
+      "name": "Kaye Furo",
+      "pos": "ATT",
+      "age": 19,
+      "end": 2031,
+      "src": {
+        "ss": 20,
+        "sp": 30
+      },
+      "fee": null
+    },
+    {
+      "name": "Ellery Balcombe",
+      "pos": "GK",
+      "age": 26,
+      "end": 2029,
+      "src": {
+        "ss": 19,
+        "sp": 15
+      },
+      "fee": null
+    },
+    {
+      "name": "Benjamin Fredrick",
+      "pos": "DEF",
+      "age": 21,
+      "end": 2031,
+      "src": {
+        "ss": 23,
+        "sp": 8
+      },
+      "fee": null
+    },
+    {
+      "name": "Benjamin Arthur",
+      "pos": "DEF",
+      "age": 20,
+      "end": 2032,
+      "src": {
+        "sp": 8
+      },
+      "fee": null
+    },
+    {
+      "name": "Julian Eyestone",
+      "pos": "GK",
+      "age": 20,
+      "end": 2032,
+      "src": {
+        "sp": 8
+      },
+      "fee": null
+    },
+    {
+      "name": "Ji-soo Kim",
+      "pos": "DEF",
+      "age": 21,
+      "end": 2027,
+      "src": {
+        "sp": 8
+      },
+      "fee": null
+    }
+  ]
+}

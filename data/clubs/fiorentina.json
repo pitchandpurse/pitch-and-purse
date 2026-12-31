@@ -1,0 +1,326 @@
+{
+  "clubName": "Fiorentina",
+  "slug": "fiorentina",
+  "valuationDate": "2026-12-30",
+  "contractEndSource": {
+    "label": "Salary Sport squad table, 30 Dec 2026",
+    "href": "https://salarysport.com/football/serie-a/acf-fiorentina/"
+  },
+  "wageSources": {
+    "salary_sport": {
+      "label": "Salary Sport",
+      "href": "https://salarysport.com/football/serie-a/acf-fiorentina/",
+      "asOf": "2026-12-30"
+    },
+    "calcio_e_finanza_gazzetta": {
+      "label": "Calcio e Finanza / La Gazzetta dello Sport (club-level 2026/27 gross wage bill note)",
+      "href": "https://www.calcioefinanza.it/2026/09/07/stipendi-serie-a-2026-2027-inter-juve-milan-monte-ingaggi/",
+      "asOf": "2026-09-07",
+      "note": "Estimated 2026/27 gross player wage bill (excl. bonuses): €60.87m (~£50.8m). Extra club-level citation only; per-player rows use Salary Sport."
+    }
+  },
+  "feeSources": {},
+  "accounts": {
+    "season": "2025/26",
+    "staffCostsGbp": 109319500,
+    "staffCostsDisplayM": 109.3,
+    "revenueGbp": 115578250,
+    "revenueDisplayM": 115.6,
+    "wageRevenuePct": 94.6,
+    "amortisationGbp": null,
+    "amortisationDisplayM": null,
+    "squadBookValueGbp": null,
+    "squadBookValueDisplayM": null,
+    "priorStaffCostsDisplayM": 79,
+    "sources": [
+      {
+        "label": "FirenzeToday: Fiorentina accounts to 30 June 2026",
+        "href": "https://www.firenzetoday.it/sport/calcio/fiorentina-bilancio-in-rosso-per-136-milioni-tutti-i-numeri-e-quanto-e-costato-il-mercato-estivo.html"
+      },
+      {
+        "label": "Calcio e Finanza: Fiorentina bilancio 2026",
+        "href": "https://www.calcioefinanza.it/2026/11/12/fiorentina-bilancio-2026-ricavi-costi-perdita/"
+      }
+    ],
+    "note": "Filed bilancio to 30 Jun 2026: total revenue €138.5m (prior €134.7m), total staff costs ~€131.0m (prior €94.7m), net loss €136.41m. Player amortisation rose ~€16.5m YoY (exact total not stated in accessible excerpt). Converted at 1 EUR = £0.8345. Calcio e Finanza 2026/27 estimated gross player wage bill: €60.87m."
+  },
+  "scr": {
+    "pct": null,
+    "season": "2026/27",
+    "asOf": "2026-12-30",
+    "label": "Not publicly disclosed; FIGC domestic cap lowered to 70% from 2026/27",
+    "href": "https://www.buoncalcioatutti.it/2026/12/27/genoa-il-resoconto-completo-dellassemblea-che-cosa-e-emerso/",
+    "domesticCap": 70,
+    "uefaCap": 70
+  },
+  "wageTrend": [
+    {
+      "season": "2024/25",
+      "label": "24/25",
+      "staffCostsM": 79
+    },
+    {
+      "season": "2025/26",
+      "label": "25/26",
+      "staffCostsM": 109.3
+    }
+  ],
+  "wageTrendSource": {
+    "label": "Filed club bilanci (converted EUR -> GBP at ECB 2026-12-30 rate 0.8345)",
+    "href": "https://www.firenzetoday.it/sport/calcio/fiorentina-bilancio-in-rosso-per-136-milioni-tutti-i-numeri-e-quanto-e-costato-il-mercato-estivo.html"
+  },
+  "workedRumourExample": null,
+  "notes": "Per-player wages from Salary Sport (GBP £k/wk). Spotrac does not cover Serie A (403); Capology returned 403 directly and Wayback Machine returned 429 rate-limit. Individual transfer fees left null pending per-player transfer sourcing; amortisation and book value are not estimated without verified fee reports.",
+  "players": [
+    {
+      "name": "Franco Mastantuono",
+      "pos": "ATT",
+      "age": 18,
+      "end": 2031,
+      "src": {
+        "ss": 103
+      },
+      "fee": null
+    },
+    {
+      "name": "David De Gea",
+      "pos": "GK",
+      "age": 35,
+      "end": 2028,
+      "src": {
+        "ss": 94
+      },
+      "fee": null
+    },
+    {
+      "name": "Álex Jiménez",
+      "pos": "DEF",
+      "age": 21,
+      "end": 2031,
+      "src": {
+        "ss": 75
+      },
+      "fee": null
+    },
+    {
+      "name": "Beto (Norberto Betuncal)",
+      "pos": "ATT",
+      "age": 28,
+      "end": 2030,
+      "src": {
+        "ss": 64
+      },
+      "fee": null
+    },
+    {
+      "name": "João Mário",
+      "pos": "DEF",
+      "age": 26,
+      "end": 2030,
+      "src": {
+        "ss": 61
+      },
+      "fee": null
+    },
+    {
+      "name": "Pedro Gonçalves",
+      "pos": "ATT",
+      "age": 28,
+      "end": 2030,
+      "src": {
+        "ss": 61
+      },
+      "fee": null
+    },
+    {
+      "name": "Nicolò Fagioli",
+      "pos": "MID",
+      "age": 25,
+      "end": 2028,
+      "src": {
+        "ss": 54
+      },
+      "fee": null
+    },
+    {
+      "name": "Fabiano Parisi",
+      "pos": "DEF",
+      "age": 25,
+      "end": 2029,
+      "src": {
+        "ss": 54
+      },
+      "fee": null
+    },
+    {
+      "name": "Wilfried Gnonto",
+      "pos": "ATT",
+      "age": 22,
+      "end": 2028,
+      "src": {
+        "ss": 46
+      },
+      "fee": null
+    },
+    {
+      "name": "Radu Drăguşin",
+      "pos": "DEF",
+      "age": 24,
+      "end": 2030,
+      "src": {
+        "ss": 46
+      },
+      "fee": null
+    },
+    {
+      "name": "Christ Inao Oulaï",
+      "pos": "MID",
+      "age": 20,
+      "end": 2031,
+      "src": {
+        "ss": 45
+      },
+      "fee": null
+    },
+    {
+      "name": "Marin Pongracic",
+      "pos": "DEF",
+      "age": 28,
+      "end": 2029,
+      "src": {
+        "ss": 44
+      },
+      "fee": null
+    },
+    {
+      "name": "Arthur Atta",
+      "pos": "MID",
+      "age": 23,
+      "end": 2031,
+      "src": {
+        "ss": 43
+      },
+      "fee": null
+    },
+    {
+      "name": "Luca Ranieri",
+      "pos": "DEF",
+      "age": 27,
+      "end": 2029,
+      "src": {
+        "ss": 41
+      },
+      "fee": null
+    },
+    {
+      "name": "Mateo Pellegrino",
+      "pos": "ATT",
+      "age": 24,
+      "end": 2031,
+      "src": {
+        "ss": 39
+      },
+      "fee": null
+    },
+    {
+      "name": "Dodo",
+      "pos": "DEF",
+      "age": 27,
+      "end": 2027,
+      "src": {
+        "ss": 34
+      },
+      "fee": null
+    },
+    {
+      "name": "Marco Brescianini",
+      "pos": "MID",
+      "age": 26,
+      "end": 2030,
+      "src": {
+        "ss": 30
+      },
+      "fee": null
+    },
+    {
+      "name": "Cher Ndour",
+      "pos": "ATT",
+      "age": 21,
+      "end": 2029,
+      "src": {
+        "ss": 21
+      },
+      "fee": null
+    },
+    {
+      "name": "Alieu Eybi Njie",
+      "pos": "ATT",
+      "age": 21,
+      "end": 2029,
+      "src": {
+        "ss": 18
+      },
+      "fee": null
+    },
+    {
+      "name": "Riccardo Sottil",
+      "pos": "ATT",
+      "age": 27,
+      "end": 2027,
+      "src": {
+        "ss": 16
+      },
+      "fee": null
+    },
+    {
+      "name": "Viery",
+      "pos": "DEF",
+      "age": 21,
+      "end": 2031,
+      "src": {
+        "ss": 12
+      },
+      "fee": null
+    },
+    {
+      "name": "Oliver Christensen",
+      "pos": "GK",
+      "age": 27,
+      "end": 2028,
+      "src": {
+        "ss": 9
+      },
+      "fee": null
+    },
+    {
+      "name": "Valde",
+      "pos": "DEF",
+      "age": 19,
+      "end": 2031,
+      "src": {
+        "ss": 9
+      },
+      "fee": null
+    },
+    {
+      "name": "Federico Croci",
+      "pos": "ATT",
+      "age": 16,
+      "end": 2029,
+      "src": {
+        "ss": 4.9
+      },
+      "fee": null
+    },
+    {
+      "name": "Luca Lezzerini",
+      "pos": "GK",
+      "age": 31,
+      "end": 2028,
+      "src": {
+        "ss": 4.6
+      },
+      "fee": null
+    }
+  ]
+}

@@ -1,0 +1,457 @@
+{
+  "clubName": "Aston Villa",
+  "slug": "aston-villa",
+  "valuationDate": "2026-12-30",
+  "contractEndSource": {
+    "label": "Spotrac, 30 Dec 2026",
+    "href": "https://www.spotrac.com/epl/aston-villa-fc/payroll/"
+  },
+  "wageSources": {
+    "salary_sport": {
+      "label": "Salary Sport",
+      "href": "https://salarysport.com/football/premier-league/aston-villa-f.c./",
+      "asOf": "2026-12-30"
+    },
+    "spotrac": {
+      "label": "Spotrac",
+      "href": "https://www.spotrac.com/epl/aston-villa-fc/payroll/",
+      "asOf": "2026-12-30"
+    }
+  },
+  "feeSources": {
+    "wk2627": {
+      "label": "Wikipedia: 2026–27 Aston Villa season",
+      "href": "https://en.wikipedia.org/wiki/2026–27_Aston_Villa_F.C._season"
+    }
+  },
+  "accounts": {
+    "season": "2024/25",
+    "staffCostsGbp": 273000000,
+    "staffCostsDisplayM": 273,
+    "revenueGbp": 378000000,
+    "revenueDisplayM": 378,
+    "wageRevenuePct": 72.2,
+    "amortisationGbp": null,
+    "amortisationDisplayM": null,
+    "squadBookValueGbp": null,
+    "squadBookValueDisplayM": null,
+    "priorStaffCostsDisplayM": null,
+    "sources": [
+      {
+        "label": "Companies House: Aston Villa Full accounts made up to 30 June 2025",
+        "href": "https://find-and-update.company-information.service.gov.uk/company/02502822/filing-history/MzUzNjk0OTU4MWFkaXF6a2N4/document?format=pdf&download=0"
+      },
+      {
+        "label": "Salary Sport: Aston Villa finances and accounts",
+        "href": "https://salarysport.com/football/premier-league/aston-villa-f.c./finances/"
+      },
+      {
+        "label": "Dragon Football: Aston Villa finances 2024/25",
+        "href": "https://dragonfootball.co.uk/football-finance/club/aston-villa/"
+      }
+    ]
+  },
+  "scr": {
+    "pct": 75.8,
+    "season": "2026/27",
+    "asOf": "2026-12-28",
+    "label": "Orange Ledger estimate, not official",
+    "href": "https://theorangeledger.com/clubs/premier-league/",
+    "domesticCap": 85,
+    "uefaCap": 70
+  },
+  "wageTrend": [
+    {
+      "season": "2024/25",
+      "label": "24/25",
+      "staffCostsM": 273
+    }
+  ],
+  "wageTrendSource": {
+    "label": "Salary Sport finances page & Dragon Football, from Companies House filings",
+    "href": "https://salarysport.com/football/premier-league/aston-villa-f.c./finances/"
+  },
+  "workedRumourExample": null,
+  "players": [
+    {
+      "name": "Nicolas Jackson",
+      "pos": "MID",
+      "age": 25,
+      "end": 2032,
+      "src": {
+        "ss": 180,
+        "sp": 180
+      },
+      "fee": null
+    },
+    {
+      "name": "Leon Goretzka",
+      "pos": "MID",
+      "age": 31,
+      "end": 2029,
+      "src": {
+        "ss": 110,
+        "sp": 220
+      },
+      "fee": {
+        "amount": 0,
+        "start": "2026-08-27",
+        "end": "2029-06-30",
+        "source": "wk2627",
+        "contractSource": "wk2627",
+        "extensions": [],
+        "detail": "Free transfer; no transfer fee to amortise.",
+        "kind": "Free transfer"
+      }
+    },
+    {
+      "name": "Boubacar Kamara",
+      "pos": "MID",
+      "age": 26,
+      "end": 2030,
+      "src": {
+        "ss": 150,
+        "sp": 170
+      },
+      "fee": {
+        "amount": 0,
+        "start": "2022-07-01",
+        "end": "2030-06-30",
+        "source": "wk2627",
+        "contractSource": "wk2627",
+        "extensions": [],
+        "detail": "Free transfer; no transfer fee to amortise.",
+        "kind": "Free transfer"
+      }
+    },
+    {
+      "name": "Tammy Abraham",
+      "pos": "ATT",
+      "age": 28,
+      "end": 2030,
+      "src": {
+        "ss": 130,
+        "sp": 145
+      },
+      "fee": null
+    },
+    {
+      "name": "Amadou Onana",
+      "pos": "MID",
+      "age": 25,
+      "end": 2029,
+      "src": {
+        "ss": 110,
+        "sp": 160
+      },
+      "fee": null
+    },
+    {
+      "name": "John McGinn",
+      "pos": "MID",
+      "age": 31,
+      "end": 2028,
+      "src": {
+        "ss": 125,
+        "sp": 130
+      },
+      "fee": null
+    },
+    {
+      "name": "João Gomes",
+      "pos": "MID",
+      "age": 25,
+      "end": 2031,
+      "src": {
+        "ss": 80,
+        "sp": 170
+      },
+      "fee": null
+    },
+    {
+      "name": "Pau Torres",
+      "pos": "DEF",
+      "age": 29,
+      "end": 2028,
+      "src": {
+        "ss": 130,
+        "sp": 110
+      },
+      "fee": null
+    },
+    {
+      "name": "Tyrone Mings",
+      "pos": "DEF",
+      "age": 33,
+      "end": 2027,
+      "src": {
+        "ss": 105,
+        "sp": 110
+      },
+      "fee": null
+    },
+    {
+      "name": "Alejandro Garnacho",
+      "pos": "ATT",
+      "age": 22,
+      "end": 2032,
+      "src": {
+        "ss": 93,
+        "sp": 120
+      },
+      "fee": {
+        "amount": 0,
+        "start": "2026-07-23",
+        "end": "2032-06-30",
+        "source": "wk2627",
+        "contractSource": "wk2627",
+        "extensions": [],
+        "detail": "Loan signing; no disclosed loan fee.",
+        "kind": "Loan"
+      }
+    },
+    {
+      "name": "Matteo Ruggeri",
+      "pos": "DEF",
+      "age": 24,
+      "end": 2031,
+      "src": {
+        "ss": 89,
+        "sp": 120
+      },
+      "fee": null
+    },
+    {
+      "name": "Victor Lindelöf",
+      "pos": "DEF",
+      "age": 32,
+      "end": 2028,
+      "src": {
+        "ss": 82,
+        "sp": 120
+      },
+      "fee": {
+        "amount": 0,
+        "start": "2026-11-10",
+        "end": "2028-06-30",
+        "source": "wk2627",
+        "contractSource": "wk2627",
+        "extensions": [],
+        "detail": "Free transfer; no transfer fee to amortise.",
+        "kind": "Free transfer"
+      }
+    },
+    {
+      "name": "Ian Maatsen",
+      "pos": "DEF",
+      "age": 24,
+      "end": 2030,
+      "src": {
+        "ss": 91,
+        "sp": 110
+      },
+      "fee": null
+    },
+    {
+      "name": "Matty Cash",
+      "pos": "DEF",
+      "age": 29,
+      "end": 2029,
+      "src": {
+        "ss": 89,
+        "sp": 110
+      },
+      "fee": null
+    },
+    {
+      "name": "Taylor Harwood-Bellis",
+      "pos": "DEF",
+      "age": 24,
+      "end": 2027,
+      "src": {
+        "ss": 77,
+        "sp": 120
+      },
+      "fee": null
+    },
+    {
+      "name": "Zion Suzuki",
+      "pos": "GK",
+      "age": 24,
+      "end": 2031,
+      "src": {
+        "ss": 75,
+        "sp": 110
+      },
+      "fee": null
+    },
+    {
+      "name": "Johan Manzambi",
+      "pos": "MID",
+      "age": 20,
+      "end": 2031,
+      "src": {
+        "ss": 85,
+        "sp": 85
+      },
+      "fee": null
+    },
+    {
+      "name": "Emiliano Buendía",
+      "pos": "MID",
+      "age": 29,
+      "end": 2027,
+      "src": {
+        "ss": 82,
+        "sp": 85
+      },
+      "fee": null
+    },
+    {
+      "name": "Ibrahim Mbaye",
+      "pos": "ATT",
+      "age": 18,
+      "end": 2031,
+      "src": {
+        "ss": 76,
+        "sp": 90
+      },
+      "fee": null
+    },
+    {
+      "name": "Aaron Wan-Bissaka",
+      "pos": "DEF",
+      "age": 28,
+      "end": 2031,
+      "src": {
+        "ss": 63,
+        "sp": 100
+      },
+      "fee": {
+        "amount": 0,
+        "start": "2026-08-21",
+        "end": "2031-06-30",
+        "source": "wk2627",
+        "contractSource": "wk2627",
+        "extensions": [],
+        "detail": "Loan signing; no disclosed loan fee.",
+        "kind": "Loan"
+      }
+    },
+    {
+      "name": "Ross Barkley",
+      "pos": "MID",
+      "age": 32,
+      "end": 2027,
+      "src": {
+        "ss": 93,
+        "sp": 60
+      },
+      "fee": null
+    },
+    {
+      "name": "Marco Bizot",
+      "pos": "GK",
+      "age": 35,
+      "end": 2027,
+      "src": {
+        "ss": 34,
+        "sp": 45
+      },
+      "fee": null
+    },
+    {
+      "name": "Lamare Bogarde",
+      "pos": "DEF",
+      "age": 22,
+      "end": 2028,
+      "src": {
+        "ss": 30,
+        "sp": 45
+      },
+      "fee": {
+        "amount": 0,
+        "start": "2020-09-01",
+        "end": "2028-06-30",
+        "source": "wk2627",
+        "contractSource": "wk2627",
+        "extensions": [],
+        "detail": "Free transfer; no transfer fee to amortise.",
+        "kind": "Free transfer"
+      }
+    },
+    {
+      "name": "Enzo Barrenechea",
+      "pos": "MID",
+      "age": 25,
+      "end": 2029,
+      "src": {
+        "sp": 35
+      },
+      "fee": null
+    },
+    {
+      "name": "da Rocha Alysson",
+      "pos": "ATT",
+      "age": 20,
+      "end": 2031,
+      "src": {
+        "sp": 30
+      },
+      "fee": null
+    },
+    {
+      "name": "Modou Kéba Cissé",
+      "pos": "DEF",
+      "age": 21,
+      "end": 2029,
+      "src": {
+        "ss": 19,
+        "sp": 20
+      },
+      "fee": null
+    },
+    {
+      "name": "Brian Madjo",
+      "pos": "ATT",
+      "age": 17,
+      "end": 2032,
+      "src": {
+        "ss": 5.5,
+        "sp": 25
+      },
+      "fee": null
+    },
+    {
+      "name": "George Hemmings",
+      "pos": "MID",
+      "age": 19,
+      "end": 2027,
+      "src": {
+        "ss": 2,
+        "sp": 10
+      },
+      "fee": null
+    },
+    {
+      "name": "James Wright",
+      "pos": "GK",
+      "age": 21,
+      "end": 2027,
+      "src": {
+        "ss": 2.2,
+        "sp": 8
+      },
+      "fee": {
+        "amount": 0,
+        "start": "2021-07-01",
+        "end": "2027-06-30",
+        "source": "wk2627",
+        "contractSource": "wk2627",
+        "extensions": [],
+        "detail": "Free transfer; no transfer fee to amortise.",
+        "kind": "Free transfer"
+      }
+    }
+  ]
+}

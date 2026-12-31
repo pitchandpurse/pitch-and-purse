@@ -1,0 +1,302 @@
+{
+  "clubName": "AS Roma",
+  "slug": "as-roma",
+  "valuationDate": "2026-12-30",
+  "contractEndSource": {
+    "label": "Salary Sport squad table, 30 Dec 2026",
+    "href": "https://salarysport.com/football/serie-a/as-roma/"
+  },
+  "wageSources": {
+    "salary_sport": {
+      "label": "Salary Sport",
+      "href": "https://salarysport.com/football/serie-a/as-roma/",
+      "asOf": "2026-12-30"
+    },
+    "calcio_e_finanza_gazzetta": {
+      "label": "Calcio e Finanza / La Gazzetta dello Sport (club-level 2026/27 gross wage bill note)",
+      "href": "https://www.calcioefinanza.it/2026/09/07/stipendi-serie-a-2026-2027-inter-juve-milan-monte-ingaggi/",
+      "asOf": "2026-09-07",
+      "note": "Estimated 2026/27 gross player wage bill (excl. bonuses): €92.70m (~£77.4m). Extra club-level citation only; per-player rows use Salary Sport."
+    }
+  },
+  "feeSources": {},
+  "accounts": {
+    "season": "2025/26",
+    "staffCostsGbp": 156969450,
+    "staffCostsDisplayM": 157,
+    "revenueGbp": 235495900,
+    "revenueDisplayM": 235.5,
+    "wageRevenuePct": 66.7,
+    "amortisationGbp": 49680289,
+    "amortisationDisplayM": 49.7,
+    "squadBookValueGbp": null,
+    "squadBookValueDisplayM": null,
+    "priorStaffCostsDisplayM": 127.4,
+    "sources": [
+      {
+        "label": "Siamo la Roma (citing Calcio e Finanza): AS Roma accounts to 30 June 2026",
+        "href": "https://www.siamolaroma.it/2026/12/07/roma-aumentano-costi-e-passivo-i-dettagli-del-bilancio-al-30-giugno-2026/"
+      }
+    ],
+    "note": "Filed bilancio to 30 Jun 2026: revenue €282.2m (prior €270.2m), total staff costs €188.1m (prior €152.7m; playing/technical staff €163.4m), total amortisation & write-downs €59.53m (€53.24m player registrations), net loss €93.4m. Converted at 1 EUR = £0.8345. Calcio e Finanza 2026/27 estimated gross player wage bill: €92.70m."
+  },
+  "scr": {
+    "pct": null,
+    "season": "2026/27",
+    "asOf": "2026-12-30",
+    "label": "Not publicly disclosed; FIGC domestic cap lowered to 70% from 2026/27",
+    "href": "https://www.buoncalcioatutti.it/2026/12/27/genoa-il-resoconto-completo-dellassemblea-che-cosa-e-emerso/",
+    "domesticCap": 70,
+    "uefaCap": 70
+  },
+  "wageTrend": [
+    {
+      "season": "2024/25",
+      "label": "24/25",
+      "staffCostsM": 127.4
+    },
+    {
+      "season": "2025/26",
+      "label": "25/26",
+      "staffCostsM": 157
+    }
+  ],
+  "wageTrendSource": {
+    "label": "Filed club bilanci (converted EUR -> GBP at ECB 2026-12-30 rate 0.8345)",
+    "href": "https://www.siamolaroma.it/2026/12/07/roma-aumentano-costi-e-passivo-i-dettagli-del-bilancio-al-30-giugno-2026/"
+  },
+  "workedRumourExample": null,
+  "notes": "Per-player wages from Salary Sport (GBP £k/wk). Spotrac does not cover Serie A (403); Capology returned 403 directly and Wayback Machine returned 429 rate-limit. Individual transfer fees left null pending per-player transfer sourcing; amortisation and book value are not estimated without verified fee reports.",
+  "players": [
+    {
+      "name": "Donyell Malen",
+      "pos": "ATT",
+      "age": 27,
+      "end": 2030,
+      "src": {
+        "ss": 122
+      },
+      "fee": null
+    },
+    {
+      "name": "Gianluca Mancini",
+      "pos": "DEF",
+      "age": 30,
+      "end": 2029,
+      "src": {
+        "ss": 107
+      },
+      "fee": null
+    },
+    {
+      "name": "Mario Hermoso",
+      "pos": "DEF",
+      "age": 31,
+      "end": 2027,
+      "src": {
+        "ss": 107
+      },
+      "fee": null
+    },
+    {
+      "name": "Bryan Cristante",
+      "pos": "MID",
+      "age": 31,
+      "end": 2028,
+      "src": {
+        "ss": 95
+      },
+      "fee": null
+    },
+    {
+      "name": "Evan N'Dicka",
+      "pos": "DEF",
+      "age": 26,
+      "end": 2028,
+      "src": {
+        "ss": 87
+      },
+      "fee": null
+    },
+    {
+      "name": "Nahuel Molina",
+      "pos": "DEF",
+      "age": 28,
+      "end": 2030,
+      "src": {
+        "ss": 85
+      },
+      "fee": null
+    },
+    {
+      "name": "Manu Koné",
+      "pos": "MID",
+      "age": 25,
+      "end": 2029,
+      "src": {
+        "ss": 85
+      },
+      "fee": null
+    },
+    {
+      "name": "Lorenzo Pellegrini",
+      "pos": "MID",
+      "age": 30,
+      "end": 2027,
+      "src": {
+        "ss": 76
+      },
+      "fee": null
+    },
+    {
+      "name": "Paulo Dybala",
+      "pos": "ATT",
+      "age": 32,
+      "end": 2027,
+      "src": {
+        "ss": 75
+      },
+      "fee": null
+    },
+    {
+      "name": "Leonardo Balerdi",
+      "pos": "DEF",
+      "age": 27,
+      "end": 2028,
+      "src": {
+        "ss": 73
+      },
+      "fee": null
+    },
+    {
+      "name": "Mile Svilar",
+      "pos": "GK",
+      "age": 26,
+      "end": 2030,
+      "src": {
+        "ss": 71
+      },
+      "fee": null
+    },
+    {
+      "name": "Santiago Castro",
+      "pos": "ATT",
+      "age": 21,
+      "end": 2031,
+      "src": {
+        "ss": 65
+      },
+      "fee": null
+    },
+    {
+      "name": "Matías Soulé",
+      "pos": "ATT",
+      "age": 23,
+      "end": 2029,
+      "src": {
+        "ss": 61
+      },
+      "fee": null
+    },
+    {
+      "name": "Kostas Koulierakis",
+      "pos": "DEF",
+      "age": 22,
+      "end": 2031,
+      "src": {
+        "ss": 61
+      },
+      "fee": null
+    },
+    {
+      "name": "Marten de Roon",
+      "pos": "DEF",
+      "age": 35,
+      "end": 2028,
+      "src": {
+        "ss": 61
+      },
+      "fee": null
+    },
+    {
+      "name": "Wesley (Wesley Vinicius França Lima)",
+      "pos": "DEF",
+      "age": 22,
+      "end": 2030,
+      "src": {
+        "ss": 58
+      },
+      "fee": null
+    },
+    {
+      "name": "Niccolò Pisilli",
+      "pos": "MID",
+      "age": 21,
+      "end": 2029,
+      "src": {
+        "ss": 57
+      },
+      "fee": null
+    },
+    {
+      "name": "Rodrigo Mora",
+      "pos": "ATT",
+      "age": 19,
+      "end": 2031,
+      "src": {
+        "ss": 53
+      },
+      "fee": null
+    },
+    {
+      "name": "Devyne Rensch",
+      "pos": "DEF",
+      "age": 23,
+      "end": 2029,
+      "src": {
+        "ss": 39
+      },
+      "fee": null
+    },
+    {
+      "name": "Daniele Ghilardi",
+      "pos": "DEF",
+      "age": 23,
+      "end": 2030,
+      "src": {
+        "ss": 33
+      },
+      "fee": null
+    },
+    {
+      "name": "Pierluigi Gollini",
+      "pos": "GK",
+      "age": 31,
+      "end": 2027,
+      "src": {
+        "ss": 23
+      },
+      "fee": null
+    },
+    {
+      "name": "Devis Vásquez",
+      "pos": "GK",
+      "age": 28,
+      "end": 2027,
+      "src": {
+        "ss": 9.6
+      },
+      "fee": null
+    },
+    {
+      "name": "Giorgio De Marzi",
+      "pos": "GK",
+      "age": 19,
+      "end": 2027,
+      "src": {
+        "ss": 2.7
+      },
+      "fee": null
+    }
+  ]
+}

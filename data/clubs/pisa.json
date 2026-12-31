@@ -1,0 +1,306 @@
+{
+  "clubName": "Pisa",
+  "slug": "pisa",
+  "valuationDate": "2026-12-30",
+  "contractEndSource": {
+    "label": "Salary Sport squad table, 30 Dec 2026",
+    "href": "https://salarysport.com/football/serie-b/pisa/"
+  },
+  "wageSources": {
+    "salary_sport": {
+      "label": "Salary Sport",
+      "href": "https://salarysport.com/football/serie-b/pisa/",
+      "asOf": "2026-12-30"
+    }
+  },
+  "feeSources": {},
+  "accounts": {
+    "season": "2025/26",
+    "staffCostsGbp": 36509375,
+    "staffCostsDisplayM": 36.5,
+    "revenueGbp": 39012875,
+    "revenueDisplayM": 39,
+    "wageRevenuePct": 93.6,
+    "amortisationGbp": null,
+    "amortisationDisplayM": null,
+    "squadBookValueGbp": null,
+    "squadBookValueDisplayM": null,
+    "priorStaffCostsDisplayM": 23.7,
+    "sources": [
+      {
+        "label": "SestaPorta News: Pisa Sporting Club accounts to 30 June 2026",
+        "href": "https://www.sestaporta.news/in-primo-piano/pisa-ecco-il-bilancio-2026-i-soci-coprono-3725-milioni-di-perdite/"
+      }
+    ],
+    "note": "Filed bilancio to 30 Jun 2026: value of production €46.75m, staff costs €43.75m (prior €28.39m), total costs €82.93m, net loss €37.25m (covered by shareholders). Relegated to Serie B for 2026/27 (Salary Sport lists squad under /football/serie-b/pisa/). Converted at 1 EUR = £0.8345."
+  },
+  "scr": {
+    "pct": null,
+    "season": "2026/27",
+    "asOf": "2026-12-30",
+    "label": "Not publicly disclosed; FIGC domestic cap lowered to 70% from 2026/27",
+    "href": "https://www.buoncalcioatutti.it/2026/12/27/genoa-il-resoconto-completo-dellassemblea-che-cosa-e-emerso/",
+    "domesticCap": 70,
+    "uefaCap": 70
+  },
+  "wageTrend": [
+    {
+      "season": "2024/25",
+      "label": "24/25",
+      "staffCostsM": 23.7
+    },
+    {
+      "season": "2025/26",
+      "label": "25/26",
+      "staffCostsM": 36.5
+    }
+  ],
+  "wageTrendSource": {
+    "label": "Filed club bilanci (converted EUR -> GBP at ECB 2026-12-30 rate 0.8345)",
+    "href": "https://www.sestaporta.news/in-primo-piano/pisa-ecco-il-bilancio-2026-i-soci-coprono-3725-milioni-di-perdite/"
+  },
+  "workedRumourExample": null,
+  "notes": "Per-player wages from Salary Sport (GBP £k/wk). Spotrac does not cover Serie A (403); Capology returned 403 directly and Wayback Machine returned 429 rate-limit. Individual transfer fees left null pending per-player transfer sourcing; amortisation and book value are not estimated without verified fee reports.",
+  "players": [
+    {
+      "name": "Andrea Petagna",
+      "pos": "ATT",
+      "age": 31,
+      "end": 2028,
+      "src": {
+        "ss": 42
+      },
+      "fee": null
+    },
+    {
+      "name": "Stefano Moreo",
+      "pos": "ATT",
+      "age": 33,
+      "end": 2028,
+      "src": {
+        "ss": 25
+      },
+      "fee": null
+    },
+    {
+      "name": "Mehdi Léris",
+      "pos": "DEF",
+      "age": 28,
+      "end": 2027,
+      "src": {
+        "ss": 19
+      },
+      "fee": null
+    },
+    {
+      "name": "Emanuel Vignato",
+      "pos": "ATT",
+      "age": 25,
+      "end": 2028,
+      "src": {
+        "ss": 13
+      },
+      "fee": null
+    },
+    {
+      "name": "Filip Stojilković",
+      "pos": "ATT",
+      "age": 26,
+      "end": 2029,
+      "src": {
+        "ss": 8.3
+      },
+      "fee": null
+    },
+    {
+      "name": "İsak Vural",
+      "pos": "ATT",
+      "age": 20,
+      "end": 2028,
+      "src": {
+        "ss": 8.2
+      },
+      "fee": null
+    },
+    {
+      "name": "Alessandro Confente",
+      "pos": "GK",
+      "age": 28,
+      "end": 2029,
+      "src": {
+        "ss": 8
+      },
+      "fee": null
+    },
+    {
+      "name": "Simone Scuffet",
+      "pos": "GK",
+      "age": 30,
+      "end": 2028,
+      "src": {
+        "ss": 8
+      },
+      "fee": null
+    },
+    {
+      "name": "Arturo Calabresi",
+      "pos": "DEF",
+      "age": 30,
+      "end": 2027,
+      "src": {
+        "ss": 7.8
+      },
+      "fee": null
+    },
+    {
+      "name": "Felipe Loyola",
+      "pos": "DEF",
+      "age": 25,
+      "end": 2030,
+      "src": {
+        "ss": 6.6
+      },
+      "fee": null
+    },
+    {
+      "name": "Mattéo Tramoni",
+      "pos": "ATT",
+      "age": 26,
+      "end": 2030,
+      "src": {
+        "ss": 6
+      },
+      "fee": null
+    },
+    {
+      "name": "Mateus Lusuardi",
+      "pos": "DEF",
+      "age": 22,
+      "end": 2029,
+      "src": {
+        "ss": 6
+      },
+      "fee": null
+    },
+    {
+      "name": "Francesco Coppola",
+      "pos": "DEF",
+      "age": 21,
+      "end": 2029,
+      "src": {
+        "ss": 5.6
+      },
+      "fee": null
+    },
+    {
+      "name": "Simone Canestrelli",
+      "pos": "DEF",
+      "age": 25,
+      "end": 2028,
+      "src": {
+        "ss": 5.4
+      },
+      "fee": null
+    },
+    {
+      "name": "Giuseppe Leone",
+      "pos": "MID",
+      "age": 25,
+      "end": 2029,
+      "src": {
+        "ss": 5.2
+      },
+      "fee": null
+    },
+    {
+      "name": "Jan Mlakar",
+      "pos": "ATT",
+      "age": 27,
+      "end": 2028,
+      "src": {
+        "ss": 5.1
+      },
+      "fee": null
+    },
+    {
+      "name": "Antonio Caracciolo",
+      "pos": "DEF",
+      "age": 36,
+      "end": 2027,
+      "src": {
+        "ss": 5.1
+      },
+      "fee": null
+    },
+    {
+      "name": "Filippo Pittarello",
+      "pos": "ATT",
+      "age": 29,
+      "end": 2028,
+      "src": {
+        "ss": 4.6
+      },
+      "fee": null
+    },
+    {
+      "name": "Samuele Angori",
+      "pos": "DEF",
+      "age": 22,
+      "end": 2027,
+      "src": {
+        "ss": 4.2
+      },
+      "fee": null
+    },
+    {
+      "name": "Gabriele Piccinini",
+      "pos": "MID",
+      "age": 25,
+      "end": 2028,
+      "src": {
+        "ss": 3
+      },
+      "fee": null
+    },
+    {
+      "name": "Tomás Esteves",
+      "pos": "DEF",
+      "age": 24,
+      "end": 2028,
+      "src": {
+        "ss": 2.7
+      },
+      "fee": null
+    },
+    {
+      "name": "Emanuele Rao",
+      "pos": "ATT",
+      "age": 20,
+      "end": 2030,
+      "src": {
+        "ss": 2.6
+      },
+      "fee": null
+    },
+    {
+      "name": "Daniel Denoon",
+      "pos": "DEF",
+      "age": 22,
+      "end": 2029,
+      "src": {
+        "ss": 2.5
+      },
+      "fee": null
+    },
+    {
+      "name": "Omar Correia",
+      "pos": "MID",
+      "age": 26,
+      "end": 2029,
+      "src": {
+        "ss": 1.6
+      },
+      "fee": null
+    }
+  ]
+}

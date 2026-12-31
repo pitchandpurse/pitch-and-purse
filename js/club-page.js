@@ -53,9 +53,30 @@ function dateFmt(d) {
   return new Date(d + 'T00:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
 }
 
+const SRC_KEY = { salary_sport: 'ss', spotrac: 'sp', capology: 'cap' };
+
+function wageSourceEntries(wage) {
+  const sources = (wage && wage.wageSources) || {};
+  return Object.keys(sources).map(key => ({ key, short: SRC_KEY[key] || key, ...(sources[key] || {}) }));
+}
+
 function vals(src) {
   if (!src) return [];
-  return ['ss', 'sp', 'cap'].map(k => src[k]).filter(v => v !== undefined && v !== null);
+  return Object.keys(src).map(k => src[k]).filter(v => v !== undefined && v !== null && Number.isFinite(Number(v)));
+}
+
+function playerNote(p) {
+  return p.notes || p.note || '';
+}
+
+function fileNotesRelegation(wage) {
+  if (!wage) return false;
+  return /relegat|championship|segunda|ligue 2|2\. bundesliga|serie b/i.test(JSON.stringify(wage));
+}
+
+function isOrangeLedger(scr) {
+  const blob = `${(scr && scr.label) || ''} ${(scr && scr.href) || ''}`.toLowerCase();
+  return blob.includes('orange ledger') || blob.includes('theorangeledger.com');
 }
 function median(xs) {
   const a = [...xs].sort((x, y) => x - y);
@@ -153,12 +174,12 @@ function extLink(href, label) {
 function renderWageTable() {
   const wage = state.wage;
   const rows = wageRows();
-  const srcLabel = { ss: 'Salary Sport', sp: 'Spotrac', cap: 'Capology' };
+  const sourceEntries = wageSourceEntries(wage).filter(s => s.short === 'ss' || s.short === 'sp' || s.short === 'cap' || (wage.players || []).some(p => p.src && p.src[s.short] != null));
   const body = rows.map(({ p, xs, cons, lo, hi, cost, conf }) => {
     const open = state.openPlayer === p.name;
-    const chips = ['ss', 'sp', 'cap'].map(k => p.src && p.src[k] !== undefined
-      ? `<span class="chip">${srcLabel[k]}</span>`
-      : `<span class="gap">${srcLabel[k]} gap</span>`).join('');
+    const chips = sourceEntries.map(s => p.src && p.src[s.short] != null
+      ? `<span class="chip">${escapeHtml(s.label || s.key)}</span>`
+      : '').join('') || '<span class="gap">No wage source</span>';
     let detail = '';
     if (open) {
       const feeSrc = sourceMeta(wage, p.fee && p.fee.source);
@@ -171,7 +192,8 @@ function renderWageTable() {
         return `<div>Also: ${extLink(src.href, src.label)}</div>`;
       }).join('');
       detail = `<div class="detail-box">
-        <div>${['ss','sp','cap'].map(k => p.src && p.src[k] !== undefined ? `<span class="chip">${srcLabel[k]} ${kfmt(p.src[k])}/wk</span>` : `<span class="chip">${srcLabel[k]}: Gap</span>`).join(' ')}</div>
+        <div>${sourceEntries.filter(s => p.src && p.src[s.short] != null).map(s => `<span class="chip">${escapeHtml(s.label || s.key)} ${kfmt(p.src[s.short])}/wk</span>`).join(' ') || '<span class="gap">No wage source</span>'}</div>
+        ${playerNote(p) ? `<div>${escapeHtml(playerNote(p))}</div>` : ''}
         <div style="margin-top:6px;"><strong>Pitch &amp; Purse estimate</strong> · fee ${p.fee && p.fee.amount != null ? bfmt(p.fee.amount) : '—'} · ${feeSrc.href && feeSrc.href !== '#' ? extLink(feeSrc.href, feeSrc.label + (p.fee && p.fee.amount === 0 ? ' source' : ' fee report')) : 'Fee source not stored'}</div>
         ${p.fee && p.fee.amount > 0 ? steps + `<div>Book value on 30 Dec 2026 = ${bfmt(p.fee.amount)} − ${bfmt(p.fee.amount - (p.book ?? 0))} accumulated amortisation = ${bfmt(p.book ?? 0)}.</div>` : '<div>No transfer fee is stored, so amortisation and book value are not estimated.</div>'}
         ${p.fee && p.fee.detail ? `<div>${escapeHtml(p.fee.detail)}</div>` : ''}
@@ -184,13 +206,13 @@ function renderWageTable() {
     const feeSrc = sourceMeta(wage, p.fee && p.fee.source);
     const feeAmount = p.fee && p.fee.amount != null ? p.fee.amount : null;
     return `<tr class="player-row${open ? ' open' : ''}" data-player="${escapeHtml(p.name)}">
-      <td><div style="font-weight:600">${escapeHtml(p.name || 'Player not named')}</div><div style="font-size:11px;color:var(--subtext)">${p.age != null ? 'Age ' + escapeHtml(p.age) : 'Age not stored'}${p.note ? ' · ' + escapeHtml(p.note) : ''}</div>${detail}</td>
+      <td><div style="font-weight:600">${escapeHtml(p.name || 'Player not named')}</div><div style="font-size:11px;color:var(--subtext)">${p.age != null ? 'Age ' + escapeHtml(p.age) : 'Age not stored'}${playerNote(p) ? ' · ' + escapeHtml(playerNote(p)) : ''}</div>${detail}</td>
       <td>${escapeHtml(p.pos || '—')}</td>
       <td class="num"><div class="money">${shownWage(cons)}</div><div class="money" style="font-size:11px;color:var(--subtext2)">${cons == null ? '—' : state.period === 'Weekly' ? mfmt((cons * 52) / 1000) + '/yr' : kfmt(cons) + '/wk'}</div></td>
       <td class="num money" style="color:var(--subtext2)">${lo == null ? '—' : lo === hi ? shownWage(lo) : shownWage(lo) + ' – ' + shownWage(hi)}</td>
       <td><div class="src-chips">${chips}</div><div style="font-size:11px;color:var(--subtext);margin-top:4px">${xs.length} of 3</div></td>
-      <td class="num"><div class="money">${p.amort == null ? '—' : feeAmount != null && feeAmount < 5 ? bfmt(p.amort) : mfmt(p.amort)}</div><div style="font-size:10px;color:var(--subtext2)">${p.amort == null ? 'Not estimated' : amortLabel}</div><div style="font-size:10px">${feeSrc.href && feeSrc.href !== '#' ? extLink(feeSrc.href, feeSrc.label) : ''}</div></td>
-      <td class="num"><div class="money">${p.book == null ? '—' : bfmt(p.book)}</div><div style="font-size:10px;color:var(--subtext2)">${p.book == null ? 'Not estimated' : bookLabel}</div></td>
+      <td class="num"><div class="money">${p.amort == null ? 'not disclosed' : feeAmount != null && feeAmount < 5 ? bfmt(p.amort) : mfmt(p.amort)}</div><div style="font-size:10px;color:var(--subtext2)">${p.amort == null ? 'Fee data missing' : amortLabel}</div><div style="font-size:10px">${feeSrc.href && feeSrc.href !== '#' ? extLink(feeSrc.href, feeSrc.label) : ''}</div></td>
+      <td class="num"><div class="money">${p.book == null ? 'not disclosed' : bfmt(p.book)}</div><div style="font-size:10px;color:var(--subtext2)">${p.book == null ? 'Fee data missing' : bookLabel}</div></td>
       <td class="num">${cost === null ? '<span class="gap">Gap</span>' : `<span class="money">${mfmt(cost)}</span>`}</td>
       <td class="money">${p.end ?? 'Gap'}${p.end === 2027 ? (p.name === 'Ronald Araujo' ? ' · loan ends' : ' · expiring') : ''}</td>
       <td>${escapeHtml(conf)}</td>
@@ -226,7 +248,9 @@ function renderWageTable() {
       </tr></thead>
       <tbody>${body}</tbody>
     </table></div>
-    <p class="caption" style="margin-top:10px">${rows.length} players shown. Open a row to see each source's weekly estimate. Consensus is the median of the available estimates from Salary Sport, Spotrac and Capology. Annual = weekly × 52. The secondary figure shows the other period. Annual club cost = consensus annual wage + Pitch &amp; Purse estimated amortisation. Book values are Pitch &amp; Purse straight-line estimates as of 30 Dec 2026. Confidence: High = 3+ sources within 1.35× of each other; Medium = within 1.8×; Low = wider spread or fewer than 2 sources.</p>`;
+    <p class="caption" style="margin-top:10px">${rows.length} players shown. Open a row to see each stored source's weekly estimate. Consensus is the median of the wage figures present for that player. Annual = weekly × 52. Annual club cost = consensus annual wage + Pitch &amp; Purse estimated amortisation, only when fee data is present. Missing amortisation or book value is shown as not disclosed. Confidence: High = 3+ sources within 1.35× of each other; Medium = within 1.8×; Low = wider spread or fewer than 2 sources.</p>
+    ${wageSourceEntries(wage).filter(s => !['ss','sp','cap'].includes(s.short)).map(s => `<p class="caption">${s.href ? extLink(s.href, s.label || s.key) : escapeHtml(s.label || s.key)}${s.note ? ' · ' + escapeHtml(s.note) : ''}</p>`).join('')}
+    ${wage.notes ? `<p class="caption">${escapeHtml(wage.notes)}</p>` : ''}`;
 }
 
 function renderExpiryChart() {
@@ -259,18 +283,29 @@ function renderSquadStrip() {
     tiles.push({ label: 'Wage bill · filed ' + (a.season || ''), value: '£' + a.staffCostsDisplayM + 'm', detail: yoy == null ? 'Staff costs, all employees' : `Staff costs, all employees · ${yoy > 0 ? '+' : ''}${yoy}% on the prior stored season` });
   }
   if (a && a.revenueDisplayM != null) tiles.push({ label: 'Revenue · filed ' + (a.season || ''), value: '£' + a.revenueDisplayM + 'm', detail: a.wageRevenuePct != null ? 'Wages / revenue ' + a.wageRevenuePct + '%' : 'Wage ratio not stored' });
-  if (a && a.amortisationDisplayM != null) tiles.push({ label: 'Amortisation · filed ' + (a.season || ''), value: '£' + a.amortisationDisplayM + 'm', detail: a.squadBookValueDisplayM != null ? 'Player registrations · squad book value £' + a.squadBookValueDisplayM + 'm' : 'Squad book value not stored' });
+  if (a) {
+    tiles.push({ label: 'Amortisation · filed ' + (a.season || ''), value: a.amortisationDisplayM == null ? 'not disclosed' : '£' + a.amortisationDisplayM + 'm', detail: a.squadBookValueDisplayM == null ? 'Squad book value not disclosed' : 'Player registrations · squad book value £' + a.squadBookValueDisplayM + 'm' });
+  }
   if (scr && scr.pct != null) {
-    const domesticCap = scr.domesticCap ?? 85;
-    const uefaCap = scr.uefaCap ?? 70;
-    const roomPl = Math.round((domesticCap - scr.pct) * 10) / 10;
-    const roomUefa = Math.round((uefaCap - scr.pct) * 10) / 10;
-    tiles.push({ label: 'SCR estimate · ' + (scr.season || ''), value: scr.pct + '%', detail: scr.label || 'Estimate, not official', spend: scr.pct <= uefaCap ? { text: 'Within both caps', cls: 'green' } : scr.pct <= domesticCap ? { text: 'Within domestic cap', cls: 'amber' } : { text: 'Above domestic cap', cls: 'red' } });
-    tiles.push({ label: 'Room to ' + domesticCap + '% cap', value: roomPl + ' pts', detail: domesticCap + ' − ' + scr.pct + ', in ratio points, not £' });
-    tiles.push({ label: 'Room to UEFA ' + uefaCap + '% cap', value: roomUefa + ' pts', detail: uefaCap + ' − ' + scr.pct + ', in ratio points, not £', spend: roomUefa < 2 ? { text: 'Tight', cls: 'amber' } : null });
+    const orange = isOrangeLedger(scr);
+    const detail = orange
+      ? 'Third-party estimate' + (scr.href ? '' : '')
+      : (scr.label || 'Estimate, not official');
+    tiles.push({ label: (orange ? 'SCR · third-party estimate · ' : 'SCR · ') + (scr.season || ''), value: scr.pct + '%', detail: orange ? 'Third-party estimate, not a filed figure' : detail, href: scr.href || '', linkLabel: scr.label || 'Source' });
+    if (scr.domesticCap != null) {
+      const room = Math.round((scr.domesticCap - scr.pct) * 10) / 10;
+      tiles.push({ label: 'Room to ' + scr.domesticCap + '% cap', value: room + ' pts', detail: scr.domesticCap + ' − ' + scr.pct + ', in ratio points, not £' });
+    }
+    if (scr.uefaCap != null) {
+      const room = Math.round((scr.uefaCap - scr.pct) * 10) / 10;
+      tiles.push({ label: 'Room to UEFA ' + scr.uefaCap + '% cap', value: room + ' pts', detail: scr.uefaCap + ' − ' + scr.pct + ', in ratio points, not £' });
+    }
+  } else if (scr && scr.label) {
+    tiles.push({ label: 'SCR', value: 'not disclosed', detail: scr.label, href: scr.href || '', linkLabel: 'Source' });
   }
   if (!tiles.length) return '<p class="empty">Wage data not yet available.</p>';
-  return `<div class="strip">${tiles.map(t => `<div class="tile"><div class="label">${escapeHtml(t.label)}</div><div class="value">${escapeHtml(t.value)}</div><div class="detail">${escapeHtml(t.detail)}</div>${t.spend ? `<div class="spend ${t.spend.cls}">● ${t.spend.text}</div>` : ''}</div>`).join('')}</div>`;
+  const notes = [a && a.notes, a && a.note, a && a.currencyNote, scr && scr.note].filter(Boolean);
+  return `<div class="strip">${tiles.map(t => `<div class="tile"><div class="label">${escapeHtml(t.label)}</div><div class="value">${escapeHtml(t.value)}</div><div class="detail">${escapeHtml(t.detail)}${t.href ? ' · ' + extLink(t.href, t.linkLabel || 'Source') : ''}</div></div>`).join('')}</div>${notes.map(n => `<p class="caption">${escapeHtml(n)}</p>`).join('')}`;
 }
 
 function renderRumourCost() {
@@ -464,7 +499,9 @@ function sourcesMethod(club) {
     } else {
       items.push('Filed account sources are not stored in this club file.');
     }
-    if (wage.scr && wage.scr.href) items.push('SCR estimate: ' + extLink(wage.scr.href, wage.scr.label || 'source') + '. This is an estimate, not an official figure.');
+    if (wage.scr && wage.scr.pct != null && isOrangeLedger(wage.scr)) items.push('SCR: third-party estimate from ' + (wage.scr.href ? extLink(wage.scr.href, 'The Orange Ledger') : 'The Orange Ledger') + ', not a filed figure.');
+    else if (wage.scr && wage.scr.href) items.push('SCR: ' + extLink(wage.scr.href, wage.scr.label || 'source') + '.');
+    if (wage.notes) items.push(escapeHtml(wage.notes));
     items.push('Format adapted from Valuball\'s cost view. No Valuball data is used.');
     items.push('Per-player amortisation and book value, where shown, are Pitch & Purse straight-line estimates.');
     items.push('Data origin for this page load: ' + (state.wageOrigin === 'supabase' ? 'Supabase wage tables' : 'bundled /data/clubs/' + slugify(club.name) + '.json') + '.');
@@ -488,6 +525,7 @@ function headerBlock(club, europe, pageType) {
         ${europe === 'unknown' ? '<span class="chip">European status unknown</span>' : europe ? `<span class="chip">${escapeHtml(europe)} 2026/27</span>` : '<span class="chip">No European competition 2026/27</span>'}
         ${pageType === 'placeholder' ? '<span class="placeholder-flag">Team page coming</span>' : ''}
         ${club.stub ? '<span class="placeholder-flag">Full-page stub</span>' : ''}
+        ${fileNotesRelegation(state.wage) ? '<span class="chip">Relegated 2026/27</span>' : ''}
         ${status}
       </div>
     </div>
@@ -702,12 +740,17 @@ async function boot() {
     sbFetchSoft('analytics', 'select=*')
   ]);
 
-  const compliance = (complianceRows || []).find(r => slugify(r.club_name) === canonical || slugify(r.club_name) === slug);
-  const clubRow = (clubRows || []).find(r => slugify(r.name) === canonical || slugify(r.name) === slug);
+  const matchesSlug = (name) => {
+    const raw = slugify(name);
+    const mapped = (directory.aliases && directory.aliases[raw]) || raw;
+    return raw === slug || raw === canonical || mapped === slug || mapped === canonical;
+  };
+  const compliance = (complianceRows || []).find(r => matchesSlug(r.club_name));
+  const clubRow = (clubRows || []).find(r => matchesSlug(r.name));
   state.compliance = compliance || null;
   state.clubRow = clubRow || null;
   state.analyticsRows = (analyticsRows || [])
-    .filter(r => slugify(r.club_name) === canonical || slugify(r.club_name) === slug)
+    .filter(r => matchesSlug(r.club_name))
     .sort((a, b) => String(a.financial_year || '').localeCompare(String(b.financial_year || '')));
   state.analytics = state.analyticsRows[state.analyticsRows.length - 1] || null;
 
@@ -745,6 +788,10 @@ async function boot() {
   try {
     const res = await fetch('/data/clubs/' + encodeURIComponent(canonical) + '.json');
     if (res.ok) clubJson = await res.json();
+    else if (canonical !== slug) {
+      const alt = await fetch('/data/clubs/' + encodeURIComponent(slug) + '.json');
+      if (alt.ok) clubJson = await alt.json();
+    }
   } catch (err) {
     clubJson = null;
   }

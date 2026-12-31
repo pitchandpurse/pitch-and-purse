@@ -1,0 +1,429 @@
+{
+  "clubName": "Tottenham",
+  "slug": "tottenham",
+  "valuationDate": "2026-12-30",
+  "contractEndSource": {
+    "label": "Spotrac, 30 Dec 2026",
+    "href": "https://www.spotrac.com/epl/tottenham-hotspur-fc/payroll/"
+  },
+  "wageSources": {
+    "salary_sport": {
+      "label": "Salary Sport",
+      "href": "https://salarysport.com/football/premier-league/tottenham-hotspur-f.c./",
+      "asOf": "2026-12-30"
+    },
+    "spotrac": {
+      "label": "Spotrac",
+      "href": "https://www.spotrac.com/epl/tottenham-hotspur-fc/payroll/",
+      "asOf": "2026-12-30"
+    }
+  },
+  "feeSources": {
+    "wk2627": {
+      "label": "Wikipedia: 2026–27 Tottenham season",
+      "href": "https://en.wikipedia.org/wiki/2026–27_Tottenham_Hotspur_F.C._season"
+    }
+  },
+  "accounts": {
+    "season": "2024/25",
+    "staffCostsGbp": 255811000,
+    "staffCostsDisplayM": 255.8,
+    "revenueGbp": 564881000,
+    "revenueDisplayM": 564.9,
+    "wageRevenuePct": 45.3,
+    "amortisationGbp": 141851000,
+    "amortisationDisplayM": 141.9,
+    "squadBookValueGbp": null,
+    "squadBookValueDisplayM": null,
+    "priorStaffCostsDisplayM": 221.9,
+    "sources": [
+      {
+        "label": "Companies House: Tottenham Full accounts made up to 30 June 2025",
+        "href": "https://find-and-update.company-information.service.gov.uk/company/00057186/filing-history/MzU1ODkzMTYzOGFkaXF6a2N4/document?format=pdf&download=0"
+      },
+      {
+        "label": "Salary Sport: Tottenham finances and accounts",
+        "href": "https://salarysport.com/football/premier-league/tottenham-hotspur-f.c./finances/"
+      }
+    ]
+  },
+  "scr": {
+    "pct": 80.4,
+    "season": "2026/27",
+    "asOf": "2026-12-28",
+    "label": "Orange Ledger estimate, not official",
+    "href": "https://theorangeledger.com/clubs/premier-league/",
+    "domesticCap": 85,
+    "uefaCap": 70
+  },
+  "wageTrend": [
+    {
+      "season": "2016/17",
+      "label": "16/17",
+      "staffCostsM": 126.9
+    },
+    {
+      "season": "2017/18",
+      "label": "17/18",
+      "staffCostsM": 147.6
+    },
+    {
+      "season": "2018/19",
+      "label": "18/19",
+      "staffCostsM": 178.6
+    },
+    {
+      "season": "2019/20",
+      "label": "19/20",
+      "staffCostsM": 181.3
+    },
+    {
+      "season": "2020/21",
+      "label": "20/21",
+      "staffCostsM": 204.9
+    },
+    {
+      "season": "2021/22",
+      "label": "21/22",
+      "staffCostsM": 209.2
+    },
+    {
+      "season": "2022/23",
+      "label": "22/23",
+      "staffCostsM": 251.1
+    },
+    {
+      "season": "2023/24",
+      "label": "23/24",
+      "staffCostsM": 221.9
+    },
+    {
+      "season": "2024/25",
+      "label": "24/25",
+      "staffCostsM": 255.8
+    }
+  ],
+  "wageTrendSource": {
+    "label": "Salary Sport finances page, from Companies House filings",
+    "href": "https://salarysport.com/football/premier-league/tottenham-hotspur-f.c./finances/"
+  },
+  "workedRumourExample": null,
+  "players": [
+    {
+      "name": "Omar Marmoush",
+      "pos": "MID",
+      "age": 27,
+      "end": 2029,
+      "src": {
+        "ss": 260,
+        "sp": 250
+      },
+      "fee": null
+    },
+    {
+      "name": "Sandro Tonali",
+      "pos": "MID",
+      "age": 26,
+      "end": 2032,
+      "src": {
+        "ss": 265,
+        "sp": 200
+      },
+      "fee": null
+    },
+    {
+      "name": "Xavi Simons",
+      "pos": "MID",
+      "age": 23,
+      "end": 2031,
+      "src": {
+        "ss": 200,
+        "sp": 200
+      },
+      "fee": null
+    },
+    {
+      "name": "Micky van de Ven",
+      "pos": "DEF",
+      "age": 25,
+      "end": 2031,
+      "src": {
+        "ss": 240,
+        "sp": 130
+      },
+      "fee": null
+    },
+    {
+      "name": "Mateus Fernandes",
+      "pos": "MID",
+      "age": 22,
+      "end": 2031,
+      "src": {
+        "ss": 170,
+        "sp": 180
+      },
+      "fee": null
+    },
+    {
+      "name": "Pedro Porro",
+      "pos": "DEF",
+      "age": 27,
+      "end": 2032,
+      "src": {
+        "ss": 180,
+        "sp": 150
+      },
+      "fee": null
+    },
+    {
+      "name": "James Maddison",
+      "pos": "MID",
+      "age": 29,
+      "end": 2028,
+      "src": {
+        "ss": 147,
+        "sp": 170
+      },
+      "fee": null
+    },
+    {
+      "name": "Marcos Senesi",
+      "pos": "DEF",
+      "age": 29,
+      "end": 2030,
+      "src": {
+        "ss": 150,
+        "sp": 150
+      },
+      "fee": null
+    },
+    {
+      "name": "Jan Paul van Hecke",
+      "pos": "DEF",
+      "age": 26,
+      "end": 2027,
+      "src": {
+        "ss": 120,
+        "sp": 170
+      },
+      "fee": null
+    },
+    {
+      "name": "Andrew Robertson",
+      "pos": "DEF",
+      "age": 32,
+      "end": 2030,
+      "src": {
+        "ss": 120,
+        "sp": 160
+      },
+      "fee": null
+    },
+    {
+      "name": "Conor Gallagher",
+      "pos": "MID",
+      "age": 26,
+      "end": 2031,
+      "src": {
+        "ss": 120,
+        "sp": 160
+      },
+      "fee": null
+    },
+    {
+      "name": "Dominic Solanke",
+      "pos": "ATT",
+      "age": 29,
+      "end": 2030,
+      "src": {
+        "ss": 140,
+        "sp": 140
+      },
+      "fee": null
+    },
+    {
+      "name": "Oliveira Savinho",
+      "pos": "ATT",
+      "age": 22,
+      "end": 2031,
+      "src": {
+        "sp": 130
+      },
+      "fee": null
+    },
+    {
+      "name": "Richarlison",
+      "pos": "ATT",
+      "age": 29,
+      "end": 2027,
+      "src": {
+        "ss": 140,
+        "sp": 120
+      },
+      "fee": null
+    },
+    {
+      "name": "Mohammed Kudus",
+      "pos": "MID",
+      "age": 26,
+      "end": 2031,
+      "src": {
+        "ss": 100,
+        "sp": 150
+      },
+      "fee": null
+    },
+    {
+      "name": "Dejan Kulusevski",
+      "pos": "MID",
+      "age": 26,
+      "end": 2028,
+      "src": {
+        "ss": 128,
+        "sp": 120
+      },
+      "fee": null
+    },
+    {
+      "name": "Mykhaylo Mudryk",
+      "pos": "MID",
+      "age": 25,
+      "end": 2031,
+      "src": {
+        "ss": 130,
+        "sp": 110
+      },
+      "fee": null
+    },
+    {
+      "name": "Tosin Adarabioyo",
+      "pos": "DEF",
+      "age": 29,
+      "end": 2027,
+      "src": {
+        "ss": 77,
+        "sp": 120
+      },
+      "fee": null
+    },
+    {
+      "name": "Rodrigo Bentancur",
+      "pos": "MID",
+      "age": 29,
+      "end": 2029,
+      "src": {
+        "ss": 110,
+        "sp": 85
+      },
+      "fee": null
+    },
+    {
+      "name": "Ben Davies",
+      "pos": "DEF",
+      "age": 33,
+      "end": 2027,
+      "src": {
+        "ss": 85,
+        "sp": 80
+      },
+      "fee": null
+    },
+    {
+      "name": "Destiny Udogie",
+      "pos": "DEF",
+      "age": 23,
+      "end": 2030,
+      "src": {
+        "ss": 68,
+        "sp": 90
+      },
+      "fee": null
+    },
+    {
+      "name": "Archie Gray",
+      "pos": "DEF",
+      "age": 20,
+      "end": 2030,
+      "src": {
+        "ss": 78,
+        "sp": 80
+      },
+      "fee": null
+    },
+    {
+      "name": "Antonín Kinský",
+      "pos": "GK",
+      "age": 23,
+      "end": 2032,
+      "src": {
+        "ss": 88,
+        "sp": 70
+      },
+      "fee": null
+    },
+    {
+      "name": "Lucas Bergvall",
+      "pos": "MID",
+      "age": 20,
+      "end": 2031,
+      "src": {
+        "ss": 85,
+        "sp": 70
+      },
+      "fee": null
+    },
+    {
+      "name": "Mathys Tel",
+      "pos": "ATT",
+      "age": 21,
+      "end": 2031,
+      "src": {
+        "ss": 89,
+        "sp": 65
+      },
+      "fee": null
+    },
+    {
+      "name": "Wilson Odobert",
+      "pos": "ATT",
+      "age": 21,
+      "end": 2029,
+      "src": {
+        "ss": 71,
+        "sp": 40
+      },
+      "fee": null
+    },
+    {
+      "name": "Martin Dúbravka",
+      "pos": "GK",
+      "age": 37,
+      "end": 2027,
+      "src": {
+        "ss": 49,
+        "sp": 40
+      },
+      "fee": {
+        "amount": 0,
+        "start": "2026-07-01",
+        "end": "2027-06-30",
+        "source": "wk2627",
+        "contractSource": "wk2627",
+        "extensions": [],
+        "detail": "Free transfer; no transfer fee to amortise.",
+        "kind": "Free transfer"
+      }
+    },
+    {
+      "name": "Brandon Austin",
+      "pos": "GK",
+      "age": 27,
+      "end": 2029,
+      "src": {
+        "ss": 16,
+        "sp": 20
+      },
+      "fee": null
+    }
+  ]
+}

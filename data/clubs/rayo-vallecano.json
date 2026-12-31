@@ -1,0 +1,339 @@
+{
+  "clubName": "Rayo Vallecano",
+  "slug": "rayo-vallecano",
+  "valuationDate": "2026-12-30",
+  "contractEndSource": {
+    "label": "Salary Sport (Rayo Vallecano)",
+    "href": "https://salarysport.com/football/la-liga/vallecano/"
+  },
+  "wageSources": {
+    "salary_sport": {
+      "label": "Salary Sport",
+      "href": "https://salarysport.com/football/la-liga/vallecano/",
+      "asOf": "2026-12-30"
+    }
+  },
+  "feeSources": {},
+  "accounts": {
+    "season": "2024/25",
+    "staffCostsGbp": 29473406,
+    "staffCostsDisplayM": 29.5,
+    "revenueGbp": 46745669,
+    "revenueDisplayM": 46.7,
+    "wageRevenuePct": 63.1,
+    "amortisationGbp": null,
+    "amortisationDisplayM": null,
+    "squadBookValueGbp": null,
+    "squadBookValueDisplayM": null,
+    "priorStaffCostsDisplayM": 29.1,
+    "sources": [
+      {
+        "label": "Salary Sport: Rayo Vallecano finances and accounts (2024/25 filed accounts)",
+        "href": "https://salarysport.com/football/la-liga/vallecano/finances/"
+      },
+      {
+        "label": "LaLiga 2026/27 Squad Cost Limit (LCPD): €62.3m (Primera, Sep 2026)",
+        "href": "https://www.laligaschedule.com/blog/la-liga-salary-caps-2026-27"
+      }
+    ],
+    "notes": "Original 2024/25 filed accounts in EUR: revenue €56m, staff costs €35.3m. Converted to GBP at ECB 30 Dec 2026 rate (1 EUR = £0.83448). 2026/27 LaLiga LCPD ceiling (Sep 2026): €62.3m (Primera)."
+  },
+  "scr": {
+    "pct": null,
+    "season": "2026/27",
+    "asOf": "2026-12-30",
+    "label": "LaLiga 2026/27 LCPD ceiling: €62.3m (Primera, Sep 2026); actual SCR % not published",
+    "href": "https://www.laligaschedule.com/blog/la-liga-salary-caps-2026-27",
+    "domesticCap": null,
+    "uefaCap": 70,
+    "note": "LaLiga enforces a club-specific Squad Cost Limit (LCPD) rather than a fixed % cap and does not publish actual squad cost usage. Rayo Vallecano's Sep 2026 LCPD ceiling is €62.3m (Primera)."
+  },
+  "wageTrend": [
+    {
+      "season": "2023/24",
+      "label": "23/24",
+      "staffCostsM": 29.1
+    },
+    {
+      "season": "2024/25",
+      "label": "24/25",
+      "staffCostsM": 29.5
+    }
+  ],
+  "wageTrendSource": {
+    "label": "Salary Sport finances page (EUR converted to GBP at ECB 30 Dec 2026 rate 0.83448)",
+    "href": "https://salarysport.com/football/la-liga/vallecano/finances/"
+  },
+  "workedRumourExample": null,
+  "players": [
+    {
+      "name": "Marash Kumbulla",
+      "pos": "DEF",
+      "age": 26,
+      "end": 2028,
+      "src": {
+        "ss": 54
+      },
+      "fee": null
+    },
+    {
+      "name": "Raúl De Tomás",
+      "pos": "ATT",
+      "age": 31,
+      "end": 2027,
+      "src": {
+        "ss": 47
+      },
+      "fee": null
+    },
+    {
+      "name": "Andrei Raţiu",
+      "pos": "DEF",
+      "age": 28,
+      "end": 2030,
+      "src": {
+        "ss": 46
+      },
+      "fee": null
+    },
+    {
+      "name": "Florian Lejeune",
+      "pos": "DEF",
+      "age": 35,
+      "end": 2028,
+      "src": {
+        "ss": 36
+      },
+      "fee": null
+    },
+    {
+      "name": "Álvaro García",
+      "pos": "ATT",
+      "age": 33,
+      "end": 2028,
+      "src": {
+        "ss": 34
+      },
+      "fee": null
+    },
+    {
+      "name": "Augusto Batalla",
+      "pos": "GK",
+      "age": 30,
+      "end": 2030,
+      "src": {
+        "ss": 33
+      },
+      "fee": null
+    },
+    {
+      "name": "Emil Audero",
+      "pos": "GK",
+      "age": 29,
+      "end": 2028,
+      "src": {
+        "ss": 29
+      },
+      "fee": null
+    },
+    {
+      "name": "Alemão",
+      "pos": "ATT",
+      "age": 28,
+      "end": 2030,
+      "src": {
+        "ss": 29
+      },
+      "fee": null
+    },
+    {
+      "name": "Sergio Camello",
+      "pos": "ATT",
+      "age": 25,
+      "end": 2027,
+      "src": {
+        "ss": 28
+      },
+      "fee": null
+    },
+    {
+      "name": "Unai López",
+      "pos": "MID",
+      "age": 30,
+      "end": 2029,
+      "src": {
+        "ss": 27
+      },
+      "fee": null
+    },
+    {
+      "name": "Isi Palazón",
+      "pos": "MID",
+      "age": 31,
+      "end": 2028,
+      "src": {
+        "ss": 25
+      },
+      "fee": null
+    },
+    {
+      "name": "Adrià Pedrosa",
+      "pos": "DEF",
+      "age": 28,
+      "end": 2028,
+      "src": {
+        "ss": 24
+      },
+      "fee": null
+    },
+    {
+      "name": "Dani Cárdenas",
+      "pos": "GK",
+      "age": 29,
+      "end": 2027,
+      "src": {
+        "ss": 16
+      },
+      "fee": null
+    },
+    {
+      "name": "Fran Pérez",
+      "pos": "ATT",
+      "age": 23,
+      "end": 2030,
+      "src": {
+        "ss": 15
+      },
+      "fee": null
+    },
+    {
+      "name": "Jorge De Frutos",
+      "pos": "ATT",
+      "age": 29,
+      "end": 2028,
+      "src": {
+        "ss": 15
+      },
+      "fee": null
+    },
+    {
+      "name": "Iván Balliu",
+      "pos": "DEF",
+      "age": 34,
+      "end": 2027,
+      "src": {
+        "ss": 15
+      },
+      "fee": null
+    },
+    {
+      "name": "Óscar Valentín",
+      "pos": "MID",
+      "age": 31,
+      "end": 2027,
+      "src": {
+        "ss": 15
+      },
+      "fee": null
+    },
+    {
+      "name": "Jozhua Vertrouwd",
+      "pos": "DEF",
+      "age": 21,
+      "end": 2030,
+      "src": {
+        "ss": 14
+      },
+      "fee": null
+    },
+    {
+      "name": "Pathé Ciss",
+      "pos": "MID",
+      "age": 32,
+      "end": 2027,
+      "src": {
+        "ss": 13
+      },
+      "fee": null
+    },
+    {
+      "name": "Randy Nteka",
+      "pos": "MID",
+      "age": 28,
+      "end": 2028,
+      "src": {
+        "ss": 12
+      },
+      "fee": null
+    },
+    {
+      "name": "Pedro Díaz",
+      "pos": "MID",
+      "age": 28,
+      "end": 2028,
+      "src": {
+        "ss": 12
+      },
+      "fee": null
+    },
+    {
+      "name": "Luiz Felipe",
+      "pos": "DEF",
+      "age": 29,
+      "end": 2027,
+      "src": {
+        "ss": 8
+      },
+      "fee": null
+    },
+    {
+      "name": "Mujaid Sadick",
+      "pos": "DEF",
+      "age": 26,
+      "end": 2028,
+      "src": {
+        "ss": 7.2
+      },
+      "fee": null
+    },
+    {
+      "name": "Rayane Belaid",
+      "pos": "MID",
+      "age": 21,
+      "end": 2030,
+      "src": {
+        "ss": 2.7
+      },
+      "fee": null
+    },
+    {
+      "name": "Pelayo",
+      "pos": "DEF",
+      "age": 23,
+      "end": 2028,
+      "src": {
+        "ss": 2.3
+      },
+      "fee": null
+    },
+    {
+      "name": "Giorgi Tsitaishvili",
+      "pos": "DEF",
+      "age": 25,
+      "end": 2029,
+      "src": {
+        "ss": 1.2
+      },
+      "fee": null
+    },
+    {
+      "name": "Gnangoro Bouare",
+      "pos": "MID",
+      "age": 21,
+      "end": 2031,
+      "src": {},
+      "fee": null,
+      "note": "No weekly wage published on Salary Sport as of 30 Dec 2026."
+    }
+  ]
+}

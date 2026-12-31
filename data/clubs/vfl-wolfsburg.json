@@ -1,0 +1,542 @@
+{
+  "clubName": "VfL Wolfsburg",
+  "slug": "vfl-wolfsburg",
+  "valuationDate": "2026-12-30",
+  "contractEndSource": {
+    "label": "Salary Sport (contract expiry dates)",
+    "href": "https://salarysport.com/football/bundesliga-2/vfl-wolfsburg/"
+  },
+  "wageSources": {
+    "salary_sport": {
+      "label": "Salary Sport",
+      "href": "https://salarysport.com/football/bundesliga-2/vfl-wolfsburg/",
+      "asOf": "2026-12-30"
+    },
+    "capology": {
+      "label": "Capology",
+      "href": "http://web.archive.org/web/20260117162359/https://www.capology.com/club/wolfsburg/salaries",
+      "asOf": "2026-01-17",
+      "note": "Archived copy dated 2026-01-17; later arrivals are missing."
+    }
+  },
+  "feeSources": {
+    "ss_tr": {
+      "label": "Salary Sport transfers",
+      "href": "https://salarysport.com/football/vfl-wolfsburg/transfers/"
+    },
+    "ss_c": {
+      "label": "Salary Sport",
+      "href": "https://salarysport.com/football/bundesliga-2/vfl-wolfsburg/"
+    },
+    "cap_c": {
+      "label": "Capology (archived)",
+      "href": "http://web.archive.org/web/20260117162359/https://www.capology.com/club/wolfsburg/salaries"
+    }
+  },
+  "accounts": {
+    "season": "2024/25",
+    "staffCostsGbp": 100145000,
+    "staffCostsDisplayM": 100.1,
+    "revenueGbp": 199045000,
+    "revenueDisplayM": 199,
+    "wageRevenuePct": 50.3,
+    "amortisationGbp": 46251667,
+    "amortisationDisplayM": 46.3,
+    "squadBookValueGbp": null,
+    "squadBookValueDisplayM": null,
+    "priorStaffCostsDisplayM": 100.7,
+    "note": "Official DFL Finanzkennzahlen (filed in EUR: Rohergebnis €238.9m, Personalaufwand €120.2m, Abschreibungen €55.5m; converted to GBP at €1.20/£1). Rohergebnis is gross operating income and Abschreibungen includes total depreciation & amortisation.",
+    "sources": [
+      {
+        "label": "DFL Finanzkennzahlen 2. Bundesliga 2026/27 (FY2025)",
+        "href": "https://report.dfl.de/2425/de/_assets/downloads/clubs-der-2-bundesliga-2026-2027-geschaeftsjahresende-2025.pdf"
+      }
+    ]
+  },
+  "scr": {
+    "pct": null,
+    "season": "2026/27",
+    "asOf": "2026-12-30",
+    "label": "DFL 70% Squad Cost Rule (adopted 3 Mar 2026, phased in from 2026/27 to 2028/29); club SCR not published",
+    "href": "https://www.dfl.de/en/news/dfl-members-assembly-adopts-new-squad-cost-rule-to-strengthen-the-financial-stability-of-german-professional-football/",
+    "domesticCap": 70,
+    "uefaCap": 70
+  },
+  "wageTrend": [
+    {
+      "season": "2020/21",
+      "label": "20/21",
+      "staffCostsM": 102.3
+    },
+    {
+      "season": "2021/22",
+      "label": "21/22",
+      "staffCostsM": 101.3
+    },
+    {
+      "season": "2023/24",
+      "label": "23/24",
+      "staffCostsM": 100.7
+    },
+    {
+      "season": "2024/25",
+      "label": "24/25",
+      "staffCostsM": 100.1
+    }
+  ],
+  "wageTrendSource": {
+    "label": "DFL Finanzkennzahlen der Proficlubs (FY2021–FY2025)",
+    "href": "https://report.dfl.de/2425/de/_assets/downloads/clubs-der-2-bundesliga-2026-2027-geschaeftsjahresende-2025.pdf"
+  },
+  "workedRumourExample": null,
+  "players": [
+    {
+      "name": "Maximilian Arnold",
+      "pos": "MID",
+      "age": 32,
+      "end": 2028,
+      "src": {
+        "ss": 49,
+        "cap": 78.7
+      },
+      "fee": null
+    },
+    {
+      "name": "Fabian Reese",
+      "pos": "ATT",
+      "age": 28,
+      "end": 2030,
+      "src": {
+        "ss": 43
+      },
+      "fee": {
+        "amount": 6.9,
+        "start": "2026-07-01",
+        "end": "2030-06-30",
+        "source": "ss_tr",
+        "contractSource": "ss_c",
+        "extensions": [],
+        "detail": "Reported fee from Hertha BSC per Salary Sport transfers."
+      },
+      "note": "Not on Capology's 2026-01-17 archived list"
+    },
+    {
+      "name": "Mattias Svanberg",
+      "pos": "MID",
+      "age": 27,
+      "end": 2027,
+      "src": {
+        "ss": 29,
+        "cap": 47.2
+      },
+      "fee": null
+    },
+    {
+      "name": "Yannick Gerhardt",
+      "pos": "DEF",
+      "age": 32,
+      "end": 2028,
+      "src": {
+        "ss": 25,
+        "cap": 59.7
+      },
+      "fee": null
+    },
+    {
+      "name": "Joakim Mæhle",
+      "pos": "DEF",
+      "age": 29,
+      "end": 2027,
+      "src": {
+        "ss": 25
+      },
+      "fee": null,
+      "note": "Not on Capology's 2026-01-17 archived list"
+    },
+    {
+      "name": "Aster Vranckx",
+      "pos": "MID",
+      "age": 23,
+      "end": 2028,
+      "src": {
+        "ss": 24
+      },
+      "fee": null,
+      "note": "Not on Capology's 2026-01-17 archived list"
+    },
+    {
+      "name": "Alexander Bernhardsson",
+      "pos": "DEF",
+      "age": 27,
+      "end": 2029,
+      "src": {
+        "ss": 23
+      },
+      "fee": {
+        "amount": 4.3,
+        "start": "2026-07-01",
+        "end": "2029-06-30",
+        "source": "ss_tr",
+        "contractSource": "ss_c",
+        "extensions": [],
+        "detail": "Reported fee from Holstein Kiel per Salary Sport transfers."
+      },
+      "note": "Not on Capology's 2026-01-17 archived list"
+    },
+    {
+      "name": "Vinicius Souza",
+      "pos": "MID",
+      "age": 27,
+      "end": 2030,
+      "src": {
+        "ss": 23,
+        "cap": 78.7
+      },
+      "fee": null
+    },
+    {
+      "name": "Aaron Zehnter",
+      "pos": "DEF",
+      "age": 21,
+      "end": 2030,
+      "src": {
+        "ss": 19,
+        "cap": 14.2
+      },
+      "fee": {
+        "amount": 3.9,
+        "start": "2025-07-01",
+        "end": "2030-06-30",
+        "source": "ss_tr",
+        "contractSource": "cap_c",
+        "extensions": [],
+        "detail": "Reported fee from SC Paderborn 07 per Salary Sport transfers."
+      }
+    },
+    {
+      "name": "Muhammed Damar",
+      "pos": "MID",
+      "age": 22,
+      "end": 2031,
+      "src": {
+        "ss": 19
+      },
+      "fee": {
+        "amount": 4.7,
+        "start": "2026-07-01",
+        "end": "2031-06-30",
+        "source": "ss_tr",
+        "contractSource": "ss_c",
+        "extensions": [],
+        "detail": "Reported fee from TSG 1899 Hoffenheim per Salary Sport transfers."
+      },
+      "note": "Not on Capology's 2026-01-17 archived list"
+    },
+    {
+      "name": "Rogério",
+      "pos": "DEF",
+      "age": 28,
+      "end": 2027,
+      "src": {
+        "ss": 19,
+        "cap": 31.5
+      },
+      "fee": null
+    },
+    {
+      "name": "Elvis Rexhbeçaj",
+      "pos": "MID",
+      "age": 28,
+      "end": 2030,
+      "src": {
+        "ss": 18
+      },
+      "fee": {
+        "amount": 0,
+        "start": "2026-07-01",
+        "end": "2030-06-30",
+        "source": "ss_tr",
+        "contractSource": "ss_c",
+        "extensions": [],
+        "detail": "Free transfer from FC Augsburg per Salary Sport transfers.",
+        "kind": "Free transfer"
+      },
+      "note": "Not on Capology's 2026-01-17 archived list"
+    },
+    {
+      "name": "Fraser Hornby",
+      "pos": "MID",
+      "age": 26,
+      "end": 2030,
+      "src": {
+        "ss": 18
+      },
+      "fee": {
+        "amount": 3.4,
+        "start": "2026-07-01",
+        "end": "2030-06-30",
+        "source": "ss_tr",
+        "contractSource": "ss_c",
+        "extensions": [],
+        "detail": "Reported fee from SV Darmstadt 98 per Salary Sport transfers."
+      },
+      "note": "Not on Capology's 2026-01-17 archived list"
+    },
+    {
+      "name": "Hauke Wahl",
+      "pos": "DEF",
+      "age": 32,
+      "end": 2029,
+      "src": {
+        "ss": 17
+      },
+      "fee": {
+        "amount": 1.5,
+        "start": "2026-07-01",
+        "end": "2029-06-30",
+        "source": "ss_tr",
+        "contractSource": "ss_c",
+        "extensions": [],
+        "detail": "Reported fee from FC St. Pauli per Salary Sport transfers."
+      },
+      "note": "Not on Capology's 2026-01-17 archived list"
+    },
+    {
+      "name": "Jonas Adjetey",
+      "pos": "DEF",
+      "age": 22,
+      "end": 2030,
+      "src": {
+        "ss": 17
+      },
+      "fee": {
+        "amount": 8.1,
+        "start": "2026-07-01",
+        "end": "2030-06-30",
+        "source": "ss_tr",
+        "contractSource": "ss_c",
+        "extensions": [],
+        "detail": "Reported fee from FC Basel 1893 per Salary Sport transfers."
+      },
+      "note": "Not on Capology's 2026-01-17 archived list"
+    },
+    {
+      "name": "Alessio Besio",
+      "pos": "MID",
+      "age": 22,
+      "end": 2030,
+      "src": {
+        "ss": 16
+      },
+      "fee": {
+        "amount": 0.6,
+        "start": "2026-07-01",
+        "end": "2030-06-30",
+        "source": "ss_tr",
+        "contractSource": "ss_c",
+        "extensions": [],
+        "detail": "Reported fee from SC Freiburg II per Salary Sport transfers."
+      },
+      "note": "Not on Capology's 2026-01-17 archived list"
+    },
+    {
+      "name": "Robert Glatzel",
+      "pos": "ATT",
+      "age": 32,
+      "end": 2028,
+      "src": {
+        "ss": 14
+      },
+      "fee": {
+        "amount": 1.5,
+        "start": "2026-07-01",
+        "end": "2028-06-30",
+        "source": "ss_tr",
+        "contractSource": "ss_c",
+        "extensions": [],
+        "detail": "Reported fee from Hamburger SV per Salary Sport transfers."
+      },
+      "note": "Not on Capology's 2026-01-17 archived list"
+    },
+    {
+      "name": "Saël Kumbedi",
+      "pos": "DEF",
+      "age": 21,
+      "end": 2029,
+      "src": {
+        "ss": 14,
+        "cap": 15.7
+      },
+      "fee": {
+        "amount": 5.1,
+        "start": "2026-01-01",
+        "end": "2029-06-30",
+        "source": "ss_tr",
+        "contractSource": "cap_c",
+        "extensions": [],
+        "detail": "Reported fee from Olympique Lyon per Salary Sport transfers."
+      }
+    },
+    {
+      "name": "Kento Shiogai",
+      "pos": "ATT",
+      "age": 21,
+      "end": 2030,
+      "src": {
+        "ss": 13
+      },
+      "fee": {
+        "amount": 8.1,
+        "start": "2026-07-01",
+        "end": "2030-06-30",
+        "source": "ss_tr",
+        "contractSource": "ss_c",
+        "extensions": [],
+        "detail": "Reported fee from NEC Nijmegen per Salary Sport transfers."
+      },
+      "note": "Not on Capology's 2026-01-17 archived list"
+    },
+    {
+      "name": "Timon Wellenreuther",
+      "pos": "GK",
+      "age": 30,
+      "end": 2029,
+      "src": {
+        "ss": 10
+      },
+      "fee": {
+        "amount": 0.9,
+        "start": "2026-07-01",
+        "end": "2029-06-30",
+        "source": "ss_tr",
+        "contractSource": "ss_c",
+        "extensions": [],
+        "detail": "Reported fee from Feyenoord Rotterdam per Salary Sport transfers."
+      },
+      "note": "Not on Capology's 2026-01-17 archived list"
+    },
+    {
+      "name": "Cleiton",
+      "pos": "DEF",
+      "age": 23,
+      "end": 2030,
+      "src": {
+        "ss": 9.5
+      },
+      "fee": {
+        "amount": 0,
+        "start": "2026-01-01",
+        "end": "2030-06-30",
+        "source": "ss_tr",
+        "contractSource": "cap_c",
+        "extensions": [],
+        "detail": "Free transfer from CR Flamengo Brasileirão Série A per Salary Sport transfers.",
+        "kind": "Free transfer"
+      },
+      "note": "Not on Capology's 2026-01-17 archived list"
+    },
+    {
+      "name": "Bence Dárdai",
+      "pos": "MID",
+      "age": 20,
+      "end": 2029,
+      "src": {
+        "ss": 9.5,
+        "cap": 11
+      },
+      "fee": {
+        "amount": 0,
+        "start": "2024-07-01",
+        "end": "2029-06-30",
+        "source": "ss_tr",
+        "contractSource": "cap_c",
+        "extensions": [],
+        "detail": "Free transfer from Hertha BSC per Salary Sport transfers.",
+        "kind": "Free transfer"
+      }
+    },
+    {
+      "name": "Kilian Fischer",
+      "pos": "DEF",
+      "age": 25,
+      "end": 2027,
+      "src": {
+        "ss": 9.1,
+        "cap": 18.8
+      },
+      "fee": null
+    },
+    {
+      "name": "Mathys Angely",
+      "pos": "DEF",
+      "age": 19,
+      "end": 2029,
+      "src": {
+        "ss": 6.5,
+        "cap": 3.8
+      },
+      "fee": {
+        "amount": 0,
+        "start": "2024-08-13",
+        "end": "2026-06-30",
+        "source": "ss_tr",
+        "contractSource": "cap_c",
+        "extensions": [],
+        "detail": "Free transfer from FC Girondins Bordeaux U19 per Salary Sport transfers.",
+        "kind": "Free transfer"
+      }
+    },
+    {
+      "name": "Pavao Pervan",
+      "pos": "GK",
+      "age": 38,
+      "end": 2027,
+      "src": {
+        "ss": 3.9,
+        "cap": 12.5
+      },
+      "fee": null
+    },
+    {
+      "name": "Jakub Zieliński",
+      "pos": "GK",
+      "age": 18,
+      "end": 2028,
+      "src": {
+        "ss": 3.3,
+        "cap": 5.7
+      },
+      "fee": {
+        "amount": 0.8,
+        "start": "2025-07-01",
+        "end": "2028-06-30",
+        "source": "ss_tr",
+        "contractSource": "cap_c",
+        "extensions": [],
+        "detail": "Reported fee from Legia Warszawa Ekstraklasa per Salary Sport transfers."
+      }
+    },
+    {
+      "name": "Pharell Hensel",
+      "pos": "MID",
+      "age": 19,
+      "end": 2029,
+      "src": {
+        "ss": 3
+      },
+      "fee": null,
+      "note": "Not on Capology's 2026-01-17 archived list"
+    },
+    {
+      "name": "Elia Dittrich",
+      "pos": "DEF",
+      "age": 19,
+      "end": 2028,
+      "src": {
+        "ss": 1.6
+      },
+      "fee": null,
+      "note": "Not on Capology's 2026-01-17 archived list"
+    }
+  ]
+}

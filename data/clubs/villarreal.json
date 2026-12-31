@@ -1,0 +1,343 @@
+{
+  "clubName": "Villarreal",
+  "slug": "villarreal",
+  "valuationDate": "2026-12-30",
+  "contractEndSource": {
+    "label": "Salary Sport (Villarreal)",
+    "href": "https://salarysport.com/football/la-liga/villarreal/"
+  },
+  "wageSources": {
+    "salary_sport": {
+      "label": "Salary Sport",
+      "href": "https://salarysport.com/football/la-liga/villarreal/",
+      "asOf": "2026-12-30"
+    }
+  },
+  "feeSources": {
+    "ss_transfers": {
+      "label": "Salary Sport La Liga Transfers",
+      "href": "https://salarysport.com/football/la-liga/transfers/"
+    },
+    "ss_club": {
+      "label": "Salary Sport: Villarreal",
+      "href": "https://salarysport.com/football/la-liga/villarreal/"
+    }
+  },
+  "accounts": {
+    "season": "2024/25",
+    "staffCostsGbp": 95186749,
+    "staffCostsDisplayM": 95.2,
+    "revenueGbp": 79641019,
+    "revenueDisplayM": 79.6,
+    "wageRevenuePct": 119.5,
+    "amortisationGbp": null,
+    "amortisationDisplayM": null,
+    "squadBookValueGbp": null,
+    "squadBookValueDisplayM": null,
+    "priorStaffCostsDisplayM": null,
+    "sources": [
+      {
+        "label": "Salary Sport: Villarreal finances and accounts (2024/25 filed accounts)",
+        "href": "https://salarysport.com/football/la-liga/villarreal/finances/"
+      },
+      {
+        "label": "LaLiga 2026/27 Squad Cost Limit (LCPD): €170.5m (Primera, Sep 2026)",
+        "href": "https://www.laligaschedule.com/blog/la-liga-salary-caps-2026-27"
+      }
+    ],
+    "notes": "Original 2024/25 filed accounts in EUR: revenue €95.4m, staff costs €114.1m. Converted to GBP at ECB 30 Dec 2026 rate (1 EUR = £0.83448). 2026/27 LaLiga LCPD ceiling (Sep 2026): €170.5m (Primera)."
+  },
+  "scr": {
+    "pct": null,
+    "season": "2026/27",
+    "asOf": "2026-12-30",
+    "label": "LaLiga 2026/27 LCPD ceiling: €170.5m (Primera, Sep 2026); actual SCR % not published",
+    "href": "https://www.laligaschedule.com/blog/la-liga-salary-caps-2026-27",
+    "domesticCap": null,
+    "uefaCap": 70,
+    "note": "LaLiga enforces a club-specific Squad Cost Limit (LCPD) rather than a fixed % cap and does not publish actual squad cost usage. Villarreal's Sep 2026 LCPD ceiling is €170.5m (Primera)."
+  },
+  "wageTrend": [
+    {
+      "season": "2024/25",
+      "label": "24/25",
+      "staffCostsM": 95.2
+    }
+  ],
+  "wageTrendSource": {
+    "label": "Salary Sport finances page (EUR converted to GBP at ECB 30 Dec 2026 rate 0.83448)",
+    "href": "https://salarysport.com/football/la-liga/villarreal/finances/"
+  },
+  "workedRumourExample": null,
+  "players": [
+    {
+      "name": "Ayoze Pérez",
+      "pos": "MID",
+      "age": 32,
+      "end": 2028,
+      "src": {
+        "ss": 50
+      },
+      "fee": null
+    },
+    {
+      "name": "Péter Gulácsi",
+      "pos": "GK",
+      "age": 36,
+      "end": 2028,
+      "src": {
+        "ss": 48
+      },
+      "fee": null
+    },
+    {
+      "name": "Georges Mikautadze",
+      "pos": "ATT",
+      "age": 25,
+      "end": 2031,
+      "src": {
+        "ss": 42
+      },
+      "fee": {
+        "amount": 26.6,
+        "start": "2025-07-01",
+        "end": "2031-06-30",
+        "source": "ss_transfers",
+        "contractSource": "ss_club",
+        "extensions": [],
+        "detail": "Reported £26.6m transfer from Olympique Lyonnais (2025/26 window, per Salary Sport transfers table). Start date approximated to 1 July of transfer season."
+      }
+    },
+    {
+      "name": "Gerard Moreno",
+      "pos": "ATT",
+      "age": 34,
+      "end": 2027,
+      "src": {
+        "ss": 35
+      },
+      "fee": null
+    },
+    {
+      "name": "Juan Foyth",
+      "pos": "DEF",
+      "age": 28,
+      "end": 2029,
+      "src": {
+        "ss": 32
+      },
+      "fee": null
+    },
+    {
+      "name": "Santi Comesaña",
+      "pos": "MID",
+      "age": 29,
+      "end": 2028,
+      "src": {
+        "ss": 29
+      },
+      "fee": null
+    },
+    {
+      "name": "Pape Gueye",
+      "pos": "MID",
+      "age": 27,
+      "end": 2028,
+      "src": {
+        "ss": 28
+      },
+      "fee": null
+    },
+    {
+      "name": "Ilias Akhomach",
+      "pos": "MID",
+      "age": 22,
+      "end": 2028,
+      "src": {
+        "ss": 26
+      },
+      "fee": null
+    },
+    {
+      "name": "Nicolas Pépé",
+      "pos": "ATT",
+      "age": 31,
+      "end": 2028,
+      "src": {
+        "ss": 24
+      },
+      "fee": null
+    },
+    {
+      "name": "Alberto Moleiro",
+      "pos": "MID",
+      "age": 22,
+      "end": 2030,
+      "src": {
+        "ss": 23
+      },
+      "fee": {
+        "amount": 13.7,
+        "start": "2025-07-01",
+        "end": "2030-06-30",
+        "source": "ss_transfers",
+        "contractSource": "ss_club",
+        "extensions": [],
+        "detail": "Reported £13.7m transfer from Las Palmas (2025/26 window, per Salary Sport transfers table). Start date approximated to 1 July of transfer season."
+      }
+    },
+    {
+      "name": "Sergi Cardona",
+      "pos": "DEF",
+      "age": 27,
+      "end": 2027,
+      "src": {
+        "ss": 23
+      },
+      "fee": null
+    },
+    {
+      "name": "Carlos Romero",
+      "pos": "DEF",
+      "age": 24,
+      "end": 2031,
+      "src": {
+        "ss": 21
+      },
+      "fee": null
+    },
+    {
+      "name": "Lúcio Júnior",
+      "pos": "GK",
+      "age": 25,
+      "end": 2030,
+      "src": {
+        "ss": 20
+      },
+      "fee": null
+    },
+    {
+      "name": "Santiago Mouriño",
+      "pos": "DEF",
+      "age": 24,
+      "end": 2030,
+      "src": {
+        "ss": 17
+      },
+      "fee": null
+    },
+    {
+      "name": "Logan Costa",
+      "pos": "DEF",
+      "age": 25,
+      "end": 2030,
+      "src": {
+        "ss": 8
+      },
+      "fee": {
+        "amount": 15.4,
+        "start": "2024-07-01",
+        "end": "2030-06-30",
+        "source": "ss_transfers",
+        "contractSource": "ss_club",
+        "extensions": [],
+        "detail": "Reported £15.4m transfer from Toulouse FC (2024/25 window, per Salary Sport transfers table). Start date approximated to 1 July of transfer season."
+      }
+    },
+    {
+      "name": "Renato Veiga",
+      "pos": "DEF",
+      "age": 22,
+      "end": 2032,
+      "src": {
+        "ss": 4.7
+      },
+      "fee": {
+        "amount": 21,
+        "start": "2025-07-01",
+        "end": "2032-06-30",
+        "source": "ss_transfers",
+        "contractSource": "ss_club",
+        "extensions": [],
+        "detail": "Reported £21m transfer from Chelsea (2025/26 window, per Salary Sport transfers table). Start date approximated to 1 July of transfer season."
+      }
+    },
+    {
+      "name": "Tajon Buchanan",
+      "pos": "DEF",
+      "age": 27,
+      "end": 2030,
+      "src": {
+        "ss": 4.6
+      },
+      "fee": null
+    },
+    {
+      "name": "Rubén Gómez",
+      "pos": "GK",
+      "age": 24,
+      "end": 2027,
+      "src": {
+        "ss": 2.2
+      },
+      "fee": null
+    },
+    {
+      "name": "Nathan-Dylan Saliba",
+      "pos": "MID",
+      "age": 22,
+      "end": 2031,
+      "src": {
+        "ss": 1.9
+      },
+      "fee": null
+    },
+    {
+      "name": "Alex Freeman",
+      "pos": "DEF",
+      "age": 21,
+      "end": 2032,
+      "src": {
+        "ss": 1.5
+      },
+      "fee": null
+    },
+    {
+      "name": "Tani Oluwaseyi",
+      "pos": "MID",
+      "age": 26,
+      "end": 2030,
+      "src": {
+        "ss": 0.6
+      },
+      "fee": null
+    },
+    {
+      "name": "Pau Navarro",
+      "pos": "DEF",
+      "age": 21,
+      "end": 2030,
+      "src": {},
+      "fee": null,
+      "note": "No weekly wage published on Salary Sport as of 30 Dec 2026."
+    },
+    {
+      "name": "Carlos Macià",
+      "pos": "MID",
+      "age": 17,
+      "end": 2031,
+      "src": {},
+      "fee": null,
+      "note": "No weekly wage published on Salary Sport as of 30 Dec 2026."
+    },
+    {
+      "name": "Alassane Diatta",
+      "pos": "MID",
+      "age": 21,
+      "end": 2030,
+      "src": {},
+      "fee": null,
+      "note": "No weekly wage published on Salary Sport as of 30 Dec 2026."
+    }
+  ]
+}

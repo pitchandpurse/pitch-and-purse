@@ -1,0 +1,588 @@
+{
+  "clubName": "Bayer Leverkusen",
+  "slug": "bayer-leverkusen",
+  "valuationDate": "2026-12-30",
+  "contractEndSource": {
+    "label": "Salary Sport (contract expiry dates)",
+    "href": "https://salarysport.com/football/bundesliga/bayer-04-leverkusen/"
+  },
+  "wageSources": {
+    "salary_sport": {
+      "label": "Salary Sport",
+      "href": "https://salarysport.com/football/bundesliga/bayer-04-leverkusen/",
+      "asOf": "2026-12-30"
+    },
+    "capology": {
+      "label": "Capology",
+      "href": "http://web.archive.org/web/20260326193228/https://www.capology.com/club/bayer-leverkusen/salaries/",
+      "asOf": "2026-03-26",
+      "note": "Archived copy dated 2026-03-26; later arrivals are missing."
+    }
+  },
+  "feeSources": {
+    "ss_tr": {
+      "label": "Salary Sport transfers",
+      "href": "https://salarysport.com/football/bayer-04-leverkusen/transfers/"
+    },
+    "ss_c": {
+      "label": "Salary Sport",
+      "href": "https://salarysport.com/football/bundesliga/bayer-04-leverkusen/"
+    },
+    "cap_c": {
+      "label": "Capology (archived)",
+      "href": "http://web.archive.org/web/20260326193228/https://www.capology.com/club/bayer-leverkusen/salaries/"
+    }
+  },
+  "accounts": {
+    "season": "2024/25",
+    "staffCostsGbp": 172905833,
+    "staffCostsDisplayM": 172.9,
+    "revenueGbp": 470827500,
+    "revenueDisplayM": 470.8,
+    "wageRevenuePct": 36.7,
+    "amortisationGbp": 67658333,
+    "amortisationDisplayM": 67.7,
+    "squadBookValueGbp": null,
+    "squadBookValueDisplayM": null,
+    "priorStaffCostsDisplayM": 159.6,
+    "note": "Official DFL Finanzkennzahlen (filed in EUR: Rohergebnis €565.0m, Personalaufwand €207.5m, Abschreibungen €81.2m; converted to GBP at €1.20/£1). Rohergebnis is gross operating income and Abschreibungen includes total depreciation & amortisation.",
+    "sources": [
+      {
+        "label": "DFL Finanzkennzahlen Bundesliga 2026/27 (FY2025)",
+        "href": "https://report.dfl.de/2425/de/_assets/downloads/clubs-der-bundesliga-2026-2027-geschaeftsjahresende-2025.pdf"
+      }
+    ]
+  },
+  "scr": {
+    "pct": null,
+    "season": "2026/27",
+    "asOf": "2026-12-30",
+    "label": "DFL 70% Squad Cost Rule (adopted 3 Mar 2026, phased in from 2026/27 to 2028/29); club SCR not published",
+    "href": "https://www.dfl.de/en/news/dfl-members-assembly-adopts-new-squad-cost-rule-to-strengthen-the-financial-stability-of-german-professional-football/",
+    "domesticCap": 70,
+    "uefaCap": 70
+  },
+  "wageTrend": [
+    {
+      "season": "2020/21",
+      "label": "20/21",
+      "staffCostsM": 111.9
+    },
+    {
+      "season": "2021/22",
+      "label": "21/22",
+      "staffCostsM": 118.5
+    },
+    {
+      "season": "2023/24",
+      "label": "23/24",
+      "staffCostsM": 159.6
+    },
+    {
+      "season": "2024/25",
+      "label": "24/25",
+      "staffCostsM": 172.9
+    }
+  ],
+  "wageTrendSource": {
+    "label": "DFL Finanzkennzahlen der Proficlubs (FY2021–FY2025)",
+    "href": "https://report.dfl.de/2425/de/_assets/downloads/clubs-der-bundesliga-2026-2027-geschaeftsjahresende-2025.pdf"
+  },
+  "workedRumourExample": null,
+  "players": [
+    {
+      "name": "Patrik Schick",
+      "pos": "ATT",
+      "age": 30,
+      "end": 2030,
+      "src": {
+        "ss": 132,
+        "cap": 125.3
+      },
+      "fee": null
+    },
+    {
+      "name": "Edmond Tapsoba",
+      "pos": "DEF",
+      "age": 27,
+      "end": 2031,
+      "src": {
+        "ss": 124,
+        "cap": 94
+      },
+      "fee": null
+    },
+    {
+      "name": "Moussa Diaby",
+      "pos": "ATT",
+      "age": 27,
+      "end": 2031,
+      "src": {
+        "ss": 115
+      },
+      "fee": {
+        "amount": 25.7,
+        "start": "2026-07-01",
+        "end": "2031-06-30",
+        "source": "ss_tr",
+        "contractSource": "ss_c",
+        "extensions": [],
+        "detail": "Reported fee from Al-Ittihad Club (KSA) (2026/27 window) per Salary Sport transfers."
+      },
+      "note": "Not on Capology's 2026-03-26 archived list"
+    },
+    {
+      "name": "Lucas Vázquez",
+      "pos": "DEF",
+      "age": 35,
+      "end": 2027,
+      "src": {
+        "ss": 107,
+        "cap": 109.6
+      },
+      "fee": {
+        "amount": 0,
+        "start": "2025-08-26",
+        "end": "2027-06-30",
+        "source": "ss_tr",
+        "contractSource": "cap_c",
+        "extensions": [],
+        "detail": "Free transfer from Real Madrid per Salary Sport transfers.",
+        "kind": "Free transfer"
+      }
+    },
+    {
+      "name": "Loïc Badé",
+      "pos": "DEF",
+      "age": 26,
+      "end": 2030,
+      "src": {
+        "ss": 99,
+        "cap": 78.4
+      },
+      "fee": {
+        "amount": 21.4,
+        "start": "2025-08-21",
+        "end": "2030-06-30",
+        "source": "ss_tr",
+        "contractSource": "cap_c",
+        "extensions": [],
+        "detail": "Reported fee from Sevilla FC per Salary Sport transfers."
+      }
+    },
+    {
+      "name": "Malik Tillman",
+      "pos": "MID",
+      "age": 24,
+      "end": 2030,
+      "src": {
+        "ss": 98,
+        "cap": 78.4
+      },
+      "fee": {
+        "amount": 30,
+        "start": "2025-07-12",
+        "end": "2030-06-30",
+        "source": "ss_tr",
+        "contractSource": "cap_c",
+        "extensions": [],
+        "detail": "Reported fee from PSV Eindhoven (2025/26 window) per Salary Sport transfers."
+      }
+    },
+    {
+      "name": "Miguel Gutiérrez",
+      "pos": "DEF",
+      "age": 24,
+      "end": 2031,
+      "src": {
+        "ss": 90
+      },
+      "fee": {
+        "amount": 22.3,
+        "start": "2026-07-01",
+        "end": "2031-06-30",
+        "source": "ss_tr",
+        "contractSource": "ss_c",
+        "extensions": [],
+        "detail": "Reported fee from SSC Napoli per Salary Sport transfers."
+      },
+      "note": "Not on Capology's 2026-03-26 archived list"
+    },
+    {
+      "name": "Robert Andrich",
+      "pos": "DEF",
+      "age": 31,
+      "end": 2028,
+      "src": {
+        "ss": 89,
+        "cap": 62.6
+      },
+      "fee": null
+    },
+    {
+      "name": "Aleix García",
+      "pos": "MID",
+      "age": 29,
+      "end": 2029,
+      "src": {
+        "ss": 85,
+        "cap": 87.6
+      },
+      "fee": {
+        "amount": 15.4,
+        "start": "2024-07-01",
+        "end": "2029-06-30",
+        "source": "ss_tr",
+        "contractSource": "cap_c",
+        "extensions": [],
+        "detail": "Reported fee from Girona FC per Salary Sport transfers."
+      }
+    },
+    {
+      "name": "Ezequiel Fernández",
+      "pos": "MID",
+      "age": 23,
+      "end": 2030,
+      "src": {
+        "ss": 84,
+        "cap": 40.7
+      },
+      "fee": null
+    },
+    {
+      "name": "Facundo Medina",
+      "pos": "DEF",
+      "age": 27,
+      "end": 2031,
+      "src": {
+        "ss": 84
+      },
+      "fee": {
+        "amount": 19.7,
+        "start": "2026-07-01",
+        "end": "2031-06-30",
+        "source": "ss_tr",
+        "contractSource": "ss_c",
+        "extensions": [],
+        "detail": "Reported fee from Olympique Marseille per Salary Sport transfers."
+      },
+      "note": "Not on Capology's 2026-03-26 archived list"
+    },
+    {
+      "name": "Jonas Hofmann",
+      "pos": "MID",
+      "age": 33,
+      "end": 2027,
+      "src": {
+        "ss": 83,
+        "cap": 72
+      },
+      "fee": null
+    },
+    {
+      "name": "Mark Flekken",
+      "pos": "GK",
+      "age": 33,
+      "end": 2028,
+      "src": {
+        "ss": 82,
+        "cap": 78.4
+      },
+      "fee": {
+        "amount": 9.4,
+        "start": "2025-07-01",
+        "end": "2028-06-30",
+        "source": "ss_tr",
+        "contractSource": "cap_c",
+        "extensions": [],
+        "detail": "Reported fee from Brentford FC per Salary Sport transfers."
+      }
+    },
+    {
+      "name": "Martin Terrier",
+      "pos": "MID",
+      "age": 29,
+      "end": 2029,
+      "src": {
+        "ss": 82,
+        "cap": 78.4
+      },
+      "fee": {
+        "amount": 17.1,
+        "start": "2024-07-18",
+        "end": "2029-06-30",
+        "source": "ss_tr",
+        "contractSource": "cap_c",
+        "extensions": [],
+        "detail": "Reported fee from Stade Rennais FC per Salary Sport transfers."
+      }
+    },
+    {
+      "name": "Victor Boniface",
+      "pos": "MID",
+      "age": 25,
+      "end": 2029,
+      "src": {
+        "ss": 79,
+        "cap": 47
+      },
+      "fee": null
+    },
+    {
+      "name": "Guela Doué",
+      "pos": "DEF",
+      "age": 23,
+      "end": 2031,
+      "src": {
+        "ss": 75
+      },
+      "fee": {
+        "amount": 25.7,
+        "start": "2026-07-01",
+        "end": "2031-06-30",
+        "source": "ss_tr",
+        "contractSource": "ss_c",
+        "extensions": [],
+        "detail": "Reported fee from RC Strasbourg Alsace (2026/27 window) per Salary Sport transfers."
+      },
+      "note": "Not on Capology's 2026-03-26 archived list"
+    },
+    {
+      "name": "Afonso Moreira",
+      "pos": "ATT",
+      "age": 21,
+      "end": 2031,
+      "src": {
+        "ss": 69
+      },
+      "fee": {
+        "amount": 25.3,
+        "start": "2026-07-01",
+        "end": "2031-06-30",
+        "source": "ss_tr",
+        "contractSource": "ss_c",
+        "extensions": [],
+        "detail": "Reported fee from Olympique Lyon per Salary Sport transfers."
+      },
+      "note": "Not on Capology's 2026-03-26 archived list"
+    },
+    {
+      "name": "Eliesse Ben Seghir",
+      "pos": "MID",
+      "age": 21,
+      "end": 2030,
+      "src": {
+        "ss": 68,
+        "cap": 53.3
+      },
+      "fee": {
+        "amount": 27.4,
+        "start": "2025-08-31",
+        "end": "2030-06-30",
+        "source": "ss_tr",
+        "contractSource": "cap_c",
+        "extensions": [],
+        "detail": "Reported fee from AS Monaco (2025/26 window) per Salary Sport transfers."
+      }
+    },
+    {
+      "name": "Jarell Quansah",
+      "pos": "DEF",
+      "age": 23,
+      "end": 2030,
+      "src": {
+        "ss": 66,
+        "cap": 62.6
+      },
+      "fee": {
+        "amount": 30,
+        "start": "2025-07-02",
+        "end": "2030-06-30",
+        "source": "ss_tr",
+        "contractSource": "cap_c",
+        "extensions": [],
+        "detail": "Reported fee from Liverpool (2025/26 window) per Salary Sport transfers."
+      }
+    },
+    {
+      "name": "Nathan Tella",
+      "pos": "DEF",
+      "age": 27,
+      "end": 2031,
+      "src": {
+        "ss": 65,
+        "cap": 56.4
+      },
+      "fee": null
+    },
+    {
+      "name": "Kennet Eichhorn",
+      "pos": "MID",
+      "age": 16,
+      "end": 2031,
+      "src": {
+        "ss": 49
+      },
+      "fee": {
+        "amount": 7.7,
+        "start": "2026-07-01",
+        "end": "2031-06-30",
+        "source": "ss_tr",
+        "contractSource": "ss_c",
+        "extensions": [],
+        "detail": "Reported fee from Hertha BSC per Salary Sport transfers."
+      },
+      "note": "Not on Capology's 2026-03-26 archived list"
+    },
+    {
+      "name": "Ibrahim Maza",
+      "pos": "MID",
+      "age": 20,
+      "end": 2030,
+      "src": {
+        "ss": 34,
+        "cap": 21.9
+      },
+      "fee": {
+        "amount": 10.3,
+        "start": "2025-07-01",
+        "end": "2030-06-30",
+        "source": "ss_tr",
+        "contractSource": "cap_c",
+        "extensions": [],
+        "detail": "Reported fee from Hertha BSC per Salary Sport transfers."
+      }
+    },
+    {
+      "name": "Christian Kofane",
+      "pos": "MID",
+      "age": 19,
+      "end": 2029,
+      "src": {
+        "ss": 27,
+        "cap": 11
+      },
+      "fee": {
+        "amount": 4.5,
+        "start": "2025-07-11",
+        "end": "2029-06-30",
+        "source": "ss_tr",
+        "contractSource": "cap_c",
+        "extensions": [],
+        "detail": "Reported fee from Albacete Balompié per Salary Sport transfers."
+      }
+    },
+    {
+      "name": "Janis Blaswich",
+      "pos": "GK",
+      "age": 35,
+      "end": 2027,
+      "src": {
+        "ss": 25,
+        "cap": 20.4
+      },
+      "fee": {
+        "amount": 1.7,
+        "start": "2025-08-11",
+        "end": "2027-06-30",
+        "source": "ss_tr",
+        "contractSource": "cap_c",
+        "extensions": [],
+        "detail": "Reported fee from RB Leipzig per Salary Sport transfers."
+      }
+    },
+    {
+      "name": "Montrell Culbreath",
+      "pos": "DEF",
+      "age": 18,
+      "end": 2031,
+      "src": {
+        "ss": 24,
+        "cap": 5.6
+      },
+      "fee": null
+    },
+    {
+      "name": "Tim Oermann",
+      "pos": "DEF",
+      "age": 22,
+      "end": 2029,
+      "src": {
+        "ss": 22,
+        "cap": 7.8
+      },
+      "fee": {
+        "amount": 1.6,
+        "start": "2025-07-01",
+        "end": "2029-06-30",
+        "source": "ss_tr",
+        "contractSource": "cap_c",
+        "extensions": [],
+        "detail": "Reported fee from VfL Bochum per Salary Sport transfers."
+      }
+    },
+    {
+      "name": "Aleksa Damjanović",
+      "pos": "ATT",
+      "age": 17,
+      "end": 2029,
+      "src": {
+        "ss": 19
+      },
+      "fee": null,
+      "note": "Not on Capology's 2026-03-26 archived list"
+    },
+    {
+      "name": "Jeremiah Mensah",
+      "pos": "MID",
+      "age": 18,
+      "end": 2031,
+      "src": {
+        "ss": 8.3
+      },
+      "fee": null,
+      "note": "Not on Capology's 2026-03-26 archived list"
+    },
+    {
+      "name": "N'Djicoura Bomba",
+      "pos": "ATT",
+      "age": 18,
+      "end": 2030,
+      "src": {
+        "ss": 8.1
+      },
+      "fee": null,
+      "note": "Not on Capology's 2026-03-26 archived list"
+    },
+    {
+      "name": "Niklas Lomb",
+      "pos": "GK",
+      "age": 32,
+      "end": 2027,
+      "src": {
+        "ss": 5.6,
+        "cap": 12.5
+      },
+      "fee": null
+    },
+    {
+      "name": "Issa Traoré",
+      "pos": "DEF",
+      "age": 18,
+      "end": 2029,
+      "src": {
+        "ss": 5,
+        "cap": 3.8
+      },
+      "fee": {
+        "amount": 0.2,
+        "start": "2026-01-01",
+        "end": "2029-06-30",
+        "source": "ss_tr",
+        "contractSource": "cap_c",
+        "extensions": [],
+        "detail": "Reported fee from Djoliba AC per Salary Sport transfers."
+      }
+    }
+  ]
+}

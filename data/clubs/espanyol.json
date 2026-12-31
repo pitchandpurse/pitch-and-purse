@@ -1,0 +1,315 @@
+{
+  "clubName": "Espanyol",
+  "slug": "espanyol",
+  "valuationDate": "2026-12-30",
+  "contractEndSource": {
+    "label": "Salary Sport (Espanyol)",
+    "href": "https://salarysport.com/football/la-liga/espanyol/"
+  },
+  "wageSources": {
+    "salary_sport": {
+      "label": "Salary Sport",
+      "href": "https://salarysport.com/football/la-liga/espanyol/",
+      "asOf": "2026-12-30"
+    }
+  },
+  "feeSources": {},
+  "accounts": {
+    "season": "2022/23",
+    "staffCostsGbp": 51941642,
+    "staffCostsDisplayM": 51.9,
+    "revenueGbp": 64127593,
+    "revenueDisplayM": 64.1,
+    "wageRevenuePct": 81,
+    "amortisationGbp": null,
+    "amortisationDisplayM": null,
+    "squadBookValueGbp": null,
+    "squadBookValueDisplayM": null,
+    "priorStaffCostsDisplayM": null,
+    "sources": [
+      {
+        "label": "Salary Sport: Espanyol finances and accounts (2022/23 filed accounts)",
+        "href": "https://salarysport.com/football/la-liga/espanyol/finances/"
+      },
+      {
+        "label": "LaLiga 2026/27 Squad Cost Limit (LCPD): €61.7m (Primera, Sep 2026)",
+        "href": "https://www.laligaschedule.com/blog/la-liga-salary-caps-2026-27"
+      }
+    ],
+    "notes": "Original 2022/23 filed accounts in EUR: revenue €76.8m, staff costs €62.2m. Converted to GBP at ECB 30 Dec 2026 rate (1 EUR = £0.83448). 2026/27 LaLiga LCPD ceiling (Sep 2026): €61.7m (Primera)."
+  },
+  "scr": {
+    "pct": null,
+    "season": "2026/27",
+    "asOf": "2026-12-30",
+    "label": "LaLiga 2026/27 LCPD ceiling: €61.7m (Primera, Sep 2026); actual SCR % not published",
+    "href": "https://www.laligaschedule.com/blog/la-liga-salary-caps-2026-27",
+    "domesticCap": null,
+    "uefaCap": 70,
+    "note": "LaLiga enforces a club-specific Squad Cost Limit (LCPD) rather than a fixed % cap and does not publish actual squad cost usage. Espanyol's Sep 2026 LCPD ceiling is €61.7m (Primera)."
+  },
+  "wageTrend": [
+    {
+      "season": "2022/23",
+      "label": "22/23",
+      "staffCostsM": 51.9
+    }
+  ],
+  "wageTrendSource": {
+    "label": "Salary Sport finances page (EUR converted to GBP at ECB 30 Dec 2026 rate 0.83448)",
+    "href": "https://salarysport.com/football/la-liga/espanyol/finances/"
+  },
+  "workedRumourExample": null,
+  "players": [
+    {
+      "name": "Bryan Zaragoza",
+      "pos": "ATT",
+      "age": 25,
+      "end": 2029,
+      "src": {
+        "ss": 69
+      },
+      "fee": null
+    },
+    {
+      "name": "Unai Núñez",
+      "pos": "DEF",
+      "age": 29,
+      "end": 2027,
+      "src": {
+        "ss": 57
+      },
+      "fee": null
+    },
+    {
+      "name": "Javi Puado",
+      "pos": "MID",
+      "age": 28,
+      "end": 2030,
+      "src": {
+        "ss": 30
+      },
+      "fee": null
+    },
+    {
+      "name": "Andoni Gorosabel",
+      "pos": "DEF",
+      "age": 29,
+      "end": 2028,
+      "src": {
+        "ss": 29
+      },
+      "fee": null
+    },
+    {
+      "name": "Quilindschy Hartman",
+      "pos": "DEF",
+      "age": 24,
+      "end": 2029,
+      "src": {
+        "ss": 26
+      },
+      "fee": null
+    },
+    {
+      "name": "Vanja Drkusic",
+      "pos": "DEF",
+      "age": 26,
+      "end": 2029,
+      "src": {
+        "ss": 25
+      },
+      "fee": null
+    },
+    {
+      "name": "Edu Expósito",
+      "pos": "MID",
+      "age": 29,
+      "end": 2027,
+      "src": {
+        "ss": 22
+      },
+      "fee": null
+    },
+    {
+      "name": "Clemens Riedel",
+      "pos": "DEF",
+      "age": 22,
+      "end": 2029,
+      "src": {
+        "ss": 19
+      },
+      "fee": null
+    },
+    {
+      "name": "Roberto Fernández",
+      "pos": "ATT",
+      "age": 24,
+      "end": 2029,
+      "src": {
+        "ss": 18
+      },
+      "fee": null
+    },
+    {
+      "name": "Kike García",
+      "pos": "ATT",
+      "age": 36,
+      "end": 2027,
+      "src": {
+        "ss": 17
+      },
+      "fee": null
+    },
+    {
+      "name": "Gabriel Moscardo",
+      "pos": "MID",
+      "age": 20,
+      "end": 2028,
+      "src": {
+        "ss": 16
+      },
+      "fee": null
+    },
+    {
+      "name": "Leandro Cabrera",
+      "pos": "DEF",
+      "age": 35,
+      "end": 2027,
+      "src": {
+        "ss": 15
+      },
+      "fee": null
+    },
+    {
+      "name": "Tyrhys Dolan",
+      "pos": "MID",
+      "age": 24,
+      "end": 2028,
+      "src": {
+        "ss": 14
+      },
+      "fee": null
+    },
+    {
+      "name": "Marko Dmitrovic",
+      "pos": "GK",
+      "age": 34,
+      "end": 2028,
+      "src": {
+        "ss": 12
+      },
+      "fee": null
+    },
+    {
+      "name": "Cala",
+      "pos": "MID",
+      "age": 26,
+      "end": 2031,
+      "src": {
+        "ss": 9.9
+      },
+      "fee": null
+    },
+    {
+      "name": "Pol Lozano",
+      "pos": "MID",
+      "age": 26,
+      "end": 2027,
+      "src": {
+        "ss": 8.9
+      },
+      "fee": null
+    },
+    {
+      "name": "Pere Milla",
+      "pos": "MID",
+      "age": 33,
+      "end": 2027,
+      "src": {
+        "ss": 8.3
+      },
+      "fee": null
+    },
+    {
+      "name": "Omar El Hilali",
+      "pos": "DEF",
+      "age": 22,
+      "end": 2027,
+      "src": {
+        "ss": 8
+      },
+      "fee": null
+    },
+    {
+      "name": "Urko González de Zárate",
+      "pos": "MID",
+      "age": 25,
+      "end": 2030,
+      "src": {
+        "ss": 8
+      },
+      "fee": null
+    },
+    {
+      "name": "Jofré Carreras",
+      "pos": "DEF",
+      "age": 25,
+      "end": 2029,
+      "src": {
+        "ss": 7.2
+      },
+      "fee": null
+    },
+    {
+      "name": "Ángel Fortuño",
+      "pos": "GK",
+      "age": 24,
+      "end": 2027,
+      "src": {
+        "ss": 4.5
+      },
+      "fee": null
+    },
+    {
+      "name": "Roger Hinojo",
+      "pos": "DEF",
+      "age": 21,
+      "end": 2030,
+      "src": {
+        "ss": 3.4
+      },
+      "fee": null
+    },
+    {
+      "name": "Javi Hernández",
+      "pos": "MID",
+      "age": 22,
+      "end": 2028,
+      "src": {
+        "ss": 2.7
+      },
+      "fee": null
+    },
+    {
+      "name": "Marcos Fernández",
+      "pos": "ATT",
+      "age": 23,
+      "end": 2028,
+      "src": {
+        "ss": 2.6
+      },
+      "fee": null
+    },
+    {
+      "name": "Rafa Bauzà",
+      "pos": "MID",
+      "age": 21,
+      "end": 2028,
+      "src": {
+        "ss": 2.4
+      },
+      "fee": null
+    }
+  ]
+}

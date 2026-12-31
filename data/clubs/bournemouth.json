@@ -1,0 +1,451 @@
+{
+  "clubName": "Bournemouth",
+  "slug": "bournemouth",
+  "valuationDate": "2026-12-30",
+  "contractEndSource": {
+    "label": "Spotrac, 30 Dec 2026",
+    "href": "https://www.spotrac.com/epl/afc-bournemouth/payroll/"
+  },
+  "wageSources": {
+    "salary_sport": {
+      "label": "Salary Sport",
+      "href": "https://salarysport.com/football/premier-league/afc-bournemouth/",
+      "asOf": "2026-12-30"
+    },
+    "spotrac": {
+      "label": "Spotrac",
+      "href": "https://www.spotrac.com/epl/afc-bournemouth/payroll/",
+      "asOf": "2026-12-30"
+    }
+  },
+  "feeSources": {},
+  "accounts": {
+    "season": "2024/25",
+    "staffCostsGbp": 158000000,
+    "staffCostsDisplayM": 158,
+    "revenueGbp": 182000000,
+    "revenueDisplayM": 182,
+    "wageRevenuePct": 86.8,
+    "amortisationGbp": 69000000,
+    "amortisationDisplayM": 69,
+    "squadBookValueGbp": null,
+    "squadBookValueDisplayM": null,
+    "priorStaffCostsDisplayM": 57.4,
+    "sources": [
+      {
+        "label": "Companies House: Bournemouth Full accounts made up to 30 June 2025",
+        "href": "https://find-and-update.company-information.service.gov.uk/company/06632170/filing-history/MzUxMjMxNTAzMWFkaXF6a2N4/document?format=pdf&download=0"
+      },
+      {
+        "label": "Salary Sport: Bournemouth finances and accounts",
+        "href": "https://salarysport.com/football/premier-league/afc-bournemouth/finances/"
+      },
+      {
+        "label": "Dragon Football: Bournemouth finances 2024/25",
+        "href": "https://dragonfootball.co.uk/football-finance/club/afc-bournemouth/"
+      }
+    ]
+  },
+  "scr": {
+    "pct": 85.1,
+    "season": "2026/27",
+    "asOf": "2026-12-28",
+    "label": "Orange Ledger estimate, not official",
+    "href": "https://theorangeledger.com/clubs/premier-league/",
+    "domesticCap": 85,
+    "uefaCap": 70
+  },
+  "wageTrend": [
+    {
+      "season": "2015/16",
+      "label": "15/16",
+      "staffCostsM": 59.6
+    },
+    {
+      "season": "2016/17",
+      "label": "16/17",
+      "staffCostsM": 71.5
+    },
+    {
+      "season": "2018/19",
+      "label": "18/19",
+      "staffCostsM": 110.9
+    },
+    {
+      "season": "2019/20",
+      "label": "19/20",
+      "staffCostsM": 107.9
+    },
+    {
+      "season": "2020/21",
+      "label": "20/21",
+      "staffCostsM": 57.4
+    },
+    {
+      "season": "2021/22",
+      "label": "21/22",
+      "staffCostsM": 61.4
+    },
+    {
+      "season": "2024/25",
+      "label": "24/25",
+      "staffCostsM": 158
+    }
+  ],
+  "wageTrendSource": {
+    "label": "Salary Sport finances page & Dragon Football, from Companies House filings",
+    "href": "https://salarysport.com/football/premier-league/afc-bournemouth/finances/"
+  },
+  "workedRumourExample": null,
+  "players": [
+    {
+      "name": "Evanilson",
+      "pos": "ATT",
+      "age": 26,
+      "end": 2029,
+      "src": {
+        "ss": 87,
+        "sp": 125
+      },
+      "fee": null
+    },
+    {
+      "name": "Justin Kluivert",
+      "pos": "MID",
+      "age": 27,
+      "end": 2028,
+      "src": {
+        "ss": 100,
+        "sp": 110
+      },
+      "fee": null
+    },
+    {
+      "name": "Marcus Tavernier",
+      "pos": "MID",
+      "age": 27,
+      "end": 2029,
+      "src": {
+        "ss": 84,
+        "sp": 90
+      },
+      "fee": null
+    },
+    {
+      "name": "Bafodé Diakité",
+      "pos": "DEF",
+      "age": 25,
+      "end": 2030,
+      "src": {
+        "ss": 83,
+        "sp": 90
+      },
+      "fee": null
+    },
+    {
+      "name": "Ryan Christie",
+      "pos": "MID",
+      "age": 31,
+      "end": 2029,
+      "src": {
+        "ss": 73,
+        "sp": 85
+      },
+      "fee": null
+    },
+    {
+      "name": "Amine Adli",
+      "pos": "MID",
+      "age": 26,
+      "end": 2030,
+      "src": {
+        "ss": 88,
+        "sp": 70
+      },
+      "fee": null
+    },
+    {
+      "name": "David Brooks",
+      "pos": "MID",
+      "age": 29,
+      "end": 2029,
+      "src": {
+        "ss": 72,
+        "sp": 80
+      },
+      "fee": null
+    },
+    {
+      "name": "Michele Di Gregorio",
+      "pos": "GK",
+      "age": 29,
+      "end": 2029,
+      "src": {
+        "ss": 61,
+        "sp": 90
+      },
+      "fee": null
+    },
+    {
+      "name": "Lewis Cook",
+      "pos": "DEF",
+      "age": 29,
+      "end": 2028,
+      "src": {
+        "ss": 70,
+        "sp": 80
+      },
+      "fee": null
+    },
+    {
+      "name": "Đorđe Petrović",
+      "pos": "GK",
+      "age": 26,
+      "end": 2030,
+      "src": {
+        "ss": 80,
+        "sp": 70
+      },
+      "fee": null
+    },
+    {
+      "name": "Adrien Truffert",
+      "pos": "DEF",
+      "age": 24,
+      "end": 2030,
+      "src": {
+        "ss": 78,
+        "sp": 65
+      },
+      "fee": null
+    },
+    {
+      "name": "Tyler Adams",
+      "pos": "MID",
+      "age": 27,
+      "end": 2028,
+      "src": {
+        "ss": 62,
+        "sp": 80
+      },
+      "fee": null
+    },
+    {
+      "name": "Juanlu",
+      "pos": "DEF",
+      "age": 23,
+      "end": 2031,
+      "src": {
+        "ss": 80,
+        "sp": 45
+      },
+      "fee": null
+    },
+    {
+      "name": "Rayan",
+      "pos": "ATT",
+      "age": 20,
+      "end": 2031,
+      "src": {
+        "ss": 53,
+        "sp": 70
+      },
+      "fee": null
+    },
+    {
+      "name": "António Silva",
+      "pos": "DEF",
+      "age": 22,
+      "end": 2031,
+      "src": {
+        "ss": 58,
+        "sp": 60
+      },
+      "fee": null
+    },
+    {
+      "name": "Alex Scott",
+      "pos": "MID",
+      "age": 23,
+      "end": 2028,
+      "src": {
+        "ss": 68,
+        "sp": 50
+      },
+      "fee": null
+    },
+    {
+      "name": "Adam Smith",
+      "pos": "DEF",
+      "age": 35,
+      "end": 2027,
+      "src": {
+        "ss": 53,
+        "sp": 60
+      },
+      "fee": null
+    },
+    {
+      "name": "James Hill",
+      "pos": "DEF",
+      "age": 24,
+      "end": 2029,
+      "src": {
+        "ss": 55,
+        "sp": 50
+      },
+      "fee": null
+    },
+    {
+      "name": "Ben Doak",
+      "pos": "ATT",
+      "age": 20,
+      "end": 2030,
+      "src": {
+        "ss": 63,
+        "sp": 40
+      },
+      "fee": null
+    },
+    {
+      "name": "Alex Tóth",
+      "pos": "MID",
+      "age": 20,
+      "end": 2031,
+      "src": {
+        "ss": 48,
+        "sp": 40
+      },
+      "fee": null
+    },
+    {
+      "name": "Julián Araujo",
+      "pos": "DEF",
+      "age": 25,
+      "end": 2029,
+      "src": {
+        "ss": 45,
+        "sp": 40
+      },
+      "fee": null
+    },
+    {
+      "name": "Fraser Forster",
+      "pos": "GK",
+      "age": 38,
+      "end": 2027,
+      "src": {
+        "ss": 34,
+        "sp": 50
+      },
+      "fee": null
+    },
+    {
+      "name": "Max Aarons",
+      "pos": "DEF",
+      "age": 26,
+      "end": 2029,
+      "src": {
+        "ss": 39,
+        "sp": 45
+      },
+      "fee": null
+    },
+    {
+      "name": "Junior Kroupi",
+      "pos": "MID",
+      "age": 20,
+      "end": 2030,
+      "src": {
+        "ss": 47,
+        "sp": 35
+      },
+      "fee": null
+    },
+    {
+      "name": "Álvaro Rodríguez",
+      "pos": "ATT",
+      "age": 22,
+      "end": 2030,
+      "src": {
+        "ss": 45,
+        "sp": 35
+      },
+      "fee": null
+    },
+    {
+      "name": "Alex Jimenez",
+      "pos": "DEF",
+      "age": 21,
+      "end": 2031,
+      "src": {
+        "sp": 35
+      },
+      "fee": null
+    },
+    {
+      "name": "Veljko Milosavljević",
+      "pos": "DEF",
+      "age": 19,
+      "end": 2030,
+      "src": {
+        "ss": 29,
+        "sp": 35
+      },
+      "fee": null
+    },
+    {
+      "name": "Julio César Soler",
+      "pos": "DEF",
+      "age": 21,
+      "end": 2029,
+      "src": {
+        "ss": 32,
+        "sp": 30
+      },
+      "fee": null
+    },
+    {
+      "name": "Daniel Jebbison",
+      "pos": "ATT",
+      "age": 23,
+      "end": 2028,
+      "src": {
+        "ss": 20,
+        "sp": 30
+      },
+      "fee": null
+    },
+    {
+      "name": "William Dennis",
+      "pos": "GK",
+      "age": 26,
+      "end": 2028,
+      "src": {
+        "sp": 9
+      },
+      "fee": null
+    },
+    {
+      "name": "Ben Winterburn",
+      "pos": "MID",
+      "age": 22,
+      "end": 2027,
+      "src": {
+        "ss": 6.5,
+        "sp": 10
+      },
+      "fee": null
+    },
+    {
+      "name": "Owen Bevan",
+      "pos": "DEF",
+      "age": 22,
+      "end": 2028,
+      "src": {
+        "sp": 8
+      },
+      "fee": null
+    }
+  ]
+}

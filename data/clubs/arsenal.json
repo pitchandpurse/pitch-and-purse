@@ -1,0 +1,573 @@
+{
+  "clubName": "Arsenal",
+  "slug": "arsenal",
+  "valuationDate": "2026-12-30",
+  "contractEndSource": {
+    "label": "Spotrac, 30 Dec 2026",
+    "href": "https://www.spotrac.com/epl/arsenal-fc/payroll/"
+  },
+  "wageSources": {
+    "salary_sport": {
+      "label": "Salary Sport",
+      "href": "https://salarysport.com/football/premier-league/arsenal-f.c./",
+      "asOf": "2026-12-30"
+    },
+    "spotrac": {
+      "label": "Spotrac",
+      "href": "https://www.spotrac.com/epl/arsenal-fc/payroll/",
+      "asOf": "2026-12-30"
+    }
+  },
+  "feeSources": {
+    "wk2627": {
+      "label": "Wikipedia: 2026–27 Arsenal season",
+      "href": "https://en.wikipedia.org/wiki/2026–27_Arsenal_F.C._season"
+    }
+  },
+  "accounts": {
+    "season": "2024/25",
+    "staffCostsGbp": 346804000,
+    "staffCostsDisplayM": 346.8,
+    "revenueGbp": 690998000,
+    "revenueDisplayM": 691,
+    "wageRevenuePct": 50.2,
+    "amortisationGbp": 171627000,
+    "amortisationDisplayM": 171.6,
+    "squadBookValueGbp": null,
+    "squadBookValueDisplayM": null,
+    "priorStaffCostsDisplayM": 327.8,
+    "sources": [
+      {
+        "label": "Companies House: Arsenal Full accounts made up to 31 May 2025",
+        "href": "https://find-and-update.company-information.service.gov.uk/company/00109244/filing-history/MzU1NDAwOTcyMmFkaXF6a2N4/document?format=pdf&download=0"
+      },
+      {
+        "label": "Salary Sport: Arsenal finances and accounts",
+        "href": "https://salarysport.com/football/premier-league/arsenal-f.c./finances/"
+      }
+    ]
+  },
+  "scr": {
+    "pct": 59.9,
+    "season": "2026/27",
+    "asOf": "2026-12-28",
+    "label": "Orange Ledger estimate, not official",
+    "href": "https://theorangeledger.com/clubs/premier-league/",
+    "domesticCap": 85,
+    "uefaCap": 70
+  },
+  "wageTrend": [
+    {
+      "season": "2015/16",
+      "label": "15/16",
+      "staffCostsM": 195.4
+    },
+    {
+      "season": "2016/17",
+      "label": "16/17",
+      "staffCostsM": 199.4
+    },
+    {
+      "season": "2017/18",
+      "label": "17/18",
+      "staffCostsM": 240.1
+    },
+    {
+      "season": "2018/19",
+      "label": "18/19",
+      "staffCostsM": 234.9
+    },
+    {
+      "season": "2019/20",
+      "label": "19/20",
+      "staffCostsM": 234.5
+    },
+    {
+      "season": "2020/21",
+      "label": "20/21",
+      "staffCostsM": 244.4
+    },
+    {
+      "season": "2022/23",
+      "label": "22/23",
+      "staffCostsM": 234.8
+    },
+    {
+      "season": "2023/24",
+      "label": "23/24",
+      "staffCostsM": 327.8
+    },
+    {
+      "season": "2024/25",
+      "label": "24/25",
+      "staffCostsM": 346.8
+    }
+  ],
+  "wageTrendSource": {
+    "label": "Salary Sport finances page, from Companies House filings",
+    "href": "https://salarysport.com/football/premier-league/arsenal-f.c./finances/"
+  },
+  "workedRumourExample": null,
+  "players": [
+    {
+      "name": "Bukayo Saka",
+      "pos": "ATT",
+      "age": 24,
+      "end": 2030,
+      "src": {
+        "ss": 300,
+        "sp": 300
+      },
+      "fee": {
+        "amount": 0,
+        "start": null,
+        "end": "2030-06-30",
+        "source": "wk2627",
+        "contractSource": "wk2627",
+        "extensions": [],
+        "detail": "Academy graduate; no transfer fee.",
+        "kind": "Academy player"
+      }
+    },
+    {
+      "name": "Declan Rice",
+      "pos": "MID",
+      "age": 27,
+      "end": 2029,
+      "src": {
+        "ss": 250,
+        "sp": 260
+      },
+      "fee": {
+        "amount": 100,
+        "start": "2026-12-08",
+        "end": "2029-06-30",
+        "source": "wk2627",
+        "contractSource": "wk2627",
+        "extensions": [],
+        "detail": ""
+      }
+    },
+    {
+      "name": "Kai Havertz",
+      "pos": "MID",
+      "age": 27,
+      "end": 2028,
+      "src": {
+        "ss": 220,
+        "sp": 280
+      },
+      "fee": {
+        "amount": 62,
+        "start": "2023-06-28",
+        "end": "2028-06-30",
+        "source": "wk2627",
+        "contractSource": "wk2627",
+        "extensions": [],
+        "detail": ""
+      }
+    },
+    {
+      "name": "William Saliba",
+      "pos": "DEF",
+      "age": 25,
+      "end": 2030,
+      "src": {
+        "ss": 220,
+        "sp": 270
+      },
+      "fee": {
+        "amount": 27,
+        "start": "2019-07-25",
+        "end": "2030-06-30",
+        "source": "wk2627",
+        "contractSource": "wk2627",
+        "extensions": [],
+        "detail": ""
+      }
+    },
+    {
+      "name": "Martin Ødegaard",
+      "pos": "MID",
+      "age": 27,
+      "end": 2028,
+      "src": {
+        "ss": 225,
+        "sp": 260
+      },
+      "fee": {
+        "amount": 30,
+        "start": "2026-07-01",
+        "end": "2028-06-30",
+        "source": "wk2627",
+        "contractSource": "wk2627",
+        "extensions": [],
+        "detail": "Permanent fee £30m following prior loan."
+      }
+    },
+    {
+      "name": "Bruno Guimarães",
+      "pos": "MID",
+      "age": 28,
+      "end": 2031,
+      "src": {
+        "ss": 230,
+        "sp": 250
+      },
+      "fee": {
+        "amount": 75,
+        "start": "2026-08-08",
+        "end": "2031-06-30",
+        "source": "wk2627",
+        "contractSource": "wk2627",
+        "extensions": [],
+        "detail": ""
+      }
+    },
+    {
+      "name": "Viktor Gyökeres",
+      "pos": "ATT",
+      "age": 28,
+      "end": 2030,
+      "src": {
+        "ss": 200,
+        "sp": 220
+      },
+      "fee": {
+        "amount": 55,
+        "start": "2025-07-26",
+        "end": "2030-06-30",
+        "source": "wk2627",
+        "contractSource": "wk2627",
+        "extensions": [],
+        "detail": ""
+      }
+    },
+    {
+      "name": "Ebere Eze",
+      "pos": "MID",
+      "age": 28,
+      "end": 2030,
+      "src": {
+        "ss": 190,
+        "sp": 200
+      },
+      "fee": {
+        "amount": 60,
+        "start": "2026-07-01",
+        "end": "2030-06-30",
+        "source": "wk2627",
+        "contractSource": "wk2627",
+        "extensions": [],
+        "detail": ""
+      }
+    },
+    {
+      "name": "Gabriel",
+      "pos": "DEF",
+      "age": 28,
+      "end": 2029,
+      "src": {
+        "ss": 190,
+        "sp": 180
+      },
+      "fee": {
+        "amount": 23.1,
+        "start": "2026-07-01",
+        "end": "2029-06-30",
+        "source": "wk2627",
+        "contractSource": "wk2627",
+        "extensions": [],
+        "detail": ""
+      }
+    },
+    {
+      "name": "Ezri Konsa",
+      "pos": "DEF",
+      "age": 28,
+      "end": 2030,
+      "src": {
+        "ss": 150,
+        "sp": 180
+      },
+      "fee": {
+        "amount": 51,
+        "start": "2026-08-21",
+        "end": "2030-06-30",
+        "source": "wk2627",
+        "contractSource": "wk2627",
+        "extensions": [],
+        "detail": ""
+      }
+    },
+    {
+      "name": "Martín Zubimendi",
+      "pos": "MID",
+      "age": 27,
+      "end": 2030,
+      "src": {
+        "ss": 220,
+        "sp": 90
+      },
+      "fee": {
+        "amount": 55.8,
+        "start": "2025-07-06",
+        "end": "2030-06-30",
+        "source": "wk2627",
+        "contractSource": "wk2627",
+        "extensions": [],
+        "detail": ""
+      }
+    },
+    {
+      "name": "David Raya",
+      "pos": "GK",
+      "age": 31,
+      "end": 2028,
+      "src": {
+        "ss": 160,
+        "sp": 140
+      },
+      "fee": {
+        "amount": 27,
+        "start": "2024-07-04",
+        "end": "2028-06-30",
+        "source": "wk2627",
+        "contractSource": "wk2627",
+        "extensions": [],
+        "detail": "Permanent fee £27m following prior loan."
+      }
+    },
+    {
+      "name": "Mikel Merino",
+      "pos": "MID",
+      "age": 30,
+      "end": 2028,
+      "src": {
+        "ss": 140,
+        "sp": 140
+      },
+      "fee": {
+        "amount": 27.4,
+        "start": "2024-08-27",
+        "end": "2028-06-30",
+        "source": "wk2627",
+        "contractSource": "wk2627",
+        "extensions": [],
+        "detail": ""
+      }
+    },
+    {
+      "name": "Piero Hincapié",
+      "pos": "DEF",
+      "age": 24,
+      "end": 2031,
+      "src": {
+        "ss": 150,
+        "sp": 120
+      },
+      "fee": {
+        "amount": 34,
+        "start": "2026-07-01",
+        "end": "2031-06-30",
+        "source": "wk2627",
+        "contractSource": "wk2627",
+        "extensions": [],
+        "detail": ""
+      }
+    },
+    {
+      "name": "Noni Madueke",
+      "pos": "MID",
+      "age": 24,
+      "end": 2030,
+      "src": {
+        "ss": 100,
+        "sp": 160
+      },
+      "fee": {
+        "amount": 48.5,
+        "start": "2025-07-18",
+        "end": "2030-06-30",
+        "source": "wk2627",
+        "contractSource": "wk2627",
+        "extensions": [],
+        "detail": ""
+      }
+    },
+    {
+      "name": "Benjamin White",
+      "pos": "DEF",
+      "age": 28,
+      "end": 2029,
+      "src": {
+        "ss": 110,
+        "sp": 150
+      },
+      "fee": {
+        "amount": 50,
+        "start": "2026-07-01",
+        "end": "2029-06-30",
+        "source": "wk2627",
+        "contractSource": "wk2627",
+        "extensions": [],
+        "detail": ""
+      }
+    },
+    {
+      "name": "Jurriën Timber",
+      "pos": "DEF",
+      "age": 25,
+      "end": 2028,
+      "src": {
+        "ss": 110,
+        "sp": 120
+      },
+      "fee": {
+        "amount": 34.3,
+        "start": "2026-12-16",
+        "end": "2028-06-30",
+        "source": "wk2627",
+        "contractSource": "wk2627",
+        "extensions": [],
+        "detail": ""
+      }
+    },
+    {
+      "name": "Riccardo Calafiori",
+      "pos": "DEF",
+      "age": 24,
+      "end": 2029,
+      "src": {
+        "ss": 63,
+        "sp": 140
+      },
+      "fee": {
+        "amount": 33.6,
+        "start": "2024-07-29",
+        "end": "2029-06-30",
+        "source": "wk2627",
+        "contractSource": "wk2627",
+        "extensions": [],
+        "detail": ""
+      }
+    },
+    {
+      "name": "Christos Tzolis",
+      "pos": "ATT",
+      "age": 24,
+      "end": 2031,
+      "src": {
+        "ss": 90,
+        "sp": 90
+      },
+      "fee": {
+        "amount": 34,
+        "start": "2026-07-23",
+        "end": "2031-06-30",
+        "source": "wk2627",
+        "contractSource": "wk2627",
+        "extensions": [],
+        "detail": ""
+      }
+    },
+    {
+      "name": "Kepa Arrizabalaga",
+      "pos": "GK",
+      "age": 31,
+      "end": 2028,
+      "src": {
+        "ss": 100,
+        "sp": 60
+      },
+      "fee": {
+        "amount": 5,
+        "start": "2025-07-01",
+        "end": "2028-06-30",
+        "source": "wk2627",
+        "contractSource": "wk2627",
+        "extensions": [],
+        "detail": ""
+      }
+    },
+    {
+      "name": "Cristhian Mosquera",
+      "pos": "DEF",
+      "age": 22,
+      "end": 2030,
+      "src": {
+        "ss": 62,
+        "sp": 70
+      },
+      "fee": {
+        "amount": 13,
+        "start": "2025-07-24",
+        "end": "2030-06-30",
+        "source": "wk2627",
+        "contractSource": "wk2627",
+        "extensions": [],
+        "detail": ""
+      }
+    },
+    {
+      "name": "Myles Lewis-Skelly",
+      "pos": "DEF",
+      "age": 20,
+      "end": 2030,
+      "src": {
+        "ss": 69,
+        "sp": 55
+      },
+      "fee": {
+        "amount": 0,
+        "start": "2023-10-05",
+        "end": "2030-06-30",
+        "source": "wk2627",
+        "contractSource": "wk2627",
+        "extensions": [],
+        "detail": "Academy graduate; no transfer fee.",
+        "kind": "Academy player"
+      }
+    },
+    {
+      "name": "Illan Meslier",
+      "pos": "GK",
+      "age": 26,
+      "end": 2029,
+      "src": {
+        "ss": 41,
+        "sp": 45
+      },
+      "fee": {
+        "amount": 0,
+        "start": "2026-07-09",
+        "end": "2029-06-30",
+        "source": "wk2627",
+        "contractSource": "wk2627",
+        "extensions": [],
+        "detail": "Free transfer; no transfer fee to amortise.",
+        "kind": "Free transfer"
+      }
+    },
+    {
+      "name": "Max Dowman",
+      "pos": "MID",
+      "age": 16,
+      "end": 2027,
+      "src": {
+        "ss": 9,
+        "sp": 45
+      },
+      "fee": {
+        "amount": 0,
+        "start": null,
+        "end": "2027-06-30",
+        "source": "wk2627",
+        "contractSource": "wk2627",
+        "extensions": [],
+        "detail": "Academy graduate; no transfer fee.",
+        "kind": "Academy player"
+      }
+    }
+  ]
+}
