@@ -398,7 +398,7 @@ function renderSquadStrip() {
     tiles.push({
       label: arsenalAccounts ? 'Amortisation of player registrations, 2024/25, filed accounts (Arsenal Holdings Ltd, note 4, p.32)' : 'Amortisation · filed ' + (a.season || ''),
       value: a.amortisationDisplayM == null ? 'not disclosed' : '£' + a.amortisationDisplayM + 'm',
-      detail: arsenalAccounts ? 'Filed accounts' : (a.squadBookValueDisplayM == null ? 'Squad book value not disclosed' : 'Player registrations · squad book value £' + a.squadBookValueDisplayM + 'm'),
+      detail: arsenalAccounts ? '' : (a.squadBookValueDisplayM == null ? 'Squad book value not disclosed' : 'Player registrations · squad book value £' + a.squadBookValueDisplayM + 'm'),
       href: arsenalAccounts ? 'https://find-and-update.company-information.service.gov.uk/company/04250459/filing-history/MzUwNzE0ODU1NmFkaXF6a2N4/document?format=pdf&download=0' : '',
       linkLabel: arsenalAccounts ? 'Filed accounts' : ''
     });
@@ -425,7 +425,7 @@ function renderSquadStrip() {
   }
   if (!tiles.length) return '<p class="empty">Wage data not yet available.</p>';
   const notes = [a && a.notes, a && a.note, a && a.currencyNote, scr && scr.note].filter(Boolean);
-  return `<div class="strip">${tiles.map(t => `<div class="tile"><div class="label">${escapeHtml(t.label)}</div><div class="value">${escapeHtml(t.value)}</div><div class="detail">${escapeHtml(t.detail)}${t.href ? ' · ' + extLink(t.href, t.linkLabel || 'Source') : ''}</div></div>`).join('')}</div>${notes.map(n => `<p class="caption">${escapeHtml(n)}</p>`).join('')}`;
+  return `<div class="strip">${tiles.map(t => `<div class="tile"><div class="label">${escapeHtml(t.label)}</div><div class="value">${escapeHtml(t.value)}</div><div class="detail">${escapeHtml(t.detail)}${t.href ? (t.detail ? ' · ' : '') + extLink(t.href, t.linkLabel || 'Source') : ''}</div></div>`).join('')}</div>${notes.map(n => `<p class="caption">${escapeHtml(n)}</p>`).join('')}`;
 }
 
 function renderRumourCost() {
