@@ -4,13 +4,12 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Rules · Pitch &amp; Purse</title>
-<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/css/club-page.css">
 <link rel="stylesheet" href="/css/site.css">
 </head>
 <body>
-<header class="topbar"><a class="logo" href="/">Pitch <span>&amp;</span> Purse</a></header>
-<nav class="site-nav" id="siteNav" aria-label="Site"></nav>
 <main class="page-wrap">
   <h1>Rules</h1>
   <p class="page-lead">A short explainer of the squad-cost rules that apply from 2026/27. This page does not calculate a club’s official ratio.</p>
@@ -34,10 +33,17 @@
 
   <section class="rule-card">
     <h2>What this site shows</h2>
-    <p>Homepage meters use the domestic limit used and the UEFA limit used from the 2025/26 compliance figures. Those displayed figures are not a 2026/27 SCR assessment. Liverpool’s wage module also shows an Orange Ledger 69.1% estimate for 2026/27, labelled as an estimate, not an official figure.</p>
+    <p>Homepage meters use the domestic limit used and the UEFA limit used from the 2025/26 compliance figures. Those displayed figures are not a 2026/27 SCR assessment. Liverpool’s wage module also shows an Orange Ledger 69.1% estimate and a PSRwatch 70.9% estimate for 2026/27, each labelled as an estimate, not an official figure.</p>
+  </section>
+
+  <section class="rule-card" id="glossary">
+    <h2>Glossary</h2>
+    <p><strong class="glossary-term" title="Squad Cost Ratio: squad costs divided by football revenue and player-sale profit.">SCR</strong> — squad cost ratio. Premier League cap 85% from 2026/27; UEFA cap 70%.</p>
+    <p><strong class="glossary-term" title="Profitability and Sustainability Rules, the Premier League test used through 2025/26.">PSR</strong> — the former Premier League profitability rules, replaced by SCR and SSR from 2026/27.</p>
+    <p><strong class="glossary-term" title="Spreading a transfer fee across the contract length.">Amortisation</strong> — a transfer fee charged evenly across the contract.</p>
   </section>
 </main>
 <script src="/js/site.js"></script>
-<script>mountNav('rules');</script>
+<script>mountHeader('rules'); mountBreadcrumbs([{label:'Home', href:'/'}, {label:'Rules'}]);</script>
 </body>
 </html>

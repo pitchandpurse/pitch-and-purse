@@ -37,3 +37,28 @@
   from = "/january-window"
   to = "/january-window.html"
   status = 200
+
+[[redirects]]
+  from = "/news-rumors"
+  to = "/news-rumors.html"
+  status = 200
+
+[[redirects]]
+  from = "/matches"
+  to = "/matches.html"
+  status = 200
+
+[[redirects]]
+  from = "/matches/*"
+  to = "/match.html"
+  status = 200
+
+[[redirects]]
+  from = "/compare"
+  to = "/compare.html"
+  status = 200
+
+[[redirects]]
+  from = "/saved"
+  to = "/saved.html"
+  status = 200

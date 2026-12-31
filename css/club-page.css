@@ -1,22 +1,22 @@
 :root {
-  --bg:#080810; --surface:#0f0f1a; --surface2:#161625;
-  --border:#1c1c2e; --border2:#252540;
-  --green:#00e676; --amber:#ffab00; --red:#ff3d57; --blue:#448aff;
-  --muted:#30304a; --text:#e8e8f4; --subtext:#6060a0; --subtext2:#9090b8;
+  --bg:#FBFCF8; --surface:#FFFFFF; --surface2:#F1F6F2;
+  --border:#E3EAE4; --border2:#CDD6CF;
+  --green:#087A45; --amber:#9A5B00; --red:#C62828; --blue:#1D4ED8;
+  --muted:#5C6B64; --text:#12201A; --subtext:#3E4F47; --subtext2:#3E4F47;
 }
 *{margin:0;padding:0;box-sizing:border-box;}
 body{background:var(--bg);color:var(--text);font-family:'DM Sans',sans-serif;min-height:100vh;overflow-x:hidden;}
-body::before{content:'';position:fixed;inset:0;background-image:linear-gradient(rgba(0,230,118,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(0,230,118,.025) 1px,transparent 1px);background-size:52px 52px;pointer-events:none;z-index:0;}
-a{color:var(--subtext2);}
+body::before{display:none;}
+a{color:var(--green);}
 .wrap{position:relative;z-index:10;max-width:1180px;margin:0 auto;padding:28px 24px 72px;}
 .topbar{position:relative;z-index:10;display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;padding:28px 24px 20px;border-bottom:1px solid var(--border);}
-.logo{font-family:'Bebas Neue',sans-serif;font-size:36px;letter-spacing:3px;line-height:1;color:var(--text);text-decoration:none;}
+.logo{font-family:'Bricolage Grotesque','DM Sans',sans-serif;font-size:22px;letter-spacing:-0.3px;line-height:1;color:var(--text);text-decoration:none;}
 .logo span{color:var(--green);}
 .back{font-size:12px;letter-spacing:1px;text-transform:uppercase;color:var(--subtext2);text-decoration:none;}
 .back:hover{color:var(--green);}
 .club-hero{display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin-bottom:22px;padding-bottom:18px;border-bottom:1px solid var(--border);}
 .club-hero img{width:64px;height:64px;object-fit:contain;}
-.club-hero h1{font-family:'Bebas Neue',sans-serif;font-size:48px;letter-spacing:2px;line-height:.9;}
+.club-hero h1{font-family:'Bricolage Grotesque','DM Sans',sans-serif;font-size:28px;letter-spacing:-0.3px;line-height:1.1;}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px;}
 .chip{font-family:'DM Mono',monospace;font-size:11px;color:var(--subtext2);border:1px solid var(--border2);border-radius:6px;padding:2px 8px;}
 .status-badge{display:inline-flex;align-items:center;gap:5px;padding:4px 10px;border-radius:100px;font-size:10px;font-weight:700;letter-spacing:.5px;text-transform:uppercase;}
@@ -24,7 +24,7 @@ a{color:var(--subtext2);}
 .status-badge.amber{background:rgba(255,171,0,.1);color:var(--amber);}
 .status-badge.red{background:rgba(255,61,87,.1);color:var(--red);}
 .module{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:18px;margin-bottom:16px;}
-.module h2{font-family:'Bebas Neue',sans-serif;font-size:26px;letter-spacing:1px;margin-bottom:6px;}
+.module h2{font-family:'Bricolage Grotesque','DM Sans',sans-serif;font-size:24px;letter-spacing:-0.2px;margin-bottom:6px;}
 .caption{font-size:12px;color:var(--subtext2);line-height:1.5;margin-bottom:14px;}
 .label{font-size:10px;letter-spacing:1.5px;text-transform:uppercase;color:var(--subtext2);font-weight:600;}
 .money{font-family:'DM Mono',monospace;}

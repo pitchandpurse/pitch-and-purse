@@ -1,0 +1,14 @@
+{
+  "rule": "Show Pitch & Purse Matchday's eight ranked matches when those fixtures are in the cached Supabase fixture list. If a listed match is missing, fill the remaining slots from that week's cached fixtures using this order: both clubs in a UEFA competition, then matches involving a club in the top four of its domestic table when standings are cached, then the earliest kick-off. Never invent a fixture that is not in the cache.",
+  "source": "Pitch & Purse Matchday ranking, 31 Dec 2026",
+  "matches": [
+    { "rank": 1, "home": "Bayern Munich", "away": "Bayer Leverkusen", "tag": "Title race" },
+    { "rank": 2, "home": "Lazio", "away": "Inter", "tag": "Title race" },
+    { "rank": 3, "home": "Inter", "away": "Juventus", "tag": "Derby d'Italia" },
+    { "rank": 4, "home": "Porto", "away": "Benfica", "tag": "Cup semi-final" },
+    { "rank": 5, "home": "Espanyol", "away": "Barcelona", "tag": "Derby" },
+    { "rank": 6, "home": "Manchester City", "away": "Tottenham", "tag": "Title race" },
+    { "rank": 7, "home": "Roma", "away": "Milan", "tag": "European places" },
+    { "rank": 8, "home": "Liverpool", "away": "Crystal Palace", "tag": "Cup semi-final" }
+  ]
+}

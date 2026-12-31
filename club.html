@@ -4,21 +4,23 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Club · Pitch &amp; Purse</title>
-<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/css/club-page.css">
 <link rel="stylesheet" href="/css/site.css">
 </head>
 <body>
-<header class="topbar">
-  <a class="logo" href="/">Pitch <span>&amp;</span> Purse</a>
-  <a class="back" href="/clubs">← Clubs</a>
-</header>
-<nav class="site-nav" id="siteNav" aria-label="Site"></nav>
 <main class="wrap" id="app">
   <p class="empty">Loading club page…</p>
 </main>
+<form name="notify-club-page" method="POST" data-netlify="true" netlify-honeypot="bot-field" hidden>
+  <input type="hidden" name="form-name" value="notify-club-page">
+  <input name="bot-field">
+  <input name="email" type="email">
+  <input name="club" type="text">
+  <input name="club-slug" type="text">
+</form>
 <script src="/js/site.js"></script>
-<script>mountNav('clubs');</script>
 <script src="/js/club-page.js"></script>
 </body>
 </html>

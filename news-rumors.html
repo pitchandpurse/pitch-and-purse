@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>News &amp; Rumors · Pitch &amp; Purse</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/site.css">
+</head>
+<body>
+<main class="page-wrap">
+  <h1>News &amp; Rumors</h1>
+  <p class="page-lead">News holds completed deals, official renewals and injuries. Rumors holds anything not yet announced, including agreed deals and medicals. Medium-reliability and unscored rumors are shown by default.</p>
+  <div class="filter-row">
+    <label>Type <select id="kindFilter"><option>All</option><option>News</option><option>Rumors</option></select></label>
+    <label>League <select id="leagueFilter"><option>All</option><option>Premier League</option><option>La Liga</option><option>Serie A</option><option>Bundesliga</option><option>Ligue 1</option><option>Primeira Liga</option></select></label>
+    <label>Club <select id="clubFilter"><option value="All">All clubs</option></select></label>
+    <label>Reliability <select id="relFilter"><option value="All">All</option><option value="high">High</option><option value="medium">Medium</option><option value="low">Low</option><option value="pending">Reliability pending</option></select></label>
+    <label>Search <input id="itemSearch" type="search" placeholder="Player or club"></label>
+  </div>
+  <div id="newsRumors"><p class="empty">Loading news and rumors…</p></div>
+</main>
+<script src="/js/site.js"></script>
+<script src="/js/news-rumors.js"></script>
+</body>
+</html>

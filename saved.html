@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Saved clubs · Pitch &amp; Purse</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/site.css">
+</head>
+<body>
+<main class="page-wrap">
+  <h1>Saved clubs</h1>
+  <p class="page-lead">Saved on this device only. Open a club page and use Save club. This list is last in the navigation, after search, compare and the glossary.</p>
+  <div id="savedList"><p class="empty">Loading saved clubs…</p></div>
+</main>
+<script src="/js/site.js"></script>
+<script>
+(async function () {
+  await loadCrestConfig();
+  const directory = await loadDirectory();
+  mountHeader('saved');
+  mountBreadcrumbs([{ label: 'Home', href: '/' }, { label: 'Saved clubs' }]);
+  const slugs = savedClubs();
+  const host = document.getElementById('savedList');
+  if (!slugs.length) {
+    host.innerHTML = '<p class="empty">No clubs saved on this device yet.</p>';
+    return;
+  }
+  host.innerHTML = slugs.map(slug => {
+    const club = (directory.clubs || []).find(c => c.slug === slug);
+    const name = club ? club.name : slug;
+    return `<p><a href="/clubs/${escapeHtml(slug)}">${crestHtml(name, 24, slug)} ${escapeHtml(name)}</a></p>`;
+  }).join('');
+})();
+</script>
+</body>
+</html>

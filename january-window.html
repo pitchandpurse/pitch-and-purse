@@ -4,20 +4,19 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>January Window · Pitch &amp; Purse</title>
-<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/css/club-page.css">
 <link rel="stylesheet" href="/css/site.css">
 </head>
 <body>
-<header class="topbar"><a class="logo" href="/">Pitch <span>&amp;</span> Purse</a></header>
-<nav class="site-nav" id="siteNav" aria-label="Site"></nav>
 <main class="page-wrap">
   <h1>January Window</h1>
   <p class="page-lead">Confirmed deals, rumoured targets and deadline countdowns for the leagues covered here. Fees are not recorded on every deal, so net spend is shown only when a fee is present. Stored rumours currently stop at 8 March 2026.</p>
   <div id="windowPage"><p class="empty">Loading window…</p></div>
 </main>
 <script src="/js/site.js"></script>
-<script>mountNav('january');</script>
+<script>mountHeader('january'); mountBreadcrumbs([{label:'Home', href:'/'}, {label:'January Window'}]);</script>
 <script src="/js/january-window.js"></script>
 </body>
 </html>
