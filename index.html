@@ -213,6 +213,8 @@ main{position:relative;z-index:10;padding:28px 48px 72px;}
   color: rgba(255,255,255,.55);
   margin-top: 3px;
 }
+.club-page-link{display:inline-block;margin:0 20px 12px;font-size:11px;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:var(--subtext2);text-decoration:none;}
+.club-page-link:hover{color:var(--green);}
 
 /* FOOTER */
 footer{position:relative;z-index:10;border-top:1px solid var(--border);padding:20px 48px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;}
@@ -462,6 +464,15 @@ function badgeUrl(clubName, league) {
   if (!clubName || !league) return '';
   const slug = clubName.toLowerCase().replace(/\s+/g, '-');
   return `${BADGE_BASE}/${league}/${slug}.png`;
+}
+
+function clubPageSlug(clubName) {
+  return String(clubName || '')
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-|-$/g, '');
 }
 
 // Legacy lookup kept for any stray references — dynamic function used at render time
@@ -1039,6 +1050,7 @@ function renderCard(club, delay) {
         <div class="card-badge-sub">${leagueLabel} · ${DISPLAY_SEASON}</div>
       </div>
     </div>
+    <a class="club-page-link" href="/clubs/${clubPageSlug(club.name)}">Club page →</a>
 
     <div class="tab-bar">
       <button class="tab-btn active" onclick="switchTab('${id}','fin',this)">Financials</button>

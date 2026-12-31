@@ -1,0 +1,3 @@
+# Club pages: keep the pretty URL and serve the shared template.
+# 200 is a rewrite, so /clubs/liverpool stays in the address bar.
+/clubs/*  /club.html  200
