@@ -298,7 +298,7 @@ footer{position:relative;z-index:10;border-top:1px solid var(--border);padding:2
   </div>
   <div class="hright">
     <span class="season">2025/26 Season</span>
-    <span class="updated">Updated May 2026</span>
+    <span class="updated">Last update unavailable</span>
   </div>
 </header>
 
@@ -308,7 +308,7 @@ footer{position:relative;z-index:10;border-top:1px solid var(--border);padding:2
 
 <div class="rule-notice">
   <span style="font-size:18px">📋</span>
-  <span><strong>Rule change incoming:</strong> PSR is replaced by Squad Cost Ratio (SCR) from 2026/27, capping squad spend at 85% of revenue (70% for UEFA clubs). Current figures reflect PSR rules still in force for 2025/26.</span>
+  <span><strong>In force for 2026/27:</strong> In the Premier League, Squad Cost Ratio (SCR) and Sustainability and Systemic Resilience (SSR) have replaced PSR. Under SCR, squad costs are set against a threshold of 85% of football-related revenue and net profit or loss from player sales, with a limited allowance above that threshold. Clubs in UEFA competitions must also meet UEFA's separate squad-cost limit of 70%; other domestic leagues have their own rules. <span id="ruleDataSeason">The financial figures currently shown are from 2025/26; Premier League figures for that season relate to the former PSR rules.</span></span>
 </div>
 
 <div class="controls">
@@ -391,7 +391,7 @@ footer{position:relative;z-index:10;border-top:1px solid var(--border);padding:2
 </section>
 
 <footer>
-  <div class="footer-note">Financial data from Companies House filings, Deloitte Football Finance reports, and verified transfer records. Rumours sourced from Sky Sports, ESPN, The Athletic, TEAMtalk, and Fabrizio Romano — all attributed. Data correct as of March 2026.</div>
+  <div class="footer-note">Financial data from Companies House filings, Deloitte Football Finance reports, and verified transfer records. Rumours sourced from Sky Sports, ESPN, The Athletic, TEAMtalk, and Fabrizio Romano — all attributed. See the date at the top of the page for the latest data update.</div>
   <div class="footer-brand">Pitch <span>&</span> Purse</div>
 </footer>
 
@@ -405,6 +405,20 @@ footer{position:relative;z-index:10;border-top:1px solid var(--border);padding:2
 // ══════════════════════════════════════════════════════════════
 const SUPABASE_URL = 'https://mypiidduemhkiumuxahv.supabase.co';
 const SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im15cGlpZGR1ZW1oa2l1bXV4YWh2Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzI5MDg0NDgsImV4cCI6MjA4ODQ4NDQ0OH0.nfgJ8_c5R7pUJyUzq6TXT2yNClmThyHpSxPqft7Qj3g';
+
+// ── SEASON CONFIG ─────────────────────────────────────────────
+// Change this only after compliance_data contains the new season's rows.
+const DISPLAY_SEASON = '2025/26';
+
+document.querySelector('.hright .season').textContent = `${DISPLAY_SEASON} Season`;
+
+// Update the displayed-data sentence in the rules notice (added by fix 04).
+const ruleDataSeason = document.getElementById('ruleDataSeason');
+if (ruleDataSeason) {
+  ruleDataSeason.textContent = DISPLAY_SEASON === '2025/26'
+    ? 'The financial figures currently shown are from 2025/26; Premier League figures for that season relate to the former PSR rules.'
+    : `The financial figures currently shown are from ${DISPLAY_SEASON}.`;
+}
 
 // ── SUPABASE REST HELPER ──────────────────────────────────────
 // Thin wrapper around fetch — no SDK needed, saves ~200kb.
@@ -486,26 +500,56 @@ let xPostRows = [];
 // ── AGE-DECAY RECENCY LABEL ───────────────────────────────────
 // Converts a DB timestamp into a human-readable recency string.
 function recencyLabel(createdAt) {
-  const days = (Date.now() - new Date(createdAt)) / 86400000;
+  const date = new Date(createdAt);
+  if (!createdAt || !Number.isFinite(date.getTime())) return 'date unavailable';
+  const days = (Date.now() - date.getTime()) / 86400000;
   if (days < 1)  return 'today';
   if (days < 2)  return 'yesterday';
   if (days < 7)  return 'this week';
   if (days < 14) return 'last week';
   if (days < 35) return 'last month';
-  return 'older';
+  return date.toLocaleDateString('en-GB', {day:'numeric',month:'short',year:'numeric'});
 }
 
 // ── DATA LOADER ───────────────────────────────────────────────
+let xFeedFailed = false;
+
+async function loadXPosts() {
+  xFeedFailed = false;
+  try {
+    return await sbFetch('x_football_posts', `select=*&is_transfer_rumour=eq.true&order=created_at.desc&limit=500`);
+  } catch (err) {
+    console.warn('Could not load X posts:', err);
+    xFeedFailed = true;
+    return [];
+  }
+}
+
+async function loadRumours() {
+  const [active, confirmed] = await Promise.all([
+    sbFetch('rumours_with_heat', `select=*&order=created_at.desc`),
+    sbFetch('rumours', `select=*&status=eq.confirmed&order=created_at.desc`).catch(err => {
+      console.warn('Could not load confirmed moves:', err);
+      return [];
+    })
+  ]);
+  const seen = new Set(active.map(r => r.id));
+  const extra = (Array.isArray(confirmed) ? confirmed : []).filter(r => !seen.has(r.id));
+  return [...active, ...extra].sort((a, b) =>
+    (Date.parse(b.created_at) || 0) - (Date.parse(a.created_at) || 0)
+  );
+}
+
 async function loadAllData() {
   showLoading();
   try {
     // Parallel fetch — all four tables at once, plus X posts (soft-fails if table missing)
     const [psrRows, rumourRows, analyticsRows, clubRows, xRows] = await Promise.all([
-      sbFetch('compliance_data',  `season=eq.2025%2F26&select=*`),
-      sbFetch('rumours_with_heat', `select=*&order=created_at.desc`),
+      sbFetch('compliance_data',  `season=eq.${encodeURIComponent(DISPLAY_SEASON)}&select=*`),
+      loadRumours(),
       sbFetch('analytics', `financial_year=eq.FY2023%2F24&select=*`),
       sbFetch('clubs',     `select=*`),
-      sbFetch('x_football_posts', `select=*&is_transfer_rumour=eq.true&order=created_at.desc&limit=500`).catch(() => [])
+      loadXPosts()
     ]);
     xPostRows = Array.isArray(xRows) ? xRows : [];
 
@@ -528,9 +572,10 @@ async function loadAllData() {
         direction: r.direction,
         detail:    r.detail,
         source:    r.source,
-        heat:      r.heat,          // already computed by DB view
+        heat:      r.heat ?? r.heat_override,  // view computes heat; base rumours rows only have heat_override
         sources:   r.sources_count,
         recency:   recencyLabel(r.created_at),
+        stale:     (Date.now() - new Date(r.created_at).getTime()) > 30 * 86400000,
         status:    r.status
       });
     });
@@ -541,7 +586,11 @@ async function loadAllData() {
       status:      p.status,
       statusLabel: p.status_label,
       spendRange:  p.spend_range,
-      psrUsed:     p.psr_used,
+      domesticLimitUsed: p.domestic_limit_used,
+      domesticStatus:    p.domestic_status,
+      uefaLimitUsed:     p.uefa_limit_used,
+      uefaStatus:        p.uefa_status,
+      framework:         p.compliance_framework,
       revenue:     p.revenue,
       wageRatio:   p.wage_ratio,
       mustSell:    p.must_sell,
@@ -568,14 +617,28 @@ async function loadAllData() {
       }
     }));
 
-    // Update the "last updated" timestamp in the header
-    const latestPsr = psrRows.reduce((latest, r) => {
-      return new Date(r.updated_at) > new Date(latest) ? r.updated_at : latest;
-    }, psrRows[0]?.updated_at);
-    if (latestPsr) {
-      const d = new Date(latestPsr);
-      document.querySelector('.hright .updated').textContent =
-        `Updated ${d.toLocaleDateString('en-GB', {day:'numeric',month:'long',year:'numeric'})}`;
+    // Update the header from the newest valid timestamp in the loaded data
+    const timestamps = [];
+    function collectTimestamps(rows) {
+      if (!Array.isArray(rows)) return;
+      rows.forEach(row => {
+        const value = row.updated_at || row.created_at;
+        if (!value) return;
+        const ms = new Date(value).getTime();
+        if (Number.isFinite(ms)) timestamps.push(ms);
+      });
+    }
+    [psrRows, rumourRows, analyticsRows, clubRows, xPostRows].forEach(collectTimestamps);
+
+    const updatedEl = document.querySelector('.hright .updated');
+    if (updatedEl) {
+      if (timestamps.length) {
+        const newest = new Date(timestamps.reduce((a, b) => Math.max(a, b)));
+        updatedEl.textContent =
+          `Updated ${newest.toLocaleDateString('en-GB', {day:'numeric',month:'long',year:'numeric'})}`;
+      } else {
+        updatedEl.textContent = 'Last update unavailable';
+      }
     }
 
     // ── Render everything ──────────────────────────────────────
@@ -585,6 +648,8 @@ async function loadAllData() {
 
   } catch (err) {
     console.error(err);
+    const updatedEl = document.querySelector('.hright .updated');
+    if (updatedEl) updatedEl.textContent = 'Last update unavailable';
     showError(err.message);
   }
 }
@@ -830,6 +895,10 @@ function buildRumoursPanel(club) {
   let html = '';
 
   if (hasRumours) {
+    const allOld = club.rumours.every(r => r.stale);
+    if (allOld) {
+      html += `<div class="rumour-footer" style="margin:0 0 12px;padding:0 0 10px;border-top:none;">These stored reports are more than 30 days old and may no longer be current.</div>`;
+    }
     const items = club.rumours.map((r,i)=>`
       <div class="rumour-item" style="animation-delay:${i*55}ms">
         <div>
@@ -893,9 +962,61 @@ function formatCount(n) {
   return (n / 1e6).toFixed(1) + 'M';
 }
 
+function renderLimitMeter(label, raw, status, detail) {
+  let value = null;
+  if (typeof raw === 'number' && Number.isFinite(raw)) {
+    value = raw;
+  } else if (typeof raw === 'string' && raw.trim() !== '' && Number.isFinite(Number(raw))) {
+    value = Number(raw);
+  }
+  // Negative values are not expected; don't present them as a usage percentage.
+  if (value !== null && value < 0) value = null;
+
+  const missing = status === 'n/a' ? 'Not applicable' : 'Not available';
+  const width = value === null ? 0 : Math.min(value, 100);
+  const shown = value === null ? missing : '~' + (Math.round(value * 10) / 10) + '%';
+
+  let color = 'green';
+  if (['green','amber','red'].includes(status)) color = status;
+  else if (status === 'constrained' || status === 'monitoring') color = 'amber';
+  if (value !== null && value > 100) color = 'red';
+  else if (value !== null && !['green','amber','red','constrained','monitoring'].includes(status) && value >= 80) color = 'amber';
+
+  const detailHtml = detail
+    ? '<div style="font-size:10px;color:var(--subtext);margin-top:4px;">' + escapeHtml(detail) + '</div>'
+    : '';
+
+  return '<div class="psr-row">' +
+    '<div class="psr-head" style="gap:12px;">' +
+      '<div class="psr-lbl">' + escapeHtml(label) + '</div>' +
+      '<div class="psr-val" style="white-space:nowrap;">' + shown + '</div>' +
+    '</div>' +
+    '<div class="psr-track" role="img" aria-label="' + escapeHtml(label + ': ' + shown) + '">' +
+      '<div class="psr-fill ' + color + '" style="width:' + width + '%"></div>' +
+    '</div>' +
+    detailHtml +
+  '</div>';
+}
+
+function isPremierLeague(league) {
+  return String(league || '').toLowerCase().replace(/[\s_]+/g, '-') === 'premier-league';
+}
+
+function renderComplianceMeters(club) {
+  const premierLeague = isPremierLeague(club.league);
+  const domestic = premierLeague && club.framework === 'PSR'
+    ? 'Domestic PSR limit used'
+    : premierLeague
+      ? 'Domestic squad cost (SCR) limit used'
+      : 'Domestic limit used';
+
+  return renderLimitMeter(domestic, club.domesticLimitUsed, club.domesticStatus, club.framework || 'Domestic league rules') +
+    renderLimitMeter('UEFA squad-cost limit used', club.uefaLimitUsed, club.uefaStatus, 'UEFA limit: 70% of relevant income') +
+    '<div style="font-size:10px;color:var(--subtext);margin:-6px 0 14px;">Estimated share of each limit used. 100% means the limit is fully used.</div>';
+}
+
 function renderCard(club, delay) {
   const c = club.status;
-  const pct = Math.min(club.psrUsed,100);
   const rc = club.rumours ? club.rumours.length : 0;
   const id = club.name.replace(/\s+/g,'_');
   const url = badgeUrl(club.name, club.league);
@@ -915,7 +1036,7 @@ function renderCard(club, delay) {
            loading="lazy" />
       <div style="position:relative;z-index:2;text-align:right">
         <div class="card-badge-name">${club.name}</div>
-        <div class="card-badge-sub">${leagueLabel} · 2025/26</div>
+        <div class="card-badge-sub">${leagueLabel} · ${DISPLAY_SEASON}</div>
       </div>
     </div>
 
@@ -930,16 +1051,13 @@ function renderCard(club, delay) {
       <div class="card-header">
         <div>
           <div class="club-name">${club.name}</div>
-          <div class="club-sub">PSR Status · 2025/26</div>
+          <div class="club-sub">Financial Compliance · ${DISPLAY_SEASON}</div>
         </div>
         <div class="status-badge ${c}"><div class="sdot"></div>${club.statusLabel}</div>
       </div>
       <div class="spend-label">Est. Transfer Headroom</div>
       <div class="spend-range ${c}">${club.spendRange}</div>
-      <div class="psr-row">
-        <div class="psr-head"><div class="psr-lbl">PSR Limit Used</div><div class="psr-val">~${club.psrUsed}%</div></div>
-        <div class="psr-track"><div class="psr-fill ${c}" style="width:${pct}%"></div></div>
-      </div>
+      ${renderComplianceMeters(club)}
       <div class="metrics-row">
         <div class="metric-box"><div class="metric-box-lbl">Annual Revenue</div><div class="metric-box-val">${fmtRev(club.revenue)}</div></div>
         <div class="metric-box"><div class="metric-box-lbl">Wage / Revenue</div><div class="metric-box-val">${club.wageRatio}</div></div>
@@ -1011,7 +1129,9 @@ function renderRumourWire() {
   countEl.textContent = rows.length;
 
   if (!rows.length) {
-    grid.innerHTML = `<div class="wire-empty">No X posts ingested yet. Once the fetch-x-football Edge Function runs on schedule, transfer rumours will appear here.</div>`;
+    grid.innerHTML = xFeedFailed
+      ? `<div class="wire-empty">X posts could not be loaded. Please try again later.</div>`
+      : `<div class="wire-empty">No X transfer posts are currently available.</div>`;
     return;
   }
 
