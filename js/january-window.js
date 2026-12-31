@@ -59,11 +59,11 @@ async function boot() {
     : '<p class="empty">No open rumours are stored.</p>';
 
   host.innerHTML = `
-    <h2 style="font-family:'Bebas Neue',sans-serif;letter-spacing:1px;margin:8px 0 12px;">Deadlines</h2>
+    <h2 style="font-family:'Bricolage Grotesque','DM Sans',sans-serif;letter-spacing:-0.2px;margin:8px 0 12px;">Deadlines</h2>
     ${deadlines}
     <section class="window-card"><h2>Confirmed deals</h2>${confirmedHtml}</section>
     <section class="window-card"><h2>Net spend by club</h2>${netHtml}</section>
-    <h2 style="font-family:'Bebas Neue',sans-serif;letter-spacing:1px;margin:18px 0 12px;">Rumoured targets by stage</h2>
+    <h2 style="font-family:'Bricolage Grotesque','DM Sans',sans-serif;letter-spacing:-0.2px;margin:18px 0 12px;">Rumoured targets by stage</h2>
     ${stageHtml}`;
 }
 

@@ -1050,7 +1050,7 @@ function bindNotifyForm() {
 
 function depthChart() {
   const players = (state.wage && state.wage.players) || [];
-  const academy = (state.wage && (state.wage.academy || state.wage.prospects)) || [];
+  const academy = ((state.academy && state.academy.prospects) || (state.wage && (state.wage.academy || state.wage.prospects)) || []);
   const groups = [
     { id: 'ATT', label: 'Attack' },
     { id: 'MID', label: 'Midfield' },
@@ -1060,7 +1060,14 @@ function depthChart() {
   const rumors = state.rumours.filter(r => itemKind(r) === 'rumor');
   const card = (g) => {
     const current = players.filter(p => p.pos === g.id);
-    const prospects = academy.filter(a => !a.pos || a.pos === g.id);
+    const prospects = academy.filter(a => {
+      const pos = String(a.position || a.pos || '').toUpperCase();
+      if (!pos) return false;
+      if (g.id === 'GK') return pos.includes('GK');
+      if (g.id === 'DEF') return /CB|FB|LB|RB|DEF|WB/.test(pos);
+      if (g.id === 'MID') return /DM|CM|AM|MID|W/.test(pos) && !/ST|ATT/.test(pos);
+      return /ST|ATT|W|AM/.test(pos);
+    });
     return `<article class="pos-card">
       <div style="font-family:var(--display);font-weight:700">${escapeHtml(g.label)}</div>
       <div class="label">Current squad</div>
@@ -1112,6 +1119,7 @@ function renderAcademy() {
       const prospect = byName[name] || { name };
       return `<article class="prospect-card">
         <h4 class="prospect-name">${escapeHtml(prospect.name || 'not assessed')}</h4>
+        <p class="scout-estimate">Scout estimate</p>
         <p class="prospect-meta">${escapeHtml(academyValue(prospect.position))} · ${escapeHtml(academyValue(prospect.age))}</p>
         <dl class="prospect-ratings">
           <div><dt>Current Level</dt><dd>${escapeHtml(academyValue(prospect.currentLevel))}</dd></div>
@@ -1386,7 +1394,7 @@ async function boot() {
 
   const europe = europeFor(canonical, directory, listed);
   const onSite = !!compliance;
-  const pageType = onSite ? 'full' : (listed && listed.page === 'full' ? 'full' : 'placeholder');
+  const pageType = (listed && listed.page === 'placeholder') ? 'placeholder' : (onSite || (listed && listed.page === 'full') ? 'full' : 'placeholder');
   const club = {
     slug: canonical,
     name,
