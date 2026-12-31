@@ -50,7 +50,7 @@ async function boot() {
 
   const stages = {};
   openRows.forEach(r => {
-    const stage = r.stage || 'Stage not stored';
+    const stage = r.stage || 'Stage not stated';
     if (!stages[stage]) stages[stage] = [];
     stages[stage].push(r);
   });

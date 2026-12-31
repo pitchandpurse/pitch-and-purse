@@ -36,14 +36,14 @@ function rumourBadge(r) {
   const score = r.rq_score ?? r.rqScore;
   const stage = r.stage;
   if (tier) {
-    return `<div class="rq-badge"><span class="rq-tier">${escapeHtml(tier)}${score != null && score !== '' ? ' · ' + escapeHtml(score) : ''}</span><span class="rq-meta">${escapeHtml(stage || 'Stage not stored')}</span></div>`;
+    return `<div class="rq-badge"><span class="rq-tier">${escapeHtml(tier)}${score != null && score !== '' ? ' · ' + escapeHtml(score) : ''}</span>${stage ? `<span class="rq-meta">${escapeHtml(stage)}</span>` : ''}</div>`;
   }
   if (r.status === 'confirmed' || r.status === 'denied') {
-    return `<div class="rq-badge"><span class="rq-tier">${r.status === 'confirmed' ? 'Confirmed' : 'Denied'}</span><span class="rq-meta">${escapeHtml(stage || 'Stage not stored')}</span></div>`;
+    return `<div class="rq-badge"><span class="rq-tier">${r.status === 'confirmed' ? 'Confirmed' : 'Denied'}</span>${stage ? `<span class="rq-meta">${escapeHtml(stage)}</span>` : ''}</div>`;
   }
   const heat = r.heat ?? r.heat_override;
-  const label = heat === 3 ? 'Heat fallback · Hot' : heat === 2 ? 'Heat fallback · Warm' : heat === 1 ? 'Heat fallback · Cool' : 'Reliability not stored';
-  return `<div class="rq-badge"><span class="rq-tier">${label}</span><span class="rq-meta">${escapeHtml(stage || 'Stage not stored')}</span></div>`;
+  const label = heat === 3 ? 'Hot' : heat === 2 ? 'Warm' : heat === 1 ? 'Cool' : 'Reliability not rated';
+  return `<div class="rq-badge"><span class="rq-tier">${label}</span>${stage ? `<span class="rq-meta">${escapeHtml(stage)}</span>` : ''}</div>`;
 }
 
 function sourceLink(source) {

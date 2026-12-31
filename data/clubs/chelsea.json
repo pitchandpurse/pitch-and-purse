@@ -22,6 +22,22 @@
     "wk2627": {
       "label": "Wikipedia: 2026–27 Chelsea season",
       "href": "https://en.wikipedia.org/wiki/2026–27_Chelsea_F.C._season"
+    },
+    "palmerclub": {
+      "label": "Chelsea, Cole Palmer signs new contract until 2034",
+      "href": "https://www.chelseafc.com/en/news/article/cole-palmer-signs-new-chelsea-contract-2034"
+    },
+    "joaoreuters": {
+      "label": "Reuters, 22 Aug 2026, Pedro signs contract extension with Chelsea",
+      "href": "https://www.reuters.com/sports/soccer/pedro-signs-contract-extension-with-chelsea-2026-08-22/"
+    },
+    "pendersbbc": {
+      "label": "BBC, 24 Dec 2026, Penders pens new deal until 2033",
+      "href": "https://www.bbc.com/sport/football/articles/ckqxxwzl433do"
+    },
+    "netobbc": {
+      "label": "BBC, 11 Sep 2026, Neto signs new Chelsea deal",
+      "href": "https://www.bbc.com/sport/football/articles/c3wj50n7gl4o"
     }
   },
   "accounts": {
@@ -189,39 +205,52 @@
       "name": "Cole Palmer",
       "pos": "MID",
       "age": 24,
-      "end": 2033,
+      "end": 2034,
       "src": {
         "ss": 200,
         "sp": 220
       },
       "fee": {
         "amount": 40,
-        "start": "2026-10-10",
-        "end": "2033-06-30",
+        "start": null,
+        "end": "2034-06-30",
         "source": "wk2627",
-        "contractSource": "wk2627",
+        "contractSource": "palmerclub",
         "extensions": [],
-        "detail": ""
-      }
+        "detail": "Contract to 2034. Original arrival date is not stored as a full date, so amortisation is not estimated. Chelsea says he joined in August 2023."
+      },
+      "sources": [
+        {
+          "label": "Chelsea, Cole Palmer signs new contract until 2034",
+          "href": "https://www.chelseafc.com/en/news/article/cole-palmer-signs-new-chelsea-contract-2034"
+        }
+      ]
     },
     {
       "name": "Pedro Neto",
       "pos": "MID",
       "age": 26,
-      "end": 2031,
+      "end": 2032,
       "src": {
         "ss": 150,
         "sp": 220
       },
       "fee": {
         "amount": 51.3,
-        "start": "2026-09-11",
-        "end": "2031-06-30",
+        "start": null,
+        "end": "2032-06-30",
         "source": "wk2627",
-        "contractSource": "wk2627",
+        "contractSource": "netobbc",
         "extensions": [],
-        "detail": ""
-      }
+        "detail": "Contract to 2032. Medium confidence: BBC reports the extension, and the original arrival date is not stored, so amortisation is not estimated."
+      },
+      "note": "Contract to 2032, medium confidence.",
+      "sources": [
+        {
+          "label": "BBC, 11 Sep 2026",
+          "href": "https://www.bbc.com/sport/football/articles/c3wj50n7gl4o"
+        }
+      ]
     },
     {
       "name": "Maxence Lacroix",
@@ -265,20 +294,26 @@
       "name": "João Pedro",
       "pos": "MID",
       "age": 25,
-      "end": 2033,
+      "end": 2034,
       "src": {
         "ss": 120,
         "sp": 200
       },
       "fee": {
         "amount": 55,
-        "start": "2026-08-22",
-        "end": "2033-06-30",
+        "start": null,
+        "end": "2034-06-30",
         "source": "wk2627",
-        "contractSource": "wk2627",
+        "contractSource": "joaoreuters",
         "extensions": [],
-        "detail": ""
-      }
+        "detail": "Contract to 2034. Original arrival date is not in the club file, so amortisation is not estimated."
+      },
+      "sources": [
+        {
+          "label": "Reuters, 22 Aug 2026",
+          "href": "https://www.reuters.com/sports/soccer/pedro-signs-contract-extension-with-chelsea-2026-08-22/"
+        }
+      ]
     },
     {
       "name": "Marco Palestra",
@@ -571,20 +606,26 @@
       "name": "Mike Penders",
       "pos": "GK",
       "age": 21,
-      "end": 2032,
+      "end": 2033,
       "src": {
         "ss": 27,
         "sp": 40
       },
       "fee": {
         "amount": 17,
-        "start": "2026-12-24",
-        "end": "2032-06-30",
+        "start": null,
+        "end": "2033-06-30",
         "source": "wk2627",
-        "contractSource": "wk2627",
+        "contractSource": "pendersbbc",
         "extensions": [],
-        "detail": ""
-      }
+        "detail": "Contract to 2033. BBC says he arrived in the summer of 2025; a full arrival date is not stored, so amortisation is not estimated."
+      },
+      "sources": [
+        {
+          "label": "BBC, 24 Dec 2026",
+          "href": "https://www.bbc.com/sport/football/articles/ckqxxwzl433do"
+        }
+      ]
     },
     {
       "name": "Josh Acheampong",
