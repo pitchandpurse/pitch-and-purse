@@ -596,7 +596,7 @@ function comingSoonMetricsNote(finance, accounts) {
   if (!usesComingSoon()) return '';
   const missing = missingFinanceMetrics(finance, accounts);
   if (!missing.length) return '';
-  return `<p class="empty">${missing.map(escapeHtml).join(', ')}: Finance data coming soon</p>`;
+  return `<div class="coming-soon"><strong>Finance data coming soon</strong><p>${missing.map(escapeHtml).join(', ')}</p></div>`;
 }
 
 function clubFinanceRows(slug) {
@@ -714,7 +714,7 @@ function metricTile(metric, title, finance, accounts, extraDetail) {
     const ratio = metric === 'revenue' ? ratioFor(accounts, state.wage && state.wage.slug, f, finance) : '';
     const note = entityNote({ entity: f.entity }, metric);
     const converted = conversionNote(f);
-    return `<div>${escapeHtml(figureValue(f))} · ${figureLine(f)}${ratio ? ' · ' + escapeHtml(ratio) : ''}${converted ? ' · ' + escapeHtml(converted) : ''}${note ? ' · ' + escapeHtml(note) : ''}</div>`;
+    return `<div class="finance-source"><span class="finance-source-value">${escapeHtml(figureValue(f))}</span><span>${figureLine(f)}${ratio ? ' · ' + escapeHtml(ratio) : ''}${converted ? ' · ' + escapeHtml(converted) : ''}${note ? ' · ' + escapeHtml(note) : ''}</span></div>`;
   }).join('');
   const primaryRatio = metric === 'revenue' ? ratioFor(accounts, state.wage && state.wage.slug, primary, finance) : '';
   const primaryConverted = conversionNote(primary);
