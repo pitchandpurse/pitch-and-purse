@@ -110,6 +110,9 @@ main{position:relative;z-index:10;padding:28px 48px 72px;}
 .r-dir{display:inline-flex;align-items:center;gap:4px;font-size:9px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;padding:2px 7px;border-radius:3px;margin-bottom:5px;}
 .r-dir.in{background:rgba(0,230,118,.1);color:var(--green);}
 .r-dir.out{background:rgba(255,61,87,.1);color:var(--red);}
+.item-type{display:inline-flex;align-items:center;font-size:9px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;padding:2px 7px;border-radius:3px;margin-bottom:5px;margin-left:6px;}
+.item-type.news{background:rgba(68,138,255,.12);color:var(--blue);}
+.item-type.rumor{background:rgba(255,171,0,.1);color:var(--amber);}
 .r-player{font-family:'Bebas Neue',sans-serif;font-size:18px;letter-spacing:.5px;line-height:1;margin-bottom:4px;}
 .r-detail{font-size:12px;color:var(--subtext2);line-height:1.5;margin-bottom:7px;}
 .r-source{display:inline-flex;align-items:center;gap:4px;font-size:10px;color:var(--subtext);border:1px solid var(--border);padding:2px 8px;border-radius:3px;text-decoration:none;transition:border-color .15s,color .15s;}
@@ -591,7 +594,8 @@ async function loadAllData() {
         sources:   r.sources_count,
         recency:   recencyLabel(r.created_at),
         stale:     (Date.now() - new Date(r.created_at).getTime()) > 30 * 86400000,
-        status:    r.status
+        status:    r.status,
+        item_type: r.item_type
       });
     });
 
@@ -877,6 +881,11 @@ function buildHeat(r) {
   </div>`;
 }
 
+function itemTypeBadge(r) {
+  const news = r && r.item_type === 'news';
+  return `<span class="item-type ${news ? 'news' : 'rumor'}">${news ? 'NEWS' : 'RUMOR'}</span>`;
+}
+
 function buildRumoursPanel(club) {
   const hasRumours = club.rumours && club.rumours.length;
   const hasXPosts = club.xPosts && club.xPosts.length;
@@ -893,7 +902,7 @@ function buildRumoursPanel(club) {
     const items = club.rumours.map((r,i)=>`
       <div class="rumour-item" style="animation-delay:${i*55}ms">
         <div>
-          <div class="r-dir ${r.direction==='in'?'in':'out'}">${r.direction==='in'?'▲ Incoming':'▼ Outgoing'}</div>
+          <div class="r-dir ${r.direction==='in'?'in':'out'}">${r.direction==='in'?'▲ Incoming':'▼ Outgoing'}</div>${itemTypeBadge(r)}
           <div class="r-player">${r.player}</div>
           <div class="r-detail">${r.detail}</div>
           <span class="r-source">↗ ${r.source}</span>
