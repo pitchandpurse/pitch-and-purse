@@ -503,8 +503,9 @@ function feeIsUpfront(fee) {
 }
 
 function figureValue(figure) {
-  if (!figure || figure.displayM == null || figure.displayM === '') return '';
+  if (!figure) return '';
   if (figure.displayText) return figure.displayText + (figure.markers || '');
+  if (figure.displayM == null || figure.displayM === '') return '';
   const cur = figure.currency === 'EUR' || (state.wage && state.wage.accounts && state.wage.accounts.currency === 'EUR') ? '€' : '£';
   return cur + figure.displayM + 'm' + (figure.markers || '');
 }
@@ -556,6 +557,46 @@ function entityNote(entry, metric) {
 
 function metricKey(metric) {
   return metric === 'wages' ? 'staffCosts' : metric;
+}
+
+function analystSourceName(row) {
+  const entity = String((row && row.entity) || '').trim();
+  const known = ['Swiss Ramble', 'PSRwatch', 'Kieran Maguire / Price of Football'];
+  if (known.includes(entity)) return entity;
+  const note = String((row && row.note) || '');
+  if (/^Swiss Ramble\b/i.test(note)) return 'Swiss Ramble';
+  if (/^Futebol e Neg[oó]cios\b/i.test(note)) return 'Futebol e Negócios';
+  if (/^PSRwatch\b/i.test(note)) return 'PSRwatch';
+  const host = String((row && row.source_url) || '');
+  if (/swissramble/i.test(host)) return 'Swiss Ramble';
+  if (/futebolnegocios/i.test(host)) return 'Futebol e Negócios';
+  if (/psrw/i.test(host)) return 'PSRwatch';
+  return entity || 'Source';
+}
+
+function missingFinanceMetrics(finance, accounts) {
+  const has = (metric) => (finance.filed || []).some(f => f.metric === metric && figureValue(f))
+    || (finance.analysts || []).some(f => f.metric === metric && figureValue(f))
+    || (metric === 'staffCosts' && accounts && accounts.staffCostsDisplayM != null)
+    || (metric === 'revenue' && accounts && accounts.revenueDisplayM != null)
+    || (metric === 'amortisation' && accounts && accounts.amortisationDisplayM != null)
+    || (metric === 'squadBookValue' && accounts && accounts.squadBookValueDisplayM != null);
+  return [
+    ['staffCosts', 'Wage bill'],
+    ['revenue', 'Revenue'],
+    ['amortisation', 'Amortisation'],
+    ['squadBookValue', 'Squad book value'],
+    ['profit_on_player_sales', 'Profit on player sales'],
+    ['pretax_result', 'Pre-tax result'],
+    ['impairment', 'Player impairment']
+  ].filter(([metric]) => !has(metric)).map(([, title]) => title);
+}
+
+function comingSoonMetricsNote(finance, accounts) {
+  if (!usesComingSoon()) return '';
+  const missing = missingFinanceMetrics(finance, accounts);
+  if (!missing.length) return '';
+  return `<div class="coming-soon"><strong>Finance data coming soon</strong><p>${missing.map(escapeHtml).join(', ')}</p></div>`;
 }
 
 function clubFinanceRows(slug) {
@@ -619,8 +660,9 @@ function mergedFinance(accounts, slug) {
     label: row.period || '',
     markers: row.markers || '',
     href: row.source_url || '',
-    linkLabel: row.entity || 'Source',
+    linkLabel: analystSourceName(row),
     note: row.note || '',
+    entity: row.entity || '',
     kind: 'analyst'
   }));
   return { filed, analysts, rows };
@@ -650,7 +692,21 @@ function analystBlock(metric, analysts) {
 
 function metricTile(metric, title, finance, accounts, extraDetail) {
   const rows = finance.filed.filter(f => f.metric === metric && figureValue(f));
-  if (!rows.length) return null;
+  if (!rows.length) {
+    const analysts = finance.analysts.filter(f => f.metric === metric && figureValue(f));
+    if (!analysts.length) return null;
+    const primary = analysts[0];
+    const converted = conversionNote(primary);
+    const detail = [
+      primary.href ? extLink(primary.href, primary.linkLabel || 'Source') : escapeHtml(primary.linkLabel || 'Source'),
+      primary.entity ? escapeHtml(primary.entity) : '',
+      primary.label ? escapeHtml(primary.label) : '',
+      primary.note ? escapeHtml(primary.note) : '',
+      converted ? escapeHtml(converted) : '',
+      extraDetail ? escapeHtml(extraDetail) : ''
+    ].filter(Boolean).join(' · ') + (analysts.length > 1 ? analystBlock(metric, analysts.slice(1)) : '');
+    return { label: title, value: figureValue(primary), detail, htmlDetail: true };
+  }
   const storedPeriod = (accounts && accounts.period) || '';
   const primary = rows.find(f => f.primary) || rows.find(f => (f.period || '') === storedPeriod) || rows[0];
   const others = rows.filter(f => f !== primary);
@@ -658,7 +714,7 @@ function metricTile(metric, title, finance, accounts, extraDetail) {
     const ratio = metric === 'revenue' ? ratioFor(accounts, state.wage && state.wage.slug, f, finance) : '';
     const note = entityNote({ entity: f.entity }, metric);
     const converted = conversionNote(f);
-    return `<div>${escapeHtml(figureValue(f))} · ${figureLine(f)}${ratio ? ' · ' + escapeHtml(ratio) : ''}${converted ? ' · ' + escapeHtml(converted) : ''}${note ? ' · ' + escapeHtml(note) : ''}</div>`;
+    return `<div class="finance-source"><span class="finance-source-value">${escapeHtml(figureValue(f))}</span><span>${figureLine(f)}${ratio ? ' · ' + escapeHtml(ratio) : ''}${converted ? ' · ' + escapeHtml(converted) : ''}${note ? ' · ' + escapeHtml(note) : ''}</span></div>`;
   }).join('');
   const primaryRatio = metric === 'revenue' ? ratioFor(accounts, state.wage && state.wage.slug, primary, finance) : '';
   const primaryConverted = conversionNote(primary);
@@ -726,7 +782,7 @@ function renderSquadStrip() {
   const footnotes = [];
   if (markers.includes('*')) footnotes.push('* Fewer than three independent sources so far.');
   if (markers.includes('†')) footnotes.push('† Sources disagree.');
-  return `<div class="strip">${tiles.map(t => `<div class="tile"><div class="label">${escapeHtml(t.label)}</div><div class="value">${escapeHtml(t.value)}</div><div class="detail">${t.htmlDetail ? (t.detail || '') : escapeHtml(t.detail)}${t.href ? (t.detail ? ' · ' : '') + extLink(t.href, t.linkLabel || 'Source') : ''}</div></div>`).join('')}</div>${footnotes.map(n => `<p class="caption">${escapeHtml(n)}</p>`).join('')}${notes.map(n => `<p class="caption">${escapeHtml(n)}</p>`).join('')}`;
+  return `<div class="strip">${tiles.map(t => `<div class="tile"><div class="label">${escapeHtml(t.label)}</div><div class="value">${escapeHtml(t.value)}</div><div class="detail">${t.htmlDetail ? (t.detail || '') : escapeHtml(t.detail)}${t.href ? (t.detail ? ' · ' : '') + extLink(t.href, t.linkLabel || 'Source') : ''}</div></div>`).join('')}</div>${comingSoonMetricsNote(finance, a)}${footnotes.map(n => `<p class="caption">${escapeHtml(n)}</p>`).join('')}${notes.map(n => `<p class="caption">${escapeHtml(n)}</p>`).join('')}`;
 }
 
 function renderRumourCost() {
@@ -906,9 +962,19 @@ function financeBreakdown() {
       if (a.staffCostsDisplayM != null) tiles.push(`<div class="tile"><div class="label">Staff costs</div><div class="value">${escapeHtml(accountsMoney(a, a.staffCostsDisplayM))}</div></div>`);
       if (a.amortisationDisplayM != null) tiles.push(`<div class="tile"><div class="label">Amortisation</div><div class="value">${escapeHtml(accountsMoney(a, a.amortisationDisplayM))}</div></div>`);
       if (a.squadBookValueDisplayM != null) tiles.push(`<div class="tile"><div class="label">Squad book value</div><div class="value">${escapeHtml(accountsMoney(a, a.squadBookValueDisplayM))}</div></div>`);
+      const finance = mergedFinance(a, state.wage && state.wage.slug);
+      [['profit_on_player_sales', 'Profit on player sales'], ['pretax_result', 'Pre-tax result'], ['impairment', 'Player impairment']].forEach(([metric, title]) => {
+        const tile = metricTile(metric, title, finance, a, '');
+        if (tile) tiles.push(`<div class="tile"><div class="label">${escapeHtml(tile.label)}</div><div class="value">${escapeHtml(tile.value)}</div><div class="detail">${tile.detail || ''}</div></div>`);
+      });
       const source = a.sources && a.sources[0];
       return `<div class="strip">${tiles.join('')}</div>
-        <p class="caption">${escapeHtml(a.entity || 'Filed accounts')} · ${escapeHtml(a.period || a.season || '')}. Figures are filed ${a.currency === 'EUR' ? 'euro' : 'sterling'} millions.${source && source.href ? ' Source: ' + extLink(source.href, source.label || 'Filed accounts') + '.' : ''}</p>`;
+        <p class="caption">${escapeHtml(a.entity || 'Filed accounts')} · ${escapeHtml(a.period || a.season || '')}. Figures are filed ${a.currency === 'EUR' ? 'euro' : 'sterling'} millions.${clubFinanceRows(state.wage && state.wage.slug).length ? ' Sterling figures from the finance source rows are converted at the period-end rate and labelled on those tiles.' : ''}${source && source.href ? ' Source: ' + extLink(source.href, source.label || 'Filed accounts') + '.' : ''}</p>${comingSoonMetricsNote(finance, a)}`;
+    }
+    const finance = mergedFinance(a, state.wage && state.wage.slug);
+    const sourced = ['staffCosts', 'revenue', 'amortisation', 'profit_on_player_sales', 'pretax_result', 'impairment'].map(metric => metricTile(metric, metric === 'staffCosts' ? 'Staff costs' : metric === 'revenue' ? 'Revenue' : metric === 'amortisation' ? 'Amortisation' : metric === 'profit_on_player_sales' ? 'Profit on player sales' : metric === 'pretax_result' ? 'Pre-tax result' : 'Player impairment', finance, a, '')).filter(Boolean);
+    if (sourced.length) {
+      return `<div class="strip">${sourced.map(tile => `<div class="tile"><div class="label">${escapeHtml(tile.label)}</div><div class="value">${escapeHtml(tile.value)}</div><div class="detail">${tile.detail || ''}</div></div>`).join('')}</div>${comingSoonMetricsNote(finance, a)}`;
     }
     return usesComingSoon() ? '<p class="empty">Finance data coming soon</p>' : '<p class="empty">No finance breakdown is stored for this club. Premier League finance detail currently covers the years on record.</p>';
   }

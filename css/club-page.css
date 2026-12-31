@@ -32,9 +32,12 @@ a{color:var(--green);}
 .tile{background:var(--surface2);border:1px solid var(--border);border-radius:10px;padding:12px;}
 .tile .value{margin-top:6px;font-family:'DM Mono',monospace;font-size:22px;}
 .tile .detail{font-size:12px;color:var(--subtext2);margin-top:4px;line-height:1.4;}
-.finance-more{margin-top:6px;}
-.finance-more summary{cursor:pointer;color:var(--subtext2);}
-.finance-analyst{margin-top:4px;font-size:11px;color:var(--subtext);}
+.finance-more{margin-top:8px;}
+.finance-more summary{cursor:pointer;color:var(--green);font-weight:600;}
+.finance-analyst{margin-top:4px;font-size:12px;color:var(--subtext);line-height:1.45;}
+.finance-source{margin-top:8px;padding-top:8px;border-top:1px solid var(--border);font-size:12px;color:var(--subtext);line-height:1.45;}
+.finance-source-value{display:block;font-family:var(--display,'DM Sans',sans-serif);font-size:16px;font-weight:700;color:var(--text);margin-bottom:2px;}
+.tile .coming-soon,.module .coming-soon{margin-top:12px;padding:14px;}
 .tile .spend{font-size:12px;margin-top:4px;font-weight:600;}
 .tile .spend.green{color:var(--green);}
 .tile .spend.amber{color:var(--amber);}
