@@ -472,6 +472,10 @@ function filedEntityLabel(entry) {
   return name + (group ? ' group accounts, ' : ' accounts, ') + (entry.period || '');
 }
 
+function conversionNote(figure) {
+  return /converted at ECB|period-end rate|period end/i.test((figure && figure.note) || '') ? 'converted at period-end rate' : '';
+}
+
 function entityNote(entry, metric) {
   const raw = String(entry.entity || '');
   if (/City Football Group/i.test(raw)) return 'City Football Group is a multi-club group, so these figures are not Manchester City alone.';
@@ -584,10 +588,12 @@ function metricTile(metric, title, finance, accounts, extraDetail) {
   const filedLines = others.map(f => {
     const ratio = metric === 'revenue' ? ratioFor(accounts, state.wage && state.wage.slug, f, finance) : '';
     const note = entityNote({ entity: f.entity }, metric);
-    return `<div>${escapeHtml(figureValue(f))} · ${figureLine(f)}${ratio ? ' · ' + escapeHtml(ratio) : ''}${note ? ' · ' + escapeHtml(note) : ''}</div>`;
+    const converted = conversionNote(f);
+    return `<div>${escapeHtml(figureValue(f))} · ${figureLine(f)}${ratio ? ' · ' + escapeHtml(ratio) : ''}${converted ? ' · ' + escapeHtml(converted) : ''}${note ? ' · ' + escapeHtml(note) : ''}</div>`;
   }).join('');
   const primaryRatio = metric === 'revenue' ? ratioFor(accounts, state.wage && state.wage.slug, primary, finance) : '';
-  const detail = [figureLine(primary), extraDetail, primaryRatio].filter(Boolean).join(' · ') + filedLines + analystBlock(metric, finance.analysts);
+  const primaryConverted = conversionNote(primary);
+  const detail = [figureLine(primary), extraDetail, primaryRatio, primaryConverted].filter(Boolean).join(' · ') + filedLines + analystBlock(metric, finance.analysts);
   return { label: title, value: figureValue(primary), detail, htmlDetail: true };
 }
 
