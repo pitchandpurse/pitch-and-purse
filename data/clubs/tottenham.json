@@ -424,6 +424,15 @@
         "sp": 20
       },
       "fee": null
+    },
+    {
+      "name": "Luca Williams-Barnett",
+      "pos": "ATT",
+      "age": 18,
+      "end": 2031,
+      "src": {},
+      "fee": null,
+      "note": "Position, age and contract from Transfermarkt. Named on the Premier League squad list or club squad page. Wage and fee not available."
     }
   ]
 }

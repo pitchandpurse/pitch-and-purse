@@ -319,16 +319,6 @@
       "fee": null
     },
     {
-      "name": "Sam Byram",
-      "pos": "DEF",
-      "age": 32,
-      "end": 2027,
-      "src": {
-        "sp": 25
-      },
-      "fee": null
-    },
-    {
       "name": "Jean-Mattéo Bahoya",
       "pos": "MID",
       "age": 21,
@@ -369,7 +359,8 @@
       "src": {
         "sp": 1
       },
-      "fee": null
+      "fee": null,
+      "loanClub": "Walsall"
     }
   ]
 }

@@ -273,7 +273,8 @@
       "src": {
         "sp": 30
       },
-      "fee": null
+      "fee": null,
+      "loanClub": "Hamburger SV"
     },
     {
       "name": "Santiago Bueno",

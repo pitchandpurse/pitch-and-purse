@@ -235,16 +235,6 @@
       "fee": null
     },
     {
-      "name": "James Milner",
-      "pos": "MID",
-      "age": 40,
-      "end": 2027,
-      "src": {
-        "sp": 60
-      },
-      "fee": null
-    },
-    {
       "name": "Bart Verbruggen",
       "pos": "GK",
       "age": 24,
@@ -278,16 +268,6 @@
       "fee": null
     },
     {
-      "name": "Adam Webster",
-      "pos": "DEF",
-      "age": 31,
-      "end": 2027,
-      "src": {
-        "sp": 55
-      },
-      "fee": null
-    },
-    {
       "name": "Charalabos Kostoulas",
       "pos": "MID",
       "age": 19,
@@ -295,16 +275,6 @@
       "src": {
         "ss": 43,
         "sp": 50
-      },
-      "fee": null
-    },
-    {
-      "name": "Igor de Paulo",
-      "pos": "DEF",
-      "age": 28,
-      "end": 2027,
-      "src": {
-        "sp": 45
       },
       "fee": null
     },

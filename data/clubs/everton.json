@@ -324,6 +324,15 @@
         "sp": 15
       },
       "fee": null
+    },
+    {
+      "name": "Braiden Graham",
+      "pos": "ATT",
+      "age": 19,
+      "end": 2027,
+      "src": {},
+      "fee": null,
+      "note": "Position, age and contract from Transfermarkt. Named on the Premier League squad list or club squad page. Wage and fee not available."
     }
   ]
 }

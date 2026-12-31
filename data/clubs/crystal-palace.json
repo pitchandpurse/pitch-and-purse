@@ -357,16 +357,6 @@
       "fee": null
     },
     {
-      "name": "Nathaniel Clyne",
-      "pos": "DEF",
-      "age": 35,
-      "end": 2027,
-      "src": {
-        "sp": 50
-      },
-      "fee": null
-    },
-    {
       "name": "Adam Wharton",
       "pos": "MID",
       "age": 22,
@@ -455,26 +445,6 @@
       "fee": null
     },
     {
-      "name": "Harry Whitworth",
-      "pos": "GK",
-      "age": 22,
-      "end": 2027,
-      "src": {
-        "ss": 10,
-        "sp": 10
-      },
-      "fee": {
-        "amount": 0,
-        "start": "2026-09-01",
-        "end": "2027-06-30",
-        "source": "wk2627",
-        "contractSource": "wk2627",
-        "extensions": [],
-        "detail": "Free transfer; no transfer fee to amortise.",
-        "kind": "Free transfer"
-      }
-    },
-    {
       "name": "Rio Cardines",
       "pos": "DEF",
       "age": 20,
@@ -482,7 +452,8 @@
       "src": {
         "sp": 5
       },
-      "fee": null
+      "fee": null,
+      "loanClub": "Bristol City"
     }
   ]
 }

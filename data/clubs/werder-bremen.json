@@ -100,26 +100,6 @@
   "workedRumourExample": null,
   "players": [
     {
-      "name": "Niclas Füllkrug",
-      "pos": "ATT",
-      "age": 33,
-      "end": 2028,
-      "src": {
-        "ss": 59
-      },
-      "fee": {
-        "amount": 0,
-        "start": "2026-07-01",
-        "end": "2028-06-30",
-        "source": "ss_tr",
-        "contractSource": "ss_c",
-        "extensions": [],
-        "detail": "Loan from West Ham United per Salary Sport transfers.",
-        "kind": "No loan fee"
-      },
-      "note": "Not on Capology's 2026-01-16 archived list"
-    },
-    {
       "name": "Arthur",
       "pos": "DEF",
       "age": 23,

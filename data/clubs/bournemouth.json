@@ -374,16 +374,6 @@
       "fee": null
     },
     {
-      "name": "Alex Jimenez",
-      "pos": "DEF",
-      "age": 21,
-      "end": 2031,
-      "src": {
-        "sp": 35
-      },
-      "fee": null
-    },
-    {
       "name": "Veljko Milosavljević",
       "pos": "DEF",
       "age": 19,
@@ -417,16 +407,6 @@
       "fee": null
     },
     {
-      "name": "William Dennis",
-      "pos": "GK",
-      "age": 26,
-      "end": 2028,
-      "src": {
-        "sp": 9
-      },
-      "fee": null
-    },
-    {
       "name": "Ben Winterburn",
       "pos": "MID",
       "age": 22,
@@ -434,16 +414,6 @@
       "src": {
         "ss": 6.5,
         "sp": 10
-      },
-      "fee": null
-    },
-    {
-      "name": "Owen Bevan",
-      "pos": "DEF",
-      "age": 22,
-      "end": 2028,
-      "src": {
-        "sp": 8
       },
       "fee": null
     }

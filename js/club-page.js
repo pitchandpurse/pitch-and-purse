@@ -276,7 +276,7 @@ function wageRows() {
     const inQuestion = flags.inQuestion;
     const annualM = cons == null ? null : (cons * 52) / 1000;
     const cost = cons == null || p.amort === null || p.amort === undefined ? null : annualM + p.amort;
-    return { p, xs, cons, lo: xs.length ? Math.min(...xs) : null, hi: xs.length ? Math.max(...xs) : null, annualM, cost, conf: xs.length ? confidence(xs, inQuestion, sourceCount) : 'Low', sourceCount, inQuestion, fewSources: flags.fewSources, disagree: flags.disagree, markers: cons == null ? '' : wageMarkers(flags) };
+    return { p, xs, cons, lo: xs.length ? Math.min(...xs) : null, hi: xs.length ? Math.max(...xs) : null, annualM, cost, conf: xs.length ? confidence(xs, inQuestion, sourceCount) : '', sourceCount, inQuestion, fewSources: flags.fewSources, disagree: flags.disagree, markers: cons == null ? '' : wageMarkers(flags) };
   });
   if (state.pos !== 'All') rows = rows.filter(x => x.p.pos === state.pos);
   if (state.expiringOnly) rows = rows.filter(x => x.p.end === 2027);
@@ -292,8 +292,24 @@ function wageRows() {
 }
 
 function shownWage(k) {
-  if (k == null || !Number.isFinite(Number(k))) return '—';
+  if (k == null || !Number.isFinite(Number(k))) return 'not available';
   return state.period === 'Weekly' ? kfmt(k) : mfmt((k * 52) / 1000);
+}
+
+function contractEndText(p) {
+  if (p && p.endLabel) return p.endLabel;
+  if (p && p.end != null) return String(p.end) + (p.end === 2027 ? (p.name === 'Ronald Araujo' ? ' · loan ends' : ' · expiring') : '');
+  return 'Gap';
+}
+
+function playerSubtitle(p) {
+  const bits = [];
+  if (p.age != null) bits.push('Age ' + p.age);
+  if (p.loanClub) bits.push('On loan at ' + p.loanClub);
+  if (p.endLabel) bits.push(p.endLabel);
+  const note = playerNote(p);
+  if (note) bits.push(note);
+  return bits.join(' · ');
 }
 
 function extLink(href, label) {
@@ -326,7 +342,7 @@ function renderWageTable() {
       }).join('');
       detail = `<div class="detail-box">
         <div>${p.pos ? 'Position ' + escapeHtml(p.pos) + ' · ' : ''}range ${escapeHtml(rangeText)} · confidence ${escapeHtml(conf)}</div>
-        <div>Amortisation ${p.amort == null ? 'not disclosed' : mfmt(p.amort)} · book value ${p.book == null ? 'not disclosed' : bfmt(p.book)}</div>
+        <div>Amortisation ${p.amort == null ? 'not available' : mfmt(p.amort)} · book value ${p.book == null ? 'not available' : bfmt(p.book)}</div>
         <div>${sourceEntries.filter(s => p.src && p.src[s.short] != null).map(s => `${sourceChip(s)} ${kfmt(p.src[s.short])}/wk`).join(' ') || '<span class="gap">No wage source</span>'}</div>
         ${(p.sources || []).map(source => `<div>${source.href ? extLink(source.href, source.label || source.href) : escapeHtml(source.label || 'Source')}${source.weeklyK != null ? ' · ' + kfmt(source.weeklyK) + '/wk' : ''}</div>`).join('')}
         ${raisePct == null ? '' : `<div>+${escapeHtml(raisePct)}% raise · assumption. The wage shown stays the current wage.</div>`}
@@ -343,15 +359,15 @@ function renderWageTable() {
     const feeSrc = sourceMeta(wage, p.fee && p.fee.source);
     const feeAmount = p.fee && p.fee.amount != null ? p.fee.amount : null;
     return `<tr class="player-row${open ? ' open' : ''}" data-player="${escapeHtml(p.name)}">
-      <td class="col-player"><div style="font-weight:600">${escapeHtml(p.name || 'Player not named')}</div><div style="font-size:11px;color:var(--subtext)">${p.age != null ? 'Age ' + escapeHtml(p.age) : ''}${playerNote(p) ? (p.age != null ? ' · ' : '') + escapeHtml(playerNote(p)) : ''}</div>${detail}</td>
+      <td class="col-player"><div style="font-weight:600">${escapeHtml(p.name || 'Player not named')}</div><div style="font-size:11px;color:var(--subtext)">${escapeHtml(playerSubtitle(p))}</div>${detail}</td>
       <td class="col-pos">${escapeHtml(p.pos || '—')}</td>
       <td class="num col-wage"><div class="money">${shownWage(cons)}${star}</div><div class="money" style="font-size:11px;color:var(--subtext2)">${escapeHtml(rangeText)}</div></td>
       <td class="num money col-range" style="color:var(--subtext2)">${escapeHtml(rangeText)}</td>
       <td class="col-sources"><div class="src-chips">${chips}</div></td>
-      <td class="num col-amort"><div class="money">${p.amort == null ? 'not disclosed' : feeAmount != null && feeAmount < 5 ? bfmt(p.amort) : mfmt(p.amort)}</div><div style="font-size:10px;color:var(--subtext2)">${p.amort == null ? 'Fee data missing' : amortLabel}</div><div style="font-size:10px">${sourceCite(feeSrc)}</div></td>
-      <td class="num col-book"><div class="money">${p.book == null ? 'not disclosed' : bfmt(p.book)}</div><div style="font-size:10px;color:var(--subtext2)">${p.book == null ? 'Fee data missing' : bookLabel}</div></td>
+      <td class="num col-amort"><div class="money">${p.amort == null ? 'not available' : feeAmount != null && feeAmount < 5 ? bfmt(p.amort) : mfmt(p.amort)}</div><div style="font-size:10px;color:var(--subtext2)">${p.amort == null ? 'Fee data missing' : amortLabel}</div><div style="font-size:10px">${sourceCite(feeSrc)}</div></td>
+      <td class="num col-book"><div class="money">${p.book == null ? 'not available' : bfmt(p.book)}</div><div style="font-size:10px;color:var(--subtext2)">${p.book == null ? 'Fee data missing' : bookLabel}</div></td>
       <td class="num col-cost">${cost === null ? '<span class="gap">Gap</span>' : `<span class="money">${mfmt(cost)}</span>`}</td>
-      <td class="money col-end">${p.end ?? 'Gap'}${p.end === 2027 ? (p.name === 'Ronald Araujo' ? ' · loan ends' : ' · expiring') : ''}</td>
+      <td class="money col-end">${escapeHtml(contractEndText(p))}</td>
       <td class="col-conf">${escapeHtml(conf)}</td>
     </tr>`;
   }).join('');
@@ -385,7 +401,7 @@ function renderWageTable() {
       </tr></thead>
       <tbody>${body}</tbody>
     </table></div>
-    <p class="caption" style="margin-top:10px">${rows.length} players shown. Open a row to see each stored source's weekly estimate. Consensus is the unweighted median of the wage figures present for that player, with the source range underneath, unless a corrected wage is stored. Annual = weekly × 52. Annual club cost = consensus annual wage + Pitch &amp; Purse estimated amortisation, only when fee data is present. Missing amortisation or book value is shown as not disclosed. Confidence: High only when the wage has no marker and at least 3 independent sources agree within 10%; Medium = within 1.8×; Low = wider spread or fewer than 2 sources.</p>
+    <p class="caption" style="margin-top:10px">${rows.length} players shown. Open a row to see each stored source's weekly estimate. Consensus is the unweighted median of the wage figures present for that player, with the source range underneath, unless a corrected wage is stored. Annual = weekly × 52. Annual club cost = consensus annual wage + Pitch &amp; Purse estimated amortisation, only when fee data is present. Missing wage, amortisation or book value is shown as not available. Confidence: High only when the wage has no marker and at least 3 independent sources agree within 10%; Medium = within 1.8×; Low = wider spread or fewer than 2 sources.</p>
     ${rows.some(row => row.fewSources && row.cons != null) ? `<p class="caption">* Our best estimate, but we've found it in fewer than three sources, so we can't fully verify it yet.</p>` : ''}
     ${rows.some(row => row.disagree && row.cons != null) ? `<p class="caption">† Sources disagree by more than 10%, so we show the middle figure.</p>` : ''}
     ${wageSourceEntries(wage).filter(s => !['ss','sp','cap'].includes(s.short)).map(s => `<p class="caption">${sourceCite(s)}${s.note ? ' · ' + escapeHtml(s.note) : ''}</p>`).join('')}
