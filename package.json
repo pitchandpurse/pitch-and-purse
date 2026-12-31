@@ -1,0 +1,13 @@
+{
+  "name": "pitch-and-purse",
+  "private": true,
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test:mock": "FAST=1 node test/api-football/run-mock.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "esbuild": "^0.25.0",
+    "typescript": "^5.8.0"
+  }
+}

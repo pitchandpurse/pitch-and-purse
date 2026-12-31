@@ -1,0 +1,12 @@
+# Netlify config for pitchandpurse.com.
+# Existing function: netlify/functions/supabase-proxy.js
+# New scheduled function: netlify/functions/af-sync.mts (off until API_FOOTBALL_SYNC_ENABLED=true)
+
+[functions]
+  directory = "netlify/functions"
+
+# API-Football sync. Cron is UTC. Every 5 minutes keeps requests well under
+# the free plan's 10/minute, because each run makes at most 3 requests.
+# The function itself no-ops unless API_FOOTBALL_SYNC_ENABLED is exactly "true".
+[functions."af-sync"]
+  schedule = "*/5 * * * *"
