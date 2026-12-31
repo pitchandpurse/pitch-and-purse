@@ -1,0 +1,292 @@
+{
+  "approved_on": "2026-12-31",
+  "approved_by": "Hamilton Bolduc (relayed by Pitch & Purse Chief of Staff)",
+  "publish_status": "held: needs Hamilton's go-ahead for DB writes and the type-field migration",
+  "label_rule": "NEWS = completed deals, official renewals or signings, injuries; RUMOR = anything not completed",
+  "items": [
+    {
+      "id": "2026-12-31-01",
+      "type": "news",
+      "label": "NEWS",
+      "player": "Lorenzo Lucca",
+      "from_club": "Napoli",
+      "to_club": "Genoa",
+      "clubs": [
+        "Napoli",
+        "Genoa"
+      ],
+      "leagues": [
+        "Serie A"
+      ],
+      "summary": "Loan to Genoa is official, with a reported €30m option.",
+      "sources": [
+        "https://x.com/GenoaCFC/status/2138346310788940037"
+      ],
+      "date": "2026-12-31"
+    },
+    {
+      "id": "2026-12-31-02",
+      "type": "news",
+      "label": "NEWS",
+      "player": "Mario Hermoso",
+      "from_club": null,
+      "to_club": null,
+      "clubs": [
+        "AS Roma"
+      ],
+      "leagues": [
+        "Serie A"
+      ],
+      "summary": "Renewed with Roma to 2028, plus a one-year option.",
+      "sources": [
+        "https://x.com/DiMarzio/status/2138323441514320237"
+      ],
+      "date": "2026-12-31"
+    },
+    {
+      "id": "2026-12-31-03",
+      "type": "news",
+      "label": "NEWS",
+      "player": "Albini",
+      "from_club": null,
+      "to_club": null,
+      "clubs": [
+        "Como"
+      ],
+      "leagues": [
+        "Serie A"
+      ],
+      "summary": "Renewed with Como to 2029.",
+      "sources": [
+        "https://x.com/Como_1907/status/2138291832694145310"
+      ],
+      "date": "2026-12-31"
+    },
+    {
+      "id": "2026-12-31-04",
+      "type": "news",
+      "label": "NEWS",
+      "player": "Thibaut Courtois",
+      "from_club": null,
+      "to_club": null,
+      "clubs": [
+        "Real Madrid"
+      ],
+      "leagues": [
+        "La Liga"
+      ],
+      "summary": "Ankle injury, out about 3 weeks.",
+      "sources": [
+        "https://x.com/diarioas/status/2138575529770983465",
+        "https://x.com/MarioCortegana/status/2138600539654963463"
+      ],
+      "date": "2026-12-31"
+    },
+    {
+      "id": "2026-12-31-05",
+      "type": "rumor",
+      "label": "RUMOR",
+      "player": "Artem Dovbyk",
+      "from_club": "AS Roma",
+      "to_club": "Valencia",
+      "clubs": [
+        "AS Roma",
+        "Valencia"
+      ],
+      "leagues": [
+        "La Liga",
+        "Serie A"
+      ],
+      "summary": "Loan verbally agreed (€500k fee, optional buyout €17–18m), pending medical.",
+      "sources": [
+        "https://x.com/FabrizioRomano/status/2138587559949123707"
+      ],
+      "date": "2026-12-31"
+    },
+    {
+      "id": "2026-12-31-06",
+      "type": "rumor",
+      "label": "RUMOR",
+      "player": "Romelu Lukaku",
+      "from_club": "Fenerbahçe",
+      "to_club": "Celta Vigo",
+      "clubs": [
+        "Celta Vigo"
+      ],
+      "leagues": [
+        "La Liga"
+      ],
+      "summary": "Terms agreed with Celta; Fenerbahçe exit still pending.",
+      "sources": [
+        "https://x.com/FabrizioRomano/status/2138523799272263747"
+      ],
+      "date": "2026-12-31"
+    },
+    {
+      "id": "2026-12-31-07",
+      "type": "rumor",
+      "label": "RUMOR",
+      "player": "Alejandro Garnacho",
+      "from_club": "Chelsea",
+      "to_club": "AS Roma",
+      "clubs": [
+        "Chelsea",
+        "AS Roma",
+        "Aston Villa"
+      ],
+      "leagues": [
+        "Premier League",
+        "Serie A"
+      ],
+      "summary": "Roma in talks for the Chelsea winger, currently on loan at Aston Villa. Roma have asked Chelsea about a loan, possibly with an option to buy.",
+      "sources": [
+        "https://x.com/AlfredoPedulla/status/2138564599230169346",
+        "https://x.com/MatteMoretto/status/2138342187989381443",
+        "https://x.com/NicoSchira/status/2138406086139162851"
+      ],
+      "date": "2026-12-31"
+    },
+    {
+      "id": "2026-12-31-08",
+      "type": "rumor",
+      "label": "RUMOR",
+      "player": "Hakan Çalhanoğlu",
+      "from_club": "Inter Milan",
+      "to_club": null,
+      "clubs": [
+        "Inter Milan",
+        "Tottenham"
+      ],
+      "leagues": [
+        "Premier League",
+        "Serie A"
+      ],
+      "summary": "No renewal agreement with Inter yet; Tottenham watching.",
+      "sources": [
+        "https://x.com/FabrizioRomano/status/2138367052339429784"
+      ],
+      "date": "2026-12-31"
+    },
+    {
+      "id": "2026-12-31-09",
+      "type": "rumor",
+      "label": "RUMOR",
+      "player": "André",
+      "from_club": "Corinthians",
+      "to_club": "Napoli",
+      "clubs": [
+        "Napoli"
+      ],
+      "leagues": [
+        "Serie A"
+      ],
+      "summary": "Medical done, move not yet announced.",
+      "sources": [
+        "https://x.com/NicoSchira/status/2138322556906332325"
+      ],
+      "date": "2026-12-31"
+    },
+    {
+      "id": "2026-12-31-10",
+      "type": "rumor",
+      "label": "RUMOR",
+      "player": "Alexander Sørloth",
+      "from_club": "Atletico Madrid",
+      "to_club": "Fenerbahçe",
+      "clubs": [
+        "Atletico Madrid"
+      ],
+      "leagues": [
+        "La Liga"
+      ],
+      "summary": "Talks with Fenerbahçe; Atlético want about €25m.",
+      "sources": [
+        "https://x.com/relevo/status/2138376853362557016"
+      ],
+      "date": "2026-12-31"
+    },
+    {
+      "id": "2026-12-31-11",
+      "type": "rumor",
+      "label": "RUMOR",
+      "player": "Kenan Yildiz",
+      "from_club": "Juventus",
+      "to_club": "Paris Saint-Germain",
+      "clubs": [
+        "Juventus",
+        "Paris Saint-Germain"
+      ],
+      "leagues": [
+        "Ligue 1",
+        "Serie A"
+      ],
+      "summary": "Widely reported PSG interest; no official bid, and fee reports conflict.",
+      "sources": [
+        "https://x.com/footmercato/status/2137837727986946541",
+        "https://x.com/RMCsport/status/2138584439252729886"
+      ],
+      "date": "2026-12-31"
+    },
+    {
+      "id": "2026-12-31-12",
+      "type": "rumor",
+      "label": "RUMOR",
+      "player": "El Bilal Touré",
+      "from_club": "Atalanta",
+      "to_club": null,
+      "clubs": [
+        "Atalanta",
+        "Parma"
+      ],
+      "leagues": [
+        "Serie A"
+      ],
+      "summary": "Parma loan to be cancelled; a new loan is expected.",
+      "sources": [
+        "https://x.com/FabrizioRomano/status/2138264019219927330"
+      ],
+      "date": "2026-12-31"
+    },
+    {
+      "id": "2026-12-31-13",
+      "type": "rumor",
+      "label": "RUMOR",
+      "player": "Mohamed Sylla",
+      "from_club": "Paris FC",
+      "to_club": "Paris Saint-Germain",
+      "clubs": [
+        "Paris FC",
+        "Paris Saint-Germain"
+      ],
+      "leagues": [
+        "Ligue 1"
+      ],
+      "summary": "PSG have enquired.",
+      "sources": [
+        "https://x.com/lequipe/status/2138342717197525480"
+      ],
+      "date": "2026-12-31"
+    },
+    {
+      "id": "2026-12-31-14",
+      "type": "rumor",
+      "label": "RUMOR",
+      "player": "Antonio Nusa",
+      "from_club": "RB Leipzig",
+      "to_club": "Arsenal",
+      "clubs": [
+        "RB Leipzig",
+        "Arsenal"
+      ],
+      "leagues": [
+        "Bundesliga",
+        "Premier League"
+      ],
+      "summary": "Arsenal pushing; Leipzig haven't set a price and want a summer fee.",
+      "sources": [
+        "https://x.com/Plettigoal/status/2138368330310238607"
+      ],
+      "date": "2026-12-31"
+    }
+  ]
+}

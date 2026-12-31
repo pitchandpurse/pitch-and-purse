@@ -299,6 +299,73 @@ img { max-width: 100%; }
 .news-block h2 { color: var(--green); border-bottom: 2px solid var(--green); padding-bottom: 6px; }
 .rumors-block h2 { color: var(--cautionText); border-bottom: 3px solid var(--caution); padding-bottom: 6px; }
 .card-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 12px; }
+.week-strip {
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  padding: 10px 24px 12px;
+}
+.week-strip-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  align-items: baseline;
+  margin-bottom: 8px;
+  font-size: 13px;
+}
+.week-strip-head strong { font-family: var(--display); font-size: 16px; }
+.week-strip-track {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  padding-bottom: 4px;
+  scroll-snap-type: x proximity;
+}
+.week-chip {
+  flex: 0 0 240px;
+  scroll-snap-align: start;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  background: var(--surface2);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 10px 12px;
+  text-decoration: none;
+  color: inherit;
+}
+.week-chip-when, .week-chip-comp { font-size: 12px; color: var(--sub); }
+.week-chip-teams { font-size: 13px; line-height: 1.35; }
+.home-value {
+  margin: 0;
+  padding: 10px 24px 0;
+  color: var(--sub);
+  font-size: 14px;
+}
+.home-clubs-head { padding: 8px 48px 0; }
+.home-clubs-head h2 {
+  font-family: var(--display);
+  font-size: 28px;
+  margin: 0 0 6px;
+}
+.home-news-tabs { display: none; gap: 8px; margin-bottom: 12px; }
+.home-news-tab {
+  flex: 1;
+  border: 1px solid var(--border2);
+  background: var(--surface);
+  border-radius: 8px;
+  padding: 8px 10px;
+  font: 600 13px var(--sans);
+  color: var(--sub);
+  cursor: pointer;
+}
+.home-news-tab.active { border-color: var(--green); color: var(--green); background: var(--greenSoft); }
+.home-notes { margin: 0 24px 24px; }
+.home-notes summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--sub);
+  padding: 8px 0;
+}
 .home-modules { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 14px; }
 .home-row {
   display: flex;
@@ -407,11 +474,16 @@ tbody tr:nth-child(even) { background: #FAFBF9; }
 .logo { font-family: var(--display); }
 
 @media (max-width: 800px) {
-  .site-header, .page-wrap, .wrap, .breadcrumbs { padding-left: 16px; padding-right: 16px; }
+  .site-header, .page-wrap, .wrap, .breadcrumbs, .week-strip, .home-value, .home-notes { padding-left: 16px; padding-right: 16px; }
+  .home-clubs-head { padding-left: 16px; padding-right: 16px; }
   .pitch { display: none; }
   .pos-table { display: table; }
   .cal-row { grid-template-columns: 64px 1fr; }
   .club-subnav { top: 108px; }
+  .home-news-tabs { display: flex; }
+  .home-modules { grid-template-columns: 1fr; }
+  .home-module[data-home-panel] { display: none; }
+  .home-module[data-home-panel].is-active { display: block; }
 }
 @media (min-width: 801px) {
   .pos-table-wrap { display: none; }

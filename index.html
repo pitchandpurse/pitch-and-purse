@@ -292,7 +292,7 @@ footer{position:relative;z-index:10;border-top:1px solid var(--border);padding:2
 .data-note strong{color:var(--amber);}
 
 @media(max-width:700px){
-  header,.controls,.legend,main,footer{padding-left:16px;padding-right:16px;}
+  header,.controls,.legend,main,footer,.home-clubs-head{padding-left:16px;padding-right:16px;}
   .banner,.rule-notice{padding-left:16px;padding-right:16px;}
   .rule-notice{margin-left:16px;margin-right:16px;}
   .logo{font-size:34px;}
@@ -307,62 +307,70 @@ footer{position:relative;z-index:10;border-top:1px solid var(--border);padding:2
 </head>
 <body>
 
+<section class="week-strip" id="weekStrip" aria-label="This week's matches">
+  <div class="week-strip-head">
+    <strong>This week’s matches</strong>
+    <a href="/matches">Full calendar →</a>
+  </div>
+  <div class="week-strip-track" id="weekStripTrack"><p class="empty">Loading fixtures…</p></div>
+</section>
+
 <header class="site-header"></header>
-<p class="caption" style="padding:8px 24px 0">European Football Finance &amp; Rumours · <span class="season">2026/27 Season</span></p>
-
-<div class="banner">
-  <span>⚠</span> All financial figures are estimates derived from public accounts and filings. PSR headroom involves undisclosed permitted deductions — treat all ranges as approximations, not official data.
-</div>
-
-<div class="rule-notice">
-  <span style="font-size:18px">📋</span>
-  <span><strong>In force for 2026/27:</strong> In the Premier League, Squad Cost Ratio (SCR) and Sustainability and Systemic Resilience (SSR) have replaced PSR. Under SCR, squad costs are set against a threshold of 85% of football-related revenue and net profit or loss from player sales, with a limited allowance above that threshold. Clubs in UEFA competitions must also meet UEFA's separate squad-cost limit of 70%; other domestic leagues have their own rules. <span id="ruleDataSeason">The financial figures currently shown are from 2025/26; Premier League figures for that season relate to the former PSR rules.</span></span>
-</div>
-
-<div class="controls">
-  <span class="filter-label">Filter:</span>
-  <button class="filter-btn active" onclick="filterCards('all',this)">All Clubs</button>
-  <button class="filter-btn" onclick="filterCards('green',this)">🟢 Free to Spend</button>
-  <button class="filter-btn" onclick="filterCards('amber',this)">🟡 Limited</button>
-  <button class="filter-btn" onclick="filterCards('red',this)">🔴 Must Sell</button>
-  <span class="filter-label">UEFA rank:</span>
-  <button class="filter-btn uefa-filter-btn" onclick="filterUefaRank('25',this)">Top 25</button>
-  <button class="filter-btn uefa-filter-btn" onclick="filterUefaRank('50',this)">Top 50</button>
-  <button class="filter-btn uefa-filter-btn active" onclick="filterUefaRank('all',this)">All</button>
-  <input class="search-box" type="text" placeholder="Search club…" oninput="searchCards(this.value)"/>
-</div>
-
-<div class="legend">
-  <div class="legend-item"><div class="ldot" style="background:var(--green)"></div>Free to spend (£50m+ headroom)</div>
-  <div class="legend-item"><div class="ldot" style="background:var(--amber)"></div>Constrained (£10m–£50m)</div>
-  <div class="legend-item"><div class="ldot" style="background:var(--amber)"></div>Must generate sales first</div>
-</div>
+<p class="home-value">Club finance, this week’s matches, and current transfer news for the 2026/27 season.</p>
 
 <section class="page-wrap" id="homeModules" style="padding-bottom:0">
+  <div class="home-news-tabs" role="tablist" aria-label="News and rumors">
+    <button type="button" class="home-news-tab active" data-home-tab="news" role="tab" aria-selected="true">Latest news</button>
+    <button type="button" class="home-news-tab" data-home-tab="rumors" role="tab" aria-selected="false">Transfer rumors</button>
+  </div>
   <div class="home-modules">
-    <div class="home-module">
+    <div class="home-module" data-home-panel="news">
       <h2 style="color:var(--green);border-bottom:3px solid var(--green);padding-bottom:4px">Latest news</h2>
       <div id="latestNews"><p class="empty">Loading news…</p></div>
     </div>
-    <div class="home-module">
+    <div class="home-module" data-home-panel="rumors">
       <h2 style="color:var(--cautionText);border-bottom:3px solid var(--caution);padding-bottom:4px">Transfer rumors</h2>
       <div id="latestRumors"><p class="empty">Loading rumors…</p></div>
     </div>
   </div>
   <p><a href="/news-rumors">Open News &amp; Rumors →</a></p>
-  <div class="home-module" id="weekMatches">
-    <div style="display:flex;justify-content:space-between;gap:8px;align-items:baseline">
-      <h2>This week’s matches</h2>
-      <a href="/matches">Open match calendar →</a>
-    </div>
-    <div id="weekMatchList"><p class="empty">Loading fixtures…</p></div>
-  </div>
 </section>
 
-<main id="rumours">
-  <div class="results-count"><span id="countNum">20</span> clubs shown</div>
-  <div class="clubs-grid" id="clubsGrid"></div>
-</main>
+<section class="home-clubs" id="clubCards">
+  <div class="home-clubs-head">
+    <h2>Club finance</h2>
+    <p class="caption">Top 20 clubs by UEFA coefficient. Use a league, spend or UEFA filter to see more, or open the full club list.</p>
+  </div>
+  <div class="controls">
+    <span class="filter-label">League:</span>
+    <button class="filter-btn league-filter-btn active" onclick="filterLeague('all',this)">All leagues</button>
+    <button class="filter-btn league-filter-btn" onclick="filterLeague('premier-league',this)">Premier League</button>
+    <button class="filter-btn league-filter-btn" onclick="filterLeague('la-liga',this)">La Liga</button>
+    <button class="filter-btn league-filter-btn" onclick="filterLeague('serie-a',this)">Serie A</button>
+    <button class="filter-btn league-filter-btn" onclick="filterLeague('bundesliga',this)">Bundesliga</button>
+    <button class="filter-btn league-filter-btn" onclick="filterLeague('ligue-1',this)">Ligue 1</button>
+    <span class="filter-label">Filter:</span>
+    <button class="filter-btn spend-filter-btn active" onclick="filterCards('all',this)">All Clubs</button>
+    <button class="filter-btn spend-filter-btn" onclick="filterCards('green',this)">🟢 Free to Spend</button>
+    <button class="filter-btn spend-filter-btn" onclick="filterCards('amber',this)">🟡 Limited</button>
+    <button class="filter-btn spend-filter-btn" onclick="filterCards('red',this)">🔴 Must Sell</button>
+    <span class="filter-label">UEFA rank:</span>
+    <button class="filter-btn uefa-filter-btn active" onclick="filterUefaRank('20',this)">Top 20</button>
+    <button class="filter-btn uefa-filter-btn" onclick="filterUefaRank('25',this)">Top 25</button>
+    <button class="filter-btn uefa-filter-btn" onclick="filterUefaRank('50',this)">Top 50</button>
+    <button class="filter-btn uefa-filter-btn" onclick="filterUefaRank('all',this)">All</button>
+    <input class="search-box" type="text" placeholder="Search club…" oninput="searchCards(this.value)"/>
+  </div>
+  <div class="legend">
+    <div class="legend-item"><div class="ldot" style="background:var(--green)"></div>Free to spend (£50m+ headroom)</div>
+    <div class="legend-item"><div class="ldot" style="background:var(--amber)"></div>Constrained (£10m–£50m)</div>
+    <div class="legend-item"><div class="ldot" style="background:var(--amber)"></div>Must generate sales first</div>
+  </div>
+  <main id="rumours">
+    <div class="results-count"><span id="countNum">20</span> clubs shown · <a href="/clubs">See all clubs</a></div>
+    <div class="clubs-grid" id="clubsGrid"></div>
+  </main>
+</section>
 
 <!-- ANALYTICS SECTION -->
 <section class="analytics" id="finance">
@@ -408,6 +416,17 @@ footer{position:relative;z-index:10;border-top:1px solid var(--border);padding:2
     <div class="data-note" id="financePeriodNoteH2H">Latest filed or reported accounts; period shown per club.</div>
   </div>
 </section>
+
+<details class="home-notes">
+  <summary>How to read the finance figures and 2026/27 rules</summary>
+  <div class="banner">
+    <span>⚠</span> All financial figures are estimates derived from public accounts and filings. PSR headroom involves undisclosed permitted deductions — treat all ranges as approximations, not official data.
+  </div>
+  <div class="rule-notice">
+    <span style="font-size:18px">📋</span>
+    <span><strong>In force for 2026/27:</strong> In the Premier League, Squad Cost Ratio (SCR) and Sustainability and Systemic Resilience (SSR) have replaced PSR. Under SCR, squad costs are set against a threshold of 85% of football-related revenue and net profit or loss from player sales, with a limited allowance above that threshold. Clubs in UEFA competitions must also meet UEFA's separate squad-cost limit of 70%; other domestic leagues have their own rules. <span id="ruleDataSeason">The financial figures currently shown are from 2025/26; Premier League figures for that season relate to the former PSR rules.</span></span>
+  </div>
+</details>
 
 <footer>
   <div class="footer-note">Financial data from Companies House filings, Deloitte Football Finance reports, and verified transfer records. Rumours sourced from Sky Sports, ESPN, The Athletic, TEAMtalk, and Fabrizio Romano — all attributed.</div>
@@ -587,19 +606,9 @@ async function loadXPosts() {
 }
 
 async function loadRumours() {
-  const [active, confirmed] = await Promise.all([
-    sbFetch('rumours_with_heat', `select=*&order=created_at.desc`),
-    sbFetch('rumours', `select=*&status=eq.confirmed&order=created_at.desc`).catch(err => {
-      console.warn('Could not load confirmed moves:', err);
-      return [];
-    })
-  ]);
-  const seen = new Set(active.map(r => r.id));
-  const extra = (Array.isArray(confirmed) ? confirmed : []).filter(r => !seen.has(r.id));
   const directory = await loadDirectory();
-  return filterCurrentRumours([...active, ...extra], directory).sort((a, b) =>
-    (Date.parse(b.created_at) || 0) - (Date.parse(a.created_at) || 0)
-  );
+  const feed = await loadMergedNewsRumors(directory);
+  return feed.rows || [];
 }
 
 async function loadAllData() {
@@ -628,24 +637,32 @@ async function loadAllData() {
     });
 
     // ── Build clubs array ──────────────────────────────────────
-    // Group rumours by club_name
+    // Group rumours by every listed club so a move appears on both sides.
     const rumoursByClub = {};
     rumourRows.forEach(r => {
-      if (!rumoursByClub[r.club_name]) rumoursByClub[r.club_name] = [];
-      rumoursByClub[r.club_name].push({
-        player:    r.player,
-        direction: r.direction,
-        detail:    r.detail,
-        source:    r.source,
-        heat:      r.heat ?? r.heat_override,  // view computes heat; base rumours rows only have heat_override
-        rq_tier:   r.rq_tier,
-        rq_score:  r.rq_score,
-        stage:     r.stage,
-        sources:   r.sources_count,
-        recency:   recencyLabel(r.created_at),
-        stale:     (Date.now() - new Date(r.created_at).getTime()) > 30 * 86400000,
-        status:    r.status,
-        item_type: r.item_type
+      const names = rumourClubNames(r);
+      (names.length ? names : [r.club_name]).forEach(name => {
+        if (!name) return;
+        if (!rumoursByClub[name]) rumoursByClub[name] = [];
+        rumoursByClub[name].push({
+          player:    r.player,
+          direction: r.direction,
+          detail:    r.detail,
+          source:    r.source,
+          source_urls: r.source_urls,
+          heat:      r.heat ?? r.heat_override,  // view computes heat; base rumours rows only have heat_override
+          rq:        r.rq,
+          rq_tier:   r.rq_tier,
+          rq_score:  r.rq_score,
+          stage:     r.stage,
+          sources:   r.sources_count,
+          recency:   recencyLabel(r.created_at),
+          stale:     (Date.now() - new Date(r.created_at).getTime()) > 30 * 86400000,
+          status:    r.status,
+          item_type: r.item_type,
+          feed_source: r.feed_source,
+          clubs:     r.clubs
+        });
       });
     });
 
@@ -1136,19 +1153,28 @@ function renderAll(filtered) {
   document.getElementById('countNum').textContent = filtered.length;
 }
 
-let currentFilter='all', currentSearch='', currentUefaFilter='all';
+let currentFilter='all', currentSearch='', currentUefaFilter='20', currentLeague='all';
+let uefaTouched = false;
 let wireActive = false;
 
 function filterCards(status,btn) {
   currentFilter=status;
-  document.querySelectorAll('.controls .filter-btn:not(.uefa-filter-btn)').forEach(b=>b.classList.remove('active'));
+  document.querySelectorAll('.spend-filter-btn').forEach(b=>b.classList.remove('active'));
   btn.classList.add('active');
   applyFilters();
 }
 
 function filterUefaRank(limit, btn) {
-  currentUefaFilter = String(limit || 'all');
+  currentUefaFilter = String(limit || '20');
+  uefaTouched = true;
   document.querySelectorAll('.uefa-filter-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  applyFilters();
+}
+
+function filterLeague(league, btn) {
+  currentLeague = String(league || 'all');
+  document.querySelectorAll('.league-filter-btn').forEach(b => b.classList.remove('active'));
   btn.classList.add('active');
   applyFilters();
 }
@@ -1157,16 +1183,37 @@ async function renderHomeModules(rumourRows) {
   await loadCrestConfig();
   const directory = await loadDirectory();
   const rows = Array.isArray(rumourRows) ? rumourRows : [];
-  const news = rows.filter(r => itemKind(r) === 'news').slice(0, 3);
-  const rumors = rows.filter(r => itemKind(r) === 'rumor').slice(0, 4);
+  const news = rows.filter(r => itemKind(r) === 'news');
+  const rumors = rows.filter(r => itemKind(r) === 'rumor');
   const rowHtml = (r) => {
     const kind = itemKind(r);
     const rel = reliabilityOf(r);
-    return `<div class="home-row ${kind} rel-${rel}"><span class="item-type ${kind}">${kind === 'news' ? 'News' : 'Rumor'}</span><span style="flex:1 1 220px;font-weight:600">${escapeHtml(r.detail || r.player)}</span>${kind === 'rumor' ? `<span class="rel-badge rel-${rel}">${reliabilityLabel(rel)}</span>` : ''}${r.status === 'denied' ? '<span class="denied-flag">Denied</span>' : ''}</div>`;
+    const tier = reliabilityTierLabel(r);
+    return `<div class="home-row ${kind} rel-${rel}"><span class="item-type ${kind}">${kind === 'news' ? 'NEWS' : 'RUMOR'}</span><span style="flex:1 1 220px;font-weight:600">${escapeHtml(r.detail || r.player)}</span>${kind === 'rumor' ? `<span class="rel-badge rel-${rel}">${reliabilityLabel(rel)}${tier ? ' · ' + escapeHtml(tier) : ''}</span>` : ''}${r.status === 'denied' ? '<span class="denied-flag">Denied</span>' : ''}<span class="caption">${sourceLinks(r)}</span></div>`;
   };
-  document.getElementById('latestNews').innerHTML = news.length ? news.map(rowHtml).join('') : '<p class="empty">No current news yet</p>';
-  document.getElementById('latestRumors').innerHTML = rumors.length ? rumors.map(rowHtml).join('') : '<p class="empty">No current rumors yet</p>';
-  await renderHomeMatches(directory);
+  document.getElementById('latestNews').innerHTML = news.length ? news.slice(0, 6).map(rowHtml).join('') + `<p class="caption">${news.length} current news item${news.length === 1 ? '' : 's'}</p>` : '<p class="empty">No current news yet</p>';
+  document.getElementById('latestRumors').innerHTML = rumors.length ? rumors.slice(0, 6).map(rowHtml).join('') + `<p class="caption">${rumors.length} current rumor${rumors.length === 1 ? '' : 's'}</p>` : '<p class="empty">No current rumors yet</p>';
+  bindHomeNewsTabs();
+  if (typeof renderWeekStrip === 'function') await renderWeekStrip(directory);
+}
+
+function bindHomeNewsTabs() {
+  const tabs = document.querySelectorAll('.home-news-tab');
+  if (!tabs.length || tabs[0].dataset.bound) return;
+  tabs.forEach(tab => {
+    tab.dataset.bound = '1';
+    tab.addEventListener('click', () => {
+      tabs.forEach(t => {
+        t.classList.toggle('active', t === tab);
+        t.setAttribute('aria-selected', t === tab ? 'true' : 'false');
+      });
+      document.querySelectorAll('[data-home-panel]').forEach(panel => {
+        panel.classList.toggle('is-active', panel.getAttribute('data-home-panel') === tab.dataset.homeTab);
+      });
+    });
+  });
+  const newsPanel = document.querySelector('[data-home-panel="news"]');
+  if (newsPanel) newsPanel.classList.add('is-active');
 }
 
 function toggleRumourWire() {}
@@ -1202,9 +1249,14 @@ function searchCards(query) {
 
 function applyFilters() {
   let f = clubs.slice();
+  const revealing = currentLeague !== 'all' || currentFilter !== 'all' || !!currentSearch;
+  const uefaLimit = (!uefaTouched && revealing) ? 'all' : currentUefaFilter;
+  if (currentLeague !== 'all') {
+    f = f.filter(c => String(c.league || '') === currentLeague || String(c.league || '').replace(/[\s_]+/g, '-') === currentLeague);
+  }
   if (currentFilter !== 'all') f = f.filter(c => c.status === currentFilter);
-  if (currentUefaFilter !== 'all') {
-    const maxRank = Number(currentUefaFilter);
+  if (uefaLimit !== 'all' && uefaLimit !== '20') {
+    const maxRank = Number(uefaLimit);
     f = f.filter(c => {
       const rank = clubUefaRank(c);
       return rank !== null && rank <= maxRank;
@@ -1212,6 +1264,7 @@ function applyFilters() {
   }
   if (currentSearch) f = f.filter(c => c.name.toLowerCase().includes(currentSearch));
   f.sort(compareHomepageClubs);
+  if (uefaLimit === '20') f = f.filter(c => clubUefaRank(c) !== null).slice(0, 20);
   renderAll(f);
 }
 
@@ -1592,6 +1645,12 @@ function setMode(mode, btn) {
 // ── INIT ─────────────────────────────────────────────────────────
 // Kick off the async data load. Everything else renders inside loadAllData().
 loadAllData();
+loadRumours().then(rows => renderHomeModules(rows)).catch(() => {
+  const news = document.getElementById('latestNews');
+  const rumors = document.getElementById('latestRumors');
+  if (news) news.innerHTML = '<p class="empty">News could not be loaded.</p>';
+  if (rumors) rumors.innerHTML = '<p class="empty">Rumors could not be loaded.</p>';
+});
 
 </script>
 </body>
