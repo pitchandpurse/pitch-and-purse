@@ -369,13 +369,29 @@ img { max-width: 100%; }
 .home-modules { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 14px; }
 .home-row {
   display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  align-items: center;
+  flex-direction: column;
+  gap: 4px;
+  align-items: stretch;
   padding: 8px 0 8px 8px;
   border-bottom: 1px solid var(--border);
   border-left: 4px solid var(--green);
 }
+.home-row-top {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+.home-identity {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+  font-weight: 700;
+}
+.home-club { display: inline-flex; align-items: center; gap: 4px; font-weight: 600; }
+.home-club-sep, .home-club-arrow { color: var(--muted); font-weight: 600; }
+.home-summary { display: block; font-weight: 500; line-height: 1.4; }
 .home-row.rumor.rel-high { border-left-color: var(--gold); }
 .home-row.rumor.rel-medium { border-left-color: var(--slateBlue); }
 .home-row.rumor.rel-low { border-left-color: var(--low); }

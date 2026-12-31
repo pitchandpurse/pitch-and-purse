@@ -319,6 +319,35 @@ function rumourBadge(r) {
   </div>`;
 }
 
+function itemClubChip(name, directory, size) {
+  if (!name) return '';
+  const slug = clubSlugFromName(name, directory);
+  return `<span class="home-club">${crestHtml(name, size || 18, slug)}<span>${escapeHtml(name)}</span></span>`;
+}
+
+function itemIdentityHtml(r, directory) {
+  const player = String((r && r.player) || '').trim();
+  const from = r && r.from_club;
+  const to = r && r.to_club;
+  let clubs = '';
+  if (from && to && slugify(from) !== slugify(to)) {
+    clubs = `${itemClubChip(from, directory)}<span class="home-club-arrow">→</span>${itemClubChip(to, directory)}`;
+  } else {
+    const names = [];
+    const add = (name) => {
+      const text = String(name || '').trim();
+      if (text && !names.includes(text)) names.push(text);
+    };
+    add(r && r.club_name);
+    ((r && r.clubs) || []).forEach(add);
+    add(from);
+    add(to);
+    clubs = names.slice(0, 3).map(name => itemClubChip(name, directory)).join('<span class="home-club-sep">·</span>');
+  }
+  if (!player && !clubs) return '';
+  return `<span class="home-identity">${player ? `<strong>${escapeHtml(player)}</strong>` : ''}${player && clubs ? '<span class="home-club-sep">·</span>' : ''}${clubs}</span>`;
+}
+
 function itemCard(r, directory) {
   const kind = itemKind(r);
   const rel = reliabilityOf(r);
