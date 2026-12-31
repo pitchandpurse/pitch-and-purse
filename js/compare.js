@@ -12,14 +12,14 @@ async function bootCompare() {
   const directory = await loadDirectory();
   mountHeader('compare');
   mountBreadcrumbs([{ label: 'Home', href: '/' }, { label: 'Compare' }]);
-  const clubs = (directory.clubs || []).filter(c => c.page === 'full').sort((a, b) => a.name.localeCompare(b.name));
+  const clubs = inScopeClubs(directory).filter(c => c.page === 'full').sort((a, b) => a.name.localeCompare(b.name));
   const opts = clubs.map(c => `<option value="${escapeHtml(c.slug)}">${escapeHtml(c.name)}</option>`).join('');
   document.getElementById('cmpA').innerHTML = opts;
   document.getElementById('cmpB').innerHTML = opts;
   document.getElementById('cmpC').innerHTML = '<option value="">None</option>' + opts;
   if (clubs[0]) document.getElementById('cmpA').value = clubs.find(c => c.slug === 'arsenal')?.slug || clubs[0].slug;
   if (clubs[1]) document.getElementById('cmpB').value = clubs.find(c => c.slug === 'paris-saint-germain')?.slug || clubs[1].slug;
-  const rumours = await sbFetchSoft('rumours_with_heat', 'select=*&order=created_at.desc') || [];
+  const rumours = filterCurrentRumours(await sbFetchSoft('rumours_with_heat', 'select=*&order=created_at.desc') || [], directory);
 
   async function render() {
     const slugs = ['cmpA', 'cmpB', 'cmpC'].map(id => document.getElementById(id).value).filter(Boolean);
@@ -35,7 +35,7 @@ async function bootCompare() {
         ${tile('Revenue', a && a.revenueDisplayM != null ? ((a.currency === 'EUR' ? '€' : '£') + a.revenueDisplayM + 'm') : 'not available', a && a.period || '')}
         ${tile('SCR estimate', scr && scr.pct != null ? scr.pct + '%' : 'not available', scr && scr.label || 'No third-party estimate stored')}
         <div class="label" style="margin-top:10px">Recent news and rumors</div>
-        ${related.length ? related.map(r => `<p class="caption">${escapeHtml(r.player)} · ${itemKind(r) === 'news' ? 'NEWS' : 'RUMOR'}</p>`).join('') : '<p class="empty">No stored items.</p>'}
+        ${related.length ? related.map(r => `<p class="caption">${escapeHtml(r.player)} · ${itemKind(r) === 'news' ? 'NEWS' : 'RUMOR'}</p>`).join('') : '<p class="empty">No current rumors yet</p>'}
         <p><a href="/clubs/${escapeHtml(slug)}">Open club page</a></p>
       </article>`;
     }));
