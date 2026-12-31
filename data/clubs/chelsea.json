@@ -731,6 +731,15 @@
         "sp": 15
       },
       "fee": null
+    },
+    {
+      "name": "Mahdi Nicoll-Jazuli",
+      "pos": "MID",
+      "age": 16,
+      "end": 2028,
+      "src": {},
+      "fee": null,
+      "note": "Position, age and contract from Transfermarkt. Named on the Premier League squad list or club squad page. Wage and fee not available."
     }
   ]
 }

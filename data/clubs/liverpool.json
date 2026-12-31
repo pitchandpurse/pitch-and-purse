@@ -900,6 +900,61 @@
         "extensions": [],
         "detail": "Minimum tribunal compensation of £2.8m to Chelsea; excludes add-ons. Modelled from his September 2024 arrival to June 2028. The tribunal ruled in February 2026."
       }
+    },
+    {
+      "name": "Vítězslav Jaroš",
+      "pos": "GK",
+      "age": 25,
+      "end": 2028,
+      "src": {},
+      "fee": null,
+      "note": "Position, age and contract from Transfermarkt. Named on the Premier League squad list or club squad page. Wage and fee not available."
+    },
+    {
+      "name": "Harvey Davies",
+      "pos": "GK",
+      "age": 23,
+      "end": 2027,
+      "src": {},
+      "fee": null,
+      "note": "Position, age and contract from Transfermarkt. Named on the Premier League squad list or club squad page. Wage and fee not available."
+    },
+    {
+      "name": "Luke Chambers",
+      "pos": "DEF",
+      "age": 22,
+      "end": 2029,
+      "src": {},
+      "fee": null,
+      "note": "Position, age and contract from Transfermarkt. Named on the Premier League squad list or club squad page. Wage and fee not available."
+    },
+    {
+      "name": "James McConnell",
+      "pos": "MID",
+      "age": 22,
+      "end": 2030,
+      "src": {},
+      "fee": null,
+      "note": "Position, age and contract from Transfermarkt. Named on the Premier League squad list or club squad page. Wage and fee not available."
+    },
+    {
+      "name": "Lewis Koumas",
+      "pos": "ATT",
+      "age": 21,
+      "end": 2029,
+      "src": {},
+      "fee": null,
+      "note": "Position, age and contract from Transfermarkt. Named on the Premier League squad list or club squad page. Wage and fee not available."
+    },
+    {
+      "name": "Jayden Danns",
+      "pos": "ATT",
+      "age": 20,
+      "end": null,
+      "src": {},
+      "fee": null,
+      "note": "Position, age and contract from Transfermarkt. Named on the Premier League squad list or club squad page. Wage and fee not available. Contract end is not listed.",
+      "endLabel": "not available"
     }
   ]
 }

@@ -354,26 +354,6 @@
       "note": "Not on Capology's 2026-02-16 archived list"
     },
     {
-      "name": "David Møller Wolfe",
-      "pos": "DEF",
-      "age": 24,
-      "end": 2030,
-      "src": {
-        "ss": 22
-      },
-      "fee": {
-        "amount": 0,
-        "start": "2026-07-01",
-        "end": "2030-06-30",
-        "source": "ss_tr",
-        "contractSource": "ss_c",
-        "extensions": [],
-        "detail": "Loan from Wolverhampton Wanderers per Salary Sport transfers.",
-        "kind": "No loan fee"
-      },
-      "note": "Not on Capology's 2026-02-16 archived list"
-    },
-    {
       "name": "Warmed Omari",
       "pos": "DEF",
       "age": 26,

@@ -569,15 +569,23 @@
       }
     },
     {
-      "name": "Josh Wilson-Esbrand",
+      "name": "Kaden Braithwaite",
       "pos": "DEF",
-      "age": 23,
-      "end": 2027,
-      "src": {
-        "ss": 7.1,
-        "sp": 15
-      },
-      "fee": null
+      "age": 18,
+      "end": null,
+      "src": {},
+      "fee": null,
+      "note": "Position, age and contract from Transfermarkt. Named on the Premier League squad list or club squad page. Wage and fee not available. Contract end is not listed.",
+      "endLabel": "not available"
+    },
+    {
+      "name": "Floyd Samba",
+      "pos": "MID",
+      "age": 17,
+      "end": 2029,
+      "src": {},
+      "fee": null,
+      "note": "Position, age and contract from Transfermarkt. Named on the Premier League squad list or club squad page. Wage and fee not available."
     }
   ]
 }

@@ -458,7 +458,7 @@
       "name": "Benjamin White",
       "pos": "DEF",
       "age": 28,
-      "end": 2029,
+      "end": 2028,
       "src": {
         "ss": 110,
         "sp": 150
@@ -466,12 +466,13 @@
       "fee": {
         "amount": 50,
         "start": "2021-07-01",
-        "end": "2029-06-30",
+        "end": "2028-06-30",
         "source": "wk2627",
         "contractSource": "wk2627",
         "extensions": [],
-        "detail": "Fee start given as July 2021; day not stated."
-      }
+        "detail": "Fee start given as July 2021; day not stated. Amortisation runs to 30 June 2028. Contract runs to 2028, plus a club option to 2029."
+      },
+      "endLabel": "2028, plus a club option to 2029"
     },
     {
       "name": "Jurriën Timber",
@@ -638,6 +639,16 @@
         }
       ],
       "note": "Contract ends June 2029, plus a two-year option."
+    },
+    {
+      "name": "Marli Salmon",
+      "pos": "DEF",
+      "age": 17,
+      "end": null,
+      "src": {},
+      "fee": null,
+      "note": "Position, age and contract from Transfermarkt. Named on the Premier League squad list or club squad page. Wage and fee not available. Contract end is not listed.",
+      "endLabel": "not available"
     }
   ]
 }
