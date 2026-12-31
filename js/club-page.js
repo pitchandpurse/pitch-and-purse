@@ -7,6 +7,7 @@ const VALUATION_DATE = '2026-12-30';
 const state = {
   directory: null,
   wage: null,
+  financeSources: [],
   wageOrigin: 'bundled',
   compliance: null,
   analytics: null,
@@ -434,7 +435,8 @@ function feeIsUpfront(fee) {
 }
 
 function figureValue(figure) {
-  if (!figure || figure.displayM == null) return 'not disclosed';
+  if (!figure || figure.displayM == null || figure.displayM === '') return '';
+  if (figure.displayText) return figure.displayText + (figure.markers || '');
   return '£' + figure.displayM + 'm' + (figure.markers || '');
 }
 
@@ -445,25 +447,147 @@ function figureLine(figure) {
   return bits.filter(Boolean).join(' · ');
 }
 
-function accountFigures(accounts) {
+function financeMoney(value) {
+  const n = Math.round(Number(value) * 10) / 10;
+  const sign = n < 0 ? '-' : '';
+  const abs = Math.abs(n);
+  const text = Number.isInteger(abs) ? String(abs) : abs.toFixed(1);
+  return sign + '£' + text + 'm';
+}
+
+function normalEntity(name) {
+  return String(name || '')
+    .toLowerCase()
+    .replace(/\(.*?\)/g, '')
+    .replace(/^the\s+/, '')
+    .replace(/&/g, 'and')
+    .replace(/[^a-z0-9]+/g, ' ')
+    .trim();
+}
+
+function filedEntityLabel(entry) {
+  const raw = String(entry.entity || '');
+  const group = /group|consolidated|holdings|plc/i.test(raw);
+  const name = raw.replace(/\s*\(.*\)\s*$/, '').trim();
+  return name + (group ? ' group accounts, ' : ' accounts, ') + (entry.period || '');
+}
+
+function entityNote(entry, metric) {
+  const raw = String(entry.entity || '');
+  if (/City Football Group/i.test(raw)) return 'City Football Group is a multi-club group, so these figures are not Manchester City alone.';
+  if (/Brighton & Hove Albion Holdings/i.test(raw)) return metric === 'revenue' ? 'Brighton & Hove Albion Holdings Limited revenue includes property development.' : 'These are group accounts, not the club company alone.';
+  if (/includes other clubs/i.test(raw)) return 'These accounts include other clubs, so they are not club-only.';
+  if (/consolidated|group|holdings|plc/i.test(raw)) return 'These are group accounts, not the club company alone.';
+  return '';
+}
+
+function metricKey(metric) {
+  return metric === 'wages' ? 'staffCosts' : metric;
+}
+
+function clubFinanceRows(slug) {
+  return (state.financeSources || []).filter(row => row && row.club === slug);
+}
+
+function existingFigures(accounts) {
   if (!accounts) return [];
-  if (Array.isArray(accounts.figures) && accounts.figures.length) return accounts.figures;
+  if (Array.isArray(accounts.figures) && accounts.figures.length) return accounts.figures.map(f => ({ ...f }));
   const label = accounts.entityLabel || '';
   const href = accounts.filingHref || '';
   const figures = [];
-  if (accounts.staffCostsDisplayM != null) figures.push({ metric: 'staffCosts', displayM: accounts.staffCostsDisplayM, label, href, linkLabel: 'Filed accounts', kind: 'club', markers: '' });
-  if (accounts.revenueDisplayM != null) figures.push({ metric: 'revenue', displayM: accounts.revenueDisplayM, label, href, linkLabel: 'Filed accounts', kind: 'club', markers: '' });
-  if (accounts.amortisationDisplayM != null) figures.push({ metric: 'amortisation', displayM: accounts.amortisationDisplayM, label: accounts.amortisationLabel || label, href: accounts.amortisationHref || href, linkLabel: 'Filed accounts', kind: 'club', markers: '' });
-  if (accounts.squadBookValueDisplayM != null) figures.push({ metric: 'squadBookValue', displayM: accounts.squadBookValueDisplayM, label, href, linkLabel: 'Filed accounts', kind: 'club', markers: '' });
+  if (accounts.staffCostsDisplayM != null) figures.push({ metric: 'staffCosts', displayM: accounts.staffCostsDisplayM, label, href, linkLabel: 'Filed accounts', kind: 'club', markers: '', period: accounts.period || '' });
+  if (accounts.revenueDisplayM != null) figures.push({ metric: 'revenue', displayM: accounts.revenueDisplayM, label, href, linkLabel: 'Filed accounts', kind: 'club', markers: '', period: accounts.period || '' });
+  if (accounts.amortisationDisplayM != null) figures.push({ metric: 'amortisation', displayM: accounts.amortisationDisplayM, label: accounts.amortisationLabel || label, href: accounts.amortisationHref || href, linkLabel: 'Filed accounts', kind: 'club', markers: '', period: accounts.period || '' });
+  if (accounts.squadBookValueDisplayM != null) figures.push({ metric: 'squadBookValue', displayM: accounts.squadBookValueDisplayM, label, href, linkLabel: 'Filed accounts', kind: 'club', markers: '', period: accounts.period || '' });
   return figures;
 }
 
-function metricTile(metric, title, figures, extraDetail) {
-  const rows = figures.filter(f => f.metric === metric);
+function mergedFinance(accounts, slug) {
+  const existing = existingFigures(accounts);
+  const rows = clubFinanceRows(slug);
+  const used = new Set();
+  const filed = [];
+  existing.forEach(figure => {
+    const match = rows.find(row => row.source_type === 'filed' && metricKey(row.metric) === figure.metric && (row.period || '') === (figure.period || accounts.period || '') && normalEntity(row.entity) === normalEntity(accounts.entity));
+    if (match) {
+      used.add(match);
+      filed.push({
+        ...figure,
+        markers: match.markers || '',
+        href: match.source_url || figure.href,
+        note: match.note || '',
+        entity: match.entity,
+        primary: true
+      });
+    } else {
+      filed.push({ ...figure, primary: true });
+    }
+  });
+  rows.filter(row => row.source_type === 'filed' && row.metric !== 'wage_revenue_ratio' && !used.has(row)).forEach(row => {
+    if (row.value_gbp_m == null || Number(row.value_gbp_m) === 0) return;
+    filed.push({
+      metric: metricKey(row.metric),
+      displayM: row.value_gbp_m,
+      displayText: financeMoney(row.value_gbp_m),
+      label: filedEntityLabel(row),
+      period: row.period || '',
+      kind: /group|consolidated|holdings|plc/i.test(row.entity || '') ? 'group' : 'club',
+      markers: row.markers || '',
+      href: row.source_url || '',
+      linkLabel: 'Filed accounts',
+      note: row.note || '',
+      entity: row.entity,
+      primary: false
+    });
+  });
+  const analysts = rows.filter(row => row.source_type === 'analyst' && row.metric !== 'wage_revenue_ratio' && row.value_gbp_m != null && Number(row.value_gbp_m) !== 0).map(row => ({
+    metric: metricKey(row.metric),
+    displayText: financeMoney(row.value_gbp_m),
+    label: row.period || '',
+    markers: row.markers || '',
+    href: row.source_url || '',
+    linkLabel: row.entity || 'Source',
+    note: row.note || '',
+    kind: 'analyst'
+  }));
+  return { filed, analysts, rows };
+}
+
+function ratioFor(accounts, slug, figure, finance) {
+  if (!figure) return '';
+  const same = (metric) => finance.filed.find(f => f.metric === metric && normalEntity(f.entity || accounts.entity) === normalEntity(figure.entity || accounts.entity) && (f.period || '') === (figure.period || ''));
+  if (figure.primary && accounts && accounts.wageRevenuePct != null && (figure.period || '') === (accounts.period || '')) {
+    const computed = clubFinanceRows(state.wage && state.wage.slug).length ? ', computed from filed figures for the same entity' : '';
+    return 'Wages / revenue ' + accounts.wageRevenuePct + '%' + computed;
+  }
+  const wages = same('staffCosts');
+  const revenue = same('revenue');
+  const wageValue = wages ? Number(wages.displayM) : null;
+  const revenueValue = revenue ? Number(revenue.displayM) : null;
+  if (!wageValue || !revenueValue) return '';
+  const pct = Math.round((wageValue / revenueValue) * 1000) / 10;
+  return 'Wages / revenue ' + pct + '%, computed from filed figures for the same entity';
+}
+
+function analystBlock(metric, analysts) {
+  const rows = analysts.filter(f => f.metric === metric);
+  if (!rows.length) return '';
+  return `<details class="finance-more"><summary>More sources</summary>${rows.map(f => `<div class="finance-analyst">${escapeHtml(figureValue(f))} · ${f.href ? extLink(f.href, f.linkLabel) : escapeHtml(f.linkLabel || 'Source')}${f.label ? ' · ' + escapeHtml(f.label) : ''}${f.note ? ' · ' + escapeHtml(f.note) : ''}</div>`).join('')}</details>`;
+}
+
+function metricTile(metric, title, finance, accounts, extraDetail) {
+  const rows = finance.filed.filter(f => f.metric === metric && figureValue(f));
   if (!rows.length) return null;
-  const primary = rows[0];
-  const more = rows.slice(1).map(f => `${figureValue(f)} · ${figureLine(f)}`).join(' · ');
-  const detail = [figureLine(primary), extraDetail, more].filter(Boolean).join(' · ');
+  const storedPeriod = (accounts && accounts.period) || '';
+  const primary = rows.find(f => f.primary) || rows.find(f => (f.period || '') === storedPeriod) || rows[0];
+  const others = rows.filter(f => f !== primary);
+  const filedLines = others.map(f => {
+    const ratio = metric === 'revenue' ? ratioFor(accounts, state.wage && state.wage.slug, f, finance) : '';
+    const note = entityNote({ entity: f.entity }, metric);
+    return `<div>${escapeHtml(figureValue(f))} · ${figureLine(f)}${ratio ? ' · ' + escapeHtml(ratio) : ''}${note ? ' · ' + escapeHtml(note) : ''}</div>`;
+  }).join('');
+  const primaryRatio = metric === 'revenue' ? ratioFor(accounts, state.wage && state.wage.slug, primary, finance) : '';
+  const detail = [figureLine(primary), extraDetail, primaryRatio].filter(Boolean).join(' · ') + filedLines + analystBlock(metric, finance.analysts);
   return { label: title, value: figureValue(primary), detail, htmlDetail: true };
 }
 
@@ -472,25 +596,30 @@ function renderSquadStrip() {
   const scr = state.wage && state.wage.scr;
   if (!a && !scr) return '<p class="empty">Wage data not yet available.</p>';
   const tiles = [];
-  const figures = accountFigures(a);
-  if (a && a.staffCostsDisplayM != null) {
+  const finance = mergedFinance(a, state.wage && state.wage.slug);
+  if (a && (a.staffCostsDisplayM != null || finance.filed.some(f => f.metric === 'staffCosts'))) {
     const yoy = a.priorStaffCostsDisplayM ? Math.round(((a.staffCostsDisplayM - a.priorStaffCostsDisplayM) / a.priorStaffCostsDisplayM) * 1000) / 10 : null;
-    const tile = metricTile('staffCosts', 'Wage bill', figures, yoy == null ? 'Staff costs, all employees' : `Staff costs, all employees · ${yoy > 0 ? '+' : ''}${yoy}% on the prior stored season`);
+    const tile = metricTile('staffCosts', 'Wage bill', finance, a, yoy == null ? 'Staff costs, all employees' : `Staff costs, all employees · ${yoy > 0 ? '+' : ''}${yoy}% on the prior stored season`);
     if (tile) tiles.push(tile);
   }
-  if (a && a.revenueDisplayM != null) {
-    const tile = metricTile('revenue', 'Revenue', figures, a.wageRevenuePct != null ? 'Wages / revenue ' + a.wageRevenuePct + '%' : 'Wage ratio not published');
+  if (a && (a.revenueDisplayM != null || finance.filed.some(f => f.metric === 'revenue'))) {
+    const tile = metricTile('revenue', 'Revenue', finance, a, '');
     if (tile) tiles.push(tile);
   }
   if (a) {
-    const amortRows = figures.filter(f => f.metric === 'amortisation');
+    const amortRows = finance.filed.filter(f => f.metric === 'amortisation');
     const bookDetail = a.squadBookValueDisplayM == null ? 'Squad book value not disclosed' : 'Player registrations · squad book value £' + a.squadBookValueDisplayM + 'm';
     if (amortRows.length) {
-      const tile = metricTile('amortisation', amortRows[0].title || 'Amortisation', figures, bookDetail);
+      const primary = amortRows.find(f => f.primary) || amortRows[0];
+      const tile = metricTile('amortisation', primary.title || 'Amortisation', finance, a, bookDetail);
       if (tile) tiles.push(tile);
     } else {
       tiles.push({ label: 'Amortisation', value: 'not disclosed', detail: [a.entityLabel, bookDetail || 'Squad book value not disclosed'].filter(Boolean).join(' · ') });
     }
+    [['profit_on_player_sales', 'Profit on player sales'], ['pretax_result', 'Pre-tax result'], ['impairment', 'Player impairment']].forEach(([metric, title]) => {
+      const tile = metricTile(metric, title, finance, a, '');
+      if (tile) tiles.push(tile);
+    });
   }
   if (scr && scr.pct != null) {
     const orange = isOrangeLedger(scr);
@@ -514,7 +643,11 @@ function renderSquadStrip() {
   }
   if (!tiles.length) return '<p class="empty">Wage data not yet available.</p>';
   const notes = [a && a.notes, a && a.note, a && a.currencyNote, scr && scr.note].filter(Boolean);
-  return `<div class="strip">${tiles.map(t => `<div class="tile"><div class="label">${escapeHtml(t.label)}</div><div class="value">${escapeHtml(t.value)}</div><div class="detail">${t.htmlDetail ? (t.detail || '') : escapeHtml(t.detail)}${t.href ? (t.detail ? ' · ' : '') + extLink(t.href, t.linkLabel || 'Source') : ''}</div></div>`).join('')}</div>${notes.map(n => `<p class="caption">${escapeHtml(n)}</p>`).join('')}`;
+  const markers = finance.filed.concat(finance.analysts).map(f => f.markers || '').join('');
+  const footnotes = [];
+  if (markers.includes('*')) footnotes.push('* Fewer than three independent sources so far.');
+  if (markers.includes('†')) footnotes.push('† Sources disagree.');
+  return `<div class="strip">${tiles.map(t => `<div class="tile"><div class="label">${escapeHtml(t.label)}</div><div class="value">${escapeHtml(t.value)}</div><div class="detail">${t.htmlDetail ? (t.detail || '') : escapeHtml(t.detail)}${t.href ? (t.detail ? ' · ' : '') + extLink(t.href, t.linkLabel || 'Source') : ''}</div></div>`).join('')}</div>${footnotes.map(n => `<p class="caption">${escapeHtml(n)}</p>`).join('')}${notes.map(n => `<p class="caption">${escapeHtml(n)}</p>`).join('')}`;
 }
 
 function renderRumourCost() {
@@ -1011,6 +1144,9 @@ async function boot() {
   state.standing = standings && standings[0] ? standings[0] : null;
   state.fixtures = Array.isArray(fixtures) ? fixtures : [];
 
+  if (!state.financeSources.length) {
+    state.financeSources = await fetch('/data/finance-sources.json').then(r => r.ok ? r.json() : []).catch(() => []);
+  }
   let clubJson = null;
   try {
     const res = await fetch('/data/clubs/' + encodeURIComponent(canonical) + '.json');
