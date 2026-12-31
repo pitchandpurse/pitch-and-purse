@@ -355,7 +355,7 @@ footer{position:relative;z-index:10;border-top:1px solid var(--border);padding:2
   <div class="analytics-header">
     <div>
       <div class="analytics-title">Club <span>Finance</span> Explorer</div>
-      <div class="analytics-sub">Compare revenue streams and cost structures across all 20 clubs. Figures from Companies House filings and Deloitte Football Finance reports. Estimates marked &#7497;.</div>
+      <div class="analytics-sub">Compare revenue streams and cost structures across the 2026/27 club list. Figures from Companies House filings and Deloitte Football Finance reports. Estimates marked &#7497;.</div>
     </div>
     <div class="mode-toggle">
       <button class="mode-btn active" onclick="setMode('table',this)">&#128202; League Table</button>
@@ -385,7 +385,7 @@ footer{position:relative;z-index:10;border-top:1px solid var(--border);padding:2
         <tbody id="leagueTableBody"></tbody>
       </table>
     </div>
-    <div class="data-note"><strong>&#7497; Estimated</strong> &mdash; figures marked &#7497; are derived from category ratios where full breakdowns are not publicly available. All figures &pound;m. Latest available financial year (mostly FY2023/24).</div>
+    <div class="data-note" id="financePeriodNote"><strong>&#7497; Estimated</strong> &mdash; figures marked &#7497; are derived from category ratios where full breakdowns are not publicly available. All figures &pound;m. Latest filed accounts, mostly FY2023/24.</div>
   </div>
   <div id="h2hMode" style="display:none">
     <div class="h2h-pickers">
@@ -394,7 +394,7 @@ footer{position:relative;z-index:10;border-top:1px solid var(--border);padding:2
       <select class="club-picker" id="pickerB" onchange="renderH2H()"><option value="">Select club B&hellip;</option></select>
     </div>
     <div id="h2hContent"><div class="h2h-placeholder">Select two clubs above to compare their finances side by side.</div></div>
-    <div class="data-note"><strong>&#7497; Estimated</strong> &mdash; some subcategories estimated where clubs do not publish full breakdowns. All figures &pound;m, FY2023/24.</div>
+    <div class="data-note" id="financePeriodNoteH2H"><strong>&#7497; Estimated</strong> &mdash; some subcategories estimated where clubs do not publish full breakdowns. All figures &pound;m. Latest filed accounts, mostly FY2023/24.</div>
   </div>
 </section>
 
@@ -577,7 +577,7 @@ async function loadAllData() {
     const [psrRows, rumourRows, analyticsRows, clubRows, xRows] = await Promise.all([
       sbFetch('compliance_data',  `season=eq.${encodeURIComponent(DISPLAY_SEASON)}&select=*`),
       loadRumours(),
-      sbFetch('analytics', `financial_year=eq.FY2023%2F24&select=*`),
+      sbFetch('analytics', `select=*`),
       sbFetch('clubs',     `select=*`),
       loadXPosts()
     ]);
@@ -645,23 +645,9 @@ async function loadAllData() {
       };
     });
 
-    // ── Build finData array ────────────────────────────────────
-    finData = analyticsRows.map(a => ({
-      name:          a.club_name,
-      revenue:       a.revenue,
-      broadcast:     a.broadcast,
-      matchday:      a.matchday,
-      commercial:    a.commercial,
-      wages:         a.wages,
-      netTransfer:   a.net_transfer,
-      opProfit:      a.op_profit,
-      debt:          a.debt,
-      est: {
-        broadcast:  a.broadcast_est,
-        matchday:   a.matchday_est,
-        commercial: a.commercial_est
-      }
-    }));
+    // ── Build finData array from the 2026/27 club list ─────────
+    finData = buildFinanceExplorerRows(analyticsRows, homepageDirectory);
+    updateFinancePeriodNotes(finData);
 
     // ── Render everything ──────────────────────────────────────
     applyFilters();
@@ -1233,17 +1219,102 @@ function sortTable(key, btn) {
   renderLeagueTable();
 }
 
+function financeYearRank(year) {
+  const text = String(year || '');
+  const match = text.match(/(\d{4})/);
+  return match ? Number(match[1]) : 0;
+}
+
+function latestAnalyticsByClub(rows, directory) {
+  const latest = {};
+  (rows || []).forEach(row => {
+    const slug = clubSlugFromName(row.club_name, directory);
+    const prev = latest[slug];
+    if (!prev || financeYearRank(row.financial_year) > financeYearRank(prev.financial_year) ||
+        (financeYearRank(row.financial_year) === financeYearRank(prev.financial_year) && String(row.financial_year || '') > String(prev.financial_year || ''))) {
+      latest[slug] = row;
+    }
+  });
+  return latest;
+}
+
+function buildFinanceExplorerRows(analyticsRows, directory) {
+  const latest = latestAnalyticsByClub(analyticsRows, directory);
+  return inScopeClubs(directory).map(club => {
+    const row = latest[club.slug];
+    if (!row) {
+      return {
+        name: club.name,
+        slug: club.slug,
+        league: club.leagueSlug || club.league,
+        comingSoon: true,
+        financialYear: null
+      };
+    }
+    return {
+      name: club.name,
+      slug: club.slug,
+      league: club.leagueSlug || club.league,
+      comingSoon: false,
+      financialYear: row.financial_year || null,
+      revenue: row.revenue,
+      broadcast: row.broadcast,
+      matchday: row.matchday,
+      commercial: row.commercial,
+      wages: row.wages,
+      netTransfer: row.net_transfer,
+      opProfit: row.op_profit,
+      debt: row.debt,
+      est: {
+        broadcast: row.broadcast_est,
+        matchday: row.matchday_est,
+        commercial: row.commercial_est
+      }
+    };
+  }).sort((a, b) => a.name.localeCompare(b.name));
+}
+
+function financePeriodSummary(rows) {
+  const years = Array.from(new Set((rows || []).filter(r => !r.comingSoon && r.financialYear).map(r => String(r.financialYear).replace(/^FY/, '')))).sort();
+  if (!years.length) return 'No filed explorer figures are stored yet.';
+  if (years.length === 1) return `Latest filed accounts, ${years[0]}.`;
+  return `Latest filed accounts, ${years[0]}–${years[years.length - 1]}.`;
+}
+
+function updateFinancePeriodNotes(rows) {
+  const summary = financePeriodSummary(rows);
+  const tableNote = document.getElementById('financePeriodNote');
+  const h2hNote = document.getElementById('financePeriodNoteH2H');
+  if (tableNote) tableNote.innerHTML = `<strong>&#7497; Estimated</strong> &mdash; figures marked &#7497; are derived from category ratios where full breakdowns are not publicly available. All figures &pound;m. ${summary}`;
+  if (h2hNote) h2hNote.innerHTML = `<strong>&#7497; Estimated</strong> &mdash; some subcategories estimated where clubs do not publish full breakdowns. All figures &pound;m. ${summary}`;
+}
+
 function renderLeagueTable() {
   const key = currentSortKey;
-  const sorted = [...finData].sort((a,b) => {
+  const withFigures = finData.filter(d => !d.comingSoon);
+  const comingSoon = finData.filter(d => d.comingSoon).sort((a, b) => a.name.localeCompare(b.name));
+  const sorted = [...withFigures].sort((a,b) => {
     // For profit/loss and net transfer — higher is better
-    return b[key] - a[key];
-  });
+    return (b[key] ?? Number.NEGATIVE_INFINITY) - (a[key] ?? Number.NEGATIVE_INFINITY);
+  }).concat(comingSoon);
 
-  const maxVal = Math.max(...sorted.map(d => Math.abs(d[key])));
+  const numeric = withFigures.map(d => Math.abs(d[key])).filter(v => Number.isFinite(v));
+  const maxVal = numeric.length ? Math.max(...numeric) : 0;
 
   const body = document.getElementById('leagueTableBody');
   body.innerHTML = sorted.map((d, i) => {
+    if (d.comingSoon) {
+      return `<tr>
+      <td>${i+1}</td>
+      <td>
+        <div class="lt-club-cell">
+          <img class="lt-badge" src="${badgeUrl(d.name, d.league)||''}" alt="" onerror="this.style.display='none'">
+          <span class="lt-club-name">${d.name}</span>
+        </div>
+      </td>
+      <td colspan="9">Figures coming soon</td>
+    </tr>`;
+    }
     const barPct = maxVal > 0 ? Math.round((Math.abs(d[key]) / maxVal) * 100) : 0;
     const barColor = key === 'opProfit' || key === 'netTransfer'
       ? (d[key] >= 0 ? 'var(--green)' : 'var(--red)')
@@ -1280,6 +1351,7 @@ function populatePickers() {
   const names = finData.map(d => d.name).sort();
   ['pickerA','pickerB'].forEach(id => {
     const sel = document.getElementById(id);
+    sel.innerHTML = '<option value="">Select club…</option>';
     names.forEach(n => {
       const opt = document.createElement('option');
       opt.value = n; opt.textContent = n;
@@ -1308,6 +1380,17 @@ function renderH2H() {
   }
   const A = finData.find(d => d.name === aName);
   const B = finData.find(d => d.name === bName);
+  if (!A || !B) {
+    document.getElementById('h2hContent').innerHTML =
+      '<div class="h2h-placeholder">Select two different clubs to compare.</div>';
+    return;
+  }
+  if (A.comingSoon || B.comingSoon) {
+    const missing = [A, B].filter(d => d.comingSoon).map(d => d.name).join(' and ');
+    document.getElementById('h2hContent').innerHTML =
+      `<div class="h2h-placeholder">Figures coming soon for ${missing}.</div>`;
+    return;
+  }
   const coloursA = clubColours[aName] || ['#1e1e2e','#0f0f1a'];
   const coloursB = clubColours[bName] || ['#1e1e2e','#0f0f1a'];
 
