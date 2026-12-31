@@ -1,0 +1,502 @@
+{
+  "clubName": "Porto",
+  "slug": "porto",
+  "valuationDate": "2026-12-30",
+  "emptySections": "coming-soon",
+  "contractEndSource": {
+    "label": "Transfermarkt FC Porto squad, 26/27",
+    "href": "https://www.transfermarkt.com/fc-porto/kader/verein/720/saison_id/2026"
+  },
+  "wageSources": {
+    "salary_sport": {
+      "label": "Salary Sport",
+      "href": "https://salarysport.com/football/premeira-liga/futebol-clube-do-porto/",
+      "asOf": "2026-12-31"
+    }
+  },
+  "feeSources": {
+    "wk": {
+      "label": "Wikipedia: 2026–27 FC Porto season",
+      "href": "https://en.wikipedia.org/wiki/2026–27_FC_Porto_season"
+    },
+    "fcporto": {
+      "label": "FC Porto, 25 May 2026",
+      "href": "https://www.fcporto.pt/pt/noticias/20260525-pt-joao-afonso-e-dragao-ate-2031"
+    }
+  },
+  "accounts": {
+    "season": "2025/26",
+    "entity": "Futebol Clube do Porto – Futebol, SAD (consolidated)",
+    "period": "1 Jul 2025 to 30 Jun 2026",
+    "currency": "EUR",
+    "staffCostsDisplayM": 102.6,
+    "revenueDisplayM": 150.3,
+    "wageRevenuePct": 68.3,
+    "amortisationDisplayM": 47.5,
+    "squadBookValueDisplayM": 118.9,
+    "priorStaffCostsDisplayM": 81.9,
+    "sources": [
+      {
+        "label": "FC Porto SAD annual financial report to 30 Jun 2026",
+        "href": "https://filings.xbrl.org/549300H3W4IIDNIV6I38/2026-06-30/ESEF/PT/0/549300H3W4IIDNIV6I38-2026-06-30/reports/549300H3W4IIDNIV6I38-2026-06-30.xhtml"
+      }
+    ],
+    "notes": "Filed consolidated accounts: operating income excluding player trading €150.3m; staff costs €102.6m; amortisation and impairment of player registrations €47.5m; squad book value €118.9m. Shown in euro as filed.",
+    "entityLabel": "Futebol Clube do Porto – Futebol, SAD (consolidated), 1 Jul 2025 to 30 Jun 2026",
+    "filingHref": "https://filings.xbrl.org/549300H3W4IIDNIV6I38/2026-06-30/ESEF/PT/0/549300H3W4IIDNIV6I38-2026-06-30/reports/549300H3W4IIDNIV6I38-2026-06-30.xhtml",
+    "figures": [
+      {
+        "metric": "staffCosts",
+        "displayM": 102.6,
+        "label": "Futebol Clube do Porto – Futebol, SAD (consolidated), 1 Jul 2025 to 30 Jun 2026",
+        "period": "1 Jul 2025 to 30 Jun 2026",
+        "kind": "club",
+        "markers": "",
+        "href": "https://filings.xbrl.org/549300H3W4IIDNIV6I38/2026-06-30/ESEF/PT/0/549300H3W4IIDNIV6I38-2026-06-30/reports/549300H3W4IIDNIV6I38-2026-06-30.xhtml",
+        "linkLabel": "Filed accounts",
+        "currency": "EUR"
+      },
+      {
+        "metric": "revenue",
+        "displayM": 150.3,
+        "label": "Futebol Clube do Porto – Futebol, SAD (consolidated), 1 Jul 2025 to 30 Jun 2026",
+        "period": "1 Jul 2025 to 30 Jun 2026",
+        "kind": "club",
+        "markers": "",
+        "href": "https://filings.xbrl.org/549300H3W4IIDNIV6I38/2026-06-30/ESEF/PT/0/549300H3W4IIDNIV6I38-2026-06-30/reports/549300H3W4IIDNIV6I38-2026-06-30.xhtml",
+        "linkLabel": "Filed accounts",
+        "currency": "EUR"
+      },
+      {
+        "metric": "amortisation",
+        "displayM": 47.5,
+        "label": "Futebol Clube do Porto – Futebol, SAD (consolidated), 1 Jul 2025 to 30 Jun 2026",
+        "period": "1 Jul 2025 to 30 Jun 2026",
+        "kind": "club",
+        "markers": "",
+        "href": "https://filings.xbrl.org/549300H3W4IIDNIV6I38/2026-06-30/ESEF/PT/0/549300H3W4IIDNIV6I38-2026-06-30/reports/549300H3W4IIDNIV6I38-2026-06-30.xhtml",
+        "linkLabel": "Filed accounts",
+        "currency": "EUR"
+      },
+      {
+        "metric": "squadBookValue",
+        "displayM": 118.9,
+        "label": "Futebol Clube do Porto – Futebol, SAD (consolidated), 1 Jul 2025 to 30 Jun 2026",
+        "period": "1 Jul 2025 to 30 Jun 2026",
+        "kind": "club",
+        "markers": "",
+        "href": "https://filings.xbrl.org/549300H3W4IIDNIV6I38/2026-06-30/ESEF/PT/0/549300H3W4IIDNIV6I38-2026-06-30/reports/549300H3W4IIDNIV6I38-2026-06-30.xhtml",
+        "linkLabel": "Filed accounts",
+        "currency": "EUR"
+      }
+    ]
+  },
+  "scr": null,
+  "wageTrend": [
+    {
+      "season": "2024/25",
+      "label": "24/25",
+      "staffCostsM": 81.9
+    },
+    {
+      "season": "2025/26",
+      "label": "25/26",
+      "staffCostsM": 102.6
+    }
+  ],
+  "wageTrendSource": {
+    "label": "FC Porto SAD annual financial report to 30 Jun 2026",
+    "href": "https://filings.xbrl.org/549300H3W4IIDNIV6I38/2026-06-30/ESEF/PT/0/549300H3W4IIDNIV6I38-2026-06-30/reports/549300H3W4IIDNIV6I38-2026-06-30.xhtml"
+  },
+  "workedRumourExample": null,
+  "notes": "Squad from Transfermarkt 26/27, cross-checked with the official FC Porto plantel and Wikipedia 2026–27 squad. Wages from Salary Sport only, so each published wage is marked *. Capology live pages returned 403; the available Capology archive is the 2025/26 season and was not used for current wages. No wage is invented.",
+  "players": [
+    {
+      "name": "Diogo Costa",
+      "pos": "GK",
+      "age": 27,
+      "nationality": "Portugal",
+      "end": 2030,
+      "src": {
+        "ss": 73
+      },
+      "fee": null
+    },
+    {
+      "name": "Cláudio Ramos",
+      "pos": "GK",
+      "age": 35,
+      "nationality": "Portugal",
+      "end": 2027,
+      "src": {
+        "ss": 16
+      },
+      "fee": null
+    },
+    {
+      "name": "João Costa",
+      "pos": "GK",
+      "age": 30,
+      "nationality": "Portugal",
+      "end": 2030,
+      "src": {
+        "ss": 6.5
+      },
+      "fee": null
+    },
+    {
+      "name": "João Afonso",
+      "pos": "GK",
+      "age": 19,
+      "nationality": "Portugal",
+      "end": 2031,
+      "src": {},
+      "fee": {
+        "amount": 1.5,
+        "currency": "EUR",
+        "start": "2026-07-01",
+        "end": "2031-06-30",
+        "source": "fcporto",
+        "contractSource": "fcporto",
+        "extensions": [],
+        "detail": "FC Porto announced João Afonso from Santa Clara; Wikipedia lists €1,500,000.",
+        "extra": []
+      },
+      "note": "Named on the official FC Porto first-team plantel. Transfermarkt currently lists him with FC Porto B."
+    },
+    {
+      "name": "Jakub Kiwior",
+      "pos": "DEF",
+      "age": 26,
+      "nationality": "Poland",
+      "end": 2030,
+      "src": {
+        "ss": 48
+      },
+      "fee": null
+    },
+    {
+      "name": "Jan Bednarek",
+      "pos": "DEF",
+      "age": 30,
+      "nationality": "Poland",
+      "end": 2029,
+      "src": {
+        "ss": 41
+      },
+      "fee": null
+    },
+    {
+      "name": "Nehuén Pérez",
+      "pos": "DEF",
+      "age": 26,
+      "nationality": "Argentina",
+      "end": 2029,
+      "src": {
+        "ss": 29
+      },
+      "fee": null
+    },
+    {
+      "name": "Dominik Prpić",
+      "pos": "DEF",
+      "age": 22,
+      "nationality": "Croatia",
+      "end": 2030,
+      "src": {
+        "ss": 22
+      },
+      "fee": null,
+      "loanClub": "Levante",
+      "note": "Loan to Levante agreed 27 Dec 2026, effective 2 Jan 2027, with a €7m purchase option."
+    },
+    {
+      "name": "Chris Smalling",
+      "pos": "DEF",
+      "age": 37,
+      "nationality": "England",
+      "end": 2027,
+      "src": {
+        "ss": 93
+      },
+      "fee": null
+    },
+    {
+      "name": "Souza",
+      "pos": "DEF",
+      "age": 20,
+      "nationality": "Brazil",
+      "end": 2027,
+      "src": {
+        "ss": 33
+      },
+      "fee": null,
+      "loanFrom": "Tottenham",
+      "endLabel": "2027 · loan from Tottenham, Tottenham contract to 2031"
+    },
+    {
+      "name": "Zaidu",
+      "pos": "DEF",
+      "age": 29,
+      "nationality": "Nigeria",
+      "end": 2029,
+      "src": {
+        "ss": 15
+      },
+      "fee": null
+    },
+    {
+      "name": "Francisco Moura",
+      "pos": "DEF",
+      "age": 27,
+      "nationality": "Portugal",
+      "end": 2029,
+      "src": {
+        "ss": 26
+      },
+      "fee": null
+    },
+    {
+      "name": "Alberto Costa",
+      "pos": "DEF",
+      "age": 23,
+      "nationality": "Portugal",
+      "end": 2030,
+      "src": {
+        "ss": 35
+      },
+      "fee": null
+    },
+    {
+      "name": "Martim Fernandes",
+      "pos": "DEF",
+      "age": 20,
+      "nationality": "Portugal",
+      "end": 2030,
+      "src": {
+        "ss": 16
+      },
+      "fee": null
+    },
+    {
+      "name": "Alan Varela",
+      "pos": "MID",
+      "age": 25,
+      "nationality": "Argentina",
+      "end": 2030,
+      "src": {
+        "ss": 36
+      },
+      "fee": null
+    },
+    {
+      "name": "Pablo Rosario",
+      "pos": "MID",
+      "age": 29,
+      "nationality": "Dominican Republic",
+      "end": 2029,
+      "src": {
+        "ss": 30
+      },
+      "fee": null
+    },
+    {
+      "name": "Tomás Pérez",
+      "pos": "MID",
+      "age": 21,
+      "nationality": "Argentina",
+      "end": 2029,
+      "src": {},
+      "fee": null,
+      "note": "On the Transfermarkt first-team list; not named on the official FC Porto plantel page."
+    },
+    {
+      "name": "Victor Froholdt",
+      "pos": "MID",
+      "age": 20,
+      "nationality": "Denmark",
+      "end": 2031,
+      "src": {
+        "ss": 35
+      },
+      "fee": null
+    },
+    {
+      "name": "In-beom Hwang",
+      "pos": "MID",
+      "age": 30,
+      "nationality": "South Korea",
+      "end": 2029,
+      "src": {
+        "ss": 32
+      },
+      "fee": {
+        "amount": 4.5,
+        "currency": "EUR",
+        "start": "2026-07-20",
+        "end": "2029-06-30",
+        "source": "wk",
+        "contractSource": "wk",
+        "extensions": [],
+        "detail": "Wikipedia 2026–27 FC Porto season lists €4,500,000 from Feyenoord.",
+        "extra": []
+      }
+    },
+    {
+      "name": "Seko Fofana",
+      "pos": "MID",
+      "age": 31,
+      "nationality": "Côte d'Ivoire",
+      "end": 2027,
+      "src": {
+        "ss": 138
+      },
+      "fee": null,
+      "loanFrom": "Rennes",
+      "endLabel": "2027 · loan from Rennes, Rennes contract to 2029"
+    },
+    {
+      "name": "Vasco Sousa",
+      "pos": "MID",
+      "age": 23,
+      "nationality": "Portugal",
+      "end": 2030,
+      "src": {
+        "ss": 7.4
+      },
+      "fee": null
+    },
+    {
+      "name": "Gabri Veiga",
+      "pos": "MID",
+      "age": 24,
+      "nationality": "Spain",
+      "end": 2030,
+      "src": {
+        "ss": 45
+      },
+      "fee": null
+    },
+    {
+      "name": "Oskar Pietuszewski",
+      "pos": "ATT",
+      "age": 18,
+      "nationality": "Poland",
+      "end": 2031,
+      "src": {
+        "ss": 30
+      },
+      "fee": null
+    },
+    {
+      "name": "Borja Sainz",
+      "pos": "ATT",
+      "age": 25,
+      "nationality": "Spain",
+      "end": 2030,
+      "src": {
+        "ss": 36
+      },
+      "fee": null
+    },
+    {
+      "name": "William Gomes",
+      "pos": "ATT",
+      "age": 20,
+      "nationality": "Brazil",
+      "end": 2031,
+      "src": {
+        "ss": 34
+      },
+      "fee": null
+    },
+    {
+      "name": "Pepê",
+      "pos": "ATT",
+      "age": 29,
+      "nationality": "Brazil",
+      "end": 2028,
+      "src": {
+        "ss": 40
+      },
+      "fee": null
+    },
+    {
+      "name": "Gabriel Mec",
+      "pos": "ATT",
+      "age": 18,
+      "nationality": "Brazil",
+      "end": 2031,
+      "src": {
+        "ss": 30
+      },
+      "fee": {
+        "amount": 11.0,
+        "currency": "EUR",
+        "start": "2026-09-02",
+        "end": "2031-06-30",
+        "source": "wk",
+        "contractSource": "wk",
+        "extensions": [],
+        "detail": "Wikipedia 2026–27 FC Porto season lists €11,000,000 from Grêmio.",
+        "extra": []
+      }
+    },
+    {
+      "name": "Duarte Cunha",
+      "pos": "ATT",
+      "age": 18,
+      "nationality": "Portugal",
+      "end": 2031,
+      "src": {},
+      "fee": null,
+      "note": "On the Transfermarkt first-team list; not named on the official FC Porto plantel page."
+    },
+    {
+      "name": "Samu Aghehowa",
+      "pos": "ATT",
+      "age": 22,
+      "nationality": "Spain",
+      "end": 2029,
+      "src": {
+        "ss": 33
+      },
+      "fee": null
+    },
+    {
+      "name": "Santiago Gimenez",
+      "pos": "ATT",
+      "age": 25,
+      "nationality": "Mexico",
+      "end": 2027,
+      "src": {
+        "ss": 74
+      },
+      "fee": null,
+      "loanFrom": "Milan",
+      "endLabel": "2027 · loan from Milan, Milan contract to 2029"
+    },
+    {
+      "name": "André Silva",
+      "pos": "ATT",
+      "age": 31,
+      "nationality": "Portugal",
+      "end": 2027,
+      "src": {
+        "ss": 37
+      },
+      "fee": null
+    },
+    {
+      "name": "Iván Jaime",
+      "pos": "MID",
+      "age": 26,
+      "nationality": "Spain",
+      "end": 2028,
+      "src": {},
+      "fee": null,
+      "loanClub": "Las Palmas",
+      "note": "Wage not available from Salary Sport, Capology or a press figure."
+    }
+  ]
+}

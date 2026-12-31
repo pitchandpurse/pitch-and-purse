@@ -1,0 +1,569 @@
+{
+  "clubName": "Benfica",
+  "slug": "benfica",
+  "valuationDate": "2026-12-30",
+  "emptySections": "coming-soon",
+  "contractEndSource": {
+    "label": "Transfermarkt SL Benfica squad, 26/27",
+    "href": "https://www.transfermarkt.com/sl-benfica/kader/verein/294/saison_id/2026"
+  },
+  "wageSources": {
+    "salary_sport": {
+      "label": "Salary Sport",
+      "href": "https://salarysport.com/football/premeira-liga/sport-lisboa-e-benfica/",
+      "asOf": "2026-12-31"
+    },
+    "capology": {
+      "label": "Capology",
+      "href": "https://web.archive.org/web/20260729013934/https://www.capology.com/club/benfica/salaries/",
+      "asOf": "2026-07-29",
+      "note": "Archived 2026/27 copy dated 29 Jul 2026; later arrivals are missing. Capology euro weekly figures converted to GBP at 1 EUR = £0.83448."
+    }
+  },
+  "feeSources": {
+    "wk": {
+      "label": "Wikipedia: 2026–27 S.L. Benfica season",
+      "href": "https://en.wikipedia.org/wiki/2026–27_S.L._Benfica_season"
+    },
+    "record": {
+      "label": "Record / Benfica CMVM, 26 Aug 2026",
+      "href": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/benfica/detalhe/benfica-oficializa-joao-palhinha-todos-os-detalhes-da-transferencia"
+    }
+  },
+  "accounts": {
+    "season": "2025/26",
+    "entity": "Sport Lisboa e Benfica – Futebol, SAD",
+    "period": "1 Jul 2025 to 30 Jun 2026",
+    "currency": "EUR",
+    "staffCostsDisplayM": 126.4,
+    "revenueDisplayM": 214.4,
+    "wageRevenuePct": 58.9,
+    "amortisationDisplayM": 48.1,
+    "squadBookValueDisplayM": null,
+    "priorStaffCostsDisplayM": 127.7,
+    "sources": [
+      {
+        "label": "Benfica SAD annual financial report to 30 Jun 2026",
+        "href": "https://filings.xbrl.org/213800EDIKU4Z4I1R529/2026-06-30/ESEF/PT/0/213800EDIKU4Z4I1R529-2026-06-30/reports/213800EDIKU4Z4I1R529-2026-06-30.xhtml"
+      },
+      {
+        "label": "SL Benfica, 8 Sep 2026",
+        "href": "https://www.slbenfica.pt/pt-pt/agora/noticias/2026/09/08/clube-benfica-sad-relatorio-e-contas-exercicio-2025-26-comunicacao-cmvm"
+      }
+    ],
+    "notes": "Filed SAD accounts: operating income excluding player rights €214.4m; staff costs €126.4m; amortisation of player rights €48.1m. Squad book value was not extracted as a single filed total on this pass, so it is left undisclosed. Shown in euro as filed.",
+    "entityLabel": "Sport Lisboa e Benfica – Futebol, SAD, 1 Jul 2025 to 30 Jun 2026",
+    "filingHref": "https://filings.xbrl.org/213800EDIKU4Z4I1R529/2026-06-30/ESEF/PT/0/213800EDIKU4Z4I1R529-2026-06-30/reports/213800EDIKU4Z4I1R529-2026-06-30.xhtml",
+    "figures": [
+      {
+        "metric": "staffCosts",
+        "displayM": 126.4,
+        "label": "Sport Lisboa e Benfica – Futebol, SAD, 1 Jul 2025 to 30 Jun 2026",
+        "period": "1 Jul 2025 to 30 Jun 2026",
+        "kind": "club",
+        "markers": "",
+        "href": "https://filings.xbrl.org/213800EDIKU4Z4I1R529/2026-06-30/ESEF/PT/0/213800EDIKU4Z4I1R529-2026-06-30/reports/213800EDIKU4Z4I1R529-2026-06-30.xhtml",
+        "linkLabel": "Filed accounts",
+        "currency": "EUR"
+      },
+      {
+        "metric": "revenue",
+        "displayM": 214.4,
+        "label": "Sport Lisboa e Benfica – Futebol, SAD, 1 Jul 2025 to 30 Jun 2026",
+        "period": "1 Jul 2025 to 30 Jun 2026",
+        "kind": "club",
+        "markers": "",
+        "href": "https://filings.xbrl.org/213800EDIKU4Z4I1R529/2026-06-30/ESEF/PT/0/213800EDIKU4Z4I1R529-2026-06-30/reports/213800EDIKU4Z4I1R529-2026-06-30.xhtml",
+        "linkLabel": "Filed accounts",
+        "currency": "EUR"
+      },
+      {
+        "metric": "amortisation",
+        "displayM": 48.1,
+        "label": "Sport Lisboa e Benfica – Futebol, SAD, 1 Jul 2025 to 30 Jun 2026",
+        "period": "1 Jul 2025 to 30 Jun 2026",
+        "kind": "club",
+        "markers": "",
+        "href": "https://filings.xbrl.org/213800EDIKU4Z4I1R529/2026-06-30/ESEF/PT/0/213800EDIKU4Z4I1R529-2026-06-30/reports/213800EDIKU4Z4I1R529-2026-06-30.xhtml",
+        "linkLabel": "Filed accounts",
+        "currency": "EUR"
+      }
+    ]
+  },
+  "scr": null,
+  "wageTrend": [
+    {
+      "season": "2024/25",
+      "label": "24/25",
+      "staffCostsM": 127.7
+    },
+    {
+      "season": "2025/26",
+      "label": "25/26",
+      "staffCostsM": 126.4
+    }
+  ],
+  "wageTrendSource": {
+    "label": "Benfica SAD annual financial report to 30 Jun 2026",
+    "href": "https://filings.xbrl.org/213800EDIKU4Z4I1R529/2026-06-30/ESEF/PT/0/213800EDIKU4Z4I1R529-2026-06-30/reports/213800EDIKU4Z4I1R529-2026-06-30.xhtml"
+  },
+  "workedRumourExample": null,
+  "notes": "Squad from Transfermarkt 26/27, cross-checked with the official Benfica first-team plantel. Wages from Salary Sport and the 29 Jul 2026 Capology archive. A wage with fewer than three independent sources is marked *. Sources more than 10% apart are marked †. Capology live pages returned 403. No wage is invented.",
+  "players": [
+    {
+      "name": "Anatoliy Trubin",
+      "pos": "GK",
+      "age": 25,
+      "nationality": "Ukraine",
+      "end": 2028,
+      "src": {
+        "ss": 58,
+        "cap": 61.8
+      },
+      "fee": null
+    },
+    {
+      "name": "Samuel Soares",
+      "pos": "GK",
+      "age": 24,
+      "nationality": "Portugal",
+      "end": 2028,
+      "src": {
+        "ss": 19,
+        "cap": 7.7
+      },
+      "fee": null
+    },
+    {
+      "name": "Diogo Ferreira",
+      "pos": "GK",
+      "age": 19,
+      "nationality": "Portugal",
+      "end": 2031,
+      "src": {},
+      "fee": null,
+      "note": "Named on the official Benfica first-team plantel. Transfermarkt lists him with Benfica B; contract to 2031."
+    },
+    {
+      "name": "Tomás Araújo",
+      "pos": "DEF",
+      "age": 24,
+      "nationality": "Portugal",
+      "end": 2031,
+      "src": {
+        "ss": 30,
+        "cap": 26.2
+      },
+      "fee": null
+    },
+    {
+      "name": "Alessandro Circati",
+      "pos": "DEF",
+      "age": 23,
+      "nationality": "Australia",
+      "end": 2031,
+      "src": {
+        "ss": 34
+      },
+      "fee": {
+        "amount": 18.0,
+        "currency": "EUR",
+        "start": "2026-08-19",
+        "end": "2031-06-30",
+        "source": "wk",
+        "contractSource": "wk",
+        "extensions": [],
+        "detail": "Wikipedia 2026–27 Benfica season lists €18,000,000 from Parma.",
+        "extra": []
+      }
+    },
+    {
+      "name": "Clément Lenglet",
+      "pos": "DEF",
+      "age": 31,
+      "nationality": "France",
+      "end": 2027,
+      "src": {
+        "ss": 26,
+        "cap": 61.8
+      },
+      "fee": null,
+      "loanFrom": "Atlético Madrid",
+      "endLabel": "2027 · loan from Atlético Madrid, Atlético contract to 2028"
+    },
+    {
+      "name": "Gabriel Índio",
+      "pos": "DEF",
+      "age": 18,
+      "nationality": "Brazil",
+      "end": 2031,
+      "src": {},
+      "fee": {
+        "amount": 4.0,
+        "currency": "EUR",
+        "start": "2026-07-26",
+        "end": "2031-06-30",
+        "source": "wk",
+        "contractSource": "wk",
+        "extensions": [],
+        "detail": "Wikipedia 2026–27 Benfica season lists €4,000,000 from Athletic.",
+        "extra": []
+      },
+      "note": "Wage not available from Salary Sport, Capology or a press figure."
+    },
+    {
+      "name": "Samuel Dahl",
+      "pos": "DEF",
+      "age": 23,
+      "nationality": "Sweden",
+      "end": 2031,
+      "src": {
+        "ss": 33,
+        "cap": 34.0
+      },
+      "fee": null
+    },
+    {
+      "name": "Souffian El Karouani",
+      "pos": "DEF",
+      "age": 26,
+      "nationality": "Morocco",
+      "end": 2027,
+      "src": {
+        "ss": 115
+      },
+      "fee": null,
+      "loanFrom": "Al-Qadsiah",
+      "endLabel": "2027 · loan from Al-Qadsiah, Al-Qadsiah contract to 2029"
+    },
+    {
+      "name": "José Neto",
+      "pos": "DEF",
+      "age": 18,
+      "nationality": "Portugal",
+      "end": 2031,
+      "src": {
+        "cap": 4.5
+      },
+      "fee": null
+    },
+    {
+      "name": "Alexander Bah",
+      "pos": "DEF",
+      "age": 29,
+      "nationality": "Denmark",
+      "end": 2029,
+      "src": {
+        "ss": 32,
+        "cap": 26.2
+      },
+      "fee": null
+    },
+    {
+      "name": "Daniel Banjaqui",
+      "pos": "DEF",
+      "age": 18,
+      "nationality": "Portugal",
+      "end": 2031,
+      "src": {
+        "ss": 18
+      },
+      "fee": null
+    },
+    {
+      "name": "João Palhinha",
+      "pos": "MID",
+      "age": 31,
+      "nationality": "Portugal",
+      "end": 2030,
+      "src": {
+        "ss": 199
+      },
+      "fee": {
+        "amount": 14.0,
+        "currency": "EUR",
+        "start": "2026-08-26",
+        "end": "2030-06-30",
+        "source": "record",
+        "contractSource": "record",
+        "extensions": [],
+        "detail": "Initial fee, excluding add-ons. Benfica CMVM filing: €14m plus up to €5m in objectives.",
+        "extra": []
+      },
+      "note": "Record reported a net salary of €2.5m a year. That net figure is not converted into a weekly gross wage."
+    },
+    {
+      "name": "Enzo Barrenechea",
+      "pos": "MID",
+      "age": 25,
+      "nationality": "Argentina",
+      "end": 2030,
+      "src": {
+        "ss": 35,
+        "cap": 34.0
+      },
+      "fee": {
+        "amount": 12.0,
+        "currency": "EUR",
+        "start": "2026-07-01",
+        "end": "2030-06-30",
+        "source": "wk",
+        "contractSource": "wk",
+        "extensions": [],
+        "detail": "Wikipedia 2026–27 Benfica season lists €12,000,000 from Aston Villa.",
+        "extra": []
+      }
+    },
+    {
+      "name": "Manu Silva",
+      "pos": "MID",
+      "age": 25,
+      "nationality": "Portugal",
+      "end": 2030,
+      "src": {
+        "ss": 23,
+        "cap": 23.3
+      },
+      "fee": null
+    },
+    {
+      "name": "Leandro Barreiro",
+      "pos": "MID",
+      "age": 26,
+      "nationality": "Luxembourg",
+      "end": 2029,
+      "src": {
+        "ss": 41,
+        "cap": 40.1
+      },
+      "fee": null
+    },
+    {
+      "name": "Fredrik Aursnes",
+      "pos": "MID",
+      "age": 31,
+      "nationality": "Norway",
+      "end": 2029,
+      "src": {
+        "ss": 49,
+        "cap": 46.2
+      },
+      "fee": null
+    },
+    {
+      "name": "Georgiy Sudakov",
+      "pos": "MID",
+      "age": 24,
+      "nationality": "Ukraine",
+      "end": 2029,
+      "src": {
+        "ss": 35,
+        "cap": 30.8
+      },
+      "fee": {
+        "amount": 20.25,
+        "currency": "EUR",
+        "start": "2026-07-01",
+        "end": "2029-06-30",
+        "source": "wk",
+        "contractSource": "wk",
+        "extensions": [],
+        "detail": "Wikipedia 2026–27 Benfica season lists €20,250,000 from Shakhtar Donetsk.",
+        "extra": []
+      }
+    },
+    {
+      "name": "Claudio Echeverri",
+      "pos": "MID",
+      "age": 20,
+      "nationality": "Argentina",
+      "end": 2027,
+      "src": {
+        "ss": 42
+      },
+      "fee": null,
+      "loanFrom": "Manchester City",
+      "endLabel": "2027 · loan from Manchester City, Manchester City contract to 2028"
+    },
+    {
+      "name": "Andreas Schjelderup",
+      "pos": "ATT",
+      "age": 22,
+      "nationality": "Norway",
+      "end": 2028,
+      "src": {
+        "ss": 37,
+        "cap": 5.8
+      },
+      "fee": null
+    },
+    {
+      "name": "Jakub Kamiński",
+      "pos": "ATT",
+      "age": 24,
+      "nationality": "Poland",
+      "end": 2031,
+      "src": {
+        "ss": 41
+      },
+      "fee": {
+        "amount": 17.0,
+        "currency": "EUR",
+        "start": "2026-07-07",
+        "end": "2031-06-30",
+        "source": "wk",
+        "contractSource": "wk",
+        "extensions": [],
+        "detail": "Wikipedia 2026–27 Benfica season lists €17,000,000 from 1. FC Köln.",
+        "extra": []
+      }
+    },
+    {
+      "name": "Gianluca Prestianni",
+      "pos": "ATT",
+      "age": 20,
+      "nationality": "Argentina",
+      "end": 2031,
+      "src": {
+        "ss": 38,
+        "cap": 20.1
+      },
+      "fee": null
+    },
+    {
+      "name": "Dodi Lukébakio",
+      "pos": "ATT",
+      "age": 29,
+      "nationality": "Belgium",
+      "end": 2030,
+      "src": {
+        "ss": 50,
+        "cap": 46.2
+      },
+      "fee": null
+    },
+    {
+      "name": "Rafa Silva",
+      "pos": "ATT",
+      "age": 33,
+      "nationality": "Portugal",
+      "end": 2028,
+      "src": {
+        "ss": 42,
+        "cap": 67.9
+      },
+      "fee": null
+    },
+    {
+      "name": "Vangelis Pavlidis",
+      "pos": "ATT",
+      "age": 28,
+      "nationality": "Greece",
+      "end": 2029,
+      "src": {
+        "ss": 44,
+        "cap": 46.2
+      },
+      "fee": null
+    },
+    {
+      "name": "Jhon Durán",
+      "pos": "ATT",
+      "age": 23,
+      "nationality": "Colombia",
+      "end": 2027,
+      "src": {
+        "ss": 300,
+        "cap": 77.2
+      },
+      "fee": null,
+      "loanFrom": "Al-Nassr",
+      "endLabel": "2027 · loan from Al-Nassr, Al-Nassr contract to 2030",
+      "note": "Wikipedia lists a €6,100,000 loan fee."
+    },
+    {
+      "name": "Anísio Cabral",
+      "pos": "ATT",
+      "age": 18,
+      "nationality": "Portugal",
+      "end": 2031,
+      "src": {
+        "cap": 4.5
+      },
+      "fee": null
+    },
+    {
+      "name": "Richard Ríos",
+      "pos": "MID",
+      "age": 26,
+      "nationality": "Colombia",
+      "end": 2030,
+      "src": {
+        "cap": 48.1
+      },
+      "fee": null,
+      "loanClub": "Al-Ittihad",
+      "note": "On loan at Al-Ittihad. Wikipedia lists a €4,000,000 loan fee."
+    },
+    {
+      "name": "Franjo Ivanović",
+      "pos": "ATT",
+      "age": 23,
+      "nationality": "Croatia",
+      "end": 2030,
+      "src": {
+        "cap": 15.4
+      },
+      "fee": null,
+      "loanClub": "Lens",
+      "note": "On loan at Lens. Wikipedia lists a €2,500,000 loan fee."
+    },
+    {
+      "name": "Rafa Obrador",
+      "pos": "DEF",
+      "age": 22,
+      "nationality": "Spain",
+      "end": 2030,
+      "src": {
+        "cap": 6.1
+      },
+      "fee": null,
+      "loanClub": "Sassuolo"
+    },
+    {
+      "name": "João Rego",
+      "pos": "MID",
+      "age": 21,
+      "nationality": "Portugal",
+      "end": 2030,
+      "src": {
+        "cap": 9.3
+      },
+      "fee": null,
+      "loanClub": "Casa Pia"
+    },
+    {
+      "name": "Tiago Gouveia",
+      "pos": "ATT",
+      "age": 25,
+      "nationality": "Portugal",
+      "end": 2028,
+      "src": {
+        "cap": 18.5
+      },
+      "fee": null,
+      "loanClub": "Gençlerbirliği"
+    },
+    {
+      "name": "João Veloso",
+      "pos": "MID",
+      "age": 21,
+      "nationality": "Portugal",
+      "end": 2030,
+      "src": {},
+      "fee": null,
+      "loanClub": "Moreirense",
+      "note": "Wage not available from Salary Sport, Capology or a press figure."
+    }
+  ]
+}

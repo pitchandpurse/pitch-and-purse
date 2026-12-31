@@ -1,0 +1,603 @@
+{
+  "clubName": "Sporting CP",
+  "slug": "sporting-cp",
+  "valuationDate": "2026-12-30",
+  "emptySections": "coming-soon",
+  "contractEndSource": {
+    "label": "Transfermarkt Sporting CP squad, 26/27",
+    "href": "https://www.transfermarkt.com/sporting-cp/kader/verein/336/saison_id/2026"
+  },
+  "wageSources": {
+    "salary_sport": {
+      "label": "Salary Sport",
+      "href": "https://salarysport.com/football/premeira-liga/sporting-clube-de-portugal/",
+      "asOf": "2026-12-31"
+    }
+  },
+  "feeSources": {
+    "wk": {
+      "label": "Wikipedia: 2026–27 Sporting CP season",
+      "href": "https://en.wikipedia.org/wiki/2026–27_Sporting_CP_season"
+    },
+    "tm": {
+      "label": "Transfermarkt",
+      "href": "https://www.transfermarkt.com/sporting-cp/kader/verein/336/saison_id/2026"
+    },
+    "tm_faye": {
+      "label": "Transfermarkt: Souleymane Faye transfer history",
+      "href": "https://www.transfermarkt.com/jumplist/transfers/spieler/666971/transfer_id/6135743"
+    }
+  },
+  "accounts": {
+    "season": "2025/26",
+    "entity": "Sporting Clube de Portugal – Futebol, SAD",
+    "period": "1 Jul 2025 to 30 Jun 2026",
+    "currency": "EUR",
+    "staffCostsGbp": null,
+    "staffCostsDisplayM": 101.9,
+    "revenueGbp": null,
+    "revenueDisplayM": 187.7,
+    "wageRevenuePct": 54.3,
+    "amortisationGbp": null,
+    "amortisationDisplayM": 51.2,
+    "squadBookValueGbp": null,
+    "squadBookValueDisplayM": 236.6,
+    "priorStaffCostsDisplayM": 87.7,
+    "sources": [
+      {
+        "label": "Sporting SAD Relatório e Contas 2025/26 (ESEF)",
+        "href": "https://filings.xbrl.org/529900VEXUYO06HWF729/2026-06-30/ESEF/PT/0/529900VEXUYO06HWF729-2026-06-30/reports/529900VEXUYO06HWF729-2026-06-30.xhtml"
+      },
+      {
+        "label": "Sporting SAD Relatório e Contas consolidadas Jun 2026",
+        "href": "https://www.sporting.pt"
+      }
+    ],
+    "notes": "Filed consolidated accounts: operating income excluding player trading €187.7m; staff costs €101.9m; player amortisation €51.2m; squad book value €236.6m. Shown in euro as filed.",
+    "entityLabel": "Sporting Clube de Portugal – Futebol, SAD, 1 Jul 2025 to 30 Jun 2026",
+    "filingHref": "https://filings.xbrl.org/529900VEXUYO06HWF729/2026-06-30/ESEF/PT/0/529900VEXUYO06HWF729-2026-06-30/reports/529900VEXUYO06HWF729-2026-06-30.xhtml",
+    "figures": [
+      {
+        "metric": "staffCosts",
+        "displayM": 101.9,
+        "label": "Sporting Clube de Portugal – Futebol, SAD, 1 Jul 2025 to 30 Jun 2026",
+        "period": "1 Jul 2025 to 30 Jun 2026",
+        "kind": "club",
+        "markers": "",
+        "href": "https://filings.xbrl.org/529900VEXUYO06HWF729/2026-06-30/ESEF/PT/0/529900VEXUYO06HWF729-2026-06-30/reports/529900VEXUYO06HWF729-2026-06-30.xhtml",
+        "linkLabel": "Filed accounts",
+        "currency": "EUR"
+      },
+      {
+        "metric": "revenue",
+        "displayM": 187.7,
+        "label": "Sporting Clube de Portugal – Futebol, SAD, 1 Jul 2025 to 30 Jun 2026",
+        "period": "1 Jul 2025 to 30 Jun 2026",
+        "kind": "club",
+        "markers": "",
+        "href": "https://filings.xbrl.org/529900VEXUYO06HWF729/2026-06-30/ESEF/PT/0/529900VEXUYO06HWF729-2026-06-30/reports/529900VEXUYO06HWF729-2026-06-30.xhtml",
+        "linkLabel": "Filed accounts",
+        "currency": "EUR"
+      },
+      {
+        "metric": "amortisation",
+        "displayM": 51.2,
+        "label": "Sporting Clube de Portugal – Futebol, SAD, 1 Jul 2025 to 30 Jun 2026",
+        "period": "1 Jul 2025 to 30 Jun 2026",
+        "kind": "club",
+        "markers": "",
+        "href": "https://filings.xbrl.org/529900VEXUYO06HWF729/2026-06-30/ESEF/PT/0/529900VEXUYO06HWF729-2026-06-30/reports/529900VEXUYO06HWF729-2026-06-30.xhtml",
+        "linkLabel": "Filed accounts",
+        "currency": "EUR"
+      },
+      {
+        "metric": "squadBookValue",
+        "displayM": 236.6,
+        "label": "Sporting Clube de Portugal – Futebol, SAD, 1 Jul 2025 to 30 Jun 2026",
+        "period": "1 Jul 2025 to 30 Jun 2026",
+        "kind": "club",
+        "markers": "",
+        "href": "https://filings.xbrl.org/529900VEXUYO06HWF729/2026-06-30/ESEF/PT/0/529900VEXUYO06HWF729-2026-06-30/reports/529900VEXUYO06HWF729-2026-06-30.xhtml",
+        "linkLabel": "Filed accounts",
+        "currency": "EUR"
+      }
+    ]
+  },
+  "scr": null,
+  "wageTrend": [
+    {
+      "season": "2024/25",
+      "label": "24/25",
+      "staffCostsM": 87.7
+    },
+    {
+      "season": "2025/26",
+      "label": "25/26",
+      "staffCostsM": 101.9
+    }
+  ],
+  "wageTrendSource": {
+    "label": "Sporting SAD Relatório e Contas 2025/26",
+    "href": "https://filings.xbrl.org/529900VEXUYO06HWF729/2026-06-30/ESEF/PT/0/529900VEXUYO06HWF729-2026-06-30/reports/529900VEXUYO06HWF729-2026-06-30.xhtml"
+  },
+  "workedRumourExample": null,
+  "notes": "Squad from Transfermarkt 26/27, cross-checked with the UEFA Champions League 2026/27 squad list. Official sporting.pt plantel page did not return a current list. Wages from Salary Sport only, so each published wage is marked *. Capology live pages returned 403; the available Capology archive is the 2025/26 season and was not used for current wages. Nuno Santos retired on 21 Dec 2026 and is omitted. No wage is invented.",
+  "players": [
+    {
+      "name": "Kaique Pereira",
+      "pos": "GK",
+      "age": 23,
+      "nationality": "Brazil",
+      "end": 2031,
+      "src": {
+        "ss": 17
+      },
+      "fee": null
+    },
+    {
+      "name": "Rui Silva",
+      "pos": "GK",
+      "age": 32,
+      "nationality": "Portugal",
+      "end": 2028,
+      "src": {
+        "ss": 23
+      },
+      "fee": null
+    },
+    {
+      "name": "Diego Callai",
+      "pos": "GK",
+      "age": 22,
+      "nationality": "Brazil",
+      "end": 2030,
+      "src": {
+        "ss": 7.7
+      },
+      "fee": null
+    },
+    {
+      "name": "Gonçalo Inácio",
+      "pos": "DEF",
+      "age": 25,
+      "nationality": "Portugal",
+      "end": 2030,
+      "src": {
+        "ss": 33
+      },
+      "fee": null
+    },
+    {
+      "name": "Zeno Debast",
+      "pos": "DEF",
+      "age": 23,
+      "nationality": "Belgium",
+      "end": 2029,
+      "src": {
+        "ss": 33
+      },
+      "fee": null
+    },
+    {
+      "name": "Ibrahima Ba",
+      "pos": "DEF",
+      "age": 21,
+      "nationality": "Senegal",
+      "end": 2031,
+      "src": {
+        "ss": 29
+      },
+      "fee": {
+        "amount": 21.25,
+        "currency": "EUR",
+        "start": "2026-07-22",
+        "end": "2031-06-30",
+        "source": "wk",
+        "contractSource": "wk",
+        "extensions": [],
+        "detail": "Initial fee, excluding add-ons. Wikipedia 2026–27 Sporting CP season lists €21,250,000 from Famalicão.",
+        "extra": []
+      }
+    },
+    {
+      "name": "Eduardo Quaresma",
+      "pos": "DEF",
+      "age": 24,
+      "nationality": "Portugal",
+      "end": 2031,
+      "src": {
+        "ss": 27
+      },
+      "fee": null
+    },
+    {
+      "name": "Eduardo Felicíssimo",
+      "pos": "DEF",
+      "age": 19,
+      "nationality": "Portugal",
+      "end": 2030,
+      "src": {},
+      "fee": null,
+      "note": "Wage not available from Salary Sport, Capology or a press figure."
+    },
+    {
+      "name": "Maxi Araújo",
+      "pos": "DEF",
+      "age": 26,
+      "nationality": "Uruguay",
+      "end": 2030,
+      "src": {
+        "ss": 38
+      },
+      "fee": null
+    },
+    {
+      "name": "Moncef Zekri",
+      "pos": "DEF",
+      "age": 18,
+      "nationality": "Belgium",
+      "end": 2031,
+      "src": {
+        "ss": 12
+      },
+      "fee": {
+        "amount": 3.0,
+        "currency": "EUR",
+        "start": "2026-08-25",
+        "end": "2031-06-30",
+        "source": "wk",
+        "contractSource": "wk",
+        "extensions": [],
+        "detail": "Wikipedia 2026–27 Sporting CP season lists €3,000,000 from KV Mechelen.",
+        "extra": []
+      }
+    },
+    {
+      "name": "Rodrigo Dias",
+      "pos": "DEF",
+      "age": 21,
+      "nationality": "Portugal",
+      "end": 2028,
+      "src": {},
+      "fee": null,
+      "note": "Wage not available from Salary Sport, Capology or a press figure."
+    },
+    {
+      "name": "Iván Fresneda",
+      "pos": "DEF",
+      "age": 22,
+      "nationality": "Spain",
+      "end": 2028,
+      "src": {
+        "ss": 26
+      },
+      "fee": null
+    },
+    {
+      "name": "Georgios Vagiannidis",
+      "pos": "DEF",
+      "age": 25,
+      "nationality": "Greece",
+      "end": 2030,
+      "src": {
+        "ss": 26
+      },
+      "fee": null
+    },
+    {
+      "name": "Salvador Blopa",
+      "pos": "DEF",
+      "age": 19,
+      "nationality": "Portugal",
+      "end": 2030,
+      "src": {},
+      "fee": null,
+      "note": "Wage not available from Salary Sport, Capology or a press figure."
+    },
+    {
+      "name": "Sergi Altimira",
+      "pos": "MID",
+      "age": 25,
+      "nationality": "Spain",
+      "end": 2031,
+      "src": {
+        "ss": 31
+      },
+      "fee": {
+        "amount": 18.25,
+        "currency": "EUR",
+        "start": "2026-06-30",
+        "end": "2031-06-30",
+        "source": "wk",
+        "contractSource": "wk",
+        "extensions": [],
+        "detail": "Wikipedia 2026–27 Sporting CP season lists €18,250,000 from Real Betis.",
+        "extra": []
+      }
+    },
+    {
+      "name": "Silas Andersen",
+      "pos": "MID",
+      "age": 22,
+      "nationality": "Denmark",
+      "end": 2031,
+      "src": {
+        "ss": 23
+      },
+      "fee": {
+        "amount": 7.25,
+        "currency": "EUR",
+        "start": "2026-07-01",
+        "end": "2031-06-30",
+        "source": "wk",
+        "contractSource": "wk",
+        "extensions": [],
+        "detail": "Wikipedia 2026–27 Sporting CP season lists €7,250,000 from BK Häcken.",
+        "extra": []
+      }
+    },
+    {
+      "name": "Issa Doumbia",
+      "pos": "MID",
+      "age": 23,
+      "nationality": "Italy",
+      "end": 2031,
+      "src": {
+        "ss": 32
+      },
+      "fee": {
+        "amount": 20.53,
+        "currency": "EUR",
+        "start": "2026-06-01",
+        "end": "2031-06-30",
+        "source": "wk",
+        "contractSource": "wk",
+        "extensions": [],
+        "detail": "Wikipedia 2026–27 Sporting CP season lists €20,530,000 from Venezia.",
+        "extra": []
+      }
+    },
+    {
+      "name": "João Simões",
+      "pos": "MID",
+      "age": 19,
+      "nationality": "Portugal",
+      "end": 2030,
+      "src": {
+        "ss": 11
+      },
+      "fee": null
+    },
+    {
+      "name": "Pedro Lima",
+      "pos": "MID",
+      "age": 23,
+      "nationality": "Brazil",
+      "end": 2031,
+      "src": {
+        "ss": 15
+      },
+      "fee": {
+        "amount": 4.0,
+        "currency": "EUR",
+        "start": "2026-07-01",
+        "end": "2031-06-30",
+        "source": "wk",
+        "contractSource": "wk",
+        "extensions": [],
+        "detail": "Wikipedia 2026–27 Sporting CP season lists €4,000,000 from AVS.",
+        "extra": []
+      }
+    },
+    {
+      "name": "Sotiris Alexandropoulos",
+      "pos": "MID",
+      "age": 25,
+      "nationality": "Greece",
+      "end": 2027,
+      "src": {
+        "ss": 11
+      },
+      "fee": null
+    },
+    {
+      "name": "Rodrigo Zalazar",
+      "pos": "MID",
+      "age": 27,
+      "nationality": "Uruguay",
+      "end": 2031,
+      "src": {
+        "ss": 33
+      },
+      "fee": {
+        "amount": 30.0,
+        "currency": "EUR",
+        "start": "2026-05-15",
+        "end": "2031-06-30",
+        "source": "wk",
+        "contractSource": "wk",
+        "extensions": [],
+        "detail": "Wikipedia 2026–27 Sporting CP season lists €30,000,000 from Braga.",
+        "extra": []
+      }
+    },
+    {
+      "name": "Nestory Irankunda",
+      "pos": "ATT",
+      "age": 20,
+      "nationality": "Australia",
+      "end": 2031,
+      "src": {
+        "ss": 12
+      },
+      "fee": {
+        "amount": 15.0,
+        "currency": "EUR",
+        "start": "2026-08-15",
+        "end": "2031-06-30",
+        "source": "wk",
+        "contractSource": "wk",
+        "extensions": [],
+        "detail": "Wikipedia 2026–27 Sporting CP season lists €15,000,000 from Watford.",
+        "extra": []
+      }
+    },
+    {
+      "name": "Flávio Gonçalves",
+      "pos": "ATT",
+      "age": 19,
+      "nationality": "Portugal",
+      "end": 2030,
+      "src": {
+        "ss": 12
+      },
+      "fee": null
+    },
+    {
+      "name": "Jesse Derry",
+      "pos": "ATT",
+      "age": 19,
+      "nationality": "England",
+      "end": 2027,
+      "src": {
+        "ss": 15
+      },
+      "fee": null,
+      "loanFrom": "Chelsea",
+      "endLabel": "2027 · loan from Chelsea, Chelsea contract to 2032"
+    },
+    {
+      "name": "Geny Catamo",
+      "pos": "ATT",
+      "age": 25,
+      "nationality": "Mozambique",
+      "end": 2029,
+      "src": {
+        "ss": 28
+      },
+      "fee": null
+    },
+    {
+      "name": "Luís Guilherme",
+      "pos": "ATT",
+      "age": 20,
+      "nationality": "Brazil",
+      "end": 2030,
+      "src": {
+        "ss": 29
+      },
+      "fee": null
+    },
+    {
+      "name": "Luis Suárez",
+      "pos": "ATT",
+      "age": 29,
+      "nationality": "Colombia",
+      "end": 2030,
+      "src": {
+        "ss": 41
+      },
+      "fee": null
+    },
+    {
+      "name": "Fotis Ioannidis",
+      "pos": "ATT",
+      "age": 26,
+      "nationality": "Greece",
+      "end": 2030,
+      "src": {
+        "ss": 41
+      },
+      "fee": null
+    },
+    {
+      "name": "Rafael Nel",
+      "pos": "ATT",
+      "age": 21,
+      "nationality": "Portugal",
+      "end": 2029,
+      "src": {
+        "ss": 8.7
+      },
+      "fee": null
+    },
+    {
+      "name": "Pedro Gonçalves",
+      "pos": "ATT",
+      "age": 28,
+      "nationality": "Portugal",
+      "end": 2030,
+      "src": {},
+      "fee": null,
+      "loanClub": "Fiorentina",
+      "note": "On loan at Fiorentina. Wikipedia lists a €2,500,000 loan fee."
+    },
+    {
+      "name": "Daniel Bragança",
+      "pos": "MID",
+      "age": 27,
+      "nationality": "Portugal",
+      "end": 2028,
+      "src": {},
+      "fee": null,
+      "loanClub": "Torino",
+      "note": "On loan at Torino. Wikipedia lists a €1,000,000 loan fee."
+    },
+    {
+      "name": "Biel",
+      "pos": "ATT",
+      "age": 25,
+      "nationality": "Brazil",
+      "end": 2029,
+      "src": {},
+      "fee": null,
+      "loanClub": "Pafos",
+      "note": "Wage not available from Salary Sport, Capology or a press figure."
+    },
+    {
+      "name": "Souleymane Faye",
+      "pos": "ATT",
+      "age": 23,
+      "nationality": "Senegal",
+      "end": 2030,
+      "src": {},
+      "fee": {
+        "amount": 6.3,
+        "currency": "EUR",
+        "start": "2026-01-21",
+        "end": "2030-06-30",
+        "source": "tm_faye",
+        "contractSource": "tm_faye",
+        "extensions": [],
+        "detail": "Transfermarkt lists €6.30m from Granada CF on 21 Jan 2026.",
+        "extra": []
+      },
+      "loanClub": "Lorient",
+      "note": "On loan at Lorient."
+    },
+    {
+      "name": "Ricardo Mangas",
+      "pos": "DEF",
+      "age": 28,
+      "nationality": "Portugal",
+      "end": 2029,
+      "src": {},
+      "fee": null,
+      "loanClub": "Monza",
+      "note": "Wage not available from Salary Sport, Capology or a press figure."
+    },
+    {
+      "name": "Rafael Camacho",
+      "pos": "MID",
+      "age": 19,
+      "nationality": "Portugal",
+      "end": 2027,
+      "src": {
+        "ss": 1.5
+      },
+      "fee": null,
+      "endUnverified": true,
+      "note": "Sporting CP B / UEFA list midfielder. Contract end unresolved between 2027 and 2029; Transfermarkt profile lists 30 Jun 2027."
+    }
+  ]
+}

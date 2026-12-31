@@ -161,8 +161,10 @@
     {
       "name": "Robert Sánchez",
       "pos": "GK",
-      "age": 28,
-      "end": 2030,
+      "age": 29,
+      "end": 2027,
+      "endLabel": "2027 · loan from Chelsea, Chelsea contract to 2030",
+      "loanFrom": "Chelsea",
       "src": {
         "ss": 68
       },
