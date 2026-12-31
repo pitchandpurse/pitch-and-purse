@@ -1,0 +1,487 @@
+{
+  "source": "https://www.uefa.com/nationalassociations/uefarankings/club/",
+  "api": "https://comp.uefa.com/v2/coefficients?coefficientRange=OVERALL&coefficientType=MEN_CLUB&seasonYear=2027",
+  "asOf": "2026-12-17",
+  "lastUpdateDate": "2026-12-17T22:14:34+0000",
+  "checkedOn": "2026-12-31",
+  "season": "2026/27",
+  "coefficientType": "five-year sporting club coefficient",
+  "window": "2022/23 through live 2026/27",
+  "note": "Official UEFA men's club coefficients. Rank is UEFA overall position. Points are the ranking coefficient (totalValue), which is the higher of earned five-year points and 20% of the association coefficient. UEFA restated the same top 10 on 30 Dec 2026.",
+  "clubs": {
+    "bayern-munich": {
+      "rank": 1,
+      "points": 133.5,
+      "earnedPoints": 133.5,
+      "uefaName": "Bayern München",
+      "uefaTeamId": "50037"
+    },
+    "arsenal": {
+      "rank": 2,
+      "points": 133.0,
+      "earnedPoints": 133.0,
+      "uefaName": "Arsenal",
+      "uefaTeamId": "52280"
+    },
+    "real-madrid": {
+      "rank": 3,
+      "points": 132.5,
+      "earnedPoints": 132.5,
+      "uefaName": "Real Madrid",
+      "uefaTeamId": "50051"
+    },
+    "paris-saint-germain": {
+      "rank": 4,
+      "points": 129.0,
+      "earnedPoints": 129.0,
+      "uefaName": "Paris",
+      "uefaTeamId": "52747"
+    },
+    "inter": {
+      "rank": 5,
+      "points": 121.0,
+      "earnedPoints": 121.0,
+      "uefaName": "Inter",
+      "uefaTeamId": "50138"
+    },
+    "barcelona": {
+      "rank": 6,
+      "points": 114.25,
+      "earnedPoints": 114.25,
+      "uefaName": "Barcelona",
+      "uefaTeamId": "50080"
+    },
+    "manchester-city": {
+      "rank": 7,
+      "points": 111.5,
+      "earnedPoints": 111.5,
+      "uefaName": "Man City",
+      "uefaTeamId": "52919"
+    },
+    "liverpool": {
+      "rank": 8,
+      "points": 111.0,
+      "earnedPoints": 111.0,
+      "uefaName": "Liverpool",
+      "uefaTeamId": "7889"
+    },
+    "borussia-dortmund": {
+      "rank": 9,
+      "points": 105.75,
+      "earnedPoints": 105.75,
+      "uefaName": "B. Dortmund",
+      "uefaTeamId": "52758"
+    },
+    "bayer-leverkusen": {
+      "rank": 10,
+      "points": 101.0,
+      "earnedPoints": 101.0,
+      "uefaName": "Leverkusen",
+      "uefaTeamId": "50109"
+    },
+    "atletico-madrid": {
+      "rank": 11,
+      "points": 97.75,
+      "earnedPoints": 97.75,
+      "uefaName": "Atleti",
+      "uefaTeamId": "50124"
+    },
+    "aston-villa": {
+      "rank": 12,
+      "points": 96.0,
+      "earnedPoints": 96.0,
+      "uefaName": "Aston Villa",
+      "uefaTeamId": "52683"
+    },
+    "as-roma": {
+      "rank": 13,
+      "points": 85.75,
+      "earnedPoints": 85.75,
+      "uefaName": "Roma",
+      "uefaTeamId": "50137"
+    },
+    "porto": {
+      "rank": 14,
+      "points": 82.75,
+      "earnedPoints": 82.75,
+      "uefaName": "Porto",
+      "uefaTeamId": "50064"
+    },
+    "sporting-cp": {
+      "rank": 15,
+      "points": 82.0,
+      "earnedPoints": 82.0,
+      "uefaName": "Sporting CP",
+      "uefaTeamId": "50149"
+    },
+    "atalanta": {
+      "rank": 16,
+      "points": 81.0,
+      "earnedPoints": 81.0,
+      "uefaName": "Atalanta",
+      "uefaTeamId": "52816"
+    },
+    "benfica": {
+      "rank": 18,
+      "points": 80.0,
+      "earnedPoints": 80.0,
+      "uefaName": "Benfica",
+      "uefaTeamId": "50147"
+    },
+    "real-betis": {
+      "rank": 19,
+      "points": 78.5,
+      "earnedPoints": 78.5,
+      "uefaName": "Real Betis",
+      "uefaTeamId": "52265"
+    },
+    "tottenham": {
+      "rank": 20,
+      "points": 77.0,
+      "earnedPoints": 77.0,
+      "uefaName": "Tottenham",
+      "uefaTeamId": "1652"
+    },
+    "fiorentina": {
+      "rank": 21,
+      "points": 76.25,
+      "earnedPoints": 76.25,
+      "uefaName": "Fiorentina",
+      "uefaTeamId": "52817"
+    },
+    "chelsea": {
+      "rank": 22,
+      "points": 74.25,
+      "earnedPoints": 74.25,
+      "uefaName": "Chelsea",
+      "uefaTeamId": "52914"
+    },
+    "sc-freiburg": {
+      "rank": 24,
+      "points": 70.75,
+      "earnedPoints": 70.75,
+      "uefaName": "Freiburg",
+      "uefaTeamId": "59880"
+    },
+    "manchester-united": {
+      "rank": 25,
+      "points": 70.5,
+      "earnedPoints": 70.5,
+      "uefaName": "Man Utd",
+      "uefaTeamId": "52682"
+    },
+    "napoli": {
+      "rank": 27,
+      "points": 65.0,
+      "earnedPoints": 65.0,
+      "uefaName": "Napoli",
+      "uefaTeamId": "50136"
+    },
+    "milan": {
+      "rank": 28,
+      "points": 65.0,
+      "earnedPoints": 65.0,
+      "uefaName": "Milan",
+      "uefaTeamId": "50058"
+    },
+    "juventus": {
+      "rank": 29,
+      "points": 63.25,
+      "earnedPoints": 63.25,
+      "uefaName": "Juventus",
+      "uefaTeamId": "50139"
+    },
+    "lille": {
+      "rank": 30,
+      "points": 62.75,
+      "earnedPoints": 62.75,
+      "uefaName": "Lille",
+      "uefaTeamId": "75797"
+    },
+    "monaco": {
+      "rank": 37,
+      "points": 56.5,
+      "earnedPoints": 56.5,
+      "uefaName": "Monaco",
+      "uefaTeamId": "50023"
+    },
+    "braga": {
+      "rank": 38,
+      "points": 56.125,
+      "earnedPoints": 56.125,
+      "uefaName": "Braga",
+      "uefaTeamId": "52336"
+    },
+    "rb-leipzig": {
+      "rank": 39,
+      "points": 55.0,
+      "earnedPoints": 55.0,
+      "uefaName": "Leipzig",
+      "uefaTeamId": "2603790"
+    },
+    "eintracht-frankfurt": {
+      "rank": 41,
+      "points": 55.0,
+      "earnedPoints": 55.0,
+      "uefaName": "Frankfurt",
+      "uefaTeamId": "50072"
+    },
+    "real-sociedad": {
+      "rank": 43,
+      "points": 54.0,
+      "earnedPoints": 54.0,
+      "uefaName": "Real Sociedad",
+      "uefaTeamId": "50123"
+    },
+    "lyon": {
+      "rank": 44,
+      "points": 51.75,
+      "earnedPoints": 51.75,
+      "uefaName": "Lyon",
+      "uefaTeamId": "5312"
+    },
+    "ss-lazio": {
+      "rank": 47,
+      "points": 50.0,
+      "earnedPoints": 50.0,
+      "uefaName": "Lazio",
+      "uefaTeamId": "52973"
+    },
+    "villarreal": {
+      "rank": 50,
+      "points": 47.0,
+      "earnedPoints": 47.0,
+      "uefaName": "Villarreal",
+      "uefaTeamId": "70691"
+    },
+    "marseille": {
+      "rank": 54,
+      "points": 43.0,
+      "earnedPoints": 43.0,
+      "uefaName": "Marseille",
+      "uefaTeamId": "52748"
+    },
+    "athletic-bilbao": {
+      "rank": 58,
+      "points": 38.75,
+      "earnedPoints": 38.75,
+      "uefaName": "Athletic Club",
+      "uefaTeamId": "50125"
+    },
+    "vfb-stuttgart": {
+      "rank": 59,
+      "points": 38.5,
+      "earnedPoints": 38.5,
+      "uefaName": "Stuttgart",
+      "uefaTeamId": "50107"
+    },
+    "bologna": {
+      "rank": 72,
+      "points": 30.75,
+      "earnedPoints": 30.75,
+      "uefaName": "Bologna",
+      "uefaTeamId": "52969"
+    },
+    "newcastle": {
+      "rank": 73,
+      "points": 29.75,
+      "earnedPoints": 29.75,
+      "uefaName": "Newcastle",
+      "uefaTeamId": "59324"
+    },
+    "crystal-palace": {
+      "rank": 74,
+      "points": 28.875,
+      "earnedPoints": 28.875,
+      "uefaName": "Crystal Palace",
+      "uefaTeamId": "52916"
+    },
+    "brighton": {
+      "rank": 76,
+      "points": 28.25,
+      "earnedPoints": 28.25,
+      "uefaName": "Brighton",
+      "uefaTeamId": "2601105"
+    },
+    "rennes": {
+      "rank": 78,
+      "points": 28.0,
+      "earnedPoints": 28.0,
+      "uefaName": "Rennes",
+      "uefaTeamId": "55031"
+    },
+    "sevilla": {
+      "rank": 83,
+      "points": 27.0,
+      "earnedPoints": 27.0,
+      "uefaName": "Sevilla",
+      "uefaTeamId": "52714"
+    },
+    "nottingham-forest": {
+      "rank": 89,
+      "points": 23.0,
+      "earnedPoints": 23.0,
+      "uefaName": "Nott'm Forest",
+      "uefaTeamId": "52681"
+    },
+    "lens": {
+      "rank": 90,
+      "points": 22.5,
+      "earnedPoints": 22.5,
+      "uefaName": "Lens",
+      "uefaTeamId": "52277"
+    },
+    "rayo-vallecano": {
+      "rank": 93,
+      "points": 22.0,
+      "earnedPoints": 22.0,
+      "uefaName": "Rayo Vallecano",
+      "uefaTeamId": "74070"
+    },
+    "bournemouth": {
+      "rank": 94,
+      "points": 21.987,
+      "earnedPoints": 10.0,
+      "uefaName": "Bournemouth",
+      "uefaTeamId": "2601124"
+    },
+    "sunderland": {
+      "rank": 95,
+      "points": 21.987,
+      "earnedPoints": 6.0,
+      "uefaName": "Sunderland",
+      "uefaTeamId": "53360"
+    },
+    "strasbourg": {
+      "rank": 97,
+      "points": 21.5,
+      "earnedPoints": 21.5,
+      "uefaName": "Strasbourg",
+      "uefaTeamId": "59857"
+    },
+    "nice": {
+      "rank": 102,
+      "points": 20.0,
+      "earnedPoints": 20.0,
+      "uefaName": "Nice",
+      "uefaTeamId": "52355"
+    },
+    "celta-vigo": {
+      "rank": 106,
+      "points": 19.25,
+      "earnedPoints": 19.25,
+      "uefaName": "Celta",
+      "uefaTeamId": "53043"
+    },
+    "como": {
+      "rank": 107,
+      "points": 19.146,
+      "earnedPoints": 15.0,
+      "uefaName": "Como",
+      "uefaTeamId": "79946"
+    },
+    "1-fc-union-berlin": {
+      "rank": 111,
+      "points": 18.0,
+      "earnedPoints": 18.0,
+      "uefaName": "Union Berlin",
+      "uefaTeamId": "77977"
+    },
+    "getafe": {
+      "rank": 112,
+      "points": 17.929,
+      "earnedPoints": 5.25,
+      "uefaName": "Getafe",
+      "uefaTeamId": "87960"
+    },
+    "osasuna": {
+      "rank": 114,
+      "points": 17.929,
+      "earnedPoints": 2.5,
+      "uefaName": "Osasuna",
+      "uefaTeamId": "53042"
+    },
+    "tsg-1899-hoffenheim": {
+      "rank": 115,
+      "points": 17.687,
+      "earnedPoints": 14.0,
+      "uefaName": "Hoffenheim",
+      "uefaTeamId": "2600431"
+    },
+    "mainz-05": {
+      "rank": 116,
+      "points": 17.687,
+      "earnedPoints": 17.5,
+      "uefaName": "Mainz",
+      "uefaTeamId": "70853"
+    },
+    "borussia-monchengladbach": {
+      "rank": 117,
+      "points": 17.687,
+      "earnedPoints": 16.0,
+      "uefaName": "Mönchengladbach",
+      "uefaTeamId": "52757"
+    },
+    "1-fc-koln": {
+      "rank": 119,
+      "points": 17.687,
+      "earnedPoints": 6.0,
+      "uefaName": "Köln",
+      "uefaTeamId": "50018"
+    },
+    "brest": {
+      "rank": 124,
+      "points": 16.75,
+      "earnedPoints": 16.75,
+      "uefaName": "Brest",
+      "uefaTeamId": "2601306"
+    },
+    "toulouse": {
+      "rank": 129,
+      "points": 15.159,
+      "earnedPoints": 10.0,
+      "uefaName": "Toulouse",
+      "uefaTeamId": "52934"
+    }
+  },
+  "unranked": [
+    "fc-augsburg",
+    "hamburger-sv",
+    "sc-paderborn",
+    "sv-elversberg",
+    "schalke-04",
+    "werder-bremen",
+    "alaves",
+    "deportivo-la-coruna",
+    "elche",
+    "espanyol",
+    "levante",
+    "malaga",
+    "racing-santander",
+    "valencia",
+    "angers",
+    "auxerre",
+    "le-havre",
+    "le-mans",
+    "lorient",
+    "paris-fc",
+    "troyes",
+    "brentford",
+    "coventry-city",
+    "everton",
+    "fulham",
+    "hull-city",
+    "ipswich-town",
+    "leeds-united",
+    "cagliari",
+    "frosinone",
+    "genoa",
+    "lecce",
+    "monza",
+    "parma",
+    "sassuolo",
+    "torino",
+    "udinese",
+    "venezia"
+  ]
+}
