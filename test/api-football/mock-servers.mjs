@@ -157,7 +157,7 @@ export function startMocks() {
       const conflict = (p.get("on_conflict") || PK[table].join(",")).split(",");
       for (const row of rows) {
         if (table === "sync_log" && !row.id) row.id = logId++;
-        if (table === "team_map" && row.club_id === undefined) row.club_id = null;
+        if (table === "team_map" && row.club_name === undefined) row.club_name = null;
         const existing = tables[table].find((r) => conflict.every((c) => String(r[c]) === String(row[c])));
         if (existing) {
           if (prefer.includes("ignore-duplicates")) continue;

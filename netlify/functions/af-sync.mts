@@ -5,7 +5,7 @@
 // Env vars (Netlify → Site configuration → Environment variables):
 //   API_FOOTBALL_KEY             API-Football key (server-side only)
 //   SUPABASE_URL                 https://<project>.supabase.co
-//   SUPABASE_SERVICE_ROLE_KEY    Supabase service-role key (server-side only)
+//   SUPABASE_SERVICE_KEY         Supabase service-role key (server-side only)
 //   API_FOOTBALL_SYNC_ENABLED    must be "true" or the function does nothing
 
 import { LOCK_SECONDS, RUN_BUDGET_MS } from "../lib/config";
@@ -22,9 +22,9 @@ export default async (_req: Request) => {
   }
   const apiKey = readEnv("API_FOOTBALL_KEY");
   const url = readEnv("SUPABASE_URL");
-  const serviceKey = readEnv("SUPABASE_SERVICE_ROLE_KEY");
+  const serviceKey = readEnv("SUPABASE_SERVICE_KEY");
   if (!apiKey || !url || !serviceKey) {
-    log("missing env var: API_FOOTBALL_KEY, SUPABASE_URL or SUPABASE_SERVICE_ROLE_KEY");
+    log("missing env var: API_FOOTBALL_KEY, SUPABASE_URL or SUPABASE_SERVICE_KEY");
     return;
   }
 

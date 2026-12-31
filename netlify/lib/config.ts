@@ -6,10 +6,11 @@
 // Nothing else needs to change. (Env vars API_FOOTBALL_SEASON / API_FOOTBALL_DAILY_BUDGET override
 // these if set, but you don't need them.)
 //
-// League IDs (API-Football v3). 39, 61 and 2 appear with these names in the official OpenAPI
-// examples; 140 appears with Real Madrid (team 541) in a third-party free-plan check.
-// 140, 135, 78, 94, 3 and 848 remain unverified from an official list until the key exists.
-// Confirm all nine in the API-Football dashboard (Ids → Leagues) before relying on them.
+// League IDs verified with a real API-Football key:
+// PL 39, La Liga 140, Bundesliga 78, Serie A 135, Ligue 1 61, Primeira Liga 94,
+// UCL 2, UEL 3, UECL 848.
+// Free plan seasons: 2022–2024 only. 2025 and 2026 are rejected with
+// "Free plans do not have access to this season". Keep SEASON = 2024 until Pro.
 
 export const SEASON = 2024;
 
@@ -28,7 +29,7 @@ export const LEAGUES: LeagueConfig[] = [
   { id: 135, name: "Serie A", kind: "domestic" },
   { id: 78, name: "Bundesliga", kind: "domestic" },
   { id: 61, name: "Ligue 1", kind: "domestic" },
-  { id: 94, name: "Primeira Liga", kind: "domestic" }, // Portugal, for Sporting CP. ID unverified until the key exists.
+  { id: 94, name: "Primeira Liga", kind: "domestic" }, // Portugal, for Sporting CP.
   { id: 2, name: "UEFA Champions League", kind: "uefa" },
   { id: 3, name: "UEFA Europa League", kind: "uefa" },
   { id: 848, name: "UEFA Europa Conference League", kind: "uefa" },

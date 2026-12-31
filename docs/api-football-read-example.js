@@ -1,6 +1,6 @@
 // Frontend read example for a later index.html change. Not wired into the live site.
 // Reads ONLY from Supabase with the public anon key already used by the site.
-// Never put API_FOOTBALL_KEY or SUPABASE_SERVICE_ROLE_KEY in browser code.
+// Never put API_FOOTBALL_KEY or SUPABASE_SERVICE_KEY in browser code.
 //
 // Reuses the site's existing sbFetch(table, params) helper if present; otherwise
 // this small helper does the same thing.
@@ -17,11 +17,12 @@ async function afFetch(table, params) {
 // Set this to the API-Football season start year that the sync is using (2024 on the free plan).
 const AF_SEASON = 2024;
 
-/** Fixtures for one club (by clubs.id), newest first. */
-async function loadClubFixtures(clubId, limit = 10) {
+/** Fixtures for one club (by clubs.name), newest first. */
+async function loadClubFixtures(clubName, limit = 10) {
+  const name = encodeURIComponent(clubName);
   const rows = await afFetch(
     "fixtures_with_clubs",
-    `season=eq.${AF_SEASON}&or=(home_club_id.eq.${clubId},away_club_id.eq.${clubId})` +
+    `season=eq.${AF_SEASON}&or=(home_club_name.eq.${name},away_club_name.eq.${name})` +
       `&select=fixture_id,league_id,round,kickoff_at,status_short,home_club_name,away_club_name,home_team_name,away_team_name,goals_home,goals_away` +
       `&order=kickoff_at.desc&limit=${limit}`,
   );
@@ -32,16 +33,16 @@ async function loadClubFixtures(clubId, limit = 10) {
 async function loadStandings(leagueId) {
   return afFetch(
     "standings_with_clubs",
-    `league_id=eq.${leagueId}&season=eq.${AF_SEASON}&select=group_name,rank,club_id,club_name,team_name,played,win,draw,lose,goals_diff,points,form` +
+    `league_id=eq.${leagueId}&season=eq.${AF_SEASON}&select=group_name,rank,club_name,team_name,played,win,draw,lose,goals_diff,points,form` +
       `&order=group_name.asc,rank.asc`,
   );
 }
 
 /** Current absences for one club. */
-async function loadClubInjuries(clubId) {
+async function loadClubInjuries(clubName) {
   return afFetch(
     "injuries_with_clubs",
-    `club_id=eq.${clubId}&season=eq.${AF_SEASON}&select=player_name,type,reason,fixture_at,fixture_id&order=fixture_at.desc`,
+    `club_name=eq.${encodeURIComponent(clubName)}&season=eq.${AF_SEASON}&select=player_name,type,reason,fixture_at,fixture_id&order=fixture_at.desc`,
   );
 }
 
@@ -52,5 +53,5 @@ async function loadFixtureDetails(fixtureId) {
 }
 
 // Example use inside a club view:
-// const fixtures = await loadClubFixtures(club.id);
+// const fixtures = await loadClubFixtures(club.name);
 // fixtures.forEach(f => console.log(f.kickoff_at, f.home_club_name ?? f.home_team_name, f.goals_home, "-", f.goals_away, f.away_club_name ?? f.away_team_name));

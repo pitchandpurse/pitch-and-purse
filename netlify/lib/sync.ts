@@ -88,7 +88,7 @@ async function rememberTeams(sb: Supabase, teams: { id: number; name: string }[]
   const uniq = new Map<number, string>();
   for (const t of teams) if (t?.id && !uniq.has(t.id)) uniq.set(t.id, t.name ?? "");
   if (!uniq.size) return;
-  // ignore-duplicates: never overwrite a manual club_id mapping.
+  // ignore-duplicates: never overwrite a manual club_name mapping.
   await sb.insertIgnore(
     "team_map",
     [...uniq].map(([api_team_id, api_team_name]) => ({ api_team_id, api_team_name })),

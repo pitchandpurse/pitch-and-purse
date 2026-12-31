@@ -2,31 +2,33 @@
 -- Migration file only. Do not run this from CI or from an agent.
 -- Run in the Supabase SQL editor only after the owner confirms database access.
 -- Safe to re-run: every statement uses IF NOT EXISTS / OR REPLACE / DROP POLICY IF EXISTS.
--- Does not alter existing tables. It only adds a foreign key pointing at public.clubs(id).
--- clubs.id type and clubs.name are assumed from the draft; the live clubs schema is not in this repo.
+-- Does not alter existing tables. team_map stores clubs.name as text and has no FK to clubs.id:
+-- a public REST read showed clubs.id as JSON numbers and clubs.name as text, but integer vs bigint
+-- could not be confirmed because /rest/v1/ OpenAPI requires the service-role key.
 --
 -- The sync_state table and its lock functions stay in this same SQL, as approved.
 
 begin;
 
 -- ─────────────────────────────────────────────────────────────────────────────
--- 1. team_map: API-Football team id → existing clubs.id
+-- 1. team_map: API-Football team id → existing clubs.name
 --    The site matches clubs by exact name, and API-Football names differ
 --    (e.g. "Tottenham" on the site vs API-Football's own spelling), so joins go
---    through this table instead of names.
+--    through this table. club_name is text with no FK: live clubs.id is numeric
+--    in REST JSON, but integer vs bigint was not available from the public API.
 -- ─────────────────────────────────────────────────────────────────────────────
 create table if not exists public.team_map (
   api_team_id    integer primary key,
   api_team_name  text not null,
-  club_id        integer references public.clubs(id) on delete set null,
+  club_name      text,
   match_method   text not null default 'unmatched'
                  check (match_method in ('unmatched', 'exact_name', 'alias', 'manual')),
   notes          text,
   first_seen_at  timestamptz not null default now(),
   updated_at     timestamptz not null default now()
 );
-create index if not exists team_map_club_id_idx on public.team_map (club_id);
-create index if not exists team_map_unmatched_idx on public.team_map (api_team_id) where club_id is null;
+create index if not exists team_map_club_name_idx on public.team_map (club_name);
+create index if not exists team_map_unmatched_idx on public.team_map (api_team_id) where club_name is null;
 
 -- ─────────────────────────────────────────────────────────────────────────────
 -- 2. fixtures: one row per match from /fixtures?date= (and refreshed by ids=)
@@ -246,29 +248,23 @@ revoke all on public.sync_log, public.sync_state from anon, authenticated;
 create or replace view public.fixtures_with_clubs
 with (security_invoker = true) as
 select f.*,
-       hc.club_id   as home_club_id,
-       c1.name      as home_club_name,
-       ac.club_id   as away_club_id,
-       c2.name      as away_club_name
+       hc.club_name as home_club_name,
+       ac.club_name as away_club_name
   from public.fixtures f
   left join public.team_map hc on hc.api_team_id = f.home_team_id
-  left join public.clubs c1    on c1.id = hc.club_id
-  left join public.team_map ac on ac.api_team_id = f.away_team_id
-  left join public.clubs c2    on c2.id = ac.club_id;
+  left join public.team_map ac on ac.api_team_id = f.away_team_id;
 
 create or replace view public.standings_with_clubs
 with (security_invoker = true) as
-select s.*, tm.club_id, c.name as club_name
+select s.*, tm.club_name
   from public.standings s
-  left join public.team_map tm on tm.api_team_id = s.team_id
-  left join public.clubs c     on c.id = tm.club_id;
+  left join public.team_map tm on tm.api_team_id = s.team_id;
 
 create or replace view public.injuries_with_clubs
 with (security_invoker = true) as
-select i.*, tm.club_id, c.name as club_name
+select i.*, tm.club_name
   from public.injuries i
-  left join public.team_map tm on tm.api_team_id = i.team_id
-  left join public.clubs c     on c.id = tm.club_id;
+  left join public.team_map tm on tm.api_team_id = i.team_id;
 
 grant select on public.fixtures_with_clubs, public.standings_with_clubs, public.injuries_with_clubs
   to anon, authenticated;
@@ -281,14 +277,14 @@ commit;
 -- Run after the first sync has filled team_map.
 -- ─────────────────────────────────────────────────────────────────────────────
 -- update public.team_map tm
---    set club_id = c.id, match_method = 'exact_name', updated_at = now()
+--    set club_name = c.name, match_method = 'exact_name', updated_at = now()
 --   from public.clubs c
---  where tm.club_id is null
+--  where tm.club_name is null
 --    and c.name = tm.api_team_name;
 --
 -- Check what is still unmatched:
--- select api_team_id, api_team_name from public.team_map where club_id is null order by api_team_name;
+-- select api_team_id, api_team_name from public.team_map where club_name is null order by api_team_name;
 --
 -- Link one manually (example only):
--- update public.team_map set club_id = 5, match_method = 'manual', notes = 'site name: Tottenham'
+-- update public.team_map set club_name = 'Tottenham', match_method = 'manual', notes = 'site name: Tottenham'
 --  where api_team_id = <API_TEAM_ID>;

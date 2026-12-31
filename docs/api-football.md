@@ -7,10 +7,10 @@ The scheduled function stays off until `API_FOOTBALL_SYNC_ENABLED` is exactly `t
 ## What it does
 
 - Netlify scheduled function `af-sync` (`netlify/functions/af-sync.mts`) runs every 5 minutes.
-- It calls API-Football with `API_FOOTBALL_KEY` and upserts into Supabase with the service-role key. Neither key is sent to the browser.
+- It calls API-Football with `API_FOOTBALL_KEY` and upserts into Supabase with `SUPABASE_SERVICE_KEY`. Neither key is sent to the browser.
 - Shared helpers live in `netlify/lib/` so Netlify does not treat them as functions.
-- Season and the league list live only in `netlify/lib/config.ts`. `SEASON` is `2024` now; change it to `2026` after the Pro upgrade.
-- Nine competitions: Premier League 39, La Liga 140, Serie A 135, Bundesliga 78, Ligue 1 61, Primeira Liga 94, Champions League 2, Europa League 3, Conference League 848.
+- Season and the league list live only in `netlify/lib/config.ts`. `SEASON` is `2024`. Change it to `2026` only after the Pro upgrade.
+- Nine competitions, IDs verified with a real key: Premier League 39, La Liga 140, Serie A 135, Bundesliga 78, Ligue 1 61, Primeira Liga 94, Champions League 2, Europa League 3, Conference League 848.
 
 ```
 API-Football ──(server-side, key in env)──> Netlify Scheduled Function af-sync
@@ -38,6 +38,10 @@ Free plan: 100 requests/day, 10/minute.
 - Calls are spaced at least 7,750 ms (`MIN_GAP_MS`), including across runs.
 - At most 3 API requests per scheduled run (`MAX_CALLS_PER_RUN`), inside Netlify's 30-second limit.
 
+## Free-plan seasons
+
+The free plan allows seasons **2022–2024** only. Requests for 2025 and 2026 are rejected with `Free plans do not have access to this season`. Keep `SEASON = 2024` until the Pro upgrade. If a plan error still occurs, the function pauses until the next UTC day and logs it in `sync_log`.
+
 ## Environment variables (Netlify)
 
 Set these in Site configuration → Environment variables. Mark the two secrets as secret. Do not put values in the repo.
@@ -46,7 +50,7 @@ Set these in Site configuration → Environment variables. Mark the two secrets 
 |---|---|---|
 | `API_FOOTBALL_KEY` | yes | API-Football key |
 | `SUPABASE_URL` | yes | Same project the site already reads |
-| `SUPABASE_SERVICE_ROLE_KEY` | yes | Service-role key. The existing write proxy uses `SUPABASE_SERVICE_KEY`; this function uses the name from the draft and the X-posts edge function. |
+| `SUPABASE_SERVICE_KEY` | yes | Same service-role env var the existing `supabase-proxy.js` write proxy uses |
 | `API_FOOTBALL_SYNC_ENABLED` | yes | Leave unset or `false` until ready. Must be `true` to run. |
 | `API_FOOTBALL_SEASON` | no | Overrides `SEASON` in config |
 | `API_FOOTBALL_DAILY_BUDGET` | no | Overrides `DAILY_REQUEST_BUDGET` |
@@ -55,20 +59,18 @@ Set these in Site configuration → Environment variables. Mark the two secrets 
 ## Setup order
 
 1. Review this PR. Do not merge until ready.
-2. After the owner confirms database access, run `supabase/migrations/20261231120000_api_football_cache.sql` in the Supabase SQL editor. Do not run it before that confirmation. It creates cache tables, `sync_state`, and the `af_try_lock` / `af_unlock` functions. It does not change existing tables, but `team_map.club_id` references `public.clubs(id)` and the club views select `public.clubs.name`. Confirm those columns on the live `clubs` table first; this repo does not contain the `clubs` schema.
-3. Set the Netlify env vars above, with `API_FOOTBALL_SYNC_ENABLED` still off.
-4. Merge/deploy only when the owner wants the scheduled function present. It still no-ops while the switch is off.
-5. Confirm league IDs in the API-Football dashboard, then set `API_FOOTBALL_SYNC_ENABLED=true`.
-6. Frontend reads stay unwired. Use `docs/api-football-read-example.js` later if needed.
+2. After the owner confirms database access, run `supabase/migrations/20261231120000_api_football_cache.sql` in the Supabase SQL editor. Do not run it before that confirmation. It creates cache tables, `sync_state`, and the `af_try_lock` / `af_unlock` functions. It does not change existing tables.
+3. `team_map` stores `club_name` text and has no foreign key to `clubs.id`. A public read of `clubs?select=id,name` returned numeric ids and a `name` column, but `/rest/v1/` OpenAPI requires the service-role key, so integer vs bigint could not be confirmed.
+4. Set the Netlify env vars above, with `API_FOOTBALL_SYNC_ENABLED` still off.
+5. Merge/deploy only when the owner wants the scheduled function present. It still no-ops while the switch is off.
+6. Set `API_FOOTBALL_SYNC_ENABLED=true` when ready to start the verified league sync.
+7. Frontend reads stay unwired. Use `docs/api-football-read-example.js` later if needed.
 
-## Unverified
+## Still unconfirmed
 
-- League IDs **135, 78, 3, 848, 94** are unverified until the key exists.
-- League ID **140** is partly confirmed (third-party free-plan check with Real Madrid); not confirmed from an official list here.
-- Free-plan season range: the pricing page only says free plans are limited in available seasons. `SEASON = 2024` comes from the brief. If 2024 is blocked, the function pauses until the next UTC day and logs the error in `sync_log`.
 - Whether `/fixtures?date=` is season-limited on the free plan, and whether it paginates.
 - Daily quota reset time. The budget counts by UTC day.
-- Live `clubs.id` type and whether the name column is `name` or `club_name`.
+- Exact SQL type of live `clubs.id` (integer vs bigint). Public REST showed JSON numbers, not UUIDs.
 
 ## Local checks
 

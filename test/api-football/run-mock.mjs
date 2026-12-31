@@ -42,7 +42,7 @@ if (process.env.FAST) cfg = cfg.replace(/MIN_GAP_MS = [^;]+;/, "MIN_GAP_MS = 50;
 fs.writeFileSync(cfgPath, cfg);
 
 process.env.SUPABASE_URL = "http://127.0.0.1:" + globalThis.__sbPort;
-process.env.SUPABASE_SERVICE_ROLE_KEY = "mock-service";
+process.env.SUPABASE_SERVICE_KEY = "mock-service";
 process.env.API_FOOTBALL_KEY = "mock-key";
 process.env.API_FOOTBALL_TEST_TODAY = "2024-12-14";
 
@@ -56,6 +56,12 @@ async function run(label) {
 
 await run("disabled");
 process.env.API_FOOTBALL_SYNC_ENABLED = "true";
+delete process.env.SUPABASE_SERVICE_KEY;
+process.env.SUPABASE_SERVICE_ROLE_KEY = "mock-service";
+await run("wrong env name");
+if (apiCalls.length !== 0) throw new Error("sync must read SUPABASE_SERVICE_KEY, not SUPABASE_SERVICE_ROLE_KEY");
+delete process.env.SUPABASE_SERVICE_ROLE_KEY;
+process.env.SUPABASE_SERVICE_KEY = "mock-service";
 
 state.force429Once = true;
 
