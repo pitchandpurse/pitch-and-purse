@@ -30,7 +30,7 @@ async function boot() {
 
   const confirmedHtml = confirmedRows.length
     ? confirmedRows.map(r => `<div class="rumour" style="display:grid;grid-template-columns:1fr auto;gap:10px;"><div><a href="/clubs/${slugify(r.club_name)}">${escapeHtml(r.club_name)}</a> · ${escapeHtml(r.player)} · ${r.direction === 'in' ? 'in' : 'out'}<div class="caption">${escapeHtml(r.detail || '')}</div><div class="caption">${sourceLink(r.source)} · ${escapeHtml(String(r.created_at || '').slice(0, 10))}</div></div>${rumourBadge(r)}</div>`).join('')
-    : '<p class="empty">No confirmed deals are stored. Confirmed moves appear here only when a rumour row is marked confirmed.</p>';
+    : '<p class="empty">No confirmed deals are stored. Confirmed moves appear here only when a deal is marked confirmed.</p>';
 
   const clubs = {};
   (compliance || []).forEach(c => { clubs[c.club_name] = c.league; });
@@ -50,7 +50,7 @@ async function boot() {
 
   const stages = {};
   openRows.forEach(r => {
-    const stage = r.stage || 'Stage not stored';
+    const stage = r.stage || 'Stage not stated';
     if (!stages[stage]) stages[stage] = [];
     stages[stage].push(r);
   });

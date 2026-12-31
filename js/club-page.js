@@ -73,16 +73,33 @@ function wageFigures(player) {
   return figures;
 }
 
+const WAGE_DISAGREE_RATIO = 1.10;
+
+function independentWageSourceKey(source, fallback) {
+  const text = `${(source && source.label) || ''} ${(source && source.key) || ''} ${fallback || ''}`.toLowerCase();
+  if (text.includes('capology') || fallback === 'cap') return 'capology';
+  if (text.includes('salary sport') || fallback === 'ss') return 'salary_sport';
+  if (text.includes('spotrac') || fallback === 'sp') return 'spotrac';
+  if (text.includes('bbc')) return 'bbc';
+  return (text.trim() || fallback || 'source');
+}
+
 function wageSourceCount(player) {
-  const keyed = vals(player && player.src).length;
-  const cited = ((player && player.sources) || []).filter(source => source && source.weeklyK != null && Number.isFinite(Number(source.weeklyK))).length;
-  return keyed + cited;
+  const keys = new Set();
+  const src = (player && player.src) || {};
+  Object.keys(src).forEach(key => {
+    if (src[key] != null && Number.isFinite(Number(src[key]))) keys.add(independentWageSourceKey(null, key));
+  });
+  ((player && player.sources) || []).forEach(source => {
+    if (source && source.weeklyK != null && Number.isFinite(Number(source.weeklyK))) keys.add(independentWageSourceKey(source));
+  });
+  return keys.size;
 }
 
 function wageInQuestion(player, figures) {
   if (!figures.length && (player.wageK == null)) return false;
   const count = wageSourceCount(player);
-  const disagree = figures.length >= 2 && Math.min(...figures) > 0 && (Math.max(...figures) / Math.min(...figures) > 1.25);
+  const disagree = figures.length >= 2 && Math.min(...figures) > 0 && (Math.max(...figures) / Math.min(...figures) > WAGE_DISAGREE_RATIO);
   return count < 3 || disagree;
 }
 
@@ -166,10 +183,10 @@ function median(xs) {
   const m = Math.floor(a.length / 2);
   return a.length % 2 ? a[m] : (a[m - 1] + a[m]) / 2;
 }
-function confidence(xs) {
+function confidence(xs, inQuestion, sourceCount) {
   if (xs.length < 2) return 'Low';
   const spread = Math.max(...xs) / Math.min(...xs);
-  if (xs.length >= 3 && spread <= 1.35) return 'High';
+  if (!inQuestion && sourceCount >= 3 && xs.length >= 3 && spread <= WAGE_DISAGREE_RATIO) return 'High';
   if (spread <= 1.8) return 'Medium';
   return 'Low';
 }
@@ -232,7 +249,7 @@ function wageRows() {
     const inQuestion = wageInQuestion(p, xs);
     const annualM = cons == null ? null : (cons * 52) / 1000;
     const cost = cons == null || p.amort === null || p.amort === undefined ? null : annualM + p.amort;
-    return { p, xs, cons, lo: xs.length ? Math.min(...xs) : null, hi: xs.length ? Math.max(...xs) : null, annualM, cost, conf: xs.length ? confidence(xs) : 'Low', sourceCount, inQuestion };
+    return { p, xs, cons, lo: xs.length ? Math.min(...xs) : null, hi: xs.length ? Math.max(...xs) : null, annualM, cost, conf: xs.length ? confidence(xs, inQuestion, sourceCount) : 'Low', sourceCount, inQuestion };
   });
   if (state.pos !== 'All') rows = rows.filter(x => x.p.pos === state.pos);
   if (state.expiringOnly) rows = rows.filter(x => x.p.end === 2027);
@@ -284,7 +301,6 @@ function renderWageTable() {
         <div>Amortisation ${p.amort == null ? 'not disclosed' : mfmt(p.amort)} · book value ${p.book == null ? 'not disclosed' : bfmt(p.book)}</div>
         <div>${sourceEntries.filter(s => p.src && p.src[s.short] != null).map(s => `${sourceChip(s)} ${kfmt(p.src[s.short])}/wk`).join(' ') || '<span class="gap">No wage source</span>'}</div>
         ${(p.sources || []).map(source => `<div>${source.href ? extLink(source.href, source.label || source.href) : escapeHtml(source.label || 'Source')}${source.weeklyK != null ? ' · ' + kfmt(source.weeklyK) + '/wk' : ''}</div>`).join('')}
-        <div>Source count: ${sourceCount}</div>
         ${raisePct == null ? '' : `<div>+${escapeHtml(raisePct)}% raise · assumption. The wage shown stays the current wage.</div>`}
         ${playerNote(p) ? `<div>${escapeHtml(playerNote(p))}</div>` : ''}
         <div style="margin-top:6px;"><strong>Pitch &amp; Purse estimate</strong> · fee ${p.fee && p.fee.amount != null ? bfmt(p.fee.amount) : '—'} · ${feeSrc.href && feeSrc.href !== '#' ? extLink(feeSrc.href, feeSrc.label + (p.fee && p.fee.amount === 0 ? ' source' : ' fee report')) : 'Fee source not stored'}</div>
@@ -303,7 +319,7 @@ function renderWageTable() {
       <td class="col-pos">${escapeHtml(p.pos || '—')}</td>
       <td class="num col-wage"><div class="money">${shownWage(cons)}${star}</div><div class="money" style="font-size:11px;color:var(--subtext2)">${escapeHtml(rangeText)}</div></td>
       <td class="num money col-range" style="color:var(--subtext2)">${escapeHtml(rangeText)}</td>
-      <td class="col-sources"><div class="src-chips">${chips}</div><div style="font-size:11px;color:var(--subtext);margin-top:4px">sourceCount ${sourceCount}</div></td>
+      <td class="col-sources"><div class="src-chips">${chips}</div></td>
       <td class="num col-amort"><div class="money">${p.amort == null ? 'not disclosed' : feeAmount != null && feeAmount < 5 ? bfmt(p.amort) : mfmt(p.amort)}</div><div style="font-size:10px;color:var(--subtext2)">${p.amort == null ? 'Fee data missing' : amortLabel}</div><div style="font-size:10px">${feeSrc.href && feeSrc.href !== '#' ? extLink(feeSrc.href, feeSrc.label) : ''}</div></td>
       <td class="num col-book"><div class="money">${p.book == null ? 'not disclosed' : bfmt(p.book)}</div><div style="font-size:10px;color:var(--subtext2)">${p.book == null ? 'Fee data missing' : bookLabel}</div></td>
       <td class="num col-cost">${cost === null ? '<span class="gap">Gap</span>' : `<span class="money">${mfmt(cost)}</span>`}</td>
@@ -341,7 +357,7 @@ function renderWageTable() {
       </tr></thead>
       <tbody>${body}</tbody>
     </table></div>
-    <p class="caption" style="margin-top:10px">${rows.length} players shown. Open a row to see each stored source's weekly estimate. Consensus is the unweighted median of the wage figures present for that player, with the source range underneath, unless a corrected wage is stored. Annual = weekly × 52. Annual club cost = consensus annual wage + Pitch &amp; Purse estimated amortisation, only when fee data is present. Missing amortisation or book value is shown as not disclosed. Confidence: High = 3+ sources within 1.35× of each other; Medium = within 1.8×; Low = wider spread or fewer than 2 sources.</p>
+    <p class="caption" style="margin-top:10px">${rows.length} players shown. Open a row to see each stored source's weekly estimate. Consensus is the unweighted median of the wage figures present for that player, with the source range underneath, unless a corrected wage is stored. Annual = weekly × 52. Annual club cost = consensus annual wage + Pitch &amp; Purse estimated amortisation, only when fee data is present. Missing amortisation or book value is shown as not disclosed. Confidence: High only when the wage is not marked with an asterisk and at least 3 independent sources agree within 10%; Medium = within 1.8×; Low = wider spread or fewer than 2 sources.</p>
     ${rows.some(row => row.inQuestion && row.cons != null) ? `<p class="caption">* Our best estimate, but we've found it in fewer than three sources, so we can't fully verify it yet.</p>` : ''}
     ${wageSourceEntries(wage).filter(s => !['ss','sp','cap'].includes(s.short)).map(s => `<p class="caption">${s.href ? extLink(s.href, s.label || s.key) : escapeHtml(s.label || s.key)}${s.note ? ' · ' + escapeHtml(s.note) : ''}</p>`).join('')}
     ${wage.notes ? `<p class="caption">${escapeHtml(wage.notes)}</p>` : ''}`;
@@ -378,7 +394,14 @@ function renderSquadStrip() {
   }
   if (a && a.revenueDisplayM != null) tiles.push({ label: 'Revenue · filed ' + (a.season || ''), value: '£' + a.revenueDisplayM + 'm', detail: a.wageRevenuePct != null ? 'Wages / revenue ' + a.wageRevenuePct + '%' : 'Wage ratio not stored' });
   if (a) {
-    tiles.push({ label: 'Amortisation · filed ' + (a.season || ''), value: a.amortisationDisplayM == null ? 'not disclosed' : '£' + a.amortisationDisplayM + 'm', detail: a.squadBookValueDisplayM == null ? 'Squad book value not disclosed' : 'Player registrations · squad book value £' + a.squadBookValueDisplayM + 'm' });
+    const arsenalAccounts = state.wage && state.wage.slug === 'arsenal' && a.amortisationDisplayM === 171.6;
+    tiles.push({
+      label: arsenalAccounts ? 'Amortisation of player registrations, 2024/25, filed accounts (Arsenal Holdings Ltd, note 4, p.32)' : 'Amortisation · filed ' + (a.season || ''),
+      value: a.amortisationDisplayM == null ? 'not disclosed' : '£' + a.amortisationDisplayM + 'm',
+      detail: arsenalAccounts ? '' : (a.squadBookValueDisplayM == null ? 'Squad book value not disclosed' : 'Player registrations · squad book value £' + a.squadBookValueDisplayM + 'm'),
+      href: arsenalAccounts ? 'https://find-and-update.company-information.service.gov.uk/company/04250459/filing-history/MzUwNzE0ODU1NmFkaXF6a2N4/document?format=pdf&download=0' : '',
+      linkLabel: arsenalAccounts ? 'Filed accounts' : ''
+    });
   }
   if (scr && scr.pct != null) {
     const orange = isOrangeLedger(scr);
@@ -402,7 +425,7 @@ function renderSquadStrip() {
   }
   if (!tiles.length) return '<p class="empty">Wage data not yet available.</p>';
   const notes = [a && a.notes, a && a.note, a && a.currencyNote, scr && scr.note].filter(Boolean);
-  return `<div class="strip">${tiles.map(t => `<div class="tile"><div class="label">${escapeHtml(t.label)}</div><div class="value">${escapeHtml(t.value)}</div><div class="detail">${escapeHtml(t.detail)}${t.href ? ' · ' + extLink(t.href, t.linkLabel || 'Source') : ''}</div></div>`).join('')}</div>${notes.map(n => `<p class="caption">${escapeHtml(n)}</p>`).join('')}`;
+  return `<div class="strip">${tiles.map(t => `<div class="tile"><div class="label">${escapeHtml(t.label)}</div><div class="value">${escapeHtml(t.value)}</div><div class="detail">${escapeHtml(t.detail)}${t.href ? (t.detail ? ' · ' : '') + extLink(t.href, t.linkLabel || 'Source') : ''}</div></div>`).join('')}</div>${notes.map(n => `<p class="caption">${escapeHtml(n)}</p>`).join('')}`;
 }
 
 function renderRumourCost() {
@@ -470,7 +493,7 @@ function rumourRow(r) {
       <div class="r-dir ${r.direction==='in'?'in':'out'}">${r.direction==='in'?'Incoming':'Outgoing'}</div>${itemTypeBadge(r)}
       <div style="font-weight:600">${escapeHtml(r.player)}</div>
       <div class="caption">${escapeHtml(r.detail || '')}</div>
-      <div class="caption">Stage: ${escapeHtml(r.stage || 'not stored')} · ${sourceLink(r.source)}${r.created_at ? ' · ' + escapeHtml(String(r.created_at).slice(0,10)) : ''}</div>
+      <div class="caption">${r.stage ? 'Stage: ' + escapeHtml(r.stage) + ' · ' : ''}${sourceLink(r.source)}${r.created_at ? ' · ' + escapeHtml(String(r.created_at).slice(0,10)) : ''}</div>
     </div>
     ${rumourBadge(r)}
   </div>`;
@@ -492,15 +515,15 @@ function windowTracker(club) {
   const ins = confirmed.filter(r => r.direction === 'in' && !loans.includes(r));
   const outs = confirmed.filter(r => r.direction !== 'in' && !loans.includes(r));
   const targets = state.rumours.filter(r => r.direction === 'in' && r.status !== 'confirmed' && r.status !== 'denied');
-  const list = (rows, empty) => rows.length ? rows.map(r => `<div class="caption">${escapeHtml(r.player)} · ${escapeHtml(r.stage || 'stage not stored')}</div>`).join('') : `<p class="empty">${empty}</p>`;
+  const list = (rows, empty) => rows.length ? rows.map(r => `<div class="caption">${escapeHtml(r.player)}${r.stage ? ' · ' + escapeHtml(r.stage) : ''}</div>`).join('') : `<p class="empty">${empty}</p>`;
   return `<p class="caption">${escapeHtml(windowCountdown(club.leagueSlug))}</p>
     <div class="strip">
       <div class="tile"><div class="label">Confirmed in</div><div class="value">${ins.length}</div>${list(ins, 'No confirmed arrivals stored.')}</div>
       <div class="tile"><div class="label">Confirmed out</div><div class="value">${outs.length}</div>${list(outs, 'No confirmed departures stored.')}</div>
       <div class="tile"><div class="label">Confirmed loans</div><div class="value">${loans.length}</div>${list(loans, 'No confirmed loans stored.')}</div>
-      <div class="tile"><div class="label">Net spend</div><div class="value">—</div><div class="detail">Fees are not stored on confirmed rumour rows, so net spend is not calculated.</div></div>
+      <div class="tile"><div class="label">Net spend</div><div class="value">—</div><div class="detail">Fees are not recorded on confirmed deals, so net spend is not calculated.</div></div>
     </div>
-    <div style="margin-top:12px"><div class="label">Rumoured targets</div>${targets.length ? targets.map(r => `<div class="caption">${escapeHtml(r.player)} · ${escapeHtml(r.stage || 'stage not stored')}</div>`).join('') : '<p class="empty">No open incoming rumours stored.</p>'}</div>`;
+    <div style="margin-top:12px"><div class="label">Rumoured targets</div>${targets.length ? targets.map(r => `<div class="caption">${escapeHtml(r.player)}${r.stage ? ' · ' + escapeHtml(r.stage) : ''}</div>`).join('') : '<p class="empty">No open incoming rumours stored.</p>'}</div>`;
 }
 
 function affordBlock() {
@@ -515,7 +538,7 @@ function affordBlock() {
     <div class="strip" style="margin-top:12px">
       <div class="tile"><div class="label">Estimated fee</div><div class="value">—</div><div class="detail">Not reported on this rumour</div></div>
       <div class="tile"><div class="label">Estimated wages</div><div class="value">—</div><div class="detail">Not reported on this rumour</div></div>
-      <div class="tile"><div class="label">Headroom</div><div class="value" style="font-size:18px">${escapeHtml(c && c.spend_range ? c.spend_range : '—')}</div><div class="detail">${c && c.spend_range ? 'From the 2025/26 compliance row' : 'Headroom not stored'}</div></div>
+      <div class="tile"><div class="label">Headroom</div><div class="value" style="font-size:18px">${escapeHtml(c && c.spend_range ? c.spend_range : '—')}</div><div class="detail">${c && c.spend_range ? 'From the 2025/26 compliance figures' : 'Headroom not stored'}</div></div>
       <div class="tile"><div class="label">SCR before</div><div class="value">${c && c.domestic_limit_used != null ? '~' + escapeHtml(c.domestic_limit_used) + '%' : '—'}</div><div class="detail">Domestic limit used, where stored</div></div>
       <div class="tile"><div class="label">SCR after</div><div class="value">—</div><div class="detail">Not calculated: fee and wages are not reported</div></div>
     </div>`;
@@ -546,7 +569,7 @@ function moneyStripHeadroom(c) {
     return `<div class="tile"><div class="label">SCR headroom 2026/27</div><div class="value">${room} pts</div><div class="detail">${escapeHtml(String(cap))} − ${escapeHtml(String(scr.pct))} · ${thirdParty}${source}</div></div>`;
   }
   const premierLeague = /premier league/i.test(c.league || '');
-  return `<div class="tile"><div class="label">2025/26 PSR headroom (last season)</div><div class="value" style="font-size:18px">${escapeHtml(c.spend_range || '—')}</div><div class="detail">${premierLeague ? 'Superseded by SCR from 2026/27' : escapeHtml(DISPLAY_SEASON) + ' compliance row'}</div></div>`;
+  return `<div class="tile"><div class="label">2025/26 PSR headroom (last season)</div><div class="value" style="font-size:18px">${escapeHtml(c.spend_range || '—')}</div><div class="detail">${premierLeague ? 'Superseded by SCR from 2026/27' : escapeHtml(DISPLAY_SEASON) + ' compliance figures'}</div></div>`;
 }
 
 function moneyStrip() {
@@ -560,25 +583,25 @@ function moneyStrip() {
     ${moneyStripHeadroom(c)}
     <div class="tile"><div class="label">Domestic limit used</div><div class="value">${c.domestic_limit_used == null ? '—' : '~' + c.domestic_limit_used + '%'}</div><div class="detail">${escapeHtml(c.compliance_framework || 'Domestic league rules')}. Premier League SCR cap is 85% from 2026/27.</div></div>
     <div class="tile"><div class="label">UEFA limit used</div><div class="value">${c.uefa_limit_used == null ? '—' : '~' + c.uefa_limit_used + '%'}</div><div class="detail">UEFA squad-cost cap: 70%</div></div>
-    <div class="tile"><div class="label">Revenue</div><div class="value">${fmtRev(c.revenue)}</div><div class="detail">compliance_data, raw EUR</div></div>
+    <div class="tile"><div class="label">Revenue</div><div class="value">${fmtRev(c.revenue)}</div><div class="detail">Revenue, ${escapeHtml(DISPLAY_SEASON)}</div></div>
     <div class="tile"><div class="label">Wage / revenue</div><div class="value">${escapeHtml(c.wage_ratio || '—')}</div><div class="detail">${statusCls ? `<span class="spend ${statusCls}">${escapeHtml(c.status_label || '')}</span>` : escapeHtml(c.status_label || '')}</div></div>
-    <div class="tile"><div class="label">Confidence</div><div class="value" style="font-size:18px">${escapeHtml(confidence)}</div><div class="detail">Shown only when the compliance row stores it</div></div>
+    <div class="tile"><div class="label">Confidence</div><div class="value" style="font-size:18px">${escapeHtml(confidence)}</div><div class="detail">${confidence === 'Not stored' ? 'Not published for this club' : 'From the club compliance record'}</div></div>
   </div>`;
 }
 
 function financeBreakdown() {
   const rows = state.analyticsRows || [];
-  if (!rows.length) return '<p class="empty">No analytics row is stored for this club. Premier League finance detail currently covers the years present in the analytics table.</p>';
+  if (!rows.length) return '<p class="empty">No finance breakdown is stored for this club. Premier League finance detail currently covers the years on record.</p>';
   const latest = rows[rows.length - 1];
   const cell = (label, v) => `<div class="tile"><div class="label">${label}</div><div class="value">${v == null ? '—' : '£' + v + 'm'}</div></div>`;
   const trend = rows.length > 1
-    ? `<div class="bars">${rows.map(r => `<div class="bar-col"><span class="money" style="font-size:11px">${r.revenue == null ? '—' : '£' + r.revenue + 'm'}</span><div class="bar" style="height:${Math.max(4, ((r.revenue || 0) / Math.max(...rows.map(x => x.revenue || 0), 1)) * 110)}px"></div><span class="money" style="font-size:11px;color:var(--subtext2)">${escapeHtml(r.financial_year || '')}</span></div>`).join('')}</div><p class="caption">Revenue trend from analytics, £ millions.</p>`
-    : '<p class="empty">Only one analytics year is stored for this club, so a multi-year trend is not available.</p>';
+    ? `<div class="bars">${rows.map(r => `<div class="bar-col"><span class="money" style="font-size:11px">${r.revenue == null ? '—' : '£' + r.revenue + 'm'}</span><div class="bar" style="height:${Math.max(4, ((r.revenue || 0) / Math.max(...rows.map(x => x.revenue || 0), 1)) * 110)}px"></div><span class="money" style="font-size:11px;color:var(--subtext2)">${escapeHtml(r.financial_year || '')}</span></div>`).join('')}</div><p class="caption">Revenue trend from the club finance figures, £ millions.</p>`
+    : '<p class="empty">Only one finance year is stored for this club, so a multi-year trend is not available.</p>';
   const wages = rows.some(r => r.wages != null)
-    ? `<div class="bars">${rows.map(r => `<div class="bar-col"><span class="money" style="font-size:11px">${r.wages == null ? '—' : '£' + r.wages + 'm'}</span><div class="bar" style="height:${Math.max(4, ((r.wages || 0) / Math.max(...rows.map(x => x.wages || 0), 1)) * 110)}px"></div><span class="money" style="font-size:11px;color:var(--subtext2)">${escapeHtml(r.financial_year || '')}</span></div>`).join('')}</div><p class="caption">Wage figures from analytics, £ millions. These are not the Liverpool filed staff-cost series.</p>`
-    : '<p class="empty">No wage figures are stored in analytics for this club.</p>';
+    ? `<div class="bars">${rows.map(r => `<div class="bar-col"><span class="money" style="font-size:11px">${r.wages == null ? '—' : '£' + r.wages + 'm'}</span><div class="bar" style="height:${Math.max(4, ((r.wages || 0) / Math.max(...rows.map(x => x.wages || 0), 1)) * 110)}px"></div><span class="money" style="font-size:11px;color:var(--subtext2)">${escapeHtml(r.financial_year || '')}</span></div>`).join('')}</div><p class="caption">Wage figures from the club finance records, £ millions. These are not the Liverpool filed staff-cost series.</p>`
+    : '<p class="empty">No wage figures are stored in the club finance records.</p>';
   return `<div class="strip">${cell('Revenue', latest.revenue)}${cell('Broadcast', latest.broadcast)}${cell('Matchday', latest.matchday)}${cell('Commercial', latest.commercial)}${cell('Wages', latest.wages)}${cell('Net transfer', latest.net_transfer)}${cell('Op. profit / loss', latest.op_profit)}${cell('Debt', latest.debt)}</div>
-    <p class="caption">Latest stored analytics year: ${escapeHtml(latest.financial_year || 'not stored')}. Figures are £ millions.</p>
+    <p class="caption">Latest stored finance year: ${escapeHtml(latest.financial_year || 'not stored')}. Figures are £ millions.</p>
     <div class="label" style="margin-top:12px">Multi-year revenue</div>${trend}
     <div class="label" style="margin-top:12px">Wage-bill trend</div>${wages}`;
 }
@@ -591,7 +614,7 @@ function fixturesBlock() {
   }
   const standingHtml = standing
     ? `<p class="caption">Cached standing: rank ${escapeHtml(standing.rank ?? '—')}, ${escapeHtml(standing.points ?? '—')} points, played ${escapeHtml(standing.played ?? '—')}. API-Football season ${escapeHtml(standing.season ?? '2024')}.</p>`
-    : '<p class="empty">No cached standing row for this club.</p>';
+    : '<p class="empty">No cached standing for this club.</p>';
   const fixtureHtml = fixtures.length
     ? fixtures.slice(0, 5).map(f => `<div class="caption">${escapeHtml(String(f.kickoff_at || '').slice(0, 10))} · ${escapeHtml(f.home_club_name || f.home_team_name || '')} ${f.goals_home ?? '–'}–${f.goals_away ?? '–'} ${escapeHtml(f.away_club_name || f.away_team_name || '')}</div>`).join('')
     : '<p class="empty">No cached fixtures for this club.</p>';
@@ -601,9 +624,9 @@ function fixturesBlock() {
 function sourcesMethod(club) {
   const wage = state.wage;
   const items = [
-    'Club identity and spending figures come from the public compliance and clubs tables where a row exists.',
-    'Rumours come from rumours_with_heat, plus confirmed rows from the rumours table.',
-    'Finance figures come from the analytics table where a row exists.'
+    'Club identity and spending figures come from the published club and compliance records where they exist.',
+    'Rumours come from the stored rumour list, including confirmed deals.',
+    'Finance figures come from the stored finance records where a row exists.'
   ];
   if (!wage) {
     items.push('Wage data not yet available for this club. No wage, contract or amortisation figures are invented.');
@@ -619,7 +642,7 @@ function sourcesMethod(club) {
     if (wage.notes) items.push(escapeHtml(wage.notes));
     items.push('Format adapted from Valuball\'s cost view. No Valuball data is used.');
     items.push('Per-player amortisation and book value, where shown, are Pitch & Purse straight-line estimates.');
-    items.push('Data origin for this page load: ' + (state.wageOrigin === 'supabase' ? 'Supabase wage tables' : 'bundled /data/clubs/' + slugify(club.name) + '.json') + '.');
+    items.push('Wage figures on this page come from the club wage file.');
   }
   return `<ul class="method">${items.map(item => `<li>${item}</li>`).join('')}</ul>`;
 }
@@ -662,7 +685,7 @@ function renderFull(club, europe) {
     ${wageBlock}
     <section class="module"><h2>Finance breakdown</h2>${financeBreakdown()}${state.wage && state.wage.wageTrend && state.wage.wageTrend.length ? '<div style="margin-top:14px">' + renderWageTrend() + '</div>' : ''}</section>
     <section class="module"><h2>Fixtures and standing</h2>${fixturesBlock()}</section>
-    <section class="module"><h2>Regulation notes</h2><p class="caption">${state.compliance ? escapeHtml(state.compliance.verdict || 'No verdict stored.') : 'No compliance row is stored for this club.'}</p><p class="caption">${europe && europe !== 'unknown' ? 'This club is in ' + escapeHtml(europe) + ' in 2026/27, so UEFA’s 70% squad-cost limit applies alongside the domestic framework. ' : europe === 'unknown' ? 'European status for this club is unknown, so UEFA applicability is not stated. ' : 'This club is not recorded in a 2026/27 UEFA league phase. '}Displayed compliance figures are from ${DISPLAY_SEASON}. <a href="/rules">SCR and UEFA explainer</a>.</p></section>
+    <section class="module"><h2>Regulation notes</h2><p class="caption">${state.compliance ? escapeHtml(state.compliance.verdict || 'No verdict stored.') : 'No compliance figures are stored for this club.'}</p><p class="caption">${europe && europe !== 'unknown' ? 'This club is in ' + escapeHtml(europe) + ' in 2026/27, so UEFA’s 70% squad-cost limit applies alongside the domestic framework. ' : europe === 'unknown' ? 'European status for this club is unknown, so UEFA applicability is not stated. ' : 'This club is not recorded in a 2026/27 UEFA league phase. '}Displayed compliance figures are from ${DISPLAY_SEASON}. <a href="/rules">SCR and UEFA explainer</a>.</p></section>
     <section class="module"><h2>Sources and method</h2>${sourcesMethod(club)}</section>`;
 }
 

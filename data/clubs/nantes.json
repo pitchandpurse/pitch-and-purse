@@ -23,6 +23,9 @@
     "ss_l2_tr": {
       "label": "Salary Sport: Ligue 2 transfers",
       "href": "https://salarysport.com/football/ligue-2/transfers/"
+    },
+    "joujouflash": {
+      "label": "Flashscore"
     }
   },
   "accounts": {
@@ -254,13 +257,13 @@
         "ss": 5.5
       },
       "fee": {
-        "amount": 857,
+        "amount": 0.83,
         "start": "2026-07-01",
         "end": "2029-06-30",
-        "source": "ss_l2_tr",
+        "source": "joujouflash",
         "contractSource": "salary_sport",
         "extensions": [],
-        "detail": "Signed from Parma Calcio 1913 (2026/27 window) for £857m per Salary Sport transfers table."
+        "detail": "About EUR 1.0m, Flashscore. Converted at the file rate 1 EUR = 0.83448 GBP."
       }
     },
     {

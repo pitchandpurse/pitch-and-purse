@@ -22,6 +22,50 @@
     "wk2627": {
       "label": "Wikipedia: 2026–27 Chelsea season",
       "href": "https://en.wikipedia.org/wiki/2026–27_Chelsea_F.C._season"
+    },
+    "palmerclub": {
+      "label": "Chelsea, Cole Palmer signs new contract until 2034",
+      "href": "https://www.chelseafc.com/en/news/article/cole-palmer-signs-new-chelsea-contract-2034"
+    },
+    "joaoreuters": {
+      "label": "Reuters, 22 Aug 2026, Pedro signs contract extension with Chelsea",
+      "href": "https://www.reuters.com/sports/soccer/pedro-signs-contract-extension-with-chelsea-2026-08-22/"
+    },
+    "pendersbbc": {
+      "label": "BBC, 24 Dec 2026, Penders pens new deal until 2033",
+      "href": "https://www.bbc.com/sport/football/articles/ckqxxwzl433do"
+    },
+    "netobbc": {
+      "label": "BBC, 11 Sep 2026, Neto signs new Chelsea deal",
+      "href": "https://www.bbc.com/sport/football/articles/c3wj50n7gl4o"
+    },
+    "palmerarrive": {
+      "label": "BBC, 1 Sep 2023, Chelsea sign Cole Palmer",
+      "href": "https://www.bbc.com/sport/football/66681498"
+    },
+    "palmerterm": {
+      "label": "The Athletic, 4 Apr 2024, Palmer deal runs until 2030",
+      "href": "https://www.nytimes.com/athletic/5387915/2024/04/04/chelsea-palmer-hazard-mata-costa-drogba/"
+    },
+    "netoarrive": {
+      "label": "BBC, 11 Aug 2024, Chelsea sign Neto until 2031",
+      "href": "https://www.bbc.co.uk/sport/football/articles/cd05ereye7do"
+    },
+    "joaoarrive": {
+      "label": "Chelsea, Joao Pedro completes transfer, contract to 2033",
+      "href": "https://www.chelseafc.com/en/news/article/joao-pedro-completes-chelsea-transfer"
+    },
+    "joaodate": {
+      "label": "Chelsea pre-season briefing, Joao Pedro signed 1 Jul 2025",
+      "href": "https://www.chelseafc.com/en/news/article/pre-season-briefing-2025-26-part-two"
+    },
+    "pendersarrive": {
+      "label": "Chelsea pre-season briefing, Penders signed 10 Jun 2025",
+      "href": "https://www.chelseafc.com/en/news/article/pre-season-briefing-2025-26-part-two"
+    },
+    "pendersdeal": {
+      "label": "BBC, 27 Aug 2024, Penders to join Chelsea until 2032",
+      "href": "https://www.bbc.com/sport/football/articles/c4gd9nz8wn1o"
     }
   },
   "accounts": {
@@ -189,39 +233,64 @@
       "name": "Cole Palmer",
       "pos": "MID",
       "age": 24,
-      "end": 2033,
+      "end": 2034,
       "src": {
         "ss": 200,
         "sp": 220
       },
       "fee": {
         "amount": 40,
-        "start": "2026-10-10",
-        "end": "2033-06-30",
-        "source": "wk2627",
-        "contractSource": "wk2627",
-        "extensions": [],
-        "detail": ""
-      }
+        "start": "2023-09-01",
+        "end": "2030-06-30",
+        "source": "palmerarrive",
+        "contractSource": "palmerterm",
+        "extensions": [
+          {
+            "date": "2026-10-10",
+            "end": "2034-06-30",
+            "source": "palmerclub"
+          }
+        ],
+        "detail": "Arrived 1 Sep 2023 on a seven-year deal. The Athletic, 4 Apr 2024, says that deal ran until 2030. Renewed on 10 Oct 2026 to 30 Jun 2034. Amortisation uses the original arrival date, then the renewal."
+      },
+      "sources": [
+        {
+          "label": "Chelsea, Cole Palmer signs new contract until 2034",
+          "href": "https://www.chelseafc.com/en/news/article/cole-palmer-signs-new-chelsea-contract-2034"
+        }
+      ]
     },
     {
       "name": "Pedro Neto",
       "pos": "MID",
       "age": 26,
-      "end": 2031,
+      "end": 2032,
       "src": {
         "ss": 150,
         "sp": 220
       },
       "fee": {
         "amount": 51.3,
-        "start": "2026-09-11",
+        "start": "2024-08-11",
         "end": "2031-06-30",
-        "source": "wk2627",
-        "contractSource": "wk2627",
-        "extensions": [],
-        "detail": ""
-      }
+        "source": "netoarrive",
+        "contractSource": "netoarrive",
+        "extensions": [
+          {
+            "date": "2026-09-11",
+            "end": "2032-06-30",
+            "source": "netobbc"
+          }
+        ],
+        "detail": "Arrived 11 Aug 2024 on a deal until 2031. Renewed on 11 Sep 2026 to 2032. Medium confidence on the extension report. Amortisation uses the original arrival date, then the renewal."
+      },
+      "note": "Contract to 2032, medium confidence.",
+      "sources": [
+        {
+          "label": "BBC, 11 Sep 2026",
+          "href": "https://www.bbc.com/sport/football/articles/c3wj50n7gl4o"
+        }
+      ]
     },
     {
       "name": "Maxence Lacroix",
@@ -265,20 +334,32 @@
       "name": "João Pedro",
       "pos": "MID",
       "age": 25,
-      "end": 2033,
+      "end": 2034,
       "src": {
         "ss": 120,
         "sp": 200
       },
       "fee": {
         "amount": 55,
-        "start": "2026-08-22",
+        "start": "2025-07-01",
         "end": "2033-06-30",
-        "source": "wk2627",
-        "contractSource": "wk2627",
-        "extensions": [],
-        "detail": ""
-      }
+        "source": "joaodate",
+        "contractSource": "joaoarrive",
+        "extensions": [
+          {
+            "date": "2026-08-22",
+            "end": "2034-06-30",
+            "source": "joaoreuters"
+          }
+        ],
+        "detail": "Chelsea lists the signing as 1 Jul 2025, on a deal through 2033. Brighton dated its announcement 2 Jul 2025. Renewed on 22 Aug 2026 to 2034. Amortisation uses the original arrival date, then the renewal."
+      },
+      "sources": [
+        {
+          "label": "Reuters, 22 Aug 2026",
+          "href": "https://www.reuters.com/sports/soccer/pedro-signs-contract-extension-with-chelsea-2026-08-22/"
+        }
+      ]
     },
     {
       "name": "Marco Palestra",
@@ -571,20 +652,32 @@
       "name": "Mike Penders",
       "pos": "GK",
       "age": 21,
-      "end": 2032,
+      "end": 2033,
       "src": {
         "ss": 27,
         "sp": 40
       },
       "fee": {
         "amount": 17,
-        "start": "2026-12-24",
+        "start": "2025-06-10",
         "end": "2032-06-30",
-        "source": "wk2627",
-        "contractSource": "wk2627",
-        "extensions": [],
-        "detail": ""
-      }
+        "source": "pendersarrive",
+        "contractSource": "pendersdeal",
+        "extensions": [
+          {
+            "date": "2026-12-24",
+            "end": "2033-06-30",
+            "source": "pendersbbc"
+          }
+        ],
+        "detail": "Deal agreed in Aug 2024; Chelsea lists the signing as 10 Jun 2025, on a contract until 2032. Renewed on 24 Dec 2026 to 2033. Amortisation starts on the arrival date, then uses the renewal."
+      },
+      "sources": [
+        {
+          "label": "BBC, 24 Dec 2026",
+          "href": "https://www.bbc.com/sport/football/articles/ckqxxwzl433do"
+        }
+      ]
     },
     {
       "name": "Josh Acheampong",
