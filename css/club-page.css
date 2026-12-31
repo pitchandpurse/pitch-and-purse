@@ -73,4 +73,10 @@ tr.player-row.open{background:var(--surface2);}
   .charts,.cols{grid-template-columns:1fr;}
   .club-hero h1{font-size:38px;}
   .wrap,.topbar{padding-left:16px;padding-right:16px;}
+  .wage-table .col-pos,
+  .wage-table .col-range,
+  .wage-table .col-sources,
+  .wage-table .col-amort,
+  .wage-table .col-book,
+  .wage-table .col-conf{display:none;}
 }

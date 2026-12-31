@@ -87,7 +87,7 @@ function wageInQuestion(player, figures) {
 }
 
 function sourceChip(source) {
-  const label = escapeHtml((source && (source.label || source.key)) || 'Source');
+  const label = escapeHtml(sourceChipLabel(source));
   if (source && source.href) return `<a class="chip" href="${escapeHtml(source.href)}" target="_blank" rel="noreferrer">${label}</a>`;
   return `<span class="chip">${label}</span>`;
 }
@@ -104,6 +104,62 @@ function fileNotesRelegation(wage) {
 function isOrangeLedger(scr) {
   const blob = `${(scr && scr.label) || ''} ${(scr && scr.href) || ''}`.toLowerCase();
   return blob.includes('orange ledger') || blob.includes('theorangeledger.com');
+}
+
+const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+
+function archiveMonthYear(source) {
+  const href = String((source && source.href) || '');
+  const fromUrl = href.match(/web\.archive\.org\/web\/(\d{4})(\d{2})\d{2}/i);
+  const fromAsOf = String((source && source.asOf) || '').match(/^(\d{4})-(\d{2})/);
+  const parts = fromUrl || fromAsOf;
+  if (!parts) return '';
+  const month = MONTHS[Number(parts[2]) - 1];
+  return month ? month + ' ' + parts[1] : '';
+}
+
+function sourceChipLabel(source) {
+  const label = (source && (source.label || source.key)) || 'Source';
+  const href = String((source && source.href) || '');
+  const capology = source && (source.key === 'capology' || source.short === 'cap' || /capology/i.test(label));
+  if (!capology || !/web\.archive\.org/i.test(href)) return label;
+  const when = archiveMonthYear(source);
+  return when ? label + ' · archived ' + when : label + ' · archived';
+}
+
+function filedGbp(raw, displayM) {
+  if (raw != null && Number.isFinite(Number(raw))) return Number(raw);
+  if (displayM != null && Number.isFinite(Number(displayM))) return Number(displayM) * 1e6;
+  return null;
+}
+
+function scrMoneyBase(wage) {
+  const accounts = wage && wage.accounts;
+  const scr = wage && wage.scr;
+  const revenue = filedGbp(accounts && accounts.revenueGbp, accounts && accounts.revenueDisplayM);
+  if (revenue != null) return { gbp: revenue, label: 'filed revenue' };
+  const squad = filedGbp(
+    (scr && scr.squadCostGbp) ?? (accounts && accounts.squadCostGbp),
+    (scr && scr.squadCostDisplayM) ?? (accounts && accounts.squadCostDisplayM)
+  );
+  const pct = scr && scr.pct;
+  if (squad != null && pct) return { gbp: squad / (Number(pct) / 100), label: 'filed squad cost' };
+  return null;
+}
+
+function headroomEstimate(roomPts, base) {
+  if (!base || roomPts == null || !Number.isFinite(Number(roomPts))) return '';
+  const millions = (Number(roomPts) / 100) * (base.gbp / 1e6);
+  return 'estimate ' + mfmt(millions) + ' · ' + base.label;
+}
+
+function reportedRaisePct(player, wage) {
+  const raw = player && (player.raisePct ?? player.raise);
+  const club = wage && (wage.raisePct ?? wage.raise);
+  const value = raw ?? club;
+  if (value == null || value === '') return null;
+  const n = Number(value);
+  return Number.isFinite(n) ? n : null;
 }
 function median(xs) {
   const a = [...xs].sort((x, y) => x - y);
@@ -211,6 +267,8 @@ function renderWageTable() {
       : '').join('') || '<span class="gap">No wage source</span>';
     const star = inQuestion && cons != null ? '*' : '';
     let detail = '';
+    const raisePct = reportedRaisePct(p, wage);
+    const rangeText = lo == null ? 'Range not available' : lo === hi ? shownWage(lo) : shownWage(lo) + ' – ' + shownWage(hi);
     if (open) {
       const feeSrc = sourceMeta(wage, p.fee && p.fee.source);
       const steps = (p.steps || []).map((s, i) => {
@@ -222,9 +280,12 @@ function renderWageTable() {
         return `<div>Also: ${extLink(src.href, src.label)}</div>`;
       }).join('');
       detail = `<div class="detail-box">
+        <div>Position ${escapeHtml(p.pos || 'not stored')} · range ${escapeHtml(rangeText)} · confidence ${escapeHtml(conf)}</div>
+        <div>Amortisation ${p.amort == null ? 'not disclosed' : mfmt(p.amort)} · book value ${p.book == null ? 'not disclosed' : bfmt(p.book)}</div>
         <div>${sourceEntries.filter(s => p.src && p.src[s.short] != null).map(s => `${sourceChip(s)} ${kfmt(p.src[s.short])}/wk`).join(' ') || '<span class="gap">No wage source</span>'}</div>
         ${(p.sources || []).map(source => `<div>${source.href ? extLink(source.href, source.label || source.href) : escapeHtml(source.label || 'Source')}${source.weeklyK != null ? ' · ' + kfmt(source.weeklyK) + '/wk' : ''}</div>`).join('')}
         <div>Source count: ${sourceCount}</div>
+        ${raisePct == null ? '' : `<div>+${escapeHtml(raisePct)}% raise · assumption. The wage shown stays the current wage.</div>`}
         ${playerNote(p) ? `<div>${escapeHtml(playerNote(p))}</div>` : ''}
         <div style="margin-top:6px;"><strong>Pitch &amp; Purse estimate</strong> · fee ${p.fee && p.fee.amount != null ? bfmt(p.fee.amount) : '—'} · ${feeSrc.href && feeSrc.href !== '#' ? extLink(feeSrc.href, feeSrc.label + (p.fee && p.fee.amount === 0 ? ' source' : ' fee report')) : 'Fee source not stored'}</div>
         ${p.fee && p.fee.amount > 0 ? steps + `<div>Book value on 30 Dec 2026 = ${bfmt(p.fee.amount)} − ${bfmt(p.fee.amount - (p.book ?? 0))} accumulated amortisation = ${bfmt(p.book ?? 0)}.</div>` : '<div>No transfer fee is stored, so amortisation and book value are not estimated.</div>'}
@@ -238,16 +299,16 @@ function renderWageTable() {
     const feeSrc = sourceMeta(wage, p.fee && p.fee.source);
     const feeAmount = p.fee && p.fee.amount != null ? p.fee.amount : null;
     return `<tr class="player-row${open ? ' open' : ''}" data-player="${escapeHtml(p.name)}">
-      <td><div style="font-weight:600">${escapeHtml(p.name || 'Player not named')}</div><div style="font-size:11px;color:var(--subtext)">${p.age != null ? 'Age ' + escapeHtml(p.age) : 'Age not stored'}${playerNote(p) ? ' · ' + escapeHtml(playerNote(p)) : ''}</div>${detail}</td>
-      <td>${escapeHtml(p.pos || '—')}</td>
-      <td class="num"><div class="money">${shownWage(cons)}${star}</div><div class="money" style="font-size:11px;color:var(--subtext2)">${cons == null ? '—' : state.period === 'Weekly' ? mfmt((cons * 52) / 1000) + '/yr' : kfmt(cons) + '/wk'}</div></td>
-      <td class="num money" style="color:var(--subtext2)">${lo == null ? '—' : lo === hi ? shownWage(lo) : shownWage(lo) + ' – ' + shownWage(hi)}</td>
-      <td><div class="src-chips">${chips}</div><div style="font-size:11px;color:var(--subtext);margin-top:4px">sourceCount ${sourceCount}</div></td>
-      <td class="num"><div class="money">${p.amort == null ? 'not disclosed' : feeAmount != null && feeAmount < 5 ? bfmt(p.amort) : mfmt(p.amort)}</div><div style="font-size:10px;color:var(--subtext2)">${p.amort == null ? 'Fee data missing' : amortLabel}</div><div style="font-size:10px">${feeSrc.href && feeSrc.href !== '#' ? extLink(feeSrc.href, feeSrc.label) : ''}</div></td>
-      <td class="num"><div class="money">${p.book == null ? 'not disclosed' : bfmt(p.book)}</div><div style="font-size:10px;color:var(--subtext2)">${p.book == null ? 'Fee data missing' : bookLabel}</div></td>
-      <td class="num">${cost === null ? '<span class="gap">Gap</span>' : `<span class="money">${mfmt(cost)}</span>`}</td>
-      <td class="money">${p.end ?? 'Gap'}${p.end === 2027 ? (p.name === 'Ronald Araujo' ? ' · loan ends' : ' · expiring') : ''}</td>
-      <td>${escapeHtml(conf)}</td>
+      <td class="col-player"><div style="font-weight:600">${escapeHtml(p.name || 'Player not named')}</div><div style="font-size:11px;color:var(--subtext)">${p.age != null ? 'Age ' + escapeHtml(p.age) : 'Age not stored'}${playerNote(p) ? ' · ' + escapeHtml(playerNote(p)) : ''}</div>${detail}</td>
+      <td class="col-pos">${escapeHtml(p.pos || '—')}</td>
+      <td class="num col-wage"><div class="money">${shownWage(cons)}${star}</div><div class="money" style="font-size:11px;color:var(--subtext2)">${escapeHtml(rangeText)}</div></td>
+      <td class="num money col-range" style="color:var(--subtext2)">${escapeHtml(rangeText)}</td>
+      <td class="col-sources"><div class="src-chips">${chips}</div><div style="font-size:11px;color:var(--subtext);margin-top:4px">sourceCount ${sourceCount}</div></td>
+      <td class="num col-amort"><div class="money">${p.amort == null ? 'not disclosed' : feeAmount != null && feeAmount < 5 ? bfmt(p.amort) : mfmt(p.amort)}</div><div style="font-size:10px;color:var(--subtext2)">${p.amort == null ? 'Fee data missing' : amortLabel}</div><div style="font-size:10px">${feeSrc.href && feeSrc.href !== '#' ? extLink(feeSrc.href, feeSrc.label) : ''}</div></td>
+      <td class="num col-book"><div class="money">${p.book == null ? 'not disclosed' : bfmt(p.book)}</div><div style="font-size:10px;color:var(--subtext2)">${p.book == null ? 'Fee data missing' : bookLabel}</div></td>
+      <td class="num col-cost">${cost === null ? '<span class="gap">Gap</span>' : `<span class="money">${mfmt(cost)}</span>`}</td>
+      <td class="money col-end">${p.end ?? 'Gap'}${p.end === 2027 ? (p.name === 'Ronald Araujo' ? ' · loan ends' : ' · expiring') : ''}</td>
+      <td class="col-conf">${escapeHtml(conf)}</td>
     </tr>`;
   }).join('');
 
@@ -266,21 +327,21 @@ function renderWageTable() {
       </label>
       <button type="button" class="ghost${state.expiringOnly?' active':''}" id="expireToggle">Contracts ending 2027 only</button>
     </div>
-    <div class="table-wrap"><table>
+    <div class="table-wrap"><table class="wage-table">
       <thead><tr>
-        <th>Player</th><th>Pos</th>
-        <th class="num">${state.period} wage · consensus</th>
-        <th class="num">${state.period} range</th>
-        <th>Sources</th>
-        <th class="num">Amort. / yr</th>
-        <th class="num">Book value</th>
-        <th class="num">Annual club cost</th>
-        <th>Contract end</th>
-        <th>Confidence</th>
+        <th class="col-player">Player</th><th class="col-pos">Pos</th>
+        <th class="num col-wage">${state.period} wage · consensus</th>
+        <th class="num col-range">${state.period} range</th>
+        <th class="col-sources">Sources</th>
+        <th class="num col-amort">Amort. / yr</th>
+        <th class="num col-book">Book value</th>
+        <th class="num col-cost">Annual club cost</th>
+        <th class="col-end">Contract end</th>
+        <th class="col-conf">Confidence</th>
       </tr></thead>
       <tbody>${body}</tbody>
     </table></div>
-    <p class="caption" style="margin-top:10px">${rows.length} players shown. Open a row to see each stored source's weekly estimate. Consensus is the median of the wage figures present for that player, unless a corrected wage is stored. Annual = weekly × 52. Annual club cost = consensus annual wage + Pitch &amp; Purse estimated amortisation, only when fee data is present. Missing amortisation or book value is shown as not disclosed. Confidence: High = 3+ sources within 1.35× of each other; Medium = within 1.8×; Low = wider spread or fewer than 2 sources.</p>
+    <p class="caption" style="margin-top:10px">${rows.length} players shown. Open a row to see each stored source's weekly estimate. Consensus is the unweighted median of the wage figures present for that player, with the source range underneath, unless a corrected wage is stored. Annual = weekly × 52. Annual club cost = consensus annual wage + Pitch &amp; Purse estimated amortisation, only when fee data is present. Missing amortisation or book value is shown as not disclosed. Confidence: High = 3+ sources within 1.35× of each other; Medium = within 1.8×; Low = wider spread or fewer than 2 sources.</p>
     ${rows.some(row => row.inQuestion && row.cons != null) ? `<p class="caption">* Our best estimate, but we've found it in fewer than three sources, so we can't fully verify it yet.</p>` : ''}
     ${wageSourceEntries(wage).filter(s => !['ss','sp','cap'].includes(s.short)).map(s => `<p class="caption">${s.href ? extLink(s.href, s.label || s.key) : escapeHtml(s.label || s.key)}${s.note ? ' · ' + escapeHtml(s.note) : ''}</p>`).join('')}
     ${wage.notes ? `<p class="caption">${escapeHtml(wage.notes)}</p>` : ''}`;
@@ -325,13 +386,16 @@ function renderSquadStrip() {
       ? 'Third-party estimate' + (scr.href ? '' : '')
       : (scr.label || 'Estimate, not official');
     tiles.push({ label: (orange ? 'SCR · third-party estimate · ' : 'SCR · ') + (scr.season || ''), value: scr.pct + '%', detail: orange ? 'Third-party estimate, not a filed figure' : detail, href: scr.href || '', linkLabel: scr.label || 'Source' });
+    const moneyBase = scrMoneyBase(state.wage);
     if (scr.domesticCap != null) {
       const room = Math.round((scr.domesticCap - scr.pct) * 10) / 10;
-      tiles.push({ label: 'Room to ' + scr.domesticCap + '% cap', value: room + ' pts', detail: scr.domesticCap + ' − ' + scr.pct + ', in ratio points, not £' });
+      const money = headroomEstimate(room, moneyBase);
+      tiles.push({ label: 'Room to ' + scr.domesticCap + '% cap', value: room + ' pts', detail: scr.domesticCap + ' − ' + scr.pct + ', in ratio points' + (money ? ' · ' + money : '') });
     }
     if (scr.uefaCap != null) {
       const room = Math.round((scr.uefaCap - scr.pct) * 10) / 10;
-      tiles.push({ label: 'Room to UEFA ' + scr.uefaCap + '% cap', value: room + ' pts', detail: scr.uefaCap + ' − ' + scr.pct + ', in ratio points, not £' });
+      const money = headroomEstimate(room, moneyBase);
+      tiles.push({ label: 'Room to UEFA ' + scr.uefaCap + '% cap', value: room + ' pts', detail: scr.uefaCap + ' − ' + scr.pct + ', in ratio points' + (money ? ' · ' + money : '') });
     }
   } else if (scr && scr.label) {
     tiles.push({ label: 'SCR', value: 'not disclosed', detail: scr.label, href: scr.href || '', linkLabel: 'Source' });
