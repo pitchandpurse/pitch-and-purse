@@ -11,6 +11,8 @@
   },
   "include": [
     "netlify/functions/af-sync.mts",
+    "netlify/functions/fd-sync.mts",
+    "netlify/functions/season-fixtures.mts",
     "netlify/lib/**/*.ts"
   ]
 }
