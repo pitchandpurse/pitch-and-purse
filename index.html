@@ -23,7 +23,6 @@ header{position:relative;z-index:10;padding:36px 48px 28px;border-bottom:1px sol
 .logo span{color:var(--green);}
 .hright{text-align:right;}
 .hright .season{font-size:11px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--subtext);display:block;margin-bottom:4px;}
-.hright .updated{font-family:'DM Mono',monospace;font-size:13px;color:var(--amber);}
 
 /* BANNERS */
 .banner{position:relative;z-index:10;background:rgba(255,171,0,.05);border-bottom:1px solid rgba(255,171,0,.15);padding:10px 48px;font-size:12px;color:var(--amber);display:flex;align-items:center;gap:8px;}
@@ -301,7 +300,6 @@ footer{position:relative;z-index:10;border-top:1px solid var(--border);padding:2
   </div>
   <div class="hright">
     <span class="season">2025/26 Season</span>
-    <span class="updated">Last update unavailable</span>
   </div>
 </header>
 <nav class="site-nav" id="siteNav" aria-label="Site"></nav>
@@ -395,7 +393,7 @@ footer{position:relative;z-index:10;border-top:1px solid var(--border);padding:2
 </section>
 
 <footer>
-  <div class="footer-note">Financial data from Companies House filings, Deloitte Football Finance reports, and verified transfer records. Rumours sourced from Sky Sports, ESPN, The Athletic, TEAMtalk, and Fabrizio Romano — all attributed. See the date at the top of the page for the latest data update.</div>
+  <div class="footer-note">Financial data from Companies House filings, Deloitte Football Finance reports, and verified transfer records. Rumours sourced from Sky Sports, ESPN, The Athletic, TEAMtalk, and Fabrizio Romano — all attributed.</div>
   <div class="footer-brand">Pitch <span>&</span> Purse</div>
 </footer>
 
@@ -634,30 +632,6 @@ async function loadAllData() {
       }
     }));
 
-    // Update the header from the newest valid timestamp in the loaded data
-    const timestamps = [];
-    function collectTimestamps(rows) {
-      if (!Array.isArray(rows)) return;
-      rows.forEach(row => {
-        const value = row.updated_at || row.created_at;
-        if (!value) return;
-        const ms = new Date(value).getTime();
-        if (Number.isFinite(ms)) timestamps.push(ms);
-      });
-    }
-    [psrRows, rumourRows, analyticsRows, clubRows, xPostRows].forEach(collectTimestamps);
-
-    const updatedEl = document.querySelector('.hright .updated');
-    if (updatedEl) {
-      if (timestamps.length) {
-        const newest = new Date(timestamps.reduce((a, b) => Math.max(a, b)));
-        updatedEl.textContent =
-          `Updated ${newest.toLocaleDateString('en-GB', {day:'numeric',month:'long',year:'numeric'})}`;
-      } else {
-        updatedEl.textContent = 'Last update unavailable';
-      }
-    }
-
     // ── Render everything ──────────────────────────────────────
     applyFilters();
     renderLeagueTable();
@@ -665,8 +639,6 @@ async function loadAllData() {
 
   } catch (err) {
     console.error(err);
-    const updatedEl = document.querySelector('.hright .updated');
-    if (updatedEl) updatedEl.textContent = 'Last update unavailable';
     showError(err.message);
   }
 }
