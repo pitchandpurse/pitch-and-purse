@@ -38,6 +38,34 @@
     "netobbc": {
       "label": "BBC, 11 Sep 2026, Neto signs new Chelsea deal",
       "href": "https://www.bbc.com/sport/football/articles/c3wj50n7gl4o"
+    },
+    "palmerarrive": {
+      "label": "BBC, 1 Sep 2023, Chelsea sign Cole Palmer",
+      "href": "https://www.bbc.com/sport/football/66681498"
+    },
+    "palmerterm": {
+      "label": "The Athletic, 4 Apr 2024, Palmer deal runs until 2030",
+      "href": "https://www.nytimes.com/athletic/5387915/2024/04/04/chelsea-palmer-hazard-mata-costa-drogba/"
+    },
+    "netoarrive": {
+      "label": "BBC, 11 Aug 2024, Chelsea sign Neto until 2031",
+      "href": "https://www.bbc.co.uk/sport/football/articles/cd05ereye7do"
+    },
+    "joaoarrive": {
+      "label": "Chelsea, Joao Pedro completes transfer, contract to 2033",
+      "href": "https://www.chelseafc.com/en/news/article/joao-pedro-completes-chelsea-transfer"
+    },
+    "joaodate": {
+      "label": "Chelsea pre-season briefing, Joao Pedro signed 1 Jul 2025",
+      "href": "https://www.chelseafc.com/en/news/article/pre-season-briefing-2025-26-part-two"
+    },
+    "pendersarrive": {
+      "label": "Chelsea pre-season briefing, Penders signed 10 Jun 2025",
+      "href": "https://www.chelseafc.com/en/news/article/pre-season-briefing-2025-26-part-two"
+    },
+    "pendersdeal": {
+      "label": "BBC, 27 Aug 2024, Penders to join Chelsea until 2032",
+      "href": "https://www.bbc.com/sport/football/articles/c4gd9nz8wn1o"
     }
   },
   "accounts": {
@@ -212,12 +240,18 @@
       },
       "fee": {
         "amount": 40,
-        "start": null,
-        "end": "2034-06-30",
-        "source": "wk2627",
-        "contractSource": "palmerclub",
-        "extensions": [],
-        "detail": "Contract to 2034. Original arrival date is not stored as a full date, so amortisation is not estimated. Chelsea says he joined in August 2023."
+        "start": "2023-09-01",
+        "end": "2030-06-30",
+        "source": "palmerarrive",
+        "contractSource": "palmerterm",
+        "extensions": [
+          {
+            "date": "2026-10-10",
+            "end": "2034-06-30",
+            "source": "palmerclub"
+          }
+        ],
+        "detail": "Arrived 1 Sep 2023 on a seven-year deal. The Athletic, 4 Apr 2024, says that deal ran until 2030. Renewed on 10 Oct 2026 to 30 Jun 2034. Amortisation uses the original arrival date, then the renewal."
       },
       "sources": [
         {
@@ -237,12 +271,18 @@
       },
       "fee": {
         "amount": 51.3,
-        "start": null,
-        "end": "2032-06-30",
-        "source": "wk2627",
-        "contractSource": "netobbc",
-        "extensions": [],
-        "detail": "Contract to 2032. Medium confidence: BBC reports the extension, and the original arrival date is not stored, so amortisation is not estimated."
+        "start": "2024-08-11",
+        "end": "2031-06-30",
+        "source": "netoarrive",
+        "contractSource": "netoarrive",
+        "extensions": [
+          {
+            "date": "2026-09-11",
+            "end": "2032-06-30",
+            "source": "netobbc"
+          }
+        ],
+        "detail": "Arrived 11 Aug 2024 on a deal until 2031. Renewed on 11 Sep 2026 to 2032. Medium confidence on the extension report. Amortisation uses the original arrival date, then the renewal."
       },
       "note": "Contract to 2032, medium confidence.",
       "sources": [
@@ -301,12 +341,18 @@
       },
       "fee": {
         "amount": 55,
-        "start": null,
-        "end": "2034-06-30",
-        "source": "wk2627",
-        "contractSource": "joaoreuters",
-        "extensions": [],
-        "detail": "Contract to 2034. Original arrival date is not in the club file, so amortisation is not estimated."
+        "start": "2025-07-01",
+        "end": "2033-06-30",
+        "source": "joaodate",
+        "contractSource": "joaoarrive",
+        "extensions": [
+          {
+            "date": "2026-08-22",
+            "end": "2034-06-30",
+            "source": "joaoreuters"
+          }
+        ],
+        "detail": "Chelsea lists the signing as 1 Jul 2025, on a deal through 2033. Brighton dated its announcement 2 Jul 2025. Renewed on 22 Aug 2026 to 2034. Amortisation uses the original arrival date, then the renewal."
       },
       "sources": [
         {
@@ -613,12 +659,18 @@
       },
       "fee": {
         "amount": 17,
-        "start": null,
-        "end": "2033-06-30",
-        "source": "wk2627",
-        "contractSource": "pendersbbc",
-        "extensions": [],
-        "detail": "Contract to 2033. BBC says he arrived in the summer of 2025; a full arrival date is not stored, so amortisation is not estimated."
+        "start": "2025-06-10",
+        "end": "2032-06-30",
+        "source": "pendersarrive",
+        "contractSource": "pendersdeal",
+        "extensions": [
+          {
+            "date": "2026-12-24",
+            "end": "2033-06-30",
+            "source": "pendersbbc"
+          }
+        ],
+        "detail": "Deal agreed in Aug 2024; Chelsea lists the signing as 10 Jun 2025, on a contract until 2032. Renewed on 24 Dec 2026 to 2033. Amortisation starts on the arrival date, then uses the renewal."
       },
       "sources": [
         {
