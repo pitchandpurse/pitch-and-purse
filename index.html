@@ -298,7 +298,7 @@ footer{position:relative;z-index:10;border-top:1px solid var(--border);padding:2
 <body>
 
 <header class="site-header"></header>
-<p class="caption" style="padding:8px 24px 0">European Football Finance &amp; Rumours · <span class="season">2025/26 Season</span></p>
+<p class="caption" style="padding:8px 24px 0">European Football Finance &amp; Rumours · <span class="season">2026/27 Season</span></p>
 
 <div class="banner">
   <span>⚠</span> All financial figures are estimates derived from public accounts and filings. PSR headroom involves undisclosed permitted deductions — treat all ranges as approximations, not official data.
@@ -419,9 +419,10 @@ mountBreadcrumbs([{label:'Home'}]);
 // ── SEASON CONFIG ─────────────────────────────────────────────
 // Change this only after compliance_data contains the new season's rows.
 const DISPLAY_SEASON = '2025/26';
+const SITE_SEASON = '2026/27';
 
 const seasonEl = document.querySelector('.season');
-if (seasonEl) seasonEl.textContent = `${DISPLAY_SEASON} Season`;
+if (seasonEl) seasonEl.textContent = `${SITE_SEASON} Season`;
 
 // Update the displayed-data sentence in the rules notice (added by fix 04).
 const ruleDataSeason = document.getElementById('ruleDataSeason');
@@ -475,13 +476,19 @@ function badgeUrl(clubName, league) {
   return `${BADGE_BASE}/${league}/${slug}.png`;
 }
 
+let homepageDirectory = null;
+
 function clubPageSlug(clubName) {
-  return String(clubName || '')
+  const raw = String(clubName || '')
     .normalize('NFD')
     .replace(/[\u0300-\u036f]/g, '')
     .toLowerCase()
     .replace(/[^a-z0-9]+/g, '-')
     .replace(/^-|-$/g, '');
+  if (!homepageDirectory) return raw;
+  const mapped = (homepageDirectory.aliases && homepageDirectory.aliases[raw]) || raw;
+  const listed = inScopeClubs(homepageDirectory).find(c => c.slug === mapped || slugify(c.name) === raw);
+  return (listed && listed.slug) || mapped;
 }
 
 // Legacy lookup kept for any stray references — dynamic function used at render time
@@ -555,7 +562,8 @@ async function loadRumours() {
   ]);
   const seen = new Set(active.map(r => r.id));
   const extra = (Array.isArray(confirmed) ? confirmed : []).filter(r => !seen.has(r.id));
-  return [...active, ...extra].sort((a, b) =>
+  const directory = await loadDirectory();
+  return filterCurrentRumours([...active, ...extra], directory).sort((a, b) =>
     (Date.parse(b.created_at) || 0) - (Date.parse(a.created_at) || 0)
   );
 }
@@ -564,6 +572,7 @@ async function loadAllData() {
   showLoading();
   try {
     await loadCrestConfig();
+    homepageDirectory = await loadDirectory();
     // Parallel fetch — all four tables at once, plus X posts (soft-fails if table missing)
     const [psrRows, rumourRows, analyticsRows, clubRows, xRows] = await Promise.all([
       sbFetch('compliance_data',  `season=eq.${encodeURIComponent(DISPLAY_SEASON)}&select=*`),
@@ -605,24 +614,36 @@ async function loadAllData() {
       });
     });
 
-    clubs = psrRows.map(p => ({
-      name:        p.club_name,
-      league:      p.league,
-      status:      p.status,
-      statusLabel: p.status_label,
-      spendRange:  p.spend_range,
-      domesticLimitUsed: p.domestic_limit_used,
-      domesticStatus:    p.domestic_status,
-      uefaLimitUsed:     p.uefa_limit_used,
-      uefaStatus:        p.uefa_status,
-      framework:         p.compliance_framework,
-      revenue:     p.revenue,
-      wageRatio:   p.wage_ratio,
-      mustSell:    p.must_sell,
-      verdict:     p.verdict,
-      rumours:     rumoursByClub[p.club_name] || [],
-      xPosts:      xPostsByClub[p.club_name] || []
-    }));
+    const homepageClubs = inScopeClubs(homepageDirectory).filter(c => c.onHomepage !== false);
+    const complianceBySlug = {};
+    (psrRows || []).forEach(p => {
+      const slug = clubSlugFromName(p.club_name, homepageDirectory);
+      complianceBySlug[slug] = p;
+    });
+    clubs = homepageClubs.map(listed => {
+      const p = complianceBySlug[listed.slug] || {};
+      const rumours = rumoursByClub[listed.name] || rumoursByClub[p.club_name] || [];
+      return {
+        name:        listed.name,
+        slug:        listed.slug,
+        league:      listed.leagueSlug || listed.league || p.league,
+        placeholder: !p.club_name,
+        status:      p.status,
+        statusLabel: p.status_label,
+        spendRange:  p.spend_range,
+        domesticLimitUsed: p.domestic_limit_used,
+        domesticStatus:    p.domestic_status,
+        uefaLimitUsed:     p.uefa_limit_used,
+        uefaStatus:        p.uefa_status,
+        framework:         p.compliance_framework,
+        revenue:     p.revenue,
+        wageRatio:   p.wage_ratio,
+        mustSell:    p.must_sell,
+        verdict:     p.verdict,
+        rumours:     rumours,
+        xPosts:      xPostsByClub[listed.name] || xPostsByClub[p.club_name] || []
+      };
+    });
 
     // ── Build finData array ────────────────────────────────────
     finData = analyticsRows.map(a => ({
@@ -759,15 +780,6 @@ const _clubs_unused = [
     ]
   },
   {
-    name:"West Ham", status:"amber", statusLabel:"Limited Headroom", spendRange:"£25m–£45m",
-    psrUsed:55, revenue:"£298m", wageRatio:"74%", mustSell:false,
-    verdict:"Signed Castellanos and Pablo Felipe in January while selling Luis Guilherme to Sporting. Effectively debt-free after loan repayment. European exit reduces income — summer spending must be targeted.",
-    rumours:[
-      {player:"Axel Disasi",direction:"in",detail:"Arrived on loan from Chelsea in January after being frozen out at Stamford Bridge. West Ham keen to explore a permanent deal if he continues to impress.",source:"ESPN / Sky Sports",heat:2,sources:2,recency:"confirmed Jan 2026"},
-      {player:"Darwin Nunez",direction:"in",detail:"TEAMtalk report Nunez is unhappy at Al-Hilal and preparing to return to England. West Ham among clubs mentioned though Liverpool hold a buy-back option.",source:"TEAMtalk",heat:1,sources:1,recency:"last week"}
-    ]
-  },
-  {
     name:"Crystal Palace", status:"green", statusLabel:"Free to Spend", spendRange:"£40m–£70m",
     psrUsed:30, revenue:"£220m", wageRatio:"68%", mustSell:false,
     verdict:"Eze sold to Arsenal for £60m. Guehi sold to Man City in January for £20m. Palace successfully monetised both assets. Rebuilding the defence is now the clear priority heading into the summer window.",
@@ -792,14 +804,6 @@ const _clubs_unused = [
     rumours:[
       {player:"Ricardo Pepi",direction:"in",detail:"Fulham remain interested in the PSV striker with the Dutch club willing to cooperate on a summer deal. Addresses the pace and directness Silva's system needs.",source:"TransferFeed",heat:2,sources:1,recency:"last week"},
       {player:"Tyrique George",direction:"in",detail:"George nearly joined Fulham on deadline day in summer 2025 before Chelsea pulled the plug. Renewed interest expected in summer 2026 when the player seeks a permanent move.",source:"Sky Sports / ESPN",heat:2,sources:2,recency:"last month"}
-    ]
-  },
-  {
-    name:"Wolves", status:"amber", statusLabel:"Limited Headroom", spendRange:"£15m–£30m",
-    psrUsed:65, revenue:"£195m", wageRatio:"77%", mustSell:false,
-    verdict:"Over £100m in player sales has offset significant losses. Larsen sold to Crystal Palace in January. Squad depth is thin — another window of careful, targeted trading is required before real ambition is possible.",
-    rumours:[
-      {player:"Hugo Bueno",direction:"out",detail:"Newcastle have been approached about the left back by his agent. A sale would free up wages. Wolves have positional cover making a departure viable.",source:"Football Insider",heat:2,sources:1,recency:"last week"}
     ]
   },
   {
@@ -828,22 +832,6 @@ const _clubs_unused = [
       {player:"Tyrique George",direction:"in",detail:"Arrived on loan from Chelsea in January. Ipswich keen to extend or make permanent if they retain Premier League status. George has impressed since arriving.",source:"NBC Sports",heat:2,sources:1,recency:"confirmed Jan 2026"}
     ]
   },
-  {
-    name:"Leicester City", status:"red", statusLabel:"Must Sell First", spendRange:"£0 (must sell)",
-    psrUsed:94, revenue:"£160m", wageRatio:"85%", mustSell:true,
-    verdict:"Avoided a breach only on a technicality post-promotion. EFL history (£83m cap) left almost no headroom. Must reduce the wage bill substantially before any summer incomings can be considered.",
-    rumours:[
-      {player:"Squad restructure",direction:"out",detail:"Leicester undertaking a broad squad rebuild. Several players signed during the Championship promotion campaign are surplus to requirements and must be moved on.",source:"Sky Sports",heat:2,sources:2,recency:"this week"}
-    ]
-  },
-  {
-    name:"Southampton", status:"red", statusLabel:"Must Sell First", spendRange:"£0 (must sell)",
-    psrUsed:88, revenue:"£130m", wageRatio:"86%", mustSell:true,
-    verdict:"Relegated and facing severe PSR constraints. Revenue collapse following relegation makes the squad unaffordable at current wage levels. Wholesale restructuring is a regulatory necessity, not a choice.",
-    rumours:[
-      {player:"Full squad rebuild",direction:"out",detail:"Southampton facing a near-complete squad overhaul following relegation. Premier League wages are incompatible with Championship PSR thresholds — most senior players must leave.",source:"Sky Sports",heat:3,sources:3,recency:"this week"}
-    ]
-  }
 ]; // end _clubs_unused (legacy stub — not used at runtime)
 
 // ── HELPERS ──
@@ -897,7 +885,7 @@ function buildRumoursPanel(club) {
   const hasRumours = club.rumours && club.rumours.length;
   const hasXPosts = club.xPosts && club.xPosts.length;
 
-  if (!hasRumours && !hasXPosts) return `<div class="no-rumours">No active rumours at this time.</div>`;
+  if (!hasRumours && !hasXPosts) return `<div class="no-rumours">No current rumors yet</div>`;
 
   let html = '';
 
@@ -1029,18 +1017,48 @@ function renderCard(club, delay) {
   const id = club.name.replace(/\s+/g,'_');
   const leagueLabel = (club.league || '').replace(/-/g,' ').replace(/\b\w/g, l => l.toUpperCase());
   const financeClass = c === 'green' ? 'green' : 'amber';
+  if (club.placeholder) {
+    return `
+  <div class="club-card amber" data-status="" data-name="${club.name.toLowerCase()}" style="animation-delay:${delay}ms">
+    <div class="card-badge-wrap">
+      ${crestHtml(club.name, 52, club.slug || clubPageSlug(club.name))}
+      <div style="position:relative;z-index:2;text-align:right">
+        <div class="card-badge-name">${club.name}</div>
+        <div class="card-badge-sub">${leagueLabel} · ${SITE_SEASON}</div>
+      </div>
+    </div>
+    <a class="club-page-link" href="/clubs/${club.slug || clubPageSlug(club.name)}">Club page →</a>
+    <div class="tab-bar">
+      <button class="tab-btn active" onclick="switchTab('${id}','fin',this)">Financials</button>
+      <button class="tab-btn" onclick="switchTab('${id}','rum',this)">Rumours${rc ? `<span class="tab-count">${rc}</span>` : ''}
+      </button>
+    </div>
+    <div class="tab-panel active" id="${id}_fin">
+      <div class="card-header">
+        <div>
+          <div class="club-name">${club.name}</div>
+          <div class="club-sub">Team page coming</div>
+        </div>
+      </div>
+      <div class="verdict">No ${DISPLAY_SEASON} compliance figures are stored for this club. Open the club page for the placeholder and notify form.</div>
+    </div>
+    <div class="tab-panel" id="${id}_rum">
+      ${buildRumoursPanel(club)}
+    </div>
+  </div>`;
+  }
 
   return `
   <div class="club-card ${financeClass}" data-status="${c}" data-name="${club.name.toLowerCase()}" style="animation-delay:${delay}ms">
 
     <div class="card-badge-wrap">
-      ${crestHtml(club.name, 52, clubPageSlug(club.name))}
+      ${crestHtml(club.name, 52, club.slug || clubPageSlug(club.name))}
       <div style="position:relative;z-index:2;text-align:right">
         <div class="card-badge-name">${club.name}</div>
-        <div class="card-badge-sub">${leagueLabel} · ${DISPLAY_SEASON}</div>
+        <div class="card-badge-sub">${leagueLabel} · ${SITE_SEASON}</div>
       </div>
     </div>
-    <a class="club-page-link" href="/clubs/${clubPageSlug(club.name)}">Club page →</a>
+    <a class="club-page-link" href="/clubs/${club.slug || clubPageSlug(club.name)}">Club page →</a>
 
     <div class="tab-bar">
       <button class="tab-btn active" onclick="switchTab('${id}','fin',this)">Financials</button>
@@ -1053,7 +1071,7 @@ function renderCard(club, delay) {
       <div class="card-header">
         <div>
           <div class="club-name">${club.name}</div>
-          <div class="club-sub">Financial Compliance · ${DISPLAY_SEASON}</div>
+          <div class="club-sub">Financial compliance figures · ${DISPLAY_SEASON}</div>
         </div>
         <div class="status-badge ${c}"><div class="sdot"></div>${club.statusLabel}</div>
       </div>
@@ -1113,8 +1131,8 @@ async function renderHomeModules(rumourRows) {
     const rel = reliabilityOf(r);
     return `<div class="home-row ${kind} rel-${rel}"><span class="item-type ${kind}">${kind === 'news' ? 'News' : 'Rumor'}</span><span style="flex:1 1 220px;font-weight:600">${escapeHtml(r.detail || r.player)}</span>${kind === 'rumor' ? `<span class="rel-badge rel-${rel}">${reliabilityLabel(rel)}</span>` : ''}${r.status === 'denied' ? '<span class="denied-flag">Denied</span>' : ''}</div>`;
   };
-  document.getElementById('latestNews').innerHTML = news.length ? news.map(rowHtml).join('') : '<p class="empty">No news items stored yet.</p>';
-  document.getElementById('latestRumors').innerHTML = rumors.length ? rumors.map(rowHtml).join('') : '<p class="empty">No rumors stored yet.</p>';
+  document.getElementById('latestNews').innerHTML = news.length ? news.map(rowHtml).join('') : '<p class="empty">No current news yet</p>';
+  document.getElementById('latestRumors').innerHTML = rumors.length ? rumors.map(rowHtml).join('') : '<p class="empty">No current rumors yet</p>';
   const fixtures = await sbFetchSoft('fixtures_with_clubs', 'select=fixture_id,league_id,kickoff_at,home_club_name,away_club_name,home_team_name,away_team_name&order=kickoff_at.asc');
   const host = document.getElementById('weekMatchList');
   if (!fixtures || !fixtures.length) {

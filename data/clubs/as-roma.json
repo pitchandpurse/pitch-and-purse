@@ -134,13 +134,13 @@
       "name": "Mario Hermoso",
       "pos": "DEF",
       "age": 31,
-      "end": 2027,
+      "end": 2028,
+      "endLabel": "2028 · one-year option",
       "src": {
         "ss": 107
       },
       "fee": null,
-      "dob": "1995-06-18",
-      "endUnverified": true
+      "dob": "1995-06-18"
     },
     {
       "name": "Bryan Cristante",

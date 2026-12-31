@@ -11,7 +11,8 @@ async function loadAllRumours() {
     seen.add(id);
     return true;
   });
-  return { failed: false, rows };
+  const directory = await loadDirectory();
+  return { failed: false, rows: filterCurrentRumours(rows, directory) };
 }
 
 function rumourFilters() {
@@ -40,8 +41,8 @@ function renderNewsRumors(rows, directory) {
   const rumors = filtered.filter(r => itemKind(r) === 'rumor');
   const host = document.getElementById('newsRumors');
   host.innerHTML = `
-    ${f.kind !== 'Rumors' ? `<section class="news-block"><h2>News</h2><p class="caption">Completed deals, official renewals and signings, injuries · ${news.length}</p><div class="card-grid">${news.map(r => itemCard(r, directory)).join('') || '<p class="empty">No news items match these filters.</p>'}</div></section>` : ''}
-    ${f.kind !== 'News' ? `<section class="rumors-block"><h2>Rumors</h2><p class="caption">Anything not yet completed, including agreed deals, medicals and unannounced renewals · ${rumors.length}. Medium and unscored rumors are shown by default.</p><div class="card-grid">${rumors.map(r => itemCard(r, directory)).join('') || '<p class="empty">No rumors match these filters.</p>'}</div></section>` : ''}
+    ${f.kind !== 'Rumors' ? `<section class="news-block"><h2>News</h2><p class="caption">Completed deals, official renewals and signings, injuries · ${news.length}</p><div class="card-grid">${news.map(r => itemCard(r, directory)).join('') || '<p class="empty">No current news yet</p>'}</div></section>` : ''}
+    ${f.kind !== 'News' ? `<section class="rumors-block"><h2>Rumors</h2><p class="caption">Anything not yet completed, including agreed deals, medicals and unannounced renewals · ${rumors.length}. Medium and unscored rumors are shown by default.</p><div class="card-grid">${rumors.map(r => itemCard(r, directory)).join('') || '<p class="empty">No current rumors yet</p>'}</div></section>` : ''}
   `;
 }
 

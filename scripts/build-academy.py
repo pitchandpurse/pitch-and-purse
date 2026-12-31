@@ -45,12 +45,23 @@ def plain(text: str) -> str:
     return text
 
 
+def season_label_variants(label: str) -> list[str]:
+    variants = [label]
+    swapped = label.replace("2026-27", "2026/27") if "2026-27" in label else label.replace("2026/27", "2026-27")
+    if swapped != label:
+        variants.append(swapped)
+    return variants
+
+
 def header_value(text: str, label: str) -> str | None:
-    match = re.search(rf"\|\s*\*\*{re.escape(label)}\*\*\s*\|\s*(.*?)\s*\|", text)
-    if not match:
-        return None
-    value = plain(match.group(1))
-    return value or None
+    for candidate in season_label_variants(label):
+        match = re.search(rf"\|\s*\*\*{re.escape(candidate)}\*\*\s*\|\s*(.*?)\s*\|", text)
+        if not match:
+            continue
+        value = plain(match.group(1))
+        if value:
+            return value
+    return None
 
 
 def rating(value: str | None, allowed: set[str]) -> str:
@@ -219,6 +230,7 @@ def parse_report(path: Path, issues: list[str]) -> dict:
         "club": header_value(text, "Club"),
         "academy": header_value(text, "Academy"),
         "reportDate": header_value(text, "Report date"),
+        "competitions": header_value(text, "2026-27 competitions") or header_value(text, "2026/27 competitions"),
         "prospects": prospects,
         "groups": groups,
         "pathway": pathway,
@@ -240,6 +252,8 @@ def method_html(markdown: str) -> str:
             continue
         elif line.startswith("- "):
             parts.append(f"<p>{plain(line[2:])}</p>")
+        elif re.match(r"^\*\*Status:\*\*", line.strip()) or line.strip().startswith("Status:"):
+            continue
         else:
             parts.append(f"<p>{plain(line)}</p>")
     body = "\n".join(parts)
@@ -296,6 +310,7 @@ def main() -> None:
             "club": parsed["club"] or NOT_ASSESSED,
             "academy": parsed["academy"] or NOT_ASSESSED,
             "reportDate": parsed["reportDate"] or NOT_ASSESSED,
+            "competitions": parsed.get("competitions") or NOT_ASSESSED,
             "methodHref": "/academy-method.html",
             "prospects": parsed["prospects"],
             "groups": parsed["groups"],
