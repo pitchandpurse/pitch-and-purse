@@ -262,7 +262,7 @@ footer{position:relative;z-index:10;border-top:1px solid var(--border);padding:2
 .lt-table tr:last-child td{border-bottom:none;}
 .lt-table tr:hover td{background:rgba(255,255,255,.02);}
 .lt-club-cell{display:flex;align-items:center;gap:10px;}
-.lt-badge{width:22px;height:22px;object-fit:contain;flex-shrink:0;}
+.lt-club-cell .crest{flex-shrink:0;}
 .lt-club-name{font-size:13px;font-weight:600;color:var(--text);}
 .lt-bar-wrap{display:flex;align-items:center;gap:8px;}
 .lt-bar-track{flex:1;height:5px;background:var(--muted);border-radius:3px;overflow:hidden;min-width:80px;}
@@ -278,7 +278,7 @@ footer{position:relative;z-index:10;border-top:1px solid var(--border);padding:2
 .club-picker option{background:#fff;}
 .h2h-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;}
 .h2h-club-header{display:flex;align-items:center;gap:12px;padding:14px 18px;border-radius:8px;margin-bottom:16px;}
-.h2h-club-badge{width:36px;height:36px;object-fit:contain;}
+.h2h-club-header .crest{flex-shrink:0;}
 .h2h-club-name{font-family:'Bricolage Grotesque','DM Sans',sans-serif;font-size:20px;}
 .h2h-section-title{font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--subtext);margin-bottom:12px;padding-bottom:8px;border-bottom:1px solid var(--border);}
 .h2h-row{display:grid;grid-template-columns:110px 1fr 56px;align-items:center;gap:8px;margin-bottom:10px;}
@@ -477,17 +477,6 @@ function showError(msg) {
   document.getElementById('countNum').textContent = '0';
 }
 
-// ── BADGE URL HELPER ─────────────────────────────────────────
-// Builds badge URL dynamically from club name + league.
-// Club name is lowercased and spaces replaced with dashes.
-const BADGE_BASE = 'https://mypiidduemhkiumuxahv.supabase.co/storage/v1/object/public/badges';
-
-function badgeUrl(clubName, league) {
-  if (!clubName || !league) return '';
-  const slug = clubName.toLowerCase().replace(/\s+/g, '-');
-  return `${BADGE_BASE}/${league}/${slug}.png`;
-}
-
 let homepageDirectory = null;
 let uefaCoefficients = { clubs: {} };
 const LEAGUE_SORT_ORDER = {
@@ -538,9 +527,6 @@ function clubPageSlug(clubName) {
   const listed = inScopeClubs(homepageDirectory).find(c => c.slug === mapped || slugify(c.name) === raw);
   return (listed && listed.slug) || mapped;
 }
-
-// Legacy lookup kept for any stray references — dynamic function used at render time
-const badges = {};
 
 const clubColours = {
   "Arsenal":           ["#EF0107","#063672"],
@@ -1463,7 +1449,7 @@ function renderLeagueTable() {
       <td>${i+1}</td>
       <td>
         <div class="lt-club-cell">
-          <img class="lt-badge" src="${badgeUrl(d.name, d.league)||''}" alt="" onerror="this.style.display='none'">
+          ${crestHtml(d.name, 22, d.slug || clubPageSlug(d.name))}
           <span class="lt-club-name">${d.name}</span>
         </div>
       </td>
@@ -1480,7 +1466,7 @@ function renderLeagueTable() {
       <td>${i+1}</td>
       <td>
         <div class="lt-club-cell">
-          <img class="lt-badge" src="${badgeUrl(d.name, d.league)||''}" alt="" onerror="this.style.display='none'">
+          ${crestHtml(d.name, 22, d.slug || clubPageSlug(d.name))}
           <span class="lt-club-name">${d.name}<span class="meta" style="display:block;font-weight:400;color:var(--subtext)">${escapeHtml(d.entityLabel || '')}</span></span>
         </div>
       </td>
@@ -1548,7 +1534,7 @@ function renderH2H() {
 
   function clubHeader(d, cols) {
     return `<div class="h2h-club-header" style="background:linear-gradient(135deg,${cols[0]}33,${cols[1]}33);border:1px solid ${cols[0]}44">
-      <img class="h2h-club-badge" src="${badgeUrl(d.name, d.league)||''}" alt="" onerror="this.style.display='none'">
+      ${crestHtml(d.name, 36, d.slug || clubPageSlug(d.name))}
       <div>
         <div class="h2h-club-name">${d.name}</div>
         <div style="font-size:10px;color:rgba(255,255,255,.4);letter-spacing:1px;text-transform:uppercase;margin-top:2px;">${escapeHtml(d.period || '')} · Revenue: ${d.revenue == null ? '—' : explorerMoney(d.revenue, d.currencies && d.currencies.revenue, d.markers && d.markers.revenue)}</div>
