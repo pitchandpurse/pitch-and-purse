@@ -1,0 +1,128 @@
+{
+  "slug": "sunderland",
+  "sourceFile": "sunderland-2026-12-31.md",
+  "sourceDate": "2026-12-31",
+  "club": "Sunderland AFC",
+  "academy": "Academy of Light; U21s",
+  "reportDate": "31 December 2026",
+  "methodHref": "/academy-method.html",
+  "prospects": [
+    {
+      "name": "Tom Proctor",
+      "position": "AM",
+      "age": "17 (19/06/2009)",
+      "currentLevelText": "Academy; 3 senior apps",
+      "contract": "First pro deal to June 2029",
+      "currentLevel": "3",
+      "ceiling": "4",
+      "readiness": "A",
+      "timeline": "Debut: debuted 8 September 2026. Regular squad player: 2028-29. Starter: 2029-30 or later.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 4 · Tier A."
+    },
+    {
+      "name": "Felix Scott",
+      "position": "CM",
+      "age": "Not found",
+      "currentLevelText": "Academy; senior debut",
+      "contract": "Not found",
+      "currentLevel": "3",
+      "ceiling": "2",
+      "readiness": "B",
+      "timeline": "Debut: already debuted. Squad player: 2028-29 or later.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 2 · Tier B. Debut: already debuted. Squad player: 2028-29 or later."
+    },
+    {
+      "name": "Charlie Dinsdale",
+      "position": "CM",
+      "age": "19",
+      "currentLevelText": "U21; List B",
+      "contract": "To 30 June 2028 (FootballTransfers)",
+      "currentLevel": "2",
+      "ceiling": "2",
+      "readiness": "C",
+      "timeline": "Debut: 2027-28 or later.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 2 · Tier C. Debut: 2027-28 or later."
+    },
+    {
+      "name": "Trey Samuel-Ogunsuyi",
+      "position": "ST",
+      "age": "20",
+      "currentLevelText": "U21; List B",
+      "contract": "To 30 June 2027 (FootballTransfers)",
+      "currentLevel": "2",
+      "ceiling": "2",
+      "readiness": "C",
+      "timeline": "Debut: 2027-28 or later.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 2 · Tier C. Debut: 2027-28 or later."
+    },
+    {
+      "name": "Ben Metcalf",
+      "position": "GK",
+      "age": "20",
+      "currentLevelText": "U21; List B",
+      "contract": "Not found",
+      "currentLevel": "2",
+      "ceiling": "2",
+      "readiness": "C",
+      "timeline": "Debut: 2027-28 or later.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 2 · Tier C. Debut: 2027-28 or later."
+    }
+  ],
+  "groups": [
+    {
+      "position": "Goalkeepers",
+      "prospects": [
+        "Ben Metcalf"
+      ],
+      "note": null
+    },
+    {
+      "position": "Defensive and central midfield",
+      "prospects": [
+        "Felix Scott",
+        "Charlie Dinsdale"
+      ],
+      "note": null
+    },
+    {
+      "position": "Attacking midfield",
+      "prospects": [
+        "Tom Proctor"
+      ],
+      "note": null
+    },
+    {
+      "position": "Strikers",
+      "prospects": [
+        "Trey Samuel-Ogunsuyi"
+      ],
+      "note": null
+    }
+  ],
+  "pathway": [
+    {
+      "title": "Graduates and pathway players",
+      "items": [
+        "Chris Rigg (AM, 19). Born 18 June 2007. Joined Sunderland while still in primary school. 91 league appearances and 7 goals as of 13 December 2026 (Wikipedia). Contract to 2030 (Football-Contracts). Pathway history.",
+        "Timur Tutierov (W/ST, 21). Born 11 June 2005. Joined the Sunderland academy in 2023, aged 17 or 18. He has 12 senior appearances and 3 goals in 2026-27 (5 league, 3 EFL Cup, 4 Europa League), as of 27 December 2026 (Wikipedia). Pathway history under rule 2."
+      ]
+    },
+    {
+      "title": "Promote vs buy",
+      "items": [
+        "Spending: PSRwatch records 5 confirmed summer 2026 signings (£62m reported) and 11 sales (£27.5m disclosed), a reported-fee net spend of £34.5m (PSRwatch).",
+        "European list: UEFA's squad page lists 14 Sunderland players as List B registrations, including Ben Metcalf, Joseph Cowan, Charlie Dinsdale, Felix Scott, Timur Tutierov, Trey Ogunsuyi and Tom Proctor (Sunderland Echo, 2 Nov 2026).",
+        "U21 level: Sunderland U21 are 18th in PL2 with 11 points after matchday 8 (FootballTransfers)."
+      ]
+    },
+    {
+      "title": "How the head coach uses youth",
+      "items": [
+        "Sunderland director of football Florent Ghisolfi said developing the club's own talent and \"creating a pathway from our academy to the first team is at the heart of our culture and identity as a football club\" (The Northern Echo).",
+        "Proctor, Felix Scott and Tutierov have all had senior minutes in cups and Europe this season (Sunderland Echo).",
+        "Pathway verdict (Pitch & Purse assessment): Sunderland have a working pathway: Rigg is an established first-team player, and Tutierov has broken through this season. Several academy players are registered for Europe and have had cup minutes. The U21s are low in PL2, and the club is a moderate buyer."
+      ]
+    }
+  ],
+  "parseIssues": []
+}

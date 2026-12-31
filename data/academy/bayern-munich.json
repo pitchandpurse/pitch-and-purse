@@ -1,0 +1,219 @@
+{
+  "slug": "bayern-munich",
+  "sourceFile": "bayern-munich-2026-12-31.md",
+  "sourceDate": "2026-12-31",
+  "club": "FC Bayern München",
+  "academy": "FC Bayern Campus; U19 (U19 DFB-Nachwuchsliga, 1st in preliminary group D) and Bayern Munich II (Regionalliga Bayern, fourth tier, 9th on Transfermarkt) (Transfermarkt U19; Transfermarkt II)",
+  "reportDate": "31 December 2026",
+  "methodHref": "/academy-method.html",
+  "prospects": [
+    {
+      "name": "David Podar-Stiube",
+      "position": "GK",
+      "age": "16 (31/05/2010)",
+      "currentLevelText": "U19; first-team squad once in Dec 2026",
+      "contract": "To summer 2030 (club, via dpa)",
+      "currentLevel": "2",
+      "ceiling": "3",
+      "readiness": "D",
+      "timeline": "Debut: 2028-29 or later. Squad player: 2029-30 or later. Starter: not projected before 2030-31. Neuer (40) and Ulreich are both out of contract in 2027, but Urbig (22) is contracted to 2029 (Pitch & Purse).",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 3 · Tier D. Debut: 2028-29 or later. Squad player: 2029-30 or later. Starter: not projected before 2030-31. Neuer (40) and Ulreich are both out of contract in 2027, but Urbig (22) is contracted to 2029 (Pitch & Purse)."
+    },
+    {
+      "name": "Leon Klanac",
+      "position": "GK",
+      "age": "19 (01/03/2007)",
+      "currentLevelText": "Bayern II",
+      "contract": "To 30 June 2027 (Transfermarkt)",
+      "currentLevel": "2",
+      "ceiling": "2",
+      "readiness": "C",
+      "timeline": "Debut: 2027-28 or later, possibly elsewhere. Squad player: not projected. Starter: not projected.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 2 · Tier C. Debut: 2027-28 or later, possibly elsewhere. Squad player: not projected. Starter: not projected."
+    },
+    {
+      "name": "Cassiano Kiala (joined from Hertha BSC, age 15)",
+      "position": "CB",
+      "age": "17 (11/01/2009)",
+      "currentLevelText": "Bayern II; 1 senior app",
+      "contract": "Long-term extension 20 Aug 2026, length not disclosed; unresolved: 2029 (Transfermarkt, Sofascore) or 2030 (Bild, Pitch & Purse club data)",
+      "currentLevel": "3",
+      "ceiling": "4",
+      "readiness": "B",
+      "timeline": "Debut: made. Regular squad player: 2027-28 or 2028-29. Starter: 2029-30 or later.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 4 · Tier B. Debut: made. Regular squad player: 2027-28 or 2028-29. Starter: 2029-30 or later."
+    },
+    {
+      "name": "Filip Pavić",
+      "position": "CB/DM",
+      "age": "16 (19/01/2010)",
+      "currentLevelText": "Bayern II; 1 senior app (CL)",
+      "contract": "To 30 June 2029 (Transfermarkt)",
+      "currentLevel": "3",
+      "ceiling": "4",
+      "readiness": "C",
+      "timeline": "Debut: made. Regular squad player: 2028-29. Starter: 2029-30 or later.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 4 · Tier C. Debut: made. Regular squad player: 2028-29. Starter: 2029-30 or later."
+    },
+    {
+      "name": "David Santos Daiber",
+      "position": "DM",
+      "age": "19 (10/01/2007)",
+      "currentLevelText": "Bayern II; 3 senior apps",
+      "contract": "First pro contract to 2030 (23 Mar 2026)",
+      "currentLevel": "3",
+      "ceiling": "3",
+      "readiness": "B",
+      "timeline": "Debut: made. Regular squad player: 2027-28 or 2028-29. Starter: not projected before 2029-30.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier B. Debut: made. Regular squad player: 2027-28 or 2028-29. Starter: not projected before 2029-30."
+    },
+    {
+      "name": "Erblin Osmani",
+      "position": "CM/DM",
+      "age": "17 (19/05/2009)",
+      "currentLevelText": "Bayern II; 1 senior app",
+      "contract": "Long-term extension 22 Jul 2026; 30 June 2029 (Transfermarkt)",
+      "currentLevel": "3",
+      "ceiling": "3",
+      "readiness": "B",
+      "timeline": "Debut: made. Regular squad player: 2028-29. Starter: 2029-30 or later.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier B. Debut: made. Regular squad player: 2028-29. Starter: 2029-30 or later."
+    },
+    {
+      "name": "Tim Binder (joined from FC Augsburg, age 12)",
+      "position": "W",
+      "age": "19 (30/01/2007)",
+      "currentLevelText": "First-team squad; 3 senior apps",
+      "contract": "To 2030 (club, 9 Sep 2026)",
+      "currentLevel": "3",
+      "ceiling": "3",
+      "readiness": "A",
+      "timeline": "Debut: made. Regular squad player: 2027-28. Starter: 2028-29 or later.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier A. Debut: made. Regular squad player: 2027-28. Starter: 2028-29 or later."
+    },
+    {
+      "name": "Maycon Cardozo (joined via World Squad, age 16)",
+      "position": "W",
+      "age": "18 (10/10/2008)",
+      "currentLevelText": "Bayern II; 2 senior apps",
+      "contract": "To 30 June 2028 (Transfermarkt)",
+      "currentLevel": "3",
+      "ceiling": "3",
+      "readiness": "B",
+      "timeline": "Debut: made. Regular squad player: 2028-29. Starter: not projected before 2029-30.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier B. Debut: made. Regular squad player: 2028-29. Starter: not projected before 2029-30."
+    },
+    {
+      "name": "Simon Schaff",
+      "position": "AM",
+      "age": "17 (03/03/2009)",
+      "currentLevelText": "U19",
+      "contract": "To 30 June 2028 (Transfermarkt)",
+      "currentLevel": "2",
+      "ceiling": "3",
+      "readiness": "C",
+      "timeline": "Debut: 2027-28. Regular squad player: 2028-29 or later. Starter: not projected before 2029-30.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 3 · Tier C. Debut: 2027-28. Regular squad player: 2028-29 or later. Starter: not projected before 2029-30."
+    },
+    {
+      "name": "Noah Codjo-Evora (joined from Annecy, age 16)",
+      "position": "ST",
+      "age": "19 (16/08/2007)",
+      "currentLevelText": "First-team squad; 8 senior apps",
+      "contract": "To 30 June 2030 (Transfermarkt)",
+      "currentLevel": "3",
+      "ceiling": "3",
+      "readiness": "A",
+      "timeline": "Debut: made. Regular squad player: 2027-28. Starter: not projected while Kane or a bought successor holds the position; 2028-29 at the earliest.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier A. Debut: made. Regular squad player: 2027-28. Starter: not projected while Kane or a bought successor holds the position; 2028-29 at the earliest."
+    },
+    {
+      "name": "Bastian Assomo (joined from Hertha BSC, age 15)",
+      "position": "ST",
+      "age": "16 (03/01/2010)",
+      "currentLevelText": "Bayern II",
+      "contract": "To 30 June 2028 (Transfermarkt)",
+      "currentLevel": "2",
+      "ceiling": "4",
+      "readiness": "C",
+      "timeline": "Debut: 2027-28. Regular squad player: 2028-29 or 2029-30. Starter: 2030-31 or later.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 4 · Tier C. Debut: 2027-28. Regular squad player: 2028-29 or 2029-30. Starter: 2030-31 or later."
+    }
+  ],
+  "groups": [
+    {
+      "position": "Goalkeepers",
+      "prospects": [
+        "David Podar-Stiube",
+        "Leon Klanac"
+      ],
+      "note": null
+    },
+    {
+      "position": "Centre-backs",
+      "prospects": [
+        "Cassiano Kiala (joined from Hertha BSC, age 15)",
+        "Filip Pavić"
+      ],
+      "note": null
+    },
+    {
+      "position": "Full-backs",
+      "prospects": [],
+      "note": "No strong prospect. No full-back from the Campus was found with senior exposure or reporting that marks him as a first-team prospect. Nathaniel Brown was signed from Frankfurt in summer 2026 (FCBinside)."
+    },
+    {
+      "position": "Defensive and central midfield",
+      "prospects": [
+        "David Santos Daiber",
+        "Erblin Osmani"
+      ],
+      "note": null
+    },
+    {
+      "position": "Attacking midfield and wings",
+      "prospects": [
+        "Tim Binder (joined from FC Augsburg, age 12)",
+        "Maycon Cardozo (joined via World Squad, age 16)",
+        "Simon Schaff"
+      ],
+      "note": null
+    },
+    {
+      "position": "Strikers",
+      "prospects": [
+        "Noah Codjo-Evora (joined from Annecy, age 16)",
+        "Bastian Assomo (joined from Hertha BSC, age 15)"
+      ],
+      "note": null
+    }
+  ],
+  "pathway": [
+    {
+      "title": "Graduates and pathway players",
+      "items": [
+        "Lennart Karl (AM/W, 18, born 22 Feb 2008). 39 Bundesliga appearances and 7 goals as of 18 December 2026, and 5 senior Germany caps (Wikipedia). sport.de says he \"etablierte sich ... fest im Team\" (established himself firmly in the team) (sport.de, 3 Sep 2026). Pathway history under rule 2.",
+        "Bara Sapoko Ndiaye (CM, 19, born 31 Dec 2007). Joined on loan from Gambinos Stars in January 2026, aged 18, and signed permanently to 2031 on 10 August 2026. 9 senior appearances in total (4 on loan in 2025-26, 5 in 2026-27) as of 13 December 2026 (Wikipedia; WELT/dpa, 10 Aug 2026). Not an academy product and not in youth or B-team football, so not rated.",
+        "Wisdom Mike (W) left for Club Brugge in summer 2026 (Wikipedia)."
+      ]
+    },
+    {
+      "title": "Promote vs buy",
+      "items": [
+        "Debuts: youth director Jochen Sauer cited a record 10 professional debuts from the academy last season, plus two more this season from Tim Binder and Noah Codjo-Evora. He named Karl as the latest Campus graduate to become an integral part of the first team, after Musiala, Stanišić and Pavlović (All Football, citing Bavarian Football Works, 27 Dec 2026).",
+        "Sales: Sauer said summer 2026 produced the most revenue from youth graduates in a single summer, reported at around €35m. The same report notes that €25m of that came from youth players bought in 2022, and that the academy \"remains well short of Europe's top academies\" (same source).",
+        "Spending: Bayern spent about €100m on Ismael Saibari and Nathaniel Brown, both to 2031, according to FCBinside. The site says Bayern did not sign a classic centre-forward as backup for Kane or a high-quality alternative to Luis Díaz, and instead relied more on the path from the Campus to the professionals (FCBinside, 31 Dec 2026). Fussball Europa records a 2026/27 transfer balance of −€54.0m, with €103.5m spent, as of 31 December 2026 (Fussball Europa)."
+      ]
+    },
+    {
+      "title": "How the head coach uses youth",
+      "items": [
+        "sport.de wrote that under Kompany the path from youth to the professionals \"scheint ... zugenommen zu haben\" (seems to have increased). It listed nine academy players who had been used sporadically: Deniz Ofli, Cassiano Kiala, Filip Pavić, Felipe Chavez, David Santos Daiber, Erblin Osmani, Wisdom Mike, Jonathan Kusi-Asare and Maycon Cardozo (sport.de, 3 Sep 2026).",
+        "The Abendzeitung, as reported by sport.de, named Simon Schaff (17), Bastian Assomo (16), Tim Binder (19), Linus Ludwig (16) and Maximilian Mahr (15) as the talents held in particularly high regard internally for 2026/27 (same source).",
+        "With Neuer and Urbig out, 16-year-old goalkeeper David Podar-Stiube was in the first-team squad against Paderborn in December 2026, though Ulreich was due to start (Schwäbische/dpa, 4 Dec 2026).",
+        "Pathway verdict (Pitch & Purse assessment): Bayern now promotes academy players into first-team squads regularly, and Karl shows a graduate can become a regular. Most other Campus players have had only short appearances, and the club still buys established players for key positions. The pathway is productive but not yet the main way the squad is built."
+      ]
+    }
+  ],
+  "parseIssues": []
+}

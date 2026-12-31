@@ -1,0 +1,232 @@
+{
+  "slug": "porto",
+  "sourceFile": "fc-porto-2026-12-31.md",
+  "sourceDate": "2026-12-31",
+  "club": "FC Porto",
+  "academy": "FC Porto academy (Olival / CTFD Jorge Costa); FC Porto B (Liga Portugal 2); U19s (UEFA Youth League)",
+  "reportDate": "31 December 2026",
+  "methodHref": "/academy-method.html",
+  "prospects": [
+    {
+      "name": "Gonçalo Ribeiro",
+      "position": "GK",
+      "age": "20 (15/01/2006)",
+      "currentLevelText": "FC Porto B; List B",
+      "contract": "To 30 June 2028 (Transfermarkt)",
+      "currentLevel": "3",
+      "ceiling": "2",
+      "readiness": "C",
+      "timeline": "Debut: 2027-28 or later. Diogo Costa is contracted to 2030 (Transfermarkt).",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 2 · Tier C. Debut: 2027-28 or later. Diogo Costa is contracted to 2030 (Transfermarkt)."
+    },
+    {
+      "name": "Martim Chelmik",
+      "position": "CB",
+      "age": "18 (13/06/2008)",
+      "currentLevelText": "FC Porto B",
+      "contract": "To 30 June 2031 (Transfermarkt)",
+      "currentLevel": "3",
+      "ceiling": "3",
+      "readiness": "C",
+      "timeline": "Debut: 2027-28 or later. Squad player: 2029-30 or later.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier C. Debut: 2027-28 or later. Squad player: 2029-30 or later."
+    },
+    {
+      "name": "Yoan Pereira",
+      "position": "LB",
+      "age": "18 (08/04/2008)",
+      "currentLevelText": "FC Porto B",
+      "contract": "To 2031 (club)",
+      "currentLevel": "3",
+      "ceiling": "3",
+      "readiness": "C",
+      "timeline": "Debut: 2027-28 (cup). Squad player: 2028-29 to 2029-30.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier C. Debut: 2027-28 (cup). Squad player: 2028-29 to 2029-30."
+    },
+    {
+      "name": "Martim Cunha",
+      "position": "LB",
+      "age": "19 (28/02/2007)",
+      "currentLevelText": "FC Porto B; List B",
+      "contract": "Not found",
+      "currentLevel": "3",
+      "ceiling": "2",
+      "readiness": "C",
+      "timeline": "Debut: 2027-28 or later.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 2 · Tier C. Debut: 2027-28 or later."
+    },
+    {
+      "name": "Tiago Silva",
+      "position": "DM/CM",
+      "age": "19 (10/07/2007)",
+      "currentLevelText": "FC Porto B; first-team debut 2026",
+      "contract": "To 2031 (club, via Wikipedia)",
+      "currentLevel": "3",
+      "ceiling": "3",
+      "readiness": "B",
+      "timeline": "Debut: debuted May 2026. Regular squad player: 2027-28 to 2028-29. Starter: 2029-30 or later.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier B."
+    },
+    {
+      "name": "Bernardo Lima",
+      "position": "CM",
+      "age": "18 (26/03/2008)",
+      "currentLevelText": "FC Porto B; List B",
+      "contract": "To 2031 (club)",
+      "currentLevel": "3",
+      "ceiling": "4",
+      "readiness": "B",
+      "timeline": "Debut: 2026-27 (cup) or 2027-28. Regular squad player: 2028-29. Starter: 2029-30 or later.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 4 · Tier B."
+    },
+    {
+      "name": "João Teixeira",
+      "position": "CM",
+      "age": "20 (09/04/2006)",
+      "currentLevelText": "FC Porto B; List B",
+      "contract": "To 2031 (club)",
+      "currentLevel": "3",
+      "ceiling": "2",
+      "readiness": "B",
+      "timeline": "Debut: 2026-27 (cup) or 2027-28. Squad player: 2028-29 or later.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 2 · Tier B. Debut: 2026-27 (cup) or 2027-28. Squad player: 2028-29 or later."
+    },
+    {
+      "name": "Mateus Mide",
+      "position": "AM",
+      "age": "18 (10/05/2008)",
+      "currentLevelText": "FC Porto B; List B",
+      "contract": "To 2031, clause from €25m (O Jogo)",
+      "currentLevel": "3",
+      "ceiling": "4",
+      "readiness": "B",
+      "timeline": "Debut: 2026-27 (cup) or 2027-28. Regular squad player: 2028-29. Starter: 2029-30 or later.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 4 · Tier B."
+    },
+    {
+      "name": "Duarte Cunha",
+      "position": "W",
+      "age": "18 (25/01/2008)",
+      "currentLevelText": "FC Porto B; first-team squad list",
+      "contract": "To 2031 (club, via Portal dos Dragões)",
+      "currentLevel": "3",
+      "ceiling": "4",
+      "readiness": "B",
+      "timeline": "Debut: 2026-27 (cup) or 2027-28. Regular squad player: 2028-29. Starter: 2029-30 or later.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 4 · Tier B."
+    },
+    {
+      "name": "André Miranda",
+      "position": "W",
+      "age": "19 (25/09/2007)",
+      "currentLevelText": "FC Porto B; first-team debut 2026",
+      "contract": "To 2031, clause from €30m (A Bola)",
+      "currentLevel": "3",
+      "ceiling": "3",
+      "readiness": "B",
+      "timeline": "Squad player: 2028-29. Starter: 2029-30 or later.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier B. Squad player: 2028-29. Starter: 2029-30 or later."
+    },
+    {
+      "name": "Cardoso Varela (returned from Dinamo Zagreb, age 17)",
+      "position": "W",
+      "age": "18 (29/10/2008)",
+      "currentLevelText": "FC Porto B",
+      "contract": "To 2029 (Maisfutebol)",
+      "currentLevel": "3",
+      "ceiling": "3",
+      "readiness": "C",
+      "timeline": "Debut: 2027-28. Squad player: 2028-29 or later.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier C. Debut: 2027-28. Squad player: 2028-29 or later."
+    },
+    {
+      "name": "Eduardo Ferreira",
+      "position": "ST",
+      "age": "18 (07/05/2008)",
+      "currentLevelText": "FC Porto B",
+      "contract": "To 30 June 2031 (Transfermarkt)",
+      "currentLevel": "3",
+      "ceiling": "2",
+      "readiness": "C",
+      "timeline": "Debut: 2027-28 or later.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 2 · Tier C. Debut: 2027-28 or later."
+    }
+  ],
+  "groups": [
+    {
+      "position": "Goalkeepers",
+      "prospects": [
+        "Gonçalo Ribeiro"
+      ],
+      "note": null
+    },
+    {
+      "position": "Centre-backs",
+      "prospects": [
+        "Martim Chelmik"
+      ],
+      "note": null
+    },
+    {
+      "position": "Full-backs",
+      "prospects": [
+        "Yoan Pereira",
+        "Martim Cunha"
+      ],
+      "note": null
+    },
+    {
+      "position": "Defensive and central midfield",
+      "prospects": [
+        "Tiago Silva",
+        "Bernardo Lima",
+        "João Teixeira"
+      ],
+      "note": null
+    },
+    {
+      "position": "Attacking midfield and wings",
+      "prospects": [
+        "Mateus Mide",
+        "Duarte Cunha",
+        "André Miranda",
+        "Cardoso Varela (returned from Dinamo Zagreb, age 17)"
+      ],
+      "note": null
+    },
+    {
+      "position": "Strikers",
+      "prospects": [
+        "Eduardo Ferreira"
+      ],
+      "note": null
+    }
+  ],
+  "pathway": [
+    {
+      "title": "Graduates and pathway players",
+      "items": [
+        "Martim Fernandes (RB, 20). Born 18 January 2006. Joined Porto aged 11. Wikipedia lists 59 Primeira Liga appearances and 2 goals for the first team as of 30 December 2026 (Wikipedia). A Bola reported in June 2026 that he was fit to compete with Alberto Costa for the starting right-back spot (A Bola, 24 Jun 2026). He came off the bench in the 3-1 win over Nacional that closed 2026 (O Cidadão). Pathway history."
+      ]
+    },
+    {
+      "title": "Promote vs buy",
+      "items": [
+        "Spending: JN reports that Porto invested €37.4m in the summer 2026 market across 15 signings for the first team and B team, and took €47.7m in sales, led by Rodrigo Mora (€25m, Roma) (Jornal de Notícias, 12 Nov 2026).",
+        "Young signings: João Afonso (GK, 19) joined from Santa Clara in May 2026 on a deal to 2031 and was assigned to the B team (fcporto.pt, 25 May 2026). Because he joined at 19, he falls outside rule 1 and is not rated as an academy prospect. Cardoso Varela (17) returned from Dinamo Zagreb in July 2026 to join the B team (Maisfutebol, 20 Jul 2026).",
+        "B team: FC Porto B beat AVS 3-2 on 27 December 2026 and moved up to 14th in Liga Portugal 2 with 15 points, leaving the relegation zone (Jornal de Notícias, 27 Dec 2026). zerozero lists Tiago Silva (16 games), João Teixeira, Mateus Mide and Dinis Rodrigues (15 each) among the most-used B players (zerozero.pt).",
+        "European list: Porto's List B for the Champions League included Gonçalo Ribeiro, Martim Fernandes, Martim Cunha, Bernardo Lima, João Teixeira, Tiago Silva, Mateus Mide, Duarte Cunha and André Miranda (Bola na Rede)."
+      ]
+    },
+    {
+      "title": "How the manager uses youth",
+      "items": [
+        "In May 2026, academy director José Tavares said the first team \"vai ter jogadores da formação\" (will have academy players) in 2026-27 and that, under president André Villas-Boas, \"o paradigma da formação mudou\" (the academy paradigm has changed) (Renascença, 28 May 2026).",
+        "Farioli gave Tiago Silva his first-team debut in May 2026 and named André Miranda's debut among the season's academy breakthroughs (A Bola, 12 May 2026).",
+        "In October 2026 Farioli called 12 academy players into first-team training, including Bernardo Lima, Martim Cunha, Yoan Pereira's B-team team-mates and Cardoso Varela (Bola na Rede, 26 Oct 2026).",
+        "Pathway verdict (Pitch & Purse assessment): Porto have a strong generation coming through, built around the 2008-born group that won the 2025 U17 European Championship and World Cup (Bernardo Lima, Duarte Cunha, Yoan Pereira, Mateus Mide, Martim Chelmik). Martim Fernandes is an established first-team player, and several B-team players are registered for Europe. But the B team is 14th in Liga Portugal 2, and no academy player has yet become a first-team regular in 2026-27 beyond Fernandes. Porto spent moderately (€37.4m) and sold more than they spent."
+      ]
+    }
+  ],
+  "parseIssues": []
+}

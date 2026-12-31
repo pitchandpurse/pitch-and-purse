@@ -1,0 +1,183 @@
+{
+  "slug": "milan",
+  "sourceFile": "milan-2026-12-31.md",
+  "sourceDate": "2026-12-31",
+  "club": "AC Milan",
+  "academy": "Milan youth sector; Primavera (coach Giovanni Renna, AC Milan official site, 27 Dec 2026); Milan Futuro reserve team, now in Serie D Group B (MondoPrimavera, 24 Dec 2026)",
+  "reportDate": "31 December 2026",
+  "methodHref": "/academy-method.html",
+  "prospects": [
+    {
+      "name": "Lorenzo Torriani",
+      "position": "GK",
+      "age": "21 (31/01/2005)",
+      "currentLevelText": "First-team back-up; 2 apps in 2026-27",
+      "contract": "To 2030 (season squad list)",
+      "currentLevel": "3",
+      "ceiling": "3",
+      "readiness": "A",
+      "timeline": "Debut: already debuted. Regular squad player: 2027-28, as back-up to Maignan. Starter: not projected at Milan while Maignan (contract to 2031, Pitch & Purse) is first choice.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier A."
+    },
+    {
+      "name": "Valeri Vladimirov (joined from Botev Plovdiv, age 16)",
+      "position": "CB",
+      "age": "18 (04/06/2008)",
+      "currentLevelText": "Milan Futuro (Serie D); first-team squad number",
+      "contract": "To 2029 (season squad list)",
+      "currentLevel": "3",
+      "ceiling": "3",
+      "readiness": "B",
+      "timeline": "Debut: 2027-28 (cup or Europe). Squad player: 2028-29 to 2029-30.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier B. Debut: 2027-28 (cup or Europe). Squad player: 2028-29 to 2029-30."
+    },
+    {
+      "name": "Malick Cissé",
+      "position": "CB",
+      "age": "18 (05/01/2008)",
+      "currentLevelText": "Milan Futuro (Serie D)",
+      "contract": "To 30 June 2030 (Transfermarkt)",
+      "currentLevel": "3",
+      "ceiling": "3",
+      "readiness": "B",
+      "timeline": "Debut: 2027-28 or later. Squad player: 2029-30 or later.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier B. Debut: 2027-28 or later. Squad player: 2029-30 or later."
+    },
+    {
+      "name": "Nirash Perera",
+      "position": "LB/LM",
+      "age": "19 (02/01/2007)",
+      "currentLevelText": "Milan Futuro (Serie D)",
+      "contract": "Not found",
+      "currentLevel": "3",
+      "ceiling": "2",
+      "readiness": "B",
+      "timeline": "Debut: 2027-28 or later. Squad player: not projected before 2029-30.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 2 · Tier B. Debut: 2027-28 or later. Squad player: not projected before 2029-30."
+    },
+    {
+      "name": "Christian Comotto",
+      "position": "CM",
+      "age": "18 (25/04/2008)",
+      "currentLevelText": "First-team squad; 6 apps, all substitute",
+      "contract": "To 2031 (season squad list)",
+      "currentLevel": "3",
+      "ceiling": "4",
+      "readiness": "A",
+      "timeline": "Debut: already debuted. Regular squad player: 2027-28 to 2028-29, possibly after another loan. Starter: 2029-30 or later.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 4 · Tier A."
+    },
+    {
+      "name": "Lorenzo Ossola",
+      "position": "AM/W",
+      "age": "19 (12/02/2007)",
+      "currentLevelText": "Milan Futuro (Serie D), captain",
+      "contract": "Not found",
+      "currentLevel": "3",
+      "ceiling": "3",
+      "readiness": "B",
+      "timeline": "Debut: 2027-28. Squad player: 2028-29 to 2029-30.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier B. Debut: 2027-28. Squad player: 2028-29 to 2029-30."
+    },
+    {
+      "name": "Luca Menon (joined from Cittadella, age 14)",
+      "position": "W",
+      "age": "17 (06/03/2009)",
+      "currentLevelText": "Milan Futuro (Serie D)",
+      "contract": "First pro deal 30 May 2026; expiry not found",
+      "currentLevel": "3",
+      "ceiling": "3",
+      "readiness": "B",
+      "timeline": "Debut: 2028-29 or later.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier B. Debut: 2028-29 or later."
+    },
+    {
+      "name": "Gabriele Borsa",
+      "position": "ST",
+      "age": "16",
+      "currentLevelText": "Milan Futuro (Serie D)",
+      "contract": "Not found",
+      "currentLevel": "3",
+      "ceiling": "3",
+      "readiness": "D",
+      "timeline": "Debut: 2028-29 or later. Watch, don't project precisely.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier D. Debut: 2028-29 or later. Watch, don't project precisely."
+    }
+  ],
+  "groups": [
+    {
+      "position": "Goalkeepers",
+      "prospects": [
+        "Lorenzo Torriani"
+      ],
+      "note": null
+    },
+    {
+      "position": "Centre-backs",
+      "prospects": [
+        "Valeri Vladimirov (joined from Botev Plovdiv, age 16)",
+        "Malick Cissé"
+      ],
+      "note": null
+    },
+    {
+      "position": "Full-backs",
+      "prospects": [
+        "Nirash Perera"
+      ],
+      "note": null
+    },
+    {
+      "position": "Defensive and central midfield",
+      "prospects": [
+        "Christian Comotto"
+      ],
+      "note": null
+    },
+    {
+      "position": "Attacking midfield and wings",
+      "prospects": [
+        "Lorenzo Ossola",
+        "Luca Menon (joined from Cittadella, age 14)"
+      ],
+      "note": null
+    },
+    {
+      "position": "Strikers",
+      "prospects": [
+        "Gabriele Borsa"
+      ],
+      "note": null
+    }
+  ],
+  "pathway": [
+    {
+      "title": "Graduates and pathway players",
+      "items": [
+        "Davide Bartesaghi (LB, 21). Joined Milan's academy in 2012, aged 7. 15 appearances in 2026-27 as of 19 December 2026, and 63 senior appearances in total (Wikipedia; Wikipedia, 2026-27 Milan season). Pathway history.",
+        "Francesco Camarda (ST, 18). Milan academy product. 25 senior Milan appearances in total, including 9 in 2026-27, and scored his first senior Milan goal in the Europa League against Sunderland on 10 December 2026 (Wikipedia). Pathway history.",
+        "Christian Comotto (CM, 18). 6 senior appearances in 2026-27 as of 19 December 2026, all as a substitute (3 Serie A, 3 Europa League) (Wikipedia, 2026-27 Milan season). Below 10 and used sparingly, so he stays on the prospects list.",
+        "Lorenzo Torriani (GK, 21). 4 senior Milan appearances in total, including 2 in the Europa League in 2026-27 (Wikipedia; Wikipedia, 2026-27 Milan season). Stays on the prospects list as a back-up."
+      ]
+    },
+    {
+      "title": "Promote vs buy",
+      "items": [
+        "Spending: Milan spent €166.6m in summer 2026, second-highest in Serie A, with a net balance of -€79.5m (All Football, citing TuttoMercatoWeb, 21 Dec 2026).",
+        "Pathway structure: the club says \"the Primavera, Milan Futuro and the First Team represent three stages of the same development pathway\" (AC Milan official site). The Primavera are eighth in Primavera 1 with 24 points from 16 games (same source).",
+        "Milan Futuro: seventh in Serie D Group B with 26 points after 17 games, 11 points off the top, after relegation to Serie D (MondoPrimavera).",
+        "Departures: Primavera players Simone Lontani (to Parma), Alessandro Longoni (to Paris Saint-Germain) and Filippo Scotti (to Avellino) left at the end of their contracts in summer 2026 (Wikipedia, 2026-27 Milan season)."
+      ]
+    },
+    {
+      "title": "How the head coach uses youth",
+      "items": [
+        "On 25 October 2026 Amorim took five Milan Futuro players, Vos, Ossola, Cissé, Menon and Perera, to Udinese because of injuries. None debuted (Gazzetta dello Sport, 26 Oct 2026).",
+        "Milan Futuro coach Sergio Navarro said: \"For me, every lad I coach can go on to become a starter for Milan.\" (same source)",
+        "Pianeta Milan says Amorim has used Comotto \"con il contagocce\" and that a January loan is the most likely outcome (Pianeta Milan, 28 Nov 2026).",
+        "Pathway verdict (Pitch & Purse assessment): Milan's academy produces high-end talent (Camarda, Bartesaghi) and has a clear three-step pathway, but the reserve team now plays in Serie D and the first team spends heavily. Young players get benches more often than minutes, and loans are the usual next step."
+      ]
+    }
+  ],
+  "parseIssues": []
+}

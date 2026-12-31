@@ -1,0 +1,180 @@
+{
+  "slug": "tsg-1899-hoffenheim",
+  "sourceFile": "hoffenheim-2026-12-31.md",
+  "sourceDate": "2026-12-31",
+  "club": "TSG 1899 Hoffenheim",
+  "academy": "TSG-Akademie; U19 (U19 DFB-Nachwuchsliga and UEFA Youth League) and Hoffenheim II / U23 (3. Liga, 6th on Transfermarkt) (Transfermarkt II)",
+  "reportDate": "31 December 2026",
+  "methodHref": "/academy-method.html",
+  "prospects": [
+    {
+      "name": "Nico Biedermann (joined from Hertha BSC, age 15)",
+      "position": "GK",
+      "age": "18 (19/02/2008)",
+      "currentLevelText": "Hoffenheim II / U19; trains with first team",
+      "contract": "Long-term extension Aug 2026, expiry not stated (club)",
+      "currentLevel": "2",
+      "ceiling": "3",
+      "readiness": "C",
+      "timeline": "Debut: 2028-29 or later. Squad player: 2029-30. Starter: not projected before 2030-31. Baumann (36) is contracted to 2028 (Pitch & Purse).",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 3 · Tier C. Debut: 2028-29 or later. Squad player: 2029-30. Starter: not projected before 2030-31. Baumann (36) is contracted to 2028 (Pitch & Purse)."
+    },
+    {
+      "name": "Tristan Spranger",
+      "position": "CB",
+      "age": "19 (27/09/2007)",
+      "currentLevelText": "Hoffenheim II",
+      "contract": "To 30 June 2030 (Transfermarkt)",
+      "currentLevel": "3",
+      "ceiling": "2",
+      "readiness": "C",
+      "timeline": "Debut: 2028-29 or later. Squad player: not projected before 2029-30. Starter: not projected.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 2 · Tier C. Debut: 2028-29 or later. Squad player: not projected before 2029-30. Starter: not projected."
+    },
+    {
+      "name": "Maximilian Theuer",
+      "position": "LB",
+      "age": "18 (13/12/2008)",
+      "currentLevelText": "Hoffenheim II / U19",
+      "contract": "To 30 June 2029 (Transfermarkt)",
+      "currentLevel": "3",
+      "ceiling": "3",
+      "readiness": "C",
+      "timeline": "Debut: 2027-28 or 2028-29. Regular squad player: 2029-30. Starter: not projected before 2030-31.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier C. Debut: 2027-28 or 2028-29. Regular squad player: 2029-30. Starter: not projected before 2030-31."
+    },
+    {
+      "name": "Luis Engelns (joined from SC Paderborn, age 18)",
+      "position": "DM",
+      "age": "19 (11/03/2007)",
+      "currentLevelText": "Hoffenheim II",
+      "contract": "Not found",
+      "currentLevel": "3",
+      "ceiling": "3",
+      "readiness": "C",
+      "timeline": "Hoffenheim debut: 2027-28. Regular squad player: 2028-29. Starter: not projected before 2029-30.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier C. Hoffenheim debut: 2027-28. Regular squad player: 2028-29. Starter: not projected before 2029-30."
+    },
+    {
+      "name": "Tiago Poller",
+      "position": "AM",
+      "age": "19 (27/02/2007)",
+      "currentLevelText": "Hoffenheim II",
+      "contract": "To 2029 (Pitch & Purse club data)",
+      "currentLevel": "3",
+      "ceiling": "3",
+      "readiness": "B",
+      "timeline": "Debut: 2027-28. Regular squad player: 2028-29. Starter: not projected before 2029-30.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier B. Debut: 2027-28. Regular squad player: 2028-29. Starter: not projected before 2029-30."
+    },
+    {
+      "name": "Oskar Hencke",
+      "position": "W",
+      "age": "19 (02/10/2007)",
+      "currentLevelText": "Hoffenheim II; first-team matchday squad once",
+      "contract": "To 30 June 2029 (Fussball Europa)",
+      "currentLevel": "3",
+      "ceiling": "2",
+      "readiness": "C",
+      "timeline": "Debut: 2027-28. Regular squad player: not projected before 2029-30. Starter: not projected.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 2 · Tier C. Debut: 2027-28. Regular squad player: not projected before 2029-30. Starter: not projected."
+    },
+    {
+      "name": "Jykese Fields (joined from Norwich City, age 16)",
+      "position": "ST",
+      "age": "19 (14/06/2007)",
+      "currentLevelText": "Hoffenheim II; 1 senior app",
+      "contract": "To 30 June 2030 (Fussball Europa)",
+      "currentLevel": "3",
+      "ceiling": "3",
+      "readiness": "B",
+      "timeline": "Debut: made. Regular squad player: 2028-29. Starter: not projected before 2029-30.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier B. Debut: made. Regular squad player: 2028-29. Starter: not projected before 2029-30."
+    },
+    {
+      "name": "Max Moerstedt",
+      "position": "ST",
+      "age": "20 (15/01/2006)",
+      "currentLevelText": "First-team squad; winter loan to Hertha agreed orally",
+      "contract": "To summer 2030 (ntv)",
+      "currentLevel": "4",
+      "ceiling": "3",
+      "readiness": "B",
+      "timeline": "Debut: made, as a first-team squad player with limited minutes. Regular squad player: 2027-28, after the loan. Starter: not projected before 2028-29.",
+      "estimate": "Pitch & Purse estimate: CL 4 · CE 3 · Tier B. Debut: made, as a first-team squad player with limited minutes. Regular squad player: 2027-28, after the loan. Starter: not projected before 2028-29."
+    }
+  ],
+  "groups": [
+    {
+      "position": "Goalkeepers",
+      "prospects": [
+        "Nico Biedermann (joined from Hertha BSC, age 15)"
+      ],
+      "note": null
+    },
+    {
+      "position": "Centre-backs",
+      "prospects": [
+        "Tristan Spranger"
+      ],
+      "note": null
+    },
+    {
+      "position": "Full-backs",
+      "prospects": [
+        "Maximilian Theuer"
+      ],
+      "note": null
+    },
+    {
+      "position": "Defensive and central midfield",
+      "prospects": [
+        "Luis Engelns (joined from SC Paderborn, age 18)"
+      ],
+      "note": null
+    },
+    {
+      "position": "Attacking midfield and wings",
+      "prospects": [
+        "Tiago Poller",
+        "Oskar Hencke"
+      ],
+      "note": null
+    },
+    {
+      "position": "Strikers",
+      "prospects": [
+        "Jykese Fields (joined from Norwich City, age 16)",
+        "Max Moerstedt"
+      ],
+      "note": null
+    }
+  ],
+  "pathway": [
+    {
+      "title": "Graduates and pathway players",
+      "items": [
+        "Natnael Abraha (RB/CB, 18, born 14 Mar 2008; joined from Eintracht Frankfurt, age 17). Moved from Frankfurt in summer 2025. Started his Bundesliga debut at Bremen on 31 October 2026 and debuted in the Europa League days later. Fussball Europa lists 6 senior appearances in 2026-27 (4 Bundesliga, 1 Europa League, 1 DFB-Pokal) and 6 third-division games (Fussball Europa; TSG Hoffenheim, 2 Nov 2026). On 29 December 2026 the club described him as \"an established member of the first-team squad\" (TSG Hoffenheim, 29 Dec 2026). Pathway history under the \"clearly in the first-team squad\" clause, although he is under 10 appearances. This is a judgment call. Contract to 30 June 2028 (Fussball Europa; Transfermarkt stats); Pitch & Purse club data lists 2031 (Pitch & Purse). Hoffenheim announced a long-term extension on 31 July 2026 without stating a year (TSG Hoffenheim, 31 Jul 2026). Kicker, as cited by Transfermarkt and n-tv, reported that the new deal runs to 2031 instead of the previous 2028 (Transfermarkt news, 31 Jul 2026; n-tv). Both dates shown; unresolved. The Wage & Finance Checker (31 Dec 2026) considers 2031 most likely, but that figure traces only to Kicker; 2028 was his previous deal.",
+        "Valentin Lässig (CB, 23) debuted in the same Bremen game and has 2 Bundesliga appearances and 1 goal (Wikipedia). At 23 he is past academy age and is listed only as pathway context."
+      ]
+    },
+    {
+      "title": "Promote vs buy",
+      "items": [
+        "Academy record: the club said on 2 November 2026 that four academy players, Abraha, Yasin Zor, Jykese Fields and Lässig, made their Bundesliga debuts in one game at Bremen, a first for the club. That took the number of academy-trained players who later played in the Bundesliga or a comparable European league to 96 (TSG Hoffenheim). In October 2026 the count stood at 92, and the club was counting down to the 100th (TSG Hoffenheim, 14 Oct 2026).",
+        "Youth titles: academy director Frank Kramer said the U19 won the German championship in May 2026 and the U17 reached the final (2 November article).",
+        "Spending: Fussball Europa records a 2026/27 transfer balance of −€2.0m as of 31 December 2026 (Fussball Europa). The biggest young signing was Nathan De Cat from Anderlecht, who joined at 17 but had already made 53 first-team appearances for Anderlecht (TSG Hoffenheim, 10 Jul 2026). He is a first-team signing, not an academy prospect."
+      ]
+    },
+    {
+      "title": "How the head coach uses youth",
+      "items": [
+        "Ilzer praised Abraha after his debut: \"I'm proud of Natnael Abraha for the way he handled his debut in this packed stadium\" (TSG Hoffenheim, 29 Dec 2026).",
+        "Kramer said the \"angespannte Personalsituation\" (tight squad situation) accelerated the number of debuts in Bremen (2 November article).",
+        "Biedermann regularly trains with the first team (TSG Hoffenheim, 17 Aug 2026).",
+        "Pathway verdict (Pitch & Purse assessment): Hoffenheim's academy regularly produces players who reach top-flight football, though many do so at other clubs. This season it has also put academy players into its own first team, helped by injuries. The club mixes promotion with buying young players such as De Cat."
+      ]
+    }
+  ],
+  "parseIssues": []
+}

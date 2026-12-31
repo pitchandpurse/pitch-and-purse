@@ -1,0 +1,153 @@
+{
+  "slug": "atalanta",
+  "sourceFile": "atalanta-2026-12-31.md",
+  "sourceDate": "2026-12-31",
+  "club": "Atalanta",
+  "academy": "Atalanta youth sector at Zingonia; Atalanta U23 reserve team in Serie C, coached by Nicola Beati, 7th at the end of 2026 (BergamoNews, 28 Dec 2026)",
+  "reportDate": "31 December 2026",
+  "methodHref": "/academy-method.html",
+  "prospects": [
+    {
+      "name": "Alessandro Anelli (joined from Brescia, age 16)",
+      "position": "GK",
+      "age": "18 (16/12/2008)",
+      "currentLevelText": "Atalanta U23 (Serie C), starter",
+      "contract": "To 2029 (BergamoNews; Transfermarkt 30/06/2029)",
+      "currentLevel": "3",
+      "ceiling": "4",
+      "readiness": "B",
+      "timeline": "Debut: 2027-28 (cup), or after a loan. Regular squad player: 2028-29 to 2029-30. Starter: 2030-31 or later.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 4 · Tier B."
+    },
+    {
+      "name": "Relja Obrić (joined from Partizan, age 16)",
+      "position": "CB",
+      "age": "20 (11/04/2006)",
+      "currentLevelText": "First-team squad; 7 senior apps",
+      "contract": "To 2028 (extended April 2024)",
+      "currentLevel": "3",
+      "ceiling": "3",
+      "readiness": "A",
+      "timeline": "Debut: debuted 18 October 2026. Regular squad player: 2027-28, possibly after a loan. Starter: 2028-29 to 2029-30.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier A."
+    },
+    {
+      "name": "Albert Navarro (joined from Barcelona, age 17)",
+      "position": "CB/LB",
+      "age": "19 (24/05/2007)",
+      "currentLevelText": "Atalanta U23 (Serie C)",
+      "contract": "To 30 June 2029 (Transfermarkt)",
+      "currentLevel": "3",
+      "ceiling": "3",
+      "readiness": "C",
+      "timeline": "Debut: 2027-28 or later.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier C. Debut: 2027-28 or later."
+    },
+    {
+      "name": "Javison Idele",
+      "position": "RB",
+      "age": "19 (23/01/2007)",
+      "currentLevelText": "Atalanta U23; 3 senior apps",
+      "contract": "Unresolved: 2029 (BergamoNews) or 2031 (agency announcement, Transfermarkt); checker leans to 2031",
+      "currentLevel": "3",
+      "ceiling": "3",
+      "readiness": "A",
+      "timeline": "Debut: debuted 15 October 2026. Regular squad player: 2027-28 to 2028-29. Starter: 2029-30 or later.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier A."
+    },
+    {
+      "name": "Federico Steffanoni",
+      "position": "CM",
+      "age": "18 (04/09/2008)",
+      "currentLevelText": "Atalanta U23 (Serie C)",
+      "contract": "Not found",
+      "currentLevel": "3",
+      "ceiling": "3",
+      "readiness": "B",
+      "timeline": "Debut: 2027-28. Squad player: 2028-29 to 2029-30.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier B. Debut: 2027-28. Squad player: 2028-29 to 2029-30."
+    },
+    {
+      "name": "Diego Perillo (joined from Empoli, age 17)",
+      "position": "ST",
+      "age": "17 (17/03/2009)",
+      "currentLevelText": "Primavera",
+      "contract": "Not found",
+      "currentLevel": "2",
+      "ceiling": "3",
+      "readiness": "C",
+      "timeline": "Debut: 2028-29 or later.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 3 · Tier C. Debut: 2028-29 or later."
+    }
+  ],
+  "groups": [
+    {
+      "position": "Goalkeepers",
+      "prospects": [
+        "Alessandro Anelli (joined from Brescia, age 16)"
+      ],
+      "note": null
+    },
+    {
+      "position": "Centre-backs",
+      "prospects": [
+        "Relja Obrić (joined from Partizan, age 16)",
+        "Albert Navarro (joined from Barcelona, age 17)"
+      ],
+      "note": null
+    },
+    {
+      "position": "Full-backs",
+      "prospects": [
+        "Javison Idele"
+      ],
+      "note": null
+    },
+    {
+      "position": "Defensive and central midfield",
+      "prospects": [
+        "Federico Steffanoni"
+      ],
+      "note": null
+    },
+    {
+      "position": "Attacking midfield and wings",
+      "prospects": [],
+      "note": "No strong prospect identified."
+    },
+    {
+      "position": "Strikers",
+      "prospects": [
+        "Diego Perillo (joined from Empoli, age 17)"
+      ],
+      "note": null
+    }
+  ],
+  "pathway": [
+    {
+      "title": "Graduates and pathway players",
+      "items": [
+        "Lorenzo Bernasconi (DF, 22). Academy graduate with 17 appearances in 2026-27 (Wikipedia, 2026-27 Atalanta season). TuttoAtalanta lists him among the academy players who established themselves at Bergamo, alongside Giorgio Scalvini and Matteo Ruggeri (TuttoAtalanta, 21 Oct 2026). Pathway history.",
+        "Relja Obrić (CB, 20; joined from Partizan, age 16). Debuted in Serie A on 18 October 2026 against Milan. 7 senior appearances in 2026-27: 5 in Serie A and 2 in the Conference League (Wikipedia, Italian; Wikipedia, 2026-27 Atalanta season). Below 10 and not clearly a regular, so he stays on the prospects list.",
+        "Javison Idele (RB, 19). Debuted in the Conference League against Pafos on 15 October 2026; 3 senior appearances (Wikipedia; Wikipedia, 2026-27 Atalanta season). Stays on the prospects list."
+      ]
+    },
+    {
+      "title": "Promote vs buy",
+      "items": [
+        "Pathway record: TuttoAtalanta says Obrić's debut was the latest of 28 academy players who have reached the first team in ten years. Some stayed, such as Scalvini, Ruggeri and Bernasconi; others were sold for large fees, such as Alessandro Bastoni, Amad Diallo, Dejan Kulusevski and Marco Palestra (TuttoAtalanta).",
+        "Spending: Atalanta spent €23.8m in summer 2026 and had the best net balance in Serie A, at +€96.9m (All Football, citing TuttoMercatoWeb, 21 Dec 2026).",
+        "Reserve team: Atalanta U23 finished 2026 seventh, in the play-off places (BergamoNews)."
+      ]
+    },
+    {
+      "title": "How the head coach uses youth",
+      "items": [
+        "Sarri gave Idele his senior debut against Pafos and Obrić his debut against Milan (TuttoAtalanta).",
+        "BergamoNews says the U23 side works \"in simbiosi con la prima squadra\" under Sarri and Beati, and names Idele as the clearest example of the second team as a resource for the first team (BergamoNews).",
+        "Pathway verdict (Pitch & Purse assessment): Atalanta has the strongest academy pathway of the Serie A clubs in Europe. It promotes regularly, sells graduates for profit, and spent little last summer. The U23 side in Serie C is the bridge to the first team."
+      ]
+    }
+  ],
+  "parseIssues": []
+}

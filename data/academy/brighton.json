@@ -1,0 +1,123 @@
+{
+  "slug": "brighton",
+  "sourceFile": "brighton-2026-12-31.md",
+  "sourceDate": "2026-12-31",
+  "club": "Brighton & Hove Albion FC",
+  "academy": "U21s (coach Shannon Ruth, per FootballTransfers) and U18s",
+  "reportDate": "31 December 2026",
+  "methodHref": "/academy-method.html",
+  "prospects": [
+    {
+      "name": "Harry Howell",
+      "position": "AM",
+      "age": "18 (20/04/2008)",
+      "currentLevelText": "Loan, Leicester City (League One); 7 senior Brighton apps",
+      "contract": "To June 2029",
+      "currentLevel": "4",
+      "ceiling": "4",
+      "readiness": "A",
+      "timeline": "Debut: already debuted. Regular squad player: 2027-28. Starter: 2028-29 to 2029-30.",
+      "estimate": "Pitch & Purse estimate: CL 4 · CE 4 · Tier A."
+    },
+    {
+      "name": "Younes Ibrahim (joined at U15; former Luton and Chelsea academies)",
+      "position": "AM",
+      "age": "18",
+      "currentLevelText": "U21; senior debut Oct 2026",
+      "contract": "To 2029 (club, 23 Dec 2026)",
+      "currentLevel": "3",
+      "ceiling": "4",
+      "readiness": "A",
+      "timeline": "Debut: debuted 15 October 2026. Regular squad player: 2028-29. Starter: 2029-30 or later.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 4 · Tier A."
+    },
+    {
+      "name": "Nehemiah Oriola (joined from Man Utd academy, age 16)",
+      "position": "W/AM",
+      "age": "19 (11/06/2007)",
+      "currentLevelText": "U21; 1 senior app",
+      "contract": "To 30 June 2029",
+      "currentLevel": "3",
+      "ceiling": "3",
+      "readiness": "B",
+      "timeline": "Regular squad player: 2028-29 or later.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier B. Regular squad player: 2028-29 or later."
+    },
+    {
+      "name": "Kofi Shaw (joined from Bristol Rovers, age 18)",
+      "position": "AM/CM",
+      "age": "20 (04/12/2006)",
+      "currentLevelText": "U21",
+      "contract": "Not found",
+      "currentLevel": "2",
+      "ceiling": "3",
+      "readiness": "C",
+      "timeline": "Debut: 2027-28 or later.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 3 · Tier C. Debut: 2027-28 or later."
+    },
+    {
+      "name": "Charlie Tasker",
+      "position": "RB",
+      "age": "Not found",
+      "currentLevelText": "Loan, Rochdale",
+      "contract": "Not found",
+      "currentLevel": "3",
+      "ceiling": "2",
+      "readiness": "C",
+      "timeline": "Brighton debut: 2027-28 or later.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 2 · Tier C. Brighton debut: 2027-28 or later."
+    }
+  ],
+  "groups": [
+    {
+      "position": "Full-backs",
+      "prospects": [
+        "Charlie Tasker"
+      ],
+      "note": null
+    },
+    {
+      "position": "Attacking midfield and wings",
+      "prospects": [
+        "Harry Howell",
+        "Younes Ibrahim (joined at U15; former Luton and Chelsea academies)",
+        "Nehemiah Oriola (joined from Man Utd academy, age 16)",
+        "Kofi Shaw (joined from Bristol Rovers, age 18)"
+      ],
+      "note": null
+    },
+    {
+      "position": "Goalkeepers and centre-backs",
+      "prospects": [],
+      "note": "No strong prospect identified with first-team exposure in the sources reviewed."
+    }
+  ],
+  "pathway": [
+    {
+      "title": "Graduates and pathway players",
+      "items": [
+        "Jack Hinshelwood (CM, 21). Joined the Brighton academy at the age of 7. 78 league appearances and 17 goals as of 29 December 2026 (Wikipedia). Pathway history.",
+        "Harry Howell (AM, 18). Born 20 April 2008. Joined the academy at the age of 7. He has 7 senior Brighton appearances, and became Brighton's youngest Premier League starter in February 2026 (Read Brighton, 13 May 2026). He signed a new contract to June 2029 on 13 August 2026 and joined Leicester City on a season-long loan, where he has 21 appearances and 1 goal as of 29 December 2026 (Wikipedia)). He is below 10 senior appearances for Brighton, so he stays on the prospects list.",
+        "Earlier graduates: Lewis Dunk and Solly March (Read Brighton)."
+      ]
+    },
+    {
+      "title": "Promote vs buy",
+      "items": [
+        "Model: BBC Sport says Brighton are, with Everton, one of only two clubs to record a profit in transfer spending over the past five years, and describes a data-led recruitment and development strategy (BBC Sport, 8 Oct 2026).",
+        "Spending: PSRwatch records 10 confirmed summer 2026 signings (£151m reported) and 9 sales (£161m disclosed), a reported-fee net sales balance of £10.1m (PSRwatch).",
+        "Loans: Brighton loaned out 16 players this summer, and sporting director Mike Cave says the loan pathway and the U21s programme are both developmental routes (BBC Sport).",
+        "U21 level: Brighton U21 are 12th in PL2 with 14 points after matchday 9 (FootballTransfers)."
+      ]
+    },
+    {
+      "title": "How the head coach uses youth",
+      "items": [
+        "Read Brighton says Hürzeler is \"trusting more homegrown players in first team\" (Read Brighton).",
+        "On Younes Ibrahim's debut, Hürzeler said: \"He deserves it, and he shows in every training session what he's capable of doing.\" (Football360, 16 Oct 2026)",
+        "Pathway verdict (Pitch & Purse assessment): Brighton are known for recruitment, but the academy is producing first-team players (Hinshelwood) and first-team prospects (Howell, Ibrahim). The club sells more than it spends and uses loans heavily, so academy players usually need a loan before regular first-team minutes."
+      ]
+    }
+  ],
+  "parseIssues": []
+}

@@ -1,0 +1,248 @@
+{
+  "slug": "rennes",
+  "sourceFile": "rennes-2026-12-31.md",
+  "sourceDate": "2026-12-31",
+  "club": "Stade Rennais FC",
+  "academy": "Académie Rouge et Noir at La Piverdière; reserve side in Championnat National 2; U19 in Championnat National U19, Group C",
+  "reportDate": "31 December 2026",
+  "methodHref": "/academy-method.html",
+  "prospects": [
+    {
+      "name": "Kilian Belazzoug",
+      "position": "GK",
+      "age": "20 (18/07/2006)",
+      "currentLevelText": "First-team squad, 5 apps in 2026-27",
+      "contract": "Extended to 2030 (club, 2 Dec 2026)",
+      "currentLevel": "3",
+      "ceiling": "3",
+      "readiness": "A",
+      "timeline": "Debut: debuted in Ligue 1 against Toulouse, late November 2026. Regular squad player: 2027-28 as back-up to Samba. Starter: 2028-29 or later.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier A."
+    },
+    {
+      "name": "Mathys Silistrie (joined from Évreux, age 13)",
+      "position": "GK",
+      "age": "21 (16/09/2005)",
+      "currentLevelText": "Loan, Quevilly-Rouen (Ligue 3)",
+      "contract": "Extended to 2029 (club, 8 Jan 2026)",
+      "currentLevel": "3",
+      "ceiling": "3",
+      "readiness": "B",
+      "timeline": "Debut: debuted 21 December 2025. Regular squad player at Rennes: 2027-28, as competition for Belazzoug. Starter: not projected before 2029-30.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier B."
+    },
+    {
+      "name": "Thâo Mouapa Mwa Meuraillon (joined from FC Chauray, age 14)",
+      "position": "GK",
+      "age": "17 (24/09/2009)",
+      "currentLevelText": "Reserve side / U19; UEFA list B",
+      "contract": "First pro deal to 2030 (club, 15 Sep 2026)",
+      "currentLevel": "2",
+      "ceiling": "3",
+      "readiness": "D",
+      "timeline": "Debut: 2028-29 or later. Squad player: 2030-31 or later.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 3 · Tier D. Debut: 2028-29 or later. Squad player: 2030-31 or later."
+    },
+    {
+      "name": "Ruben Lomet",
+      "position": "CB",
+      "age": "18 (20/08/2008)",
+      "currentLevelText": "Reserve side (National 2); UEFA list B",
+      "contract": "First pro deal to 2029 (club, 11 Dec 2025)",
+      "currentLevel": "2",
+      "ceiling": "4",
+      "readiness": "C",
+      "timeline": "Debut: 2027-28 (cup). Squad player: 2028-29. Starter: 2029-30 or later.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 4 · Tier C. Debut: 2027-28 (cup). Squad player: 2028-29. Starter: 2029-30 or later."
+    },
+    {
+      "name": "Isiaka Soukouna (joined from Neuilly-sur-Marne, age 13)",
+      "position": "CB",
+      "age": "20 (27/02/2006)",
+      "currentLevelText": "Reserve side (National 2); UEFA list B",
+      "contract": "First pro deal to 2029 (club, 10 Jun 2026)",
+      "currentLevel": "2",
+      "ceiling": "3",
+      "readiness": "C",
+      "timeline": "Debut: 2027-28 (cup). Squad player: 2028-29 or later.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 3 · Tier C. Debut: 2027-28 (cup). Squad player: 2028-29 or later."
+    },
+    {
+      "name": "Kenny Assignon (joined from Stade Poitevin, age 14)",
+      "position": "RB",
+      "age": "18 (19/02/2008)",
+      "currentLevelText": "Reserve side (National 2); UEFA list B",
+      "contract": "First pro deal June 2026; to 30/06/2029 (Transfermarkt)",
+      "currentLevel": "2",
+      "ceiling": "3",
+      "readiness": "C",
+      "timeline": "Debut: 2027-28 (cup). Squad player: 2028-29 or later.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 3 · Tier C. Debut: 2027-28 (cup). Squad player: 2028-29 or later."
+    },
+    {
+      "name": "Florian Truffert (joined from Chartres, age 15)",
+      "position": "DM",
+      "age": "20 (05/06/2006)",
+      "currentLevelText": "Reserve side captain (National 2); UEFA list B",
+      "contract": "First pro deal to 2029 (club, 20 Mar 2026)",
+      "currentLevel": "2",
+      "ceiling": "3",
+      "readiness": "C",
+      "timeline": "Debut: 2027-28 (cup). Squad player: 2028-29 or later.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 3 · Tier C. Debut: 2027-28 (cup). Squad player: 2028-29 or later."
+    },
+    {
+      "name": "Chibuike Ugochukwu",
+      "position": "DM",
+      "age": "18 (27/07/2008)",
+      "currentLevelText": "Reserve side (National 2); UEFA list B",
+      "contract": "First pro deal to 2029 (Ouest-France, Transfermarkt)",
+      "currentLevel": "2",
+      "ceiling": "3",
+      "readiness": "C",
+      "timeline": "Debut: 2027-28 (cup). Squad player: 2028-29 or later.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 3 · Tier C. Debut: 2027-28 (cup). Squad player: 2028-29 or later."
+    },
+    {
+      "name": "Elías Legendre",
+      "position": "W/ST",
+      "age": "18 (22/04/2008)",
+      "currentLevelText": "First-team squad; 5 straight appearances Nov-Dec 2026",
+      "contract": "First pro deal to June 2029 (Dec 2025)",
+      "currentLevel": "3",
+      "ceiling": "4",
+      "readiness": "A",
+      "timeline": "Debut: debuted in 2025-26, with six substitute appearances in Ligue 1. Regular squad player: 2027-28. Starter: 2028-29 to 2029-30.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 4 · Tier A."
+    },
+    {
+      "name": "Mohamed Chebbi (joined from Blois, age 15)",
+      "position": "RB/W",
+      "age": "18 (05/01/2008)",
+      "currentLevelText": "Reserve side (National 2); UEFA list B",
+      "contract": "First pro deal to 2029 (club, 12 Mar 2026)",
+      "currentLevel": "2",
+      "ceiling": "3",
+      "readiness": "C",
+      "timeline": "Debut: 2027-28 (cup). Squad player: 2029-30 or later.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 3 · Tier C. Debut: 2027-28 (cup). Squad player: 2029-30 or later."
+    },
+    {
+      "name": "Mouhammad Valmy (joined from Paris-area clubs, age 13)",
+      "position": "W/ST",
+      "age": "17 (29/11/2009)",
+      "currentLevelText": "Reserve side (National 2); UEFA list B",
+      "contract": "First pro deal Nov 2026; to 30/06/2029 (Transfermarkt)",
+      "currentLevel": "2",
+      "ceiling": "3",
+      "readiness": "C",
+      "timeline": "Debut: 2027-28 (cup) or 2028-29. Squad player: 2029-30 or later.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 3 · Tier C. Debut: 2027-28 (cup) or 2028-29. Squad player: 2029-30 or later."
+    },
+    {
+      "name": "Nordan Mukiele",
+      "position": "FW",
+      "age": "20 (12/02/2006)",
+      "currentLevelText": "Loan, Montpellier (Ligue 2)",
+      "contract": "To 2028",
+      "currentLevel": "4",
+      "ceiling": "3",
+      "readiness": "B",
+      "timeline": "not assessed",
+      "estimate": null
+    },
+    {
+      "name": "Lucas Rosier (joined from Stade Lamentinois, age 15)",
+      "position": "W/ST",
+      "age": "19 (12/03/2007)",
+      "currentLevelText": "Loan, Concarneau (Ligue 3)",
+      "contract": "First pro deal to 2028 (club, 27 Nov 2024)",
+      "currentLevel": "3",
+      "ceiling": "3",
+      "readiness": "B",
+      "timeline": "Debut for Rennes: not found; no Rennes first-team appearance confirmed. Regular squad player: 2028-29. Starter: not projected before 2029-30. Debut: debuted 28 September 2025. Regular squad player: 2027-28. Starter: not projected before 2029-30.",
+      "estimate": "Pitch & Purse estimate: CL 4 · CE 3 · Tier B."
+    }
+  ],
+  "groups": [
+    {
+      "position": "Goalkeepers",
+      "prospects": [
+        "Kilian Belazzoug",
+        "Mathys Silistrie (joined from Évreux, age 13)",
+        "Thâo Mouapa Mwa Meuraillon (joined from FC Chauray, age 14)"
+      ],
+      "note": null
+    },
+    {
+      "position": "Centre-backs",
+      "prospects": [
+        "Ruben Lomet",
+        "Isiaka Soukouna (joined from Neuilly-sur-Marne, age 13)"
+      ],
+      "note": null
+    },
+    {
+      "position": "Full-backs",
+      "prospects": [
+        "Kenny Assignon (joined from Stade Poitevin, age 14)"
+      ],
+      "note": null
+    },
+    {
+      "position": "Defensive and central midfield",
+      "prospects": [
+        "Florian Truffert (joined from Chartres, age 15)",
+        "Chibuike Ugochukwu"
+      ],
+      "note": null
+    },
+    {
+      "position": "Attacking midfield and wingers",
+      "prospects": [
+        "Elías Legendre",
+        "Mohamed Chebbi (joined from Blois, age 15)",
+        "Mouhammad Valmy (joined from Paris-area clubs, age 13)"
+      ],
+      "note": null
+    },
+    {
+      "position": "Strikers",
+      "prospects": [
+        "Nordan Mukiele",
+        "Lucas Rosier (joined from Stade Lamentinois, age 15)"
+      ],
+      "note": null
+    }
+  ],
+  "pathway": [
+    {
+      "title": "Graduates and pathway players",
+      "items": [
+        "Jérémy Jacquet (CB) was sold to Liverpool for £60m in summer 2026. Football365 calls him a \"pur produit du centre\" (pure academy product) and a record sale for Rennes (Wikipedia, 2026-27 Rennes season; Football365, 4 Oct 2026).",
+        "Academy players out on loan: Mathys Silistrie (GK, Quevilly-Rouen), Rayan Bamba (Le Mans), Paolo Limon (Villefranche), Nordan Mukiele (Montpellier) and Lucas Rosier (Concarneau) (Wikipedia, 2026-27 Rennes season). At the winter break, Silistrie had played every minute of Quevilly-Rouen's first 15 league games, Mukiele had played 14 of Montpellier's first 15 league games, and Rosier had 3 goals in 11 appearances, with his loan disrupted by thigh injuries (Stade Rennais Online, 29 Dec 2026).",
+        "Reserve side: Rennes' reserve side (\"Pro 2\") topped National 2, Group C, at the winter break, with 23 points from 10 games (staderennais.com, 14 Dec 2026).",
+        "UEFA list B: Rennes' Europa League list B includes academy players Mouapa Mwa Meuraillon, Le Page, Assignon, Soukouna, Lomet, Peter, Truffert, Ugochukwu, Chebbi and Valmy, none of whom had played in the competition (UEFA, Rennes squad 2026/27).",
+        "Jonathan Do Marcolino (CB), an academy product, left for Annecy on 1 September 2026 (Wikipedia, 2026-27 Rennes season)."
+      ]
+    },
+    {
+      "title": "Promote vs buy",
+      "items": [
+        "Academy investment: Rennes invested €40m in the Piverdière academy site, which grew from 11.4 to 15 hectares, partly to stop young players being attracted away early (Football365, 4 Oct 2026).",
+        "Summer 2026: arrivals included Nicolas Lemaître (Troyes), Gonçalo Oliveira (Benfica B), Issa Soumaré (Le Havre) and Adrien Thomasson (Lens) (Wikipedia, 2026-27 Rennes season)."
+      ]
+    },
+    {
+      "title": "How the manager uses youth",
+      "items": [
+        "But! Football Club reports that Regragui plans to promote several academy players in 2027. He said: \"Yes, there is talent... There are two or three players who are interesting. They will get their chance, whether in the short, medium or long term, that is certain.\" (But! Football Club, 23 Dec 2026)",
+        "Belazzoug made his Ligue 1 debut against Toulouse shortly before 2 December 2026 (staderennais.com, 2 Dec 2026). Sporting director Loïc Désiré said integrating academy players \"fait partie du projet du club\" (is part of the club project), but added: \"Il ne faut pas lancer pour lancer\" (you shouldn't promote players just for the sake of it). He said Legendre earned his place in the first-team dressing room in December 2026 after reaching a set number of minutes played over the previous year (Stade Rennais Online, 16 Dec 2026). Legendre played five consecutive matches between 29 November and 20 December 2026 (El Diario, 27 Dec 2026).",
+        "Pathway verdict (Pitch & Purse assessment): Rennes have a strong academy reputation and have just invested heavily in it, and the sale of Jacquet shows the academy produces valuable players. The reserve side leads its National 2 group, and the club has signed several academy players to first professional contracts in 2025 and 2026, including Lomet, Ugochukwu, Chebbi, Assignon, Soukouna, Mouapa Mwa Meuraillon and Valmy. In 2026-27 the first-team openings have gone to a few academy players, mainly Belazzoug and Legendre, while several others are on loan or playing in the reserve side."
+      ]
+    }
+  ],
+  "parseIssues": [
+    "Nordan Mukiele: timeline not assessed"
+  ]
+}

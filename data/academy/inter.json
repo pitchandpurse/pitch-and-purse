@@ -1,0 +1,175 @@
+{
+  "slug": "inter",
+  "sourceFile": "inter-2026-12-31.md",
+  "sourceDate": "2026-12-31",
+  "club": "Inter Milan (FC Internazionale Milano)",
+  "academy": "Inter Youth Sector; Primavera (coach Emiliano Bigica, FC Inter 1908); Inter U23 reserve team in Serie C Group C (coach Stefano Vecchi, Wikipedia, 2026-27 Inter U23 season)",
+  "reportDate": "31 December 2026",
+  "methodHref": "/academy-method.html",
+  "prospects": [
+    {
+      "name": "Carlo Galliera",
+      "position": "GK",
+      "age": "17 (04/11/2009)",
+      "currentLevelText": "Primavera; trained with first team",
+      "contract": "First pro deal March 2026; expiry not found",
+      "currentLevel": "2",
+      "ceiling": "4",
+      "readiness": "B",
+      "timeline": "Debut: 2028-29 (cup), after U23 minutes or a loan. Regular squad player: 2029-30 to 2030-31. Starter: 2031 or later.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 4 · Tier B."
+    },
+    {
+      "name": "Leonardo Bovio",
+      "position": "CB",
+      "age": "18 (04/02/2008)",
+      "currentLevelText": "Inter U23 (Serie C); 1 senior app",
+      "contract": "To 2030 (Gazzetta)",
+      "currentLevel": "3",
+      "ceiling": "4",
+      "readiness": "A",
+      "timeline": "Debut: debuted 18 December 2026. Regular squad player: 2028-29. Starter: 2029-30 to 2030-31.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 4 · Tier A."
+    },
+    {
+      "name": "Leon Jakirović (joined from Dinamo Zagreb, age 18)",
+      "position": "CB",
+      "age": "18 (16/01/2008)",
+      "currentLevelText": "Inter U23 (Serie C)",
+      "contract": "To 30 June 2030 (Transfermarkt)",
+      "currentLevel": "3",
+      "ceiling": "3",
+      "readiness": "C",
+      "timeline": "Inter debut: 2027-28 or later. Squad player: 2029-30 or later.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier C. Inter debut: 2027-28 or later. Squad player: 2029-30 or later."
+    },
+    {
+      "name": "Andrea Donato",
+      "position": "CB",
+      "age": "17 (14/01/2009)",
+      "currentLevelText": "Primavera; called up to U23",
+      "contract": "Not found",
+      "currentLevel": "2",
+      "ceiling": "3",
+      "readiness": "C",
+      "timeline": "Debut: 2028-29 or later.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 3 · Tier C. Debut: 2028-29 or later."
+    },
+    {
+      "name": "Davide Sorino",
+      "position": "LB",
+      "age": "18 (02/03/2008)",
+      "currentLevelText": "Primavera; called up to U23",
+      "contract": "Not found",
+      "currentLevel": "2",
+      "ceiling": "3",
+      "readiness": "C",
+      "timeline": "Debut: 2028-29 or later.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 3 · Tier C. Debut: 2028-29 or later."
+    },
+    {
+      "name": "Mattia Marello",
+      "position": "LB",
+      "age": "18 (13/03/2008)",
+      "currentLevelText": "Inter U23 (Serie C)",
+      "contract": "Not found",
+      "currentLevel": "3",
+      "ceiling": "3",
+      "readiness": "C",
+      "timeline": "Debut: 2028-29 or later.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier C. Debut: 2028-29 or later."
+    },
+    {
+      "name": "Mattia Mosconi",
+      "position": "FW/AM",
+      "age": "19 (26/03/2007)",
+      "currentLevelText": "Inter U23 (Serie C); 2 senior apps",
+      "contract": "To 30 June 2028 (FootballTransfers)",
+      "currentLevel": "3",
+      "ceiling": "3",
+      "readiness": "A",
+      "timeline": "Debut: debuted 9 May 2026. Regular squad player: 2027-28 to 2028-29, possibly after a loan. Starter: 2029-30 or later.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier A."
+    },
+    {
+      "name": "Jamal Iddrissou",
+      "position": "ST",
+      "age": "19 (22/09/2007)",
+      "currentLevelText": "Inter U23 (Serie C)",
+      "contract": "To 30 June 2030 (Transfermarkt)",
+      "currentLevel": "3",
+      "ceiling": "3",
+      "readiness": "C",
+      "timeline": "Debut: 2027-28 or later. Squad player: 2029-30 or later.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier C. Debut: 2027-28 or later. Squad player: 2029-30 or later."
+    }
+  ],
+  "groups": [
+    {
+      "position": "Goalkeepers",
+      "prospects": [
+        "Carlo Galliera"
+      ],
+      "note": null
+    },
+    {
+      "position": "Centre-backs",
+      "prospects": [
+        "Leonardo Bovio",
+        "Leon Jakirović (joined from Dinamo Zagreb, age 18)",
+        "Andrea Donato"
+      ],
+      "note": null
+    },
+    {
+      "position": "Full-backs",
+      "prospects": [
+        "Davide Sorino",
+        "Mattia Marello"
+      ],
+      "note": null
+    },
+    {
+      "position": "Defensive and central midfield",
+      "prospects": [],
+      "note": "No strong prospect identified at U23 or Primavera level with first-team exposure in the sources reviewed. Stanković, the youth-sector midfielder, is already in the first team."
+    },
+    {
+      "position": "Strikers",
+      "prospects": [
+        "Mattia Mosconi",
+        "Jamal Iddrissou"
+      ],
+      "note": null
+    }
+  ],
+  "pathway": [
+    {
+      "title": "Graduates and pathway players",
+      "items": [
+        "Federico Dimarco (LB, 29). Joined the Inter youth system at 7 and debuted in 2014-15 (Inter official site, 18 Dec 2026). Pathway history.",
+        "Francesco Pio Esposito (ST, 21). Joined at 9 and was part of the 2025-26 Double-winning season (Inter official site). Transfermarkt lists him with 9 goals this season (Transfermarkt, Inter). Pathway history.",
+        "Aleksandar Stanković (DM, 21). Came through the Inter youth system from age 12, then played at Lucerne and Club Brugge before joining the first team in 2026-27 (Inter official site). He started his second consecutive match at Lecce on 18 December 2026 (same source). Pathway history.",
+        "Leonardo Bovio (CB, 18). Debuted as a substitute at Lecce (Inter official site); 1 senior appearance (Wikipedia, 2026-27 Inter season). Stays on the prospects list.",
+        "Mattia Mosconi (FW, 19). Debuted in Serie A on 9 May 2026; Wikipedia lists 2 senior Inter appearances as of 17 May 2026 (Wikipedia). Stays on the prospects list."
+      ]
+    },
+    {
+      "title": "Promote vs buy",
+      "items": [
+        "Spending: Inter spent €102m in summer 2026, with a net balance of -€64m (All Football, citing TuttoMercatoWeb, 21 Dec 2026). Summer arrivals included Djed Spence (€31.5m), Curtis Jones (€30m) and Stanković (€23m, from Club Brugge) (Transfermarkt, Inter).",
+        "Reserve team: Inter U23 are 7th in Serie C Group C with 29 points after 19 games, as of 20 December 2026 (Wikipedia, 2026-27 Inter U23 season).",
+        "Primavera: third in Primavera 1 with 30 points at the end of 2026 (FC Inter 1908)."
+      ]
+    },
+    {
+      "title": "How the head coach uses youth",
+      "items": [
+        "At Lecce, four players from the youth sector played: Dimarco, Pio Esposito, Stanković and debutant Bovio (Inter official site).",
+        "Gazzetta says Chivu gave Bovio his first five minutes in Serie A \"dopo svariate panchine in prima squadra\" (Gazzetta dello Sport, 19 Dec 2026).",
+        "Pathway verdict (Pitch & Purse assessment): Inter promote academy players, but usually after loans or time away (Dimarco, Pio Esposito, Stanković). The U23 side in Serie C gives teenagers senior minutes inside the club. With heavy summer spending, prospects still face a crowded first team."
+      ]
+    }
+  ],
+  "parseIssues": []
+}
