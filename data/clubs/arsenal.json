@@ -22,6 +22,30 @@
     "wk2627": {
       "label": "Wikipedia: 2026–27 Arsenal season",
       "href": "https://en.wikipedia.org/wiki/2026–27_Arsenal_F.C._season"
+    },
+    "ricebbc": {
+      "label": "BBC, 8 Dec 2026",
+      "href": "https://www.bbc.com/sport/football/articles/cmd71jwdjrnro"
+    },
+    "ricearsenal": {
+      "label": "Arsenal, 8 Dec 2026",
+      "href": "https://www.arsenal.com/news/declan-rice-signs-new-long-term-arsenal-contract-a4D5N1O4ONge"
+    },
+    "sakabb": {
+      "label": "BBC, 8 Dec 2026",
+      "href": "https://www.bbc.com/sport/football/articles/cmd71jwdjrnro"
+    },
+    "sakamole": {
+      "label": "Capology via Sports Mole"
+    },
+    "timbersky": {
+      "label": "Sky, 16 Dec 2026"
+    },
+    "hincapie": {
+      "label": "Evening Standard, 23 Dec 2026"
+    },
+    "dowman": {
+      "label": "Guardian, 31 Dec 2026"
     }
   },
   "accounts": {
@@ -112,7 +136,7 @@
     {
       "name": "Bukayo Saka",
       "pos": "ATT",
-      "age": 24,
+      "age": 25,
       "end": 2030,
       "src": {
         "ss": 300,
@@ -127,26 +151,57 @@
         "extensions": [],
         "detail": "Academy graduate; no transfer fee.",
         "kind": "Academy player"
-      }
+      },
+      "wageK": 350,
+      "sources": [
+        {
+          "label": "BBC, 8 Dec 2026",
+          "href": "https://www.bbc.com/sport/football/articles/cmd71jwdjrnro",
+          "weeklyK": 350
+        },
+        {
+          "label": "Capology via Sports Mole",
+          "weeklyK": 350
+        }
+      ]
     },
     {
       "name": "Declan Rice",
       "pos": "MID",
       "age": 27,
-      "end": 2029,
+      "end": 2031,
       "src": {
         "ss": 250,
         "sp": 260
       },
       "fee": {
         "amount": 100,
-        "start": "2026-12-08",
-        "end": "2029-06-30",
-        "source": "wk2627",
-        "contractSource": "wk2627",
-        "extensions": [],
-        "detail": ""
-      }
+        "start": "2023-07-15",
+        "end": "2028-06-30",
+        "source": "ricebbc",
+        "contractSource": "ricebbc",
+        "extensions": [
+          {
+            "date": "2026-12-08",
+            "end": "2031-06-30",
+            "source": "ricearsenal"
+          }
+        ],
+        "detail": "Transfer fee £100m, start 15 Jul 2023. Previous deal due to expire in summer 2028. New contract to 30 Jun 2031, with a club option to 2032."
+      },
+      "wageK": 350,
+      "sources": [
+        {
+          "label": "BBC, 8 Dec 2026",
+          "href": "https://www.bbc.com/sport/football/articles/cmd71jwdjrnro",
+          "weeklyK": 350
+        },
+        {
+          "label": "Arsenal, 8 Dec 2026",
+          "href": "https://www.arsenal.com/news/declan-rice-signs-new-long-term-arsenal-contract-a4D5N1O4ONge",
+          "weeklyK": 350
+        }
+      ]
     },
     {
       "name": "Kai Havertz",
@@ -189,7 +244,7 @@
     {
       "name": "Martin Ødegaard",
       "pos": "MID",
-      "age": 27,
+      "age": 28,
       "end": 2028,
       "src": {
         "ss": 225,
@@ -197,12 +252,12 @@
       },
       "fee": {
         "amount": 30,
-        "start": "2026-07-01",
+        "start": "2021-08-01",
         "end": "2028-06-30",
         "source": "wk2627",
         "contractSource": "wk2627",
         "extensions": [],
-        "detail": "Permanent fee £30m following prior loan."
+        "detail": "Permanent fee £30m following prior loan. Fee start given as August 2021; day not stated."
       }
     },
     {
@@ -254,12 +309,12 @@
       },
       "fee": {
         "amount": 60,
-        "start": "2026-07-01",
+        "start": "2025-08-01",
         "end": "2030-06-30",
         "source": "wk2627",
         "contractSource": "wk2627",
         "extensions": [],
-        "detail": ""
+        "detail": "Fee start given as August 2025; day not stated."
       }
     },
     {
@@ -273,12 +328,12 @@
       },
       "fee": {
         "amount": 23.1,
-        "start": "2026-07-01",
+        "start": "2020-09-01",
         "end": "2029-06-30",
         "source": "wk2627",
         "contractSource": "wk2627",
         "extensions": [],
-        "detail": ""
+        "detail": "Fee start given as September 2020; day not stated."
       }
     },
     {
@@ -361,7 +416,7 @@
       "name": "Piero Hincapié",
       "pos": "DEF",
       "age": 24,
-      "end": 2031,
+      "end": 2032,
       "src": {
         "ss": 150,
         "sp": 120
@@ -369,12 +424,17 @@
       "fee": {
         "amount": 34,
         "start": "2026-07-01",
-        "end": "2031-06-30",
+        "end": "2032-06-30",
         "source": "wk2627",
-        "contractSource": "wk2627",
+        "contractSource": "hincapie",
         "extensions": [],
-        "detail": ""
-      }
+        "detail": "Contract ends 2032. Evening Standard, 23 Dec 2026."
+      },
+      "sources": [
+        {
+          "label": "Evening Standard, 23 Dec 2026"
+        }
+      ]
     },
     {
       "name": "Noni Madueke",
@@ -406,32 +466,37 @@
       },
       "fee": {
         "amount": 50,
-        "start": "2026-07-01",
+        "start": "2021-07-01",
         "end": "2029-06-30",
         "source": "wk2627",
         "contractSource": "wk2627",
         "extensions": [],
-        "detail": ""
+        "detail": "Fee start given as July 2021; day not stated."
       }
     },
     {
       "name": "Jurriën Timber",
       "pos": "DEF",
       "age": 25,
-      "end": 2028,
+      "end": 2031,
       "src": {
         "ss": 110,
         "sp": 120
       },
       "fee": {
         "amount": 34.3,
-        "start": "2026-12-16",
-        "end": "2028-06-30",
+        "start": "2023-07-14",
+        "end": "2031-06-30",
         "source": "wk2627",
-        "contractSource": "wk2627",
+        "contractSource": "timbersky",
         "extensions": [],
-        "detail": ""
-      }
+        "detail": "Fee start 14 Jul 2023. Contract ends 2031. Sky, 16 Dec 2026."
+      },
+      "sources": [
+        {
+          "label": "Sky, 16 Dec 2026"
+        }
+      ]
     },
     {
       "name": "Riccardo Calafiori",
@@ -552,8 +617,8 @@
     {
       "name": "Max Dowman",
       "pos": "MID",
-      "age": 16,
-      "end": 2027,
+      "age": 17,
+      "end": 2029,
       "src": {
         "ss": 9,
         "sp": 45
@@ -561,13 +626,19 @@
       "fee": {
         "amount": 0,
         "start": null,
-        "end": "2027-06-30",
+        "end": "2029-06-30",
         "source": "wk2627",
-        "contractSource": "wk2627",
+        "contractSource": "dowman",
         "extensions": [],
-        "detail": "Academy graduate; no transfer fee.",
+        "detail": "Academy graduate; no transfer fee. Contract ends June 2029, plus a two-year option. Guardian, 31 Dec 2026.",
         "kind": "Academy player"
-      }
+      },
+      "sources": [
+        {
+          "label": "Guardian, 31 Dec 2026"
+        }
+      ],
+      "note": "Contract ends June 2029, plus a two-year option."
     }
   ]
 }
