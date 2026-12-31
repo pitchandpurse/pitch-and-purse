@@ -38,12 +38,38 @@
     "priorStaffCostsDisplayM": 166.4,
     "sources": [
       {
-        "label": "Companies House: Nottingham Forest Full accounts made up to 30 June 2025",
+        "label": "Nottingham Forest Football Club Limited accounts, YE 30 Jun 2025",
         "href": "https://find-and-update.company-information.service.gov.uk/company/01630402/filing-history/MzUzNDA1NjA4NGFkaXF6a2N4/document?format=pdf&download=0"
       },
       {
         "label": "Salary Sport: Nottingham Forest finances and accounts",
         "href": "https://salarysport.com/football/premier-league/nottingham-forest/finances/"
+      }
+    ],
+    "entity": "Nottingham Forest Football Club Limited",
+    "period": "YE 30 Jun 2025",
+    "entityLabel": "Nottingham Forest Football Club Limited accounts, YE 30 Jun 2025",
+    "filingHref": "https://find-and-update.company-information.service.gov.uk/company/01630402/filing-history/MzUzNDA1NjA4NGFkaXF6a2N4/document?format=pdf&download=0",
+    "figures": [
+      {
+        "metric": "staffCosts",
+        "displayM": 166.7,
+        "label": "Nottingham Forest Football Club Limited accounts, YE 30 Jun 2025",
+        "period": "YE 30 Jun 2025",
+        "kind": "club",
+        "markers": "",
+        "href": "https://find-and-update.company-information.service.gov.uk/company/01630402/filing-history/MzUzNDA1NjA4NGFkaXF6a2N4/document?format=pdf&download=0",
+        "linkLabel": "Filed accounts"
+      },
+      {
+        "metric": "revenue",
+        "displayM": 221.7,
+        "label": "Nottingham Forest Football Club Limited accounts, YE 30 Jun 2025",
+        "period": "YE 30 Jun 2025",
+        "kind": "club",
+        "markers": "",
+        "href": "https://find-and-update.company-information.service.gov.uk/company/01630402/filing-history/MzUzNDA1NjA4NGFkaXF6a2N4/document?format=pdf&download=0",
+        "linkLabel": "Filed accounts"
       }
     ]
   },

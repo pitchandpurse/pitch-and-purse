@@ -31,19 +31,56 @@
     "revenueGbp": 600652000,
     "revenueDisplayM": 600.7,
     "wageRevenuePct": 49.3,
-    "amortisationGbp": null,
-    "amortisationDisplayM": null,
+    "amortisationGbp": 192500000,
+    "amortisationDisplayM": 192.5,
     "squadBookValueGbp": null,
     "squadBookValueDisplayM": null,
     "priorStaffCostsDisplayM": 349.5,
     "sources": [
       {
-        "label": "Companies House: Manchester United Full accounts made up to 30 June 2025",
-        "href": "https://find-and-update.company-information.service.gov.uk/company/00095489/filing-history/MzUyNjM4ODg1NWFkaXF6a2N4/document?format=pdf&download=0"
+        "label": "Manchester United Football Club Limited accounts, YE 30 Jun 2025",
+        "href": "https://find-and-update.company-information.service.gov.uk/company/00095489/filing-history/MzUxMDEwMjI4NGFkaXF6a2N4/document?format=pdf&download=0"
       },
       {
         "label": "Salary Sport: Manchester United finances and accounts",
         "href": "https://salarysport.com/football/premier-league/manchester-united-f.c./finances/"
+      }
+    ],
+    "entity": "Manchester United Football Club Limited",
+    "period": "YE 30 Jun 2025",
+    "entityLabel": "Manchester United Football Club Limited accounts, YE 30 Jun 2025",
+    "filingHref": "https://find-and-update.company-information.service.gov.uk/company/00095489/filing-history/MzUxMDEwMjI4NGFkaXF6a2N4/document?format=pdf&download=0",
+    "figures": [
+      {
+        "metric": "staffCosts",
+        "displayM": 296.1,
+        "label": "Manchester United Football Club Limited accounts, YE 30 Jun 2025",
+        "period": "YE 30 Jun 2025",
+        "kind": "club",
+        "markers": "",
+        "href": "https://find-and-update.company-information.service.gov.uk/company/00095489/filing-history/MzUxMDEwMjI4NGFkaXF6a2N4/document?format=pdf&download=0",
+        "linkLabel": "Filed accounts"
+      },
+      {
+        "metric": "revenue",
+        "displayM": 600.7,
+        "label": "Manchester United Football Club Limited accounts, YE 30 Jun 2025",
+        "period": "YE 30 Jun 2025",
+        "kind": "club",
+        "markers": "",
+        "href": "https://find-and-update.company-information.service.gov.uk/company/00095489/filing-history/MzUxMDEwMjI4NGFkaXF6a2N4/document?format=pdf&download=0",
+        "linkLabel": "Filed accounts"
+      },
+      {
+        "metric": "amortisation",
+        "displayM": 192.5,
+        "label": "Manchester United Football Club Limited accounts, YE 30 Jun 2025",
+        "period": "YE 30 Jun 2025",
+        "kind": "club",
+        "markers": "",
+        "href": "https://find-and-update.company-information.service.gov.uk/company/00095489/filing-history/MzUxMDEwMjI4NGFkaXF6a2N4/document?format=pdf&download=0",
+        "linkLabel": "Filed accounts",
+        "title": "Amortisation of player registrations, 2024/25, filed accounts (Manchester United Football Club Ltd, note 15)"
       }
     ]
   },

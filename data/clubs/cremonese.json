@@ -36,7 +36,23 @@
         "href": "https://www.calcioefinanza.it/2025/11/26/bilancio-cremonese-2025-quanto-paga-arvedi-sponsor/"
       }
     ],
-    "note": "2025/26 total revenue reported at ~€103m (~53% Finarvedi group sponsorships). Full staff cost and amortisation line items from the 2025/26 bilancio are not publicly broken out in accessible reports. Relegated to Serie B for 2026/27 (Salary Sport lists squad under /football/serie-b/cremonese/). Converted at 1 EUR = £0.8345."
+    "note": "2025/26 total revenue reported at ~€103m (~53% Finarvedi group sponsorships). Full staff cost and amortisation line items from the 2025/26 bilancio are not publicly broken out in accessible reports. Relegated to Serie B for 2026/27 (Salary Sport lists squad under /football/serie-b/cremonese/). Converted at 1 EUR = £0.8345.",
+    "entity": "Il Foglio: Cremonese 2025/26 revenue (~€103m, ~53% Arvedi group sponsorships)",
+    "period": "2025/26",
+    "entityLabel": "Il Foglio: Cremonese 2025/26 revenue (~€103m, ~53% Arvedi group sponsorships), 2025/26",
+    "filingHref": "https://www.ilfoglio.it/sport/2026/11/22/news/quanto-incassa-la-cremonese--414324",
+    "figures": [
+      {
+        "metric": "revenue",
+        "displayM": 86,
+        "label": "Il Foglio: Cremonese 2025/26 revenue (~€103m, ~53% Arvedi group sponsorships), 2025/26",
+        "period": "2025/26",
+        "kind": "club",
+        "markers": "",
+        "href": "https://www.ilfoglio.it/sport/2026/11/22/news/quanto-incassa-la-cremonese--414324",
+        "linkLabel": "Filed accounts"
+      }
+    ]
   },
   "scr": {
     "pct": null,

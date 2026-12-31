@@ -224,7 +224,7 @@
     "priorStaffCostsDisplayM": 386.1,
     "sources": [
       {
-        "label": "Companies House: Liverpool accounts to 31 May 2025",
+        "label": "The Liverpool Football Club and Athletic Grounds Limited accounts, YE 31 May 2025",
         "href": "https://find-and-update.company-information.service.gov.uk/company/00035668/filing-history/MzUwNzg0MzI1NmFkaXF6a2N4/document?format=pdf&download=0"
       },
       {
@@ -234,6 +234,52 @@
       {
         "label": "Dragon Football: Liverpool finances 2024/25",
         "href": "https://dragonfootball.co.uk/football-finance/club/liverpool/"
+      }
+    ],
+    "entity": "The Liverpool Football Club and Athletic Grounds Limited",
+    "period": "YE 31 May 2025",
+    "entityLabel": "The Liverpool Football Club and Athletic Grounds Limited accounts, YE 31 May 2025",
+    "filingHref": "https://find-and-update.company-information.service.gov.uk/company/00035668/filing-history/MzUwNzg0MzI1NmFkaXF6a2N4/document?format=pdf&download=0",
+    "figures": [
+      {
+        "metric": "staffCosts",
+        "displayM": 427.7,
+        "label": "The Liverpool Football Club and Athletic Grounds Limited accounts, YE 31 May 2025",
+        "period": "YE 31 May 2025",
+        "kind": "club",
+        "markers": "",
+        "href": "https://find-and-update.company-information.service.gov.uk/company/00035668/filing-history/MzUwNzg0MzI1NmFkaXF6a2N4/document?format=pdf&download=0",
+        "linkLabel": "Filed accounts"
+      },
+      {
+        "metric": "revenue",
+        "displayM": 702.7,
+        "label": "The Liverpool Football Club and Athletic Grounds Limited accounts, YE 31 May 2025",
+        "period": "YE 31 May 2025",
+        "kind": "club",
+        "markers": "",
+        "href": "https://find-and-update.company-information.service.gov.uk/company/00035668/filing-history/MzUwNzg0MzI1NmFkaXF6a2N4/document?format=pdf&download=0",
+        "linkLabel": "Filed accounts"
+      },
+      {
+        "metric": "amortisation",
+        "displayM": 117,
+        "label": "The Liverpool Football Club and Athletic Grounds Limited accounts, YE 31 May 2025",
+        "period": "YE 31 May 2025",
+        "kind": "club",
+        "markers": "",
+        "href": "https://find-and-update.company-information.service.gov.uk/company/00035668/filing-history/MzUwNzg0MzI1NmFkaXF6a2N4/document?format=pdf&download=0",
+        "linkLabel": "Filed accounts"
+      },
+      {
+        "metric": "squadBookValue",
+        "displayM": 334,
+        "label": "The Liverpool Football Club and Athletic Grounds Limited accounts, YE 31 May 2025",
+        "period": "YE 31 May 2025",
+        "kind": "club",
+        "markers": "",
+        "href": "https://find-and-update.company-information.service.gov.uk/company/00035668/filing-history/MzUwNzg0MzI1NmFkaXF6a2N4/document?format=pdf&download=0",
+        "linkLabel": "Filed accounts"
       }
     ]
   },
@@ -908,7 +954,7 @@
       "end": 2028,
       "src": {},
       "fee": null,
-      "note": "Position, age and contract from Transfermarkt. Named on the Premier League squad list or club squad page. Wage and fee not available."
+      "note": "Transfermarkt. Wage and fee not available."
     },
     {
       "name": "Harvey Davies",
@@ -917,7 +963,7 @@
       "end": 2027,
       "src": {},
       "fee": null,
-      "note": "Position, age and contract from Transfermarkt. Named on the Premier League squad list or club squad page. Wage and fee not available."
+      "note": "Transfermarkt. Wage and fee not available."
     },
     {
       "name": "Luke Chambers",
@@ -926,7 +972,7 @@
       "end": 2029,
       "src": {},
       "fee": null,
-      "note": "Position, age and contract from Transfermarkt. Named on the Premier League squad list or club squad page. Wage and fee not available."
+      "note": "Transfermarkt. Wage and fee not available."
     },
     {
       "name": "James McConnell",
@@ -935,7 +981,7 @@
       "end": 2030,
       "src": {},
       "fee": null,
-      "note": "Position, age and contract from Transfermarkt. Named on the Premier League squad list or club squad page. Wage and fee not available."
+      "note": "Transfermarkt. Wage and fee not available."
     },
     {
       "name": "Lewis Koumas",
@@ -944,7 +990,7 @@
       "end": 2029,
       "src": {},
       "fee": null,
-      "note": "Position, age and contract from Transfermarkt. Named on the Premier League squad list or club squad page. Wage and fee not available."
+      "note": "Transfermarkt. Wage and fee not available."
     },
     {
       "name": "Jayden Danns",
@@ -953,7 +999,7 @@
       "end": null,
       "src": {},
       "fee": null,
-      "note": "Position, age and contract from Transfermarkt. Named on the Premier League squad list or club squad page. Wage and fee not available. Contract end is not listed.",
+      "note": "Transfermarkt. Wage and fee not available. Contract end not listed.",
       "endLabel": "not available"
     }
   ]

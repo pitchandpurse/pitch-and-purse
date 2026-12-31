@@ -42,7 +42,43 @@
         "href": "https://www.calcioefinanza.it/2026/10/16/milan-bilancio-2026-ricavi-costi-debiti-risultato-netto/"
       }
     ],
-    "note": "Filed consolidated bilancio to 30 Jun 2026: revenue €464.59m, total staff costs €179.86m (prior €188.72m; salaries €163.58m), intangible amortisation €107.74m, net loss €23.7m. Converted to GBP at ECB 2026-12-30 rate (1 EUR = £0.8345). Calcio e Finanza 2026/27 estimated gross player wage bill: €103.14m (excl. bonuses)."
+    "note": "Filed consolidated bilancio to 30 Jun 2026: revenue €464.59m, total staff costs €179.86m (prior €188.72m; salaries €163.58m), intangible amortisation €107.74m, net loss €23.7m. Converted to GBP at ECB 2026-12-30 rate (1 EUR = £0.8345). Calcio e Finanza 2026/27 estimated gross player wage bill: €103.14m (excl. bonuses).",
+    "entity": "MilanPress: AC Milan consolidated accounts to 30 June 2026",
+    "period": "2025/26",
+    "entityLabel": "MilanPress: AC Milan consolidated accounts to 30 June 2026, 2025/26",
+    "filingHref": "https://www.milanpress.it/bilancio-milan-2025-26-perdita-sostegno/",
+    "figures": [
+      {
+        "metric": "staffCosts",
+        "displayM": 150.1,
+        "label": "MilanPress: AC Milan consolidated accounts to 30 June 2026, 2025/26",
+        "period": "2025/26",
+        "kind": "club",
+        "markers": "",
+        "href": "https://www.milanpress.it/bilancio-milan-2025-26-perdita-sostegno/",
+        "linkLabel": "Filed accounts"
+      },
+      {
+        "metric": "revenue",
+        "displayM": 387.7,
+        "label": "MilanPress: AC Milan consolidated accounts to 30 June 2026, 2025/26",
+        "period": "2025/26",
+        "kind": "club",
+        "markers": "",
+        "href": "https://www.milanpress.it/bilancio-milan-2025-26-perdita-sostegno/",
+        "linkLabel": "Filed accounts"
+      },
+      {
+        "metric": "amortisation",
+        "displayM": 89.9,
+        "label": "MilanPress: AC Milan consolidated accounts to 30 June 2026, 2025/26",
+        "period": "2025/26",
+        "kind": "club",
+        "markers": "",
+        "href": "https://www.milanpress.it/bilancio-milan-2025-26-perdita-sostegno/",
+        "linkLabel": "Filed accounts"
+      }
+    ]
   },
   "scr": {
     "pct": null,

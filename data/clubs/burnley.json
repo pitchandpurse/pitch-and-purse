@@ -33,12 +33,48 @@
     "priorStaffCostsDisplayM": 93.4,
     "sources": [
       {
-        "label": "Companies House: Burnley Full accounts made up to 31 July 2026",
+        "label": "The Burnley Football & Athletic Company, Limited accounts, YE 31 Jul 2026",
         "href": "https://find-and-update.company-information.service.gov.uk/company/00054222/filing-history/MzU2MTcwNjY1OGFkaXF6a2N4/document?format=pdf&download=0"
       },
       {
         "label": "Salary Sport: Burnley finances and accounts",
         "href": "https://salarysport.com/football/championship/burnley-f.c./finances/"
+      }
+    ],
+    "entity": "The Burnley Football & Athletic Company, Limited",
+    "period": "YE 31 Jul 2026",
+    "entityLabel": "The Burnley Football & Athletic Company, Limited accounts, YE 31 Jul 2026",
+    "filingHref": "https://find-and-update.company-information.service.gov.uk/company/00054222/filing-history/MzU2MTcwNjY1OGFkaXF6a2N4/document?format=pdf&download=0",
+    "figures": [
+      {
+        "metric": "staffCosts",
+        "displayM": 82.3,
+        "label": "The Burnley Football & Athletic Company, Limited accounts, YE 31 Jul 2026",
+        "period": "YE 31 Jul 2026",
+        "kind": "club",
+        "markers": "",
+        "href": "https://find-and-update.company-information.service.gov.uk/company/00054222/filing-history/MzU2MTcwNjY1OGFkaXF6a2N4/document?format=pdf&download=0",
+        "linkLabel": "Filed accounts"
+      },
+      {
+        "metric": "revenue",
+        "displayM": 71.7,
+        "label": "The Burnley Football & Athletic Company, Limited accounts, YE 31 Jul 2026",
+        "period": "YE 31 Jul 2026",
+        "kind": "club",
+        "markers": "",
+        "href": "https://find-and-update.company-information.service.gov.uk/company/00054222/filing-history/MzU2MTcwNjY1OGFkaXF6a2N4/document?format=pdf&download=0",
+        "linkLabel": "Filed accounts"
+      },
+      {
+        "metric": "amortisation",
+        "displayM": 36.7,
+        "label": "The Burnley Football & Athletic Company, Limited accounts, YE 31 Jul 2026",
+        "period": "YE 31 Jul 2026",
+        "kind": "club",
+        "markers": "",
+        "href": "https://find-and-update.company-information.service.gov.uk/company/00054222/filing-history/MzU2MTcwNjY1OGFkaXF6a2N4/document?format=pdf&download=0",
+        "linkLabel": "Filed accounts"
       }
     ]
   },

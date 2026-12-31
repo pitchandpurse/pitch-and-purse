@@ -38,12 +38,38 @@
     "priorStaffCostsDisplayM": 141,
     "sources": [
       {
-        "label": "Companies House: Wolves Full accounts made up to 30 June 2025",
+        "label": "Wolverhampton Wanderers Football Club (1986) Limited accounts, YE 30 Jun 2025",
         "href": "https://find-and-update.company-information.service.gov.uk/company/01989823/filing-history/MzU2MTA3NDE4MGFkaXF6a2N4/document?format=pdf&download=0"
       },
       {
         "label": "Salary Sport: Wolves finances and accounts",
         "href": "https://salarysport.com/football/championship/wolverhampton-wanderers-f.c./finances/"
+      }
+    ],
+    "entity": "Wolverhampton Wanderers Football Club (1986) Limited",
+    "period": "YE 30 Jun 2025",
+    "entityLabel": "Wolverhampton Wanderers Football Club (1986) Limited accounts, YE 30 Jun 2025",
+    "filingHref": "https://find-and-update.company-information.service.gov.uk/company/01989823/filing-history/MzU2MTA3NDE4MGFkaXF6a2N4/document?format=pdf&download=0",
+    "figures": [
+      {
+        "metric": "staffCosts",
+        "displayM": 161.7,
+        "label": "Wolverhampton Wanderers Football Club (1986) Limited accounts, YE 30 Jun 2025",
+        "period": "YE 30 Jun 2025",
+        "kind": "club",
+        "markers": "",
+        "href": "https://find-and-update.company-information.service.gov.uk/company/01989823/filing-history/MzU2MTA3NDE4MGFkaXF6a2N4/document?format=pdf&download=0",
+        "linkLabel": "Filed accounts"
+      },
+      {
+        "metric": "revenue",
+        "displayM": 172,
+        "label": "Wolverhampton Wanderers Football Club (1986) Limited accounts, YE 30 Jun 2025",
+        "period": "YE 30 Jun 2025",
+        "kind": "club",
+        "markers": "",
+        "href": "https://find-and-update.company-information.service.gov.uk/company/01989823/filing-history/MzU2MTA3NDE4MGFkaXF6a2N4/document?format=pdf&download=0",
+        "linkLabel": "Filed accounts"
       }
     ]
   },

@@ -38,12 +38,48 @@
     "priorStaffCostsDisplayM": 221.9,
     "sources": [
       {
-        "label": "Companies House: Tottenham Full accounts made up to 30 June 2025",
+        "label": "Tottenham Hotspur Football & Athletic Co. Ltd accounts, YE 30 Jun 2025",
         "href": "https://find-and-update.company-information.service.gov.uk/company/00057186/filing-history/MzU1ODkzMTYzOGFkaXF6a2N4/document?format=pdf&download=0"
       },
       {
         "label": "Salary Sport: Tottenham finances and accounts",
         "href": "https://salarysport.com/football/premier-league/tottenham-hotspur-f.c./finances/"
+      }
+    ],
+    "entity": "Tottenham Hotspur Football & Athletic Co. Ltd",
+    "period": "YE 30 Jun 2025",
+    "entityLabel": "Tottenham Hotspur Football & Athletic Co. Ltd accounts, YE 30 Jun 2025",
+    "filingHref": "https://find-and-update.company-information.service.gov.uk/company/00057186/filing-history/MzU1ODkzMTYzOGFkaXF6a2N4/document?format=pdf&download=0",
+    "figures": [
+      {
+        "metric": "staffCosts",
+        "displayM": 255.8,
+        "label": "Tottenham Hotspur Football & Athletic Co. Ltd accounts, YE 30 Jun 2025",
+        "period": "YE 30 Jun 2025",
+        "kind": "club",
+        "markers": "",
+        "href": "https://find-and-update.company-information.service.gov.uk/company/00057186/filing-history/MzU1ODkzMTYzOGFkaXF6a2N4/document?format=pdf&download=0",
+        "linkLabel": "Filed accounts"
+      },
+      {
+        "metric": "revenue",
+        "displayM": 564.9,
+        "label": "Tottenham Hotspur Football & Athletic Co. Ltd accounts, YE 30 Jun 2025",
+        "period": "YE 30 Jun 2025",
+        "kind": "club",
+        "markers": "",
+        "href": "https://find-and-update.company-information.service.gov.uk/company/00057186/filing-history/MzU1ODkzMTYzOGFkaXF6a2N4/document?format=pdf&download=0",
+        "linkLabel": "Filed accounts"
+      },
+      {
+        "metric": "amortisation",
+        "displayM": 141.9,
+        "label": "Tottenham Hotspur Football & Athletic Co. Ltd accounts, YE 30 Jun 2025",
+        "period": "YE 30 Jun 2025",
+        "kind": "club",
+        "markers": "",
+        "href": "https://find-and-update.company-information.service.gov.uk/company/00057186/filing-history/MzU1ODkzMTYzOGFkaXF6a2N4/document?format=pdf&download=0",
+        "linkLabel": "Filed accounts"
       }
     ]
   },
@@ -432,7 +468,7 @@
       "end": 2031,
       "src": {},
       "fee": null,
-      "note": "Position, age and contract from Transfermarkt. Named on the Premier League squad list or club squad page. Wage and fee not available."
+      "note": "Transfermarkt. Wage and fee not available."
     }
   ]
 }

@@ -36,7 +36,33 @@
         "href": "https://www.economiademallorca.com/empresas/mallorca-parte-segunda-347me-limite-salarial-segundo-mayor-categoria/20260911095549123325.html"
       }
     ],
-    "notes": "Original 2024/25 filed accounts in EUR: revenue €72.9m, staff costs €53.5m. Converted to GBP at ECB 30 Dec 2026 rate (1 EUR = £0.83448). 2026/27 LaLiga LCPD ceiling (Sep 2026): €34.7m (Segunda)."
+    "notes": "Original 2024/25 filed accounts in EUR: revenue €72.9m, staff costs €53.5m. Converted to GBP at ECB 30 Dec 2026 rate (1 EUR = £0.83448). 2026/27 LaLiga LCPD ceiling (Sep 2026): €34.7m (Segunda).",
+    "entity": "Salary Sport: Mallorca finances and accounts (2024/25 filed accounts)",
+    "period": "2024/25",
+    "entityLabel": "Salary Sport: Mallorca finances and accounts (2024/25 filed accounts), 2024/25",
+    "filingHref": "https://salarysport.com/football/la-liga-2/mallorca/finances/",
+    "figures": [
+      {
+        "metric": "staffCosts",
+        "displayM": 44.6,
+        "label": "Salary Sport: Mallorca finances and accounts (2024/25 filed accounts), 2024/25",
+        "period": "2024/25",
+        "kind": "club",
+        "markers": "",
+        "href": "https://salarysport.com/football/la-liga-2/mallorca/finances/",
+        "linkLabel": "Filed accounts"
+      },
+      {
+        "metric": "revenue",
+        "displayM": 60.8,
+        "label": "Salary Sport: Mallorca finances and accounts (2024/25 filed accounts), 2024/25",
+        "period": "2024/25",
+        "kind": "club",
+        "markers": "",
+        "href": "https://salarysport.com/football/la-liga-2/mallorca/finances/",
+        "linkLabel": "Filed accounts"
+      }
+    ]
   },
   "scr": {
     "pct": null,

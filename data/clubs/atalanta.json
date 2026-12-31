@@ -42,7 +42,43 @@
         "href": "https://www.repubblica.it/sport/calcio/serie-a/atalanta/2026/11/14/news/atalanta_ricavi_record_a_325_milioni_e_undicesimo_bilancio_consecutivo_in_utile-425723224/"
       }
     ],
-    "note": "Filed bilancio to 30 Jun 2026: record revenue €325.4m (prior €320.8m; ordinary €208.4m), playing wage bill ~€97.0m (€90m fixed + €6.7m variable; total personnel +€7.1m YoY), amortisation €80.0m (prior €68m), net profit €26.5m. Converted at 1 EUR = £0.8345. Calcio e Finanza 2026/27 estimated gross player wage bill: €73.77m."
+    "note": "Filed bilancio to 30 Jun 2026: record revenue €325.4m (prior €320.8m; ordinary €208.4m), playing wage bill ~€97.0m (€90m fixed + €6.7m variable; total personnel +€7.1m YoY), amortisation €80.0m (prior €68m), net profit €26.5m. Converted at 1 EUR = £0.8345. Calcio e Finanza 2026/27 estimated gross player wage bill: €73.77m.",
+    "entity": "TuttoAtalanta (citing Calcio e Finanza / TMW): Atalanta accounts to 30 June 2026",
+    "period": "2025/26",
+    "entityLabel": "TuttoAtalanta (citing Calcio e Finanza / TMW): Atalanta accounts to 30 June 2026, 2025/26",
+    "filingHref": "https://www.tuttoatalanta.com/primo-piano/bilancio-atalanta-ricavi-record-addio-juric-costato-7-5-141804",
+    "figures": [
+      {
+        "metric": "staffCosts",
+        "displayM": 80.9,
+        "label": "TuttoAtalanta (citing Calcio e Finanza / TMW): Atalanta accounts to 30 June 2026, 2025/26",
+        "period": "2025/26",
+        "kind": "club",
+        "markers": "",
+        "href": "https://www.tuttoatalanta.com/primo-piano/bilancio-atalanta-ricavi-record-addio-juric-costato-7-5-141804",
+        "linkLabel": "Filed accounts"
+      },
+      {
+        "metric": "revenue",
+        "displayM": 271.5,
+        "label": "TuttoAtalanta (citing Calcio e Finanza / TMW): Atalanta accounts to 30 June 2026, 2025/26",
+        "period": "2025/26",
+        "kind": "club",
+        "markers": "",
+        "href": "https://www.tuttoatalanta.com/primo-piano/bilancio-atalanta-ricavi-record-addio-juric-costato-7-5-141804",
+        "linkLabel": "Filed accounts"
+      },
+      {
+        "metric": "amortisation",
+        "displayM": 66.8,
+        "label": "TuttoAtalanta (citing Calcio e Finanza / TMW): Atalanta accounts to 30 June 2026, 2025/26",
+        "period": "2025/26",
+        "kind": "club",
+        "markers": "",
+        "href": "https://www.tuttoatalanta.com/primo-piano/bilancio-atalanta-ricavi-record-addio-juric-costato-7-5-141804",
+        "linkLabel": "Filed accounts"
+      }
+    ]
   },
   "scr": {
     "pct": null,

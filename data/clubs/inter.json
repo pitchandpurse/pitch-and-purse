@@ -42,7 +42,43 @@
         "href": "https://www.calcioefinanza.it/2026/09/07/stipendi-serie-a-2026-2027-inter-juve-milan-monte-ingaggi/"
       }
     ],
-    "note": "Filed bilancio to 30 Jun 2026: revenue €517.7m (prior €567.0m), total staff costs €239.7m (prior €253.2m), amortisation & write-downs €79.9m (prior €91.0m), net profit €22.7m (second consecutive profitable year). Converted at 1 EUR = £0.8345. Calcio e Finanza 2026/27 estimated gross player wage bill: €145.82m (highest in Serie A; Gazzetta dello Sport Dec 2026 also cites Lautaro Martínez as Serie A's top earner)."
+    "note": "Filed bilancio to 30 Jun 2026: revenue €517.7m (prior €567.0m), total staff costs €239.7m (prior €253.2m), amortisation & write-downs €79.9m (prior €91.0m), net profit €22.7m (second consecutive profitable year). Converted at 1 EUR = £0.8345. Calcio e Finanza 2026/27 estimated gross player wage bill: €145.82m (highest in Serie A; Gazzetta dello Sport Dec 2026 also cites Lautaro Martínez as Serie A's top earner).",
+    "entity": "Affaritaliani: Inter Milan accounts to 30 June 2026",
+    "period": "2025/26",
+    "entityLabel": "Affaritaliani: Inter Milan accounts to 30 June 2026, 2025/26",
+    "filingHref": "https://www.affaritaliani.it/sport/inter-i-conti-sorridono-utile-bis-ma-i-debiti-non-mollano-tutti-i-numeri-del-bilancio-nerazzurro.html",
+    "figures": [
+      {
+        "metric": "staffCosts",
+        "displayM": 200,
+        "label": "Affaritaliani: Inter Milan accounts to 30 June 2026, 2025/26",
+        "period": "2025/26",
+        "kind": "club",
+        "markers": "",
+        "href": "https://www.affaritaliani.it/sport/inter-i-conti-sorridono-utile-bis-ma-i-debiti-non-mollano-tutti-i-numeri-del-bilancio-nerazzurro.html",
+        "linkLabel": "Filed accounts"
+      },
+      {
+        "metric": "revenue",
+        "displayM": 432,
+        "label": "Affaritaliani: Inter Milan accounts to 30 June 2026, 2025/26",
+        "period": "2025/26",
+        "kind": "club",
+        "markers": "",
+        "href": "https://www.affaritaliani.it/sport/inter-i-conti-sorridono-utile-bis-ma-i-debiti-non-mollano-tutti-i-numeri-del-bilancio-nerazzurro.html",
+        "linkLabel": "Filed accounts"
+      },
+      {
+        "metric": "amortisation",
+        "displayM": 66.7,
+        "label": "Affaritaliani: Inter Milan accounts to 30 June 2026, 2025/26",
+        "period": "2025/26",
+        "kind": "club",
+        "markers": "",
+        "href": "https://www.affaritaliani.it/sport/inter-i-conti-sorridono-utile-bis-ma-i-debiti-non-mollano-tutti-i-numeri-del-bilancio-nerazzurro.html",
+        "linkLabel": "Filed accounts"
+      }
+    ]
   },
   "scr": {
     "pct": null,

@@ -55,6 +55,42 @@
         "label": "Salary Sport: Bayern Munich finances and accounts",
         "href": "https://salarysport.com/football/bundesliga/fc-bayern-m%C3%BCnchen/finances/"
       }
+    ],
+    "entity": "DFL Finanzkennzahlen Bundesliga 2026/27 (FY2025)",
+    "period": "2024/25",
+    "entityLabel": "DFL Finanzkennzahlen Bundesliga 2026/27 (FY2025), 2024/25",
+    "filingHref": "https://report.dfl.de/2425/de/_assets/downloads/clubs-der-bundesliga-2026-2027-geschaeftsjahresende-2025.pdf",
+    "figures": [
+      {
+        "metric": "staffCosts",
+        "displayM": 340.3,
+        "label": "DFL Finanzkennzahlen Bundesliga 2026/27 (FY2025), 2024/25",
+        "period": "2024/25",
+        "kind": "club",
+        "markers": "",
+        "href": "https://report.dfl.de/2425/de/_assets/downloads/clubs-der-bundesliga-2026-2027-geschaeftsjahresende-2025.pdf",
+        "linkLabel": "Filed accounts"
+      },
+      {
+        "metric": "revenue",
+        "displayM": 674,
+        "label": "DFL Finanzkennzahlen Bundesliga 2026/27 (FY2025), 2024/25",
+        "period": "2024/25",
+        "kind": "club",
+        "markers": "",
+        "href": "https://report.dfl.de/2425/de/_assets/downloads/clubs-der-bundesliga-2026-2027-geschaeftsjahresende-2025.pdf",
+        "linkLabel": "Filed accounts"
+      },
+      {
+        "metric": "amortisation",
+        "displayM": 105.3,
+        "label": "DFL Finanzkennzahlen Bundesliga 2026/27 (FY2025), 2024/25",
+        "period": "2024/25",
+        "kind": "club",
+        "markers": "",
+        "href": "https://report.dfl.de/2425/de/_assets/downloads/clubs-der-bundesliga-2026-2027-geschaeftsjahresende-2025.pdf",
+        "linkLabel": "Filed accounts"
+      }
     ]
   },
   "scr": {

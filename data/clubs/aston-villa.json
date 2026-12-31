@@ -38,8 +38,8 @@
     "priorStaffCostsDisplayM": null,
     "sources": [
       {
-        "label": "Companies House: Aston Villa Full accounts made up to 30 June 2025",
-        "href": "https://find-and-update.company-information.service.gov.uk/company/02502822/filing-history/MzUzNjk0OTU4MWFkaXF6a2N4/document?format=pdf&download=0"
+        "label": "NSWE UK Limited group accounts, YE 30 Jun 2025",
+        "href": "https://find-and-update.company-information.service.gov.uk/company/10176070/filing-history/MzUxOTIzOTA1N2FkaXF6a2N4/document?format=pdf&download=0"
       },
       {
         "label": "Salary Sport: Aston Villa finances and accounts",
@@ -48,6 +48,32 @@
       {
         "label": "Dragon Football: Aston Villa finances 2024/25",
         "href": "https://dragonfootball.co.uk/football-finance/club/aston-villa/"
+      }
+    ],
+    "entity": "NSWE UK Limited",
+    "period": "YE 30 Jun 2025",
+    "entityLabel": "NSWE UK Limited group accounts, YE 30 Jun 2025",
+    "filingHref": "https://find-and-update.company-information.service.gov.uk/company/10176070/filing-history/MzUxOTIzOTA1N2FkaXF6a2N4/document?format=pdf&download=0",
+    "figures": [
+      {
+        "metric": "staffCosts",
+        "displayM": 273,
+        "label": "NSWE UK Limited group accounts, YE 30 Jun 2025",
+        "period": "YE 30 Jun 2025",
+        "kind": "group",
+        "markers": "",
+        "href": "https://find-and-update.company-information.service.gov.uk/company/10176070/filing-history/MzUxOTIzOTA1N2FkaXF6a2N4/document?format=pdf&download=0",
+        "linkLabel": "Filed accounts"
+      },
+      {
+        "metric": "revenue",
+        "displayM": 378,
+        "label": "NSWE UK Limited group accounts, YE 30 Jun 2025",
+        "period": "YE 30 Jun 2025",
+        "kind": "group",
+        "markers": "",
+        "href": "https://find-and-update.company-information.service.gov.uk/company/10176070/filing-history/MzUxOTIzOTA1N2FkaXF6a2N4/document?format=pdf&download=0",
+        "linkLabel": "Filed accounts"
       }
     ]
   },

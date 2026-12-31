@@ -33,7 +33,7 @@
     "priorStaffCostsDisplayM": 57.4,
     "sources": [
       {
-        "label": "Companies House: Bournemouth Full accounts made up to 30 June 2025",
+        "label": "AFC Bournemouth Limited accounts, YE 30 Jun 2025",
         "href": "https://find-and-update.company-information.service.gov.uk/company/06632170/filing-history/MzUxMjMxNTAzMWFkaXF6a2N4/document?format=pdf&download=0"
       },
       {
@@ -43,6 +43,42 @@
       {
         "label": "Dragon Football: Bournemouth finances 2024/25",
         "href": "https://dragonfootball.co.uk/football-finance/club/afc-bournemouth/"
+      }
+    ],
+    "entity": "AFC Bournemouth Limited",
+    "period": "YE 30 Jun 2025",
+    "entityLabel": "AFC Bournemouth Limited accounts, YE 30 Jun 2025",
+    "filingHref": "https://find-and-update.company-information.service.gov.uk/company/06632170/filing-history/MzUxMjMxNTAzMWFkaXF6a2N4/document?format=pdf&download=0",
+    "figures": [
+      {
+        "metric": "staffCosts",
+        "displayM": 158,
+        "label": "AFC Bournemouth Limited accounts, YE 30 Jun 2025",
+        "period": "YE 30 Jun 2025",
+        "kind": "club",
+        "markers": "",
+        "href": "https://find-and-update.company-information.service.gov.uk/company/06632170/filing-history/MzUxMjMxNTAzMWFkaXF6a2N4/document?format=pdf&download=0",
+        "linkLabel": "Filed accounts"
+      },
+      {
+        "metric": "revenue",
+        "displayM": 182,
+        "label": "AFC Bournemouth Limited accounts, YE 30 Jun 2025",
+        "period": "YE 30 Jun 2025",
+        "kind": "club",
+        "markers": "",
+        "href": "https://find-and-update.company-information.service.gov.uk/company/06632170/filing-history/MzUxMjMxNTAzMWFkaXF6a2N4/document?format=pdf&download=0",
+        "linkLabel": "Filed accounts"
+      },
+      {
+        "metric": "amortisation",
+        "displayM": 69,
+        "label": "AFC Bournemouth Limited accounts, YE 30 Jun 2025",
+        "period": "YE 30 Jun 2025",
+        "kind": "club",
+        "markers": "",
+        "href": "https://find-and-update.company-information.service.gov.uk/company/06632170/filing-history/MzUxMjMxNTAzMWFkaXF6a2N4/document?format=pdf&download=0",
+        "linkLabel": "Filed accounts"
       }
     ]
   },

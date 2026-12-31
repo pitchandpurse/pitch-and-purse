@@ -36,7 +36,33 @@
         "href": "https://www.laligaschedule.com/blog/la-liga-salary-caps-2026-27"
       }
     ],
-    "notes": "Original 2024/25 filed accounts in EUR: revenue €56m, staff costs €35.3m. Converted to GBP at ECB 30 Dec 2026 rate (1 EUR = £0.83448). 2026/27 LaLiga LCPD ceiling (Sep 2026): €62.3m (Primera)."
+    "notes": "Original 2024/25 filed accounts in EUR: revenue €56m, staff costs €35.3m. Converted to GBP at ECB 30 Dec 2026 rate (1 EUR = £0.83448). 2026/27 LaLiga LCPD ceiling (Sep 2026): €62.3m (Primera).",
+    "entity": "Salary Sport: Rayo Vallecano finances and accounts (2024/25 filed accounts)",
+    "period": "2024/25",
+    "entityLabel": "Salary Sport: Rayo Vallecano finances and accounts (2024/25 filed accounts), 2024/25",
+    "filingHref": "https://salarysport.com/football/la-liga/vallecano/finances/",
+    "figures": [
+      {
+        "metric": "staffCosts",
+        "displayM": 29.5,
+        "label": "Salary Sport: Rayo Vallecano finances and accounts (2024/25 filed accounts), 2024/25",
+        "period": "2024/25",
+        "kind": "club",
+        "markers": "",
+        "href": "https://salarysport.com/football/la-liga/vallecano/finances/",
+        "linkLabel": "Filed accounts"
+      },
+      {
+        "metric": "revenue",
+        "displayM": 46.7,
+        "label": "Salary Sport: Rayo Vallecano finances and accounts (2024/25 filed accounts), 2024/25",
+        "period": "2024/25",
+        "kind": "club",
+        "markers": "",
+        "href": "https://salarysport.com/football/la-liga/vallecano/finances/",
+        "linkLabel": "Filed accounts"
+      }
+    ]
   },
   "scr": {
     "pct": null,

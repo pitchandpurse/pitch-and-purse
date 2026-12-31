@@ -36,7 +36,33 @@
         "href": "https://www.calcioefinanza.it/2026/11/17/hellas-verona-bilancio-2026-stipendio-zanzi/"
       }
     ],
-    "note": "Filed bilancio to 30 Jun 2026: value of production €121.3m (prior €101.6m, incl. €63.8m player trading), staff costs €44.1m (prior €43.3m), total costs €111.5m. Relegated to Serie B for 2026/27 (Salary Sport lists squad under /football/serie-b/hellas-verona/). Converted at 1 EUR = £0.8345."
+    "note": "Filed bilancio to 30 Jun 2026: value of production €121.3m (prior €101.6m, incl. €63.8m player trading), staff costs €44.1m (prior €43.3m), total costs €111.5m. Relegated to Serie B for 2026/27 (Salary Sport lists squad under /football/serie-b/hellas-verona/). Converted at 1 EUR = £0.8345.",
+    "entity": "CalcioHellas: Hellas Verona accounts to 30 June 2026",
+    "period": "2025/26",
+    "entityLabel": "CalcioHellas: Hellas Verona accounts to 30 June 2026, 2025/26",
+    "filingHref": "https://www.calciohellas.it/2026/11/10/il-bilancio-gialloblu-al-30-giugno-2026-lanalisi/",
+    "figures": [
+      {
+        "metric": "staffCosts",
+        "displayM": 36.8,
+        "label": "CalcioHellas: Hellas Verona accounts to 30 June 2026, 2025/26",
+        "period": "2025/26",
+        "kind": "club",
+        "markers": "",
+        "href": "https://www.calciohellas.it/2026/11/10/il-bilancio-gialloblu-al-30-giugno-2026-lanalisi/",
+        "linkLabel": "Filed accounts"
+      },
+      {
+        "metric": "revenue",
+        "displayM": 101.2,
+        "label": "CalcioHellas: Hellas Verona accounts to 30 June 2026, 2025/26",
+        "period": "2025/26",
+        "kind": "club",
+        "markers": "",
+        "href": "https://www.calciohellas.it/2026/11/10/il-bilancio-gialloblu-al-30-giugno-2026-lanalisi/",
+        "linkLabel": "Filed accounts"
+      }
+    ]
   },
   "scr": {
     "pct": null,

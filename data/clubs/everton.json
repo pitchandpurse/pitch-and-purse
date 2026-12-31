@@ -33,12 +33,48 @@
     "priorStaffCostsDisplayM": 156.6,
     "sources": [
       {
-        "label": "Companies House: Everton filed accounts",
+        "label": "Everton Football Club Company, Limited accounts, 2024/25",
         "href": "https://find-and-update.company-information.service.gov.uk/company/00036624/filing-history/MzU1NzE1NDQzN2FkaXF6a2N4/document?format=pdf&download=0"
       },
       {
         "label": "Salary Sport: Everton finances and accounts",
         "href": "https://salarysport.com/football/premier-league/everton-f.c./finances/"
+      }
+    ],
+    "entity": "Everton Football Club Company, Limited",
+    "period": "2024/25",
+    "entityLabel": "Everton Football Club Company, Limited accounts, 2024/25",
+    "filingHref": "https://find-and-update.company-information.service.gov.uk/company/00036624/filing-history/MzU1NzE1NDQzN2FkaXF6a2N4/document?format=pdf&download=0",
+    "figures": [
+      {
+        "metric": "staffCosts",
+        "displayM": 152.1,
+        "label": "Everton Football Club Company, Limited accounts, 2024/25",
+        "period": "2024/25",
+        "kind": "club",
+        "markers": "",
+        "href": "https://find-and-update.company-information.service.gov.uk/company/00036624/filing-history/MzU1NzE1NDQzN2FkaXF6a2N4/document?format=pdf&download=0",
+        "linkLabel": "Filed accounts"
+      },
+      {
+        "metric": "revenue",
+        "displayM": 196.7,
+        "label": "Everton Football Club Company, Limited accounts, 2024/25",
+        "period": "2024/25",
+        "kind": "club",
+        "markers": "",
+        "href": "https://find-and-update.company-information.service.gov.uk/company/00036624/filing-history/MzU1NzE1NDQzN2FkaXF6a2N4/document?format=pdf&download=0",
+        "linkLabel": "Filed accounts"
+      },
+      {
+        "metric": "amortisation",
+        "displayM": 50.9,
+        "label": "Everton Football Club Company, Limited accounts, 2024/25",
+        "period": "2024/25",
+        "kind": "club",
+        "markers": "",
+        "href": "https://find-and-update.company-information.service.gov.uk/company/00036624/filing-history/MzU1NzE1NDQzN2FkaXF6a2N4/document?format=pdf&download=0",
+        "linkLabel": "Filed accounts"
       }
     ]
   },
@@ -332,7 +368,7 @@
       "end": 2027,
       "src": {},
       "fee": null,
-      "note": "Position, age and contract from Transfermarkt. Named on the Premier League squad list or club squad page. Wage and fee not available."
+      "note": "Transfermarkt. Wage and fee not available."
     }
   ]
 }

@@ -82,7 +82,7 @@
     "priorStaffCostsDisplayM": 338,
     "sources": [
       {
-        "label": "Companies House: Chelsea Full accounts made up to 30 June 2025",
+        "label": "Chelsea Football Club Limited accounts, YE 30 Jun 2025",
         "href": "https://find-and-update.company-information.service.gov.uk/company/01965149/filing-history/MzU0NTk5Mjg2MWFkaXF6a2N4/document?format=pdf&download=0"
       },
       {
@@ -92,6 +92,42 @@
       {
         "label": "Dragon Football: Chelsea finances 2024/25",
         "href": "https://dragonfootball.co.uk/football-finance/club/chelsea/"
+      }
+    ],
+    "entity": "Chelsea Football Club Limited",
+    "period": "YE 30 Jun 2025",
+    "entityLabel": "Chelsea Football Club Limited accounts, YE 30 Jun 2025",
+    "filingHref": "https://find-and-update.company-information.service.gov.uk/company/01965149/filing-history/MzU0NTk5Mjg2MWFkaXF6a2N4/document?format=pdf&download=0",
+    "figures": [
+      {
+        "metric": "staffCosts",
+        "displayM": 359,
+        "label": "Chelsea Football Club Limited accounts, YE 30 Jun 2025",
+        "period": "YE 30 Jun 2025",
+        "kind": "club",
+        "markers": "",
+        "href": "https://find-and-update.company-information.service.gov.uk/company/01965149/filing-history/MzU0NTk5Mjg2MWFkaXF6a2N4/document?format=pdf&download=0",
+        "linkLabel": "Filed accounts"
+      },
+      {
+        "metric": "revenue",
+        "displayM": 490.9,
+        "label": "Chelsea Football Club Limited accounts, YE 30 Jun 2025",
+        "period": "YE 30 Jun 2025",
+        "kind": "club",
+        "markers": "",
+        "href": "https://find-and-update.company-information.service.gov.uk/company/01965149/filing-history/MzU0NTk5Mjg2MWFkaXF6a2N4/document?format=pdf&download=0",
+        "linkLabel": "Filed accounts"
+      },
+      {
+        "metric": "amortisation",
+        "displayM": 213.9,
+        "label": "Chelsea Football Club Limited accounts, YE 30 Jun 2025",
+        "period": "YE 30 Jun 2025",
+        "kind": "club",
+        "markers": "",
+        "href": "https://find-and-update.company-information.service.gov.uk/company/01965149/filing-history/MzU0NTk5Mjg2MWFkaXF6a2N4/document?format=pdf&download=0",
+        "linkLabel": "Filed accounts"
       }
     ]
   },
@@ -739,7 +775,7 @@
       "end": 2028,
       "src": {},
       "fee": null,
-      "note": "Position, age and contract from Transfermarkt. Named on the Premier League squad list or club squad page. Wage and fee not available."
+      "note": "Transfermarkt. Wage and fee not available."
     }
   ]
 }

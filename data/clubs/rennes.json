@@ -47,6 +47,42 @@
         "label": "Statarena: DNCG 2024/25 Ligue 1 club accounts",
         "href": "https://statarena.fr/comptes/"
       }
+    ],
+    "entity": "Salary Sport: Rennes finances (from DNCG annual filings)",
+    "period": "2024/25",
+    "entityLabel": "Salary Sport: Rennes finances (from DNCG annual filings), 2024/25",
+    "filingHref": "https://salarysport.com/football/ligue-1/stade-rennais-fc/finances/",
+    "figures": [
+      {
+        "metric": "staffCosts",
+        "displayM": 96.9,
+        "label": "Salary Sport: Rennes finances (from DNCG annual filings), 2024/25",
+        "period": "2024/25",
+        "kind": "club",
+        "markers": "",
+        "href": "https://salarysport.com/football/ligue-1/stade-rennais-fc/finances/",
+        "linkLabel": "Filed accounts"
+      },
+      {
+        "metric": "revenue",
+        "displayM": 77.9,
+        "label": "Salary Sport: Rennes finances (from DNCG annual filings), 2024/25",
+        "period": "2024/25",
+        "kind": "club",
+        "markers": "",
+        "href": "https://salarysport.com/football/ligue-1/stade-rennais-fc/finances/",
+        "linkLabel": "Filed accounts"
+      },
+      {
+        "metric": "amortisation",
+        "displayM": 51.1,
+        "label": "Salary Sport: Rennes finances (from DNCG annual filings), 2024/25",
+        "period": "2024/25",
+        "kind": "club",
+        "markers": "",
+        "href": "https://salarysport.com/football/ligue-1/stade-rennais-fc/finances/",
+        "linkLabel": "Filed accounts"
+      }
     ]
   },
   "scr": {

@@ -42,12 +42,48 @@
     "priorStaffCostsDisplayM": 412.1,
     "sources": [
       {
-        "label": "Companies House: Manchester City Full accounts made up to 30 June 2025",
-        "href": "https://find-and-update.company-information.service.gov.uk/company/00040946/filing-history/MzU1NjE5NzQwNWFkaXF6a2N4/document?format=pdf&download=0"
+        "label": "Manchester City Football Club Limited accounts, YE 30 Jun 2025",
+        "href": "https://find-and-update.company-information.service.gov.uk/company/00040946/filing-history/MzUwODQ0MDY0MmFkaXF6a2N4/document?format=pdf&download=0"
       },
       {
         "label": "Salary Sport: Manchester City finances and accounts",
         "href": "https://salarysport.com/football/premier-league/manchester-city-f.c./finances/"
+      }
+    ],
+    "entity": "Manchester City Football Club Limited",
+    "period": "YE 30 Jun 2025",
+    "entityLabel": "Manchester City Football Club Limited accounts, YE 30 Jun 2025",
+    "filingHref": "https://find-and-update.company-information.service.gov.uk/company/00040946/filing-history/MzUwODQ0MDY0MmFkaXF6a2N4/document?format=pdf&download=0",
+    "figures": [
+      {
+        "metric": "staffCosts",
+        "displayM": 407.9,
+        "label": "Manchester City Football Club Limited accounts, YE 30 Jun 2025",
+        "period": "YE 30 Jun 2025",
+        "kind": "club",
+        "markers": "",
+        "href": "https://find-and-update.company-information.service.gov.uk/company/00040946/filing-history/MzUwODQ0MDY0MmFkaXF6a2N4/document?format=pdf&download=0",
+        "linkLabel": "Filed accounts"
+      },
+      {
+        "metric": "revenue",
+        "displayM": 694.1,
+        "label": "Manchester City Football Club Limited accounts, YE 30 Jun 2025",
+        "period": "YE 30 Jun 2025",
+        "kind": "club",
+        "markers": "",
+        "href": "https://find-and-update.company-information.service.gov.uk/company/00040946/filing-history/MzUwODQ0MDY0MmFkaXF6a2N4/document?format=pdf&download=0",
+        "linkLabel": "Filed accounts"
+      },
+      {
+        "metric": "amortisation",
+        "displayM": 169.5,
+        "label": "Manchester City Football Club Limited accounts, YE 30 Jun 2025",
+        "period": "YE 30 Jun 2025",
+        "kind": "club",
+        "markers": "",
+        "href": "https://find-and-update.company-information.service.gov.uk/company/00040946/filing-history/MzUwODQ0MDY0MmFkaXF6a2N4/document?format=pdf&download=0",
+        "linkLabel": "Filed accounts"
       }
     ]
   },
@@ -575,7 +611,7 @@
       "end": null,
       "src": {},
       "fee": null,
-      "note": "Position, age and contract from Transfermarkt. Named on the Premier League squad list or club squad page. Wage and fee not available. Contract end is not listed.",
+      "note": "Transfermarkt. Wage and fee not available. Contract end not listed.",
       "endLabel": "not available"
     },
     {
@@ -585,7 +621,7 @@
       "end": 2029,
       "src": {},
       "fee": null,
-      "note": "Position, age and contract from Transfermarkt. Named on the Premier League squad list or club squad page. Wage and fee not available."
+      "note": "Transfermarkt. Wage and fee not available."
     }
   ]
 }

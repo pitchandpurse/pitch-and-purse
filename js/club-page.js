@@ -328,7 +328,7 @@ function renderWageTable() {
     const star = markers || '';
     let detail = '';
     const raisePct = reportedRaisePct(p, wage);
-    const rangeText = lo == null ? 'Range not available' : lo === hi ? shownWage(lo) : shownWage(lo) + ' – ' + shownWage(hi);
+    const rangeText = lo == null ? 'Range not available' : lo === hi ? shownWage(lo) : shownWage(lo) + '–' + shownWage(hi);
     if (open) {
       const feeSrc = sourceMeta(wage, p.fee && p.fee.source);
       const steps = (p.steps || []).map((s, i) => {
@@ -347,7 +347,7 @@ function renderWageTable() {
         ${(p.sources || []).map(source => `<div>${source.href ? extLink(source.href, source.label || source.href) : escapeHtml(source.label || 'Source')}${source.weeklyK != null ? ' · ' + kfmt(source.weeklyK) + '/wk' : ''}</div>`).join('')}
         ${raisePct == null ? '' : `<div>+${escapeHtml(raisePct)}% raise · assumption. The wage shown stays the current wage.</div>`}
         ${playerNote(p) ? `<div>${escapeHtml(playerNote(p))}</div>` : ''}
-        <div style="margin-top:6px;"><strong>Pitch &amp; Purse estimate</strong> · fee ${p.fee && p.fee.amount != null ? bfmt(p.fee.amount) : '—'}${sourceCite(feeSrc, p.fee && p.fee.amount === 0 ? ' source' : ' fee report') ? ' · ' + sourceCite(feeSrc, p.fee && p.fee.amount === 0 ? ' source' : ' fee report') : ''}</div>
+        <div style="margin-top:6px;"><strong>Pitch &amp; Purse estimate</strong> · fee ${p.fee && p.fee.amount != null ? bfmt(p.fee.amount) : '—'}${feeIsUpfront(p.fee) ? ' · initial fee, excluding add-ons' : ''}${sourceCite(feeSrc, p.fee && p.fee.amount === 0 ? ' source' : ' fee report') ? ' · ' + sourceCite(feeSrc, p.fee && p.fee.amount === 0 ? ' source' : ' fee report') : ''}</div>
         ${p.fee && p.fee.amount > 0 ? steps + `<div>Book value on 30 Dec 2026 = ${bfmt(p.fee.amount)} − ${bfmt(p.fee.amount - (p.book ?? 0))} accumulated amortisation = ${bfmt(p.book ?? 0)}.</div>` : '<div>No transfer fee is recorded, so amortisation and book value are not estimated.</div>'}
         ${p.fee && p.fee.detail ? `<div>${escapeHtml(p.fee.detail)}</div>` : ''}
         ${extras}
@@ -403,7 +403,7 @@ function renderWageTable() {
     </table></div>
     <p class="caption" style="margin-top:10px">${rows.length} players shown. Open a row to see each stored source's weekly estimate. Consensus is the unweighted median of the wage figures present for that player, with the source range underneath, unless a corrected wage is stored. Annual = weekly × 52. Annual club cost = consensus annual wage + Pitch &amp; Purse estimated amortisation, only when fee data is present. Missing wage, amortisation or book value is shown as not available. Confidence: High only when the wage has no marker and at least 3 independent sources agree within 10%; Medium = within 1.8×; Low = wider spread or fewer than 2 sources.</p>
     ${rows.some(row => row.fewSources && row.cons != null) ? `<p class="caption">* Our best estimate, but we've found it in fewer than three sources, so we can't fully verify it yet.</p>` : ''}
-    ${rows.some(row => row.disagree && row.cons != null) ? `<p class="caption">† Sources disagree by more than 10%, so we show the middle figure.</p>` : ''}
+    ${rows.some(row => row.disagree && row.cons != null) ? `<p class="caption">† Sources disagree by more than 10%, so we show our best-supported figure, with the full range below.</p>` : ''}
     ${wageSourceEntries(wage).filter(s => !['ss','sp','cap'].includes(s.short)).map(s => `<p class="caption">${sourceCite(s)}${s.note ? ' · ' + escapeHtml(s.note) : ''}</p>`).join('')}
     ${wage.notes ? `<p class="caption">${escapeHtml(wage.notes)}</p>` : ''}`;
 }
@@ -428,25 +428,69 @@ function renderWageTrend() {
     <p class="caption">${source && source.href ? 'Source: ' + extLink(source.href, source.label) + '. ' : ''}Staff costs cover all employees, not only players.</p>`;
 }
 
+function feeIsUpfront(fee) {
+  const detail = String((fee && fee.detail) || '');
+  return !!(fee && fee.amount) && /initial fee|initial £|excludes .{0,40}add-ons|excluding add-ons/i.test(detail);
+}
+
+function figureValue(figure) {
+  if (!figure || figure.displayM == null) return 'not disclosed';
+  return '£' + figure.displayM + 'm' + (figure.markers || '');
+}
+
+function figureLine(figure) {
+  if (!figure) return '';
+  const bits = [figure.label ? escapeHtml(figure.label) : ''];
+  if (figure.href) bits.push(extLink(figure.href, figure.linkLabel || 'Filed accounts'));
+  return bits.filter(Boolean).join(' · ');
+}
+
+function accountFigures(accounts) {
+  if (!accounts) return [];
+  if (Array.isArray(accounts.figures) && accounts.figures.length) return accounts.figures;
+  const label = accounts.entityLabel || '';
+  const href = accounts.filingHref || '';
+  const figures = [];
+  if (accounts.staffCostsDisplayM != null) figures.push({ metric: 'staffCosts', displayM: accounts.staffCostsDisplayM, label, href, linkLabel: 'Filed accounts', kind: 'club', markers: '' });
+  if (accounts.revenueDisplayM != null) figures.push({ metric: 'revenue', displayM: accounts.revenueDisplayM, label, href, linkLabel: 'Filed accounts', kind: 'club', markers: '' });
+  if (accounts.amortisationDisplayM != null) figures.push({ metric: 'amortisation', displayM: accounts.amortisationDisplayM, label: accounts.amortisationLabel || label, href: accounts.amortisationHref || href, linkLabel: 'Filed accounts', kind: 'club', markers: '' });
+  if (accounts.squadBookValueDisplayM != null) figures.push({ metric: 'squadBookValue', displayM: accounts.squadBookValueDisplayM, label, href, linkLabel: 'Filed accounts', kind: 'club', markers: '' });
+  return figures;
+}
+
+function metricTile(metric, title, figures, extraDetail) {
+  const rows = figures.filter(f => f.metric === metric);
+  if (!rows.length) return null;
+  const primary = rows[0];
+  const more = rows.slice(1).map(f => `${figureValue(f)} · ${figureLine(f)}`).join(' · ');
+  const detail = [figureLine(primary), extraDetail, more].filter(Boolean).join(' · ');
+  return { label: title, value: figureValue(primary), detail, htmlDetail: true };
+}
+
 function renderSquadStrip() {
   const a = state.wage && state.wage.accounts;
   const scr = state.wage && state.wage.scr;
   if (!a && !scr) return '<p class="empty">Wage data not yet available.</p>';
   const tiles = [];
+  const figures = accountFigures(a);
   if (a && a.staffCostsDisplayM != null) {
     const yoy = a.priorStaffCostsDisplayM ? Math.round(((a.staffCostsDisplayM - a.priorStaffCostsDisplayM) / a.priorStaffCostsDisplayM) * 1000) / 10 : null;
-    tiles.push({ label: 'Wage bill · filed ' + (a.season || ''), value: '£' + a.staffCostsDisplayM + 'm', detail: yoy == null ? 'Staff costs, all employees' : `Staff costs, all employees · ${yoy > 0 ? '+' : ''}${yoy}% on the prior stored season` });
+    const tile = metricTile('staffCosts', 'Wage bill', figures, yoy == null ? 'Staff costs, all employees' : `Staff costs, all employees · ${yoy > 0 ? '+' : ''}${yoy}% on the prior stored season`);
+    if (tile) tiles.push(tile);
   }
-  if (a && a.revenueDisplayM != null) tiles.push({ label: 'Revenue · filed ' + (a.season || ''), value: '£' + a.revenueDisplayM + 'm', detail: a.wageRevenuePct != null ? 'Wages / revenue ' + a.wageRevenuePct + '%' : 'Wage ratio not published' });
+  if (a && a.revenueDisplayM != null) {
+    const tile = metricTile('revenue', 'Revenue', figures, a.wageRevenuePct != null ? 'Wages / revenue ' + a.wageRevenuePct + '%' : 'Wage ratio not published');
+    if (tile) tiles.push(tile);
+  }
   if (a) {
-    const arsenalAccounts = state.wage && state.wage.slug === 'arsenal' && a.amortisationDisplayM === 171.6;
-    tiles.push({
-      label: arsenalAccounts ? 'Amortisation of player registrations, 2024/25, filed accounts (Arsenal Holdings Ltd, note 4, p.32)' : 'Amortisation · filed ' + (a.season || ''),
-      value: a.amortisationDisplayM == null ? 'not disclosed' : '£' + a.amortisationDisplayM + 'm',
-      detail: arsenalAccounts ? '' : (a.squadBookValueDisplayM == null ? 'Squad book value not disclosed' : 'Player registrations · squad book value £' + a.squadBookValueDisplayM + 'm'),
-      href: arsenalAccounts ? 'https://find-and-update.company-information.service.gov.uk/company/04250459/filing-history/MzUwNzE0ODU1NmFkaXF6a2N4/document?format=pdf&download=0' : '',
-      linkLabel: arsenalAccounts ? 'Filed accounts' : ''
-    });
+    const amortRows = figures.filter(f => f.metric === 'amortisation');
+    const bookDetail = a.squadBookValueDisplayM == null ? 'Squad book value not disclosed' : 'Player registrations · squad book value £' + a.squadBookValueDisplayM + 'm';
+    if (amortRows.length) {
+      const tile = metricTile('amortisation', amortRows[0].title || 'Amortisation', figures, bookDetail);
+      if (tile) tiles.push(tile);
+    } else {
+      tiles.push({ label: 'Amortisation', value: 'not disclosed', detail: [a.entityLabel, bookDetail || 'Squad book value not disclosed'].filter(Boolean).join(' · ') });
+    }
   }
   if (scr && scr.pct != null) {
     const orange = isOrangeLedger(scr);
@@ -470,7 +514,7 @@ function renderSquadStrip() {
   }
   if (!tiles.length) return '<p class="empty">Wage data not yet available.</p>';
   const notes = [a && a.notes, a && a.note, a && a.currencyNote, scr && scr.note].filter(Boolean);
-  return `<div class="strip">${tiles.map(t => `<div class="tile"><div class="label">${escapeHtml(t.label)}</div><div class="value">${escapeHtml(t.value)}</div><div class="detail">${escapeHtml(t.detail)}${t.href ? (t.detail ? ' · ' : '') + extLink(t.href, t.linkLabel || 'Source') : ''}</div></div>`).join('')}</div>${notes.map(n => `<p class="caption">${escapeHtml(n)}</p>`).join('')}`;
+  return `<div class="strip">${tiles.map(t => `<div class="tile"><div class="label">${escapeHtml(t.label)}</div><div class="value">${escapeHtml(t.value)}</div><div class="detail">${t.htmlDetail ? (t.detail || '') : escapeHtml(t.detail)}${t.href ? (t.detail ? ' · ' : '') + extLink(t.href, t.linkLabel || 'Source') : ''}</div></div>`).join('')}</div>${notes.map(n => `<p class="caption">${escapeHtml(n)}</p>`).join('')}`;
 }
 
 function renderRumourCost() {

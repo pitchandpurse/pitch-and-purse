@@ -43,6 +43,42 @@
         "label": "Salary Sport: Paris FC finances (from DNCG annual filings)",
         "href": "https://salarysport.com/football/ligue-1/paris-fc/finances/"
       }
+    ],
+    "entity": "Salary Sport: Paris FC finances (from DNCG annual filings)",
+    "period": "2024/25",
+    "entityLabel": "Salary Sport: Paris FC finances (from DNCG annual filings), 2024/25",
+    "filingHref": "https://salarysport.com/football/ligue-1/paris-fc/finances/",
+    "figures": [
+      {
+        "metric": "staffCosts",
+        "displayM": 26.3,
+        "label": "Salary Sport: Paris FC finances (from DNCG annual filings), 2024/25",
+        "period": "2024/25",
+        "kind": "club",
+        "markers": "",
+        "href": "https://salarysport.com/football/ligue-1/paris-fc/finances/",
+        "linkLabel": "Filed accounts"
+      },
+      {
+        "metric": "revenue",
+        "displayM": 10.3,
+        "label": "Salary Sport: Paris FC finances (from DNCG annual filings), 2024/25",
+        "period": "2024/25",
+        "kind": "club",
+        "markers": "",
+        "href": "https://salarysport.com/football/ligue-1/paris-fc/finances/",
+        "linkLabel": "Filed accounts"
+      },
+      {
+        "metric": "amortisation",
+        "displayM": 1.4,
+        "label": "Salary Sport: Paris FC finances (from DNCG annual filings), 2024/25",
+        "period": "2024/25",
+        "kind": "club",
+        "markers": "",
+        "href": "https://salarysport.com/football/ligue-1/paris-fc/finances/",
+        "linkLabel": "Filed accounts"
+      }
     ]
   },
   "scr": {
