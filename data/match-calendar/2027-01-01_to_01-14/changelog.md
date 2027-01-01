@@ -1,5 +1,12 @@
 # Changelog: match calendar 1–14 January 2027
 
+## 1 January 2027: refresh
+- **how-to-watch.md:** La Liga in the UK now confirmed on both Premier Sports and ESPN on Disney+ for every remaining match from 2 January; updated the Espanyol v Barcelona listing. Added France (ESPN on Disney+) for La Liga and confirmed Premier Sports for the Copa del Rey in the UK ([LALIGA](https://www.laliga.com/en-GB/news/laliga-disney-and-premier-sports-join-forces-to-bring-every-laliga-ea-sports-match-to-fans-in-the-uk-and-ireland)).
+- **matches-to-watch.md:** Barcelona injury news updated for Espanyol v Barcelona: Hansi Flick confirmed Lamine Yamal is available; Gerard Martín is out ([OneFootball](https://onefootball.com/en/news/flick-talks-lamine-balde-eric-joan-garcia-de-jong-christensen-espart-pesquer-ahead-of-espanyol-vs-barcelona-44055711)).
+- **fixtures.csv:** no fixture changes found when checked against ESPN and BBC Sport. FA Cup fourth-round draw (11 January) and Copa del Rey quarter-final draw (8 January) have not yet taken place.
+- **Page:** updated in place to match (https://cursor.com/canvas/store-30fcf467-1ea5-4b14-ab5a-36c8b5a7ccca/5026bc80-5f23-4f32-97d5-38558ce588ca).
+- No API-Football requests were used. Nothing was written to the site or any database.
+
 ## 31 December 2026: scope expansion
 Requested by the Pitch & Purse Chief of Staff. The live site's match calendar will be fed from these files, so the window now covers every club in the 2026/27 top flights of the Premier League, La Liga, Bundesliga, Serie A, Ligue 1 and Primeira Liga.
 

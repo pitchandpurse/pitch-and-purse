@@ -7,11 +7,11 @@ three files (fixtures.csv, matches-to-watch.md, how-to-watch.md) and rerun:
     python3 scripts/build-match-calendar.py data/match-calendar/2027-01-01_to_01-14
 
 The script writes data/match-calendar/{window}.json and updates
-data/match-calendar/current.json so the site reads the new window.
+data/match-calendar/current.json so the site reads every built window.
 
 Optional:
     python3 scripts/build-match-calendar.py --all
-    python3 scripts/build-match-calendar.py WINDOW_FOLDER --current
+    python3 scripts/build-match-calendar.py WINDOW_FOLDER
 """
 from __future__ import annotations
 
@@ -122,7 +122,13 @@ def fixture_id(row: dict) -> str:
     return f"{row['date'].replace('-', '')}-{home}-{away}"
 
 
+def kickoff_known(kickoff_uk: str) -> bool:
+    return bool(re.fullmatch(r"\d{1,2}:\d{2}", (kickoff_uk or "").strip()))
+
+
 def kickoff_utc(date: str, kickoff_uk: str) -> str:
+    if not kickoff_known(kickoff_uk):
+        return date
     local = datetime.strptime(f"{date} {kickoff_uk}", "%Y-%m-%d %H:%M").replace(tzinfo=UK)
     return local.astimezone(UTC).strftime("%Y-%m-%dT%H:%M:%SZ")
 
@@ -145,8 +151,15 @@ def display_watch_text(text: str) -> str:
     value = plain(text)
     if not value or value.lower().startswith("unconfirmed"):
         return "TBC"
-    if "unconfirmed" in value.lower():
+    lowered = value.lower()
+    if "still shows" in lowered and "bein" in lowered and "canal+" in lowered:
+        return "TBC"
+    if "disputed" in lowered:
+        return "TBC"
+    if "unconfirmed" in lowered:
         value = re.sub(r"(?i)\s*;?\s*which one carries this game is unconfirmed\.?", " · pick TBC. ", value)
+        value = re.sub(r"(?i)\s*;?\s*which one is unconfirmed\.?", " · pick TBC. ", value)
+        value = re.sub(r"(?i)individual ties unconfirmed", "individual ties TBC", value)
         value = re.sub(r"(?i)\s*;?\s*CBS channel pick unconfirmed\.?", " · CBS pick TBC", value)
         value = re.sub(r"(?i)\s*;?\s*Sky pick unconfirmed\.?", " · Sky pick TBC", value)
         value = re.sub(r"(?i)\s*;?\s*pick unconfirmed\.?", " · pick TBC", value)
@@ -166,14 +179,18 @@ def parse_fixtures(path: Path) -> list[dict]:
             notes = (row.get("notes") or "").strip()
             covered = (row.get("covered_clubs") or "").strip()
             venue_source = (row.get("venue") or "").strip()
+            kickoff_uk = (row.get("kickoff_uk") or "").strip()
+            kickoff_et = (row.get("kickoff_et") or "").strip()
+            kickoff_tbc = (not kickoff_known(kickoff_uk)) or "kick-off tbc" in notes.lower() or "kickoff tbc" in notes.lower()
             tbc = home.upper().startswith("TBC") or away.upper().startswith("TBC")
             venue_tbc = venue_unconfirmed(venue_source)
             item = {
                 "id": fixture_id(row),
                 "date": row["date"].strip(),
-                "kickoffUk": row["kickoff_uk"].strip(),
-                "kickoffEt": row["kickoff_et"].strip(),
-                "kickoffAt": kickoff_utc(row["date"].strip(), row["kickoff_uk"].strip()),
+                "kickoffUk": "TBC" if kickoff_tbc else kickoff_uk,
+                "kickoffEt": "TBC" if kickoff_tbc or not kickoff_et else kickoff_et,
+                "kickoffAt": kickoff_utc(row["date"].strip(), "" if kickoff_tbc else kickoff_uk),
+                "kickoffUnconfirmed": kickoff_tbc,
                 "competition": competition_name(row["competition"].strip()),
                 "competitionSource": row["competition"].strip(),
                 "home": "TBC" if home.upper().startswith("TBC") else home,
@@ -190,7 +207,7 @@ def parse_fixtures(path: Path) -> list[dict]:
                 "tbc": tbc,
                 "ukSaturdayBlackout": (
                     competition_name(row["competition"].strip()) == "Premier League"
-                    and row["kickoff_uk"].strip() == "15:00"
+                    and kickoff_uk == "15:00"
                     and is_saturday(row["date"].strip())
                 ),
             }
@@ -208,7 +225,7 @@ def parse_featured(path: Path) -> tuple[list[dict], list[dict], str]:
     in_also = False
     for raw in text.splitlines():
         line = raw.rstrip()
-        if line.startswith("### Also worth a look"):
+        if re.match(r"^#{2,3} Also worth a look\b", line):
             if current:
                 featured.append(current)
                 current = None
@@ -352,11 +369,12 @@ def parse_competition_row(row: dict) -> dict:
     for label, code in REGION_COLUMNS.items():
         cell = row.get(label) or ""
         outlet = plain(cell)
-        unconfirmed = (not outlet) or outlet.lower().startswith("unconfirmed")
+        shown = "TBC" if (not outlet) or outlet.lower().startswith("unconfirmed") else display_watch_text(outlet)
+        unconfirmed = shown == "TBC"
         regions[code] = {
-            "outlet": "TBC" if unconfirmed else display_watch_text(outlet),
+            "outlet": shown,
             "status": "unconfirmed" if unconfirmed else "verified",
-            "detail": "TBC" if unconfirmed else display_watch_text(outlet),
+            "detail": shown,
             "sources": sources_in(cell),
         }
     return {"competition": competition, "regions": regions}
@@ -451,6 +469,12 @@ def collect_unconfirmed(fixtures: list[dict], watch: dict) -> list[dict]:
                 "label": f"{fixture['home']} v {fixture['away']} ({fixture['date']}): venue TBC",
                 "source": fixture.get("venueSource"),
             })
+        if fixture.get("kickoffUnconfirmed"):
+            items.append({
+                "kind": "kickoff",
+                "fixtureId": fixture["id"],
+                "label": f"{fixture['home']} v {fixture['away']} ({fixture['date']}): kick-off TBC",
+            })
     for row in watch.get("competitions") or []:
         for code, cell in (row.get("regions") or {}).items():
             if cell.get("status") == "unconfirmed":
@@ -529,26 +553,26 @@ def write_json(path: Path, payload: dict) -> None:
     path.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
 
-def write_manifest(current_window: str) -> None:
-    windows = sorted(
-        p.name[: -len(".json")]
-        for p in CAL_DIR.glob("*.json")
-        if p.name not in {"current.json"} and WINDOW_RE.match(p.stem)
-    )
-    if current_window not in windows:
-        windows.append(current_window)
-        windows.sort()
-    current_path = CAL_DIR / f"{current_window}.json"
-    current = json.loads(current_path.read_text(encoding="utf-8")) if current_path.exists() else {}
+def write_manifest() -> None:
+    windows = []
+    for path in sorted(CAL_DIR.glob("*.json")):
+        if path.name == "current.json" or not WINDOW_RE.match(path.stem):
+            continue
+        payload = json.loads(path.read_text(encoding="utf-8"))
+        windows.append({
+            "window": path.stem,
+            "file": f"/data/match-calendar/{path.stem}.json",
+            "from": payload.get("from"),
+            "to": payload.get("to"),
+            "fixtureCount": payload.get("fixtureCount"),
+        })
     write_json(
         CAL_DIR / "current.json",
         {
-            "window": current_window,
-            "file": f"/data/match-calendar/{current_window}.json",
-            "from": current.get("from"),
-            "to": current.get("to"),
-            "fixtureCount": current.get("fixtureCount"),
             "windows": windows,
+            "fixtureCount": sum(int(item.get("fixtureCount") or 0) for item in windows),
+            "from": windows[0]["from"] if windows else None,
+            "to": windows[-1]["to"] if windows else None,
         },
     )
 
@@ -561,7 +585,7 @@ def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("window_folder", nargs="?", help="Path to a window folder")
     parser.add_argument("--all", action="store_true", help="Rebuild every window folder")
-    parser.add_argument("--current", action="store_true", help="Point current.json at this window")
+    parser.add_argument("--current", action="store_true", help="Rebuild current.json from every window JSON")
     args = parser.parse_args()
 
     folders: list[Path]
@@ -583,17 +607,8 @@ def main() -> None:
         if unmatched:
             print("  unmatched featured:", "; ".join(unmatched))
 
-    current = built[-1]
-    if args.window_folder and not args.all:
-        current = Path(args.window_folder).resolve().name
-    elif (CAL_DIR / "current.json").exists() and not args.current and not args.window_folder:
-        existing = json.loads((CAL_DIR / "current.json").read_text(encoding="utf-8"))
-        if existing.get("window") in built or (CAL_DIR / f"{existing.get('window')}.json").exists():
-            current = existing["window"]
-    if args.current or args.window_folder or not (CAL_DIR / "current.json").exists():
-        current = Path(args.window_folder).resolve().name if args.window_folder else built[-1]
-    write_manifest(current)
-    print(f"Wrote data/match-calendar/current.json -> {current}")
+    write_manifest()
+    print("Wrote data/match-calendar/current.json")
 
 
 if __name__ == "__main__":
