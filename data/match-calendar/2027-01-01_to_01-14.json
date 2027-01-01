@@ -166,6 +166,7 @@
       "kickoffUk": "20:00",
       "kickoffEt": "15:00",
       "kickoffAt": "2027-01-01T20:00:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Premier League",
       "competitionSource": "Premier League",
       "home": "Leeds United",
@@ -191,6 +192,7 @@
       "kickoffUk": "11:30",
       "kickoffEt": "06:30",
       "kickoffAt": "2027-01-02T11:30:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Serie A",
       "competitionSource": "Serie A",
       "home": "Cagliari",
@@ -216,6 +218,7 @@
       "kickoffUk": "12:30",
       "kickoffEt": "07:30",
       "kickoffAt": "2027-01-02T12:30:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Premier League",
       "competitionSource": "Premier League",
       "home": "Brighton",
@@ -241,6 +244,7 @@
       "kickoffUk": "13:00",
       "kickoffEt": "08:00",
       "kickoffAt": "2027-01-02T13:00:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "La Liga",
       "competitionSource": "La Liga",
       "home": "Rayo Vallecano",
@@ -266,6 +270,7 @@
       "kickoffUk": "14:00",
       "kickoffEt": "09:00",
       "kickoffAt": "2027-01-02T14:00:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Serie A",
       "competitionSource": "Serie A",
       "home": "Fiorentina",
@@ -291,6 +296,7 @@
       "kickoffUk": "14:00",
       "kickoffEt": "09:00",
       "kickoffAt": "2027-01-02T14:00:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Serie A",
       "competitionSource": "Serie A",
       "home": "Torino",
@@ -316,6 +322,7 @@
       "kickoffUk": "15:00",
       "kickoffEt": "10:00",
       "kickoffAt": "2027-01-02T15:00:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Premier League",
       "competitionSource": "Premier League",
       "home": "Arsenal",
@@ -341,6 +348,7 @@
       "kickoffUk": "15:00",
       "kickoffEt": "10:00",
       "kickoffAt": "2027-01-02T15:00:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Premier League",
       "competitionSource": "Premier League",
       "home": "Brentford",
@@ -366,6 +374,7 @@
       "kickoffUk": "15:00",
       "kickoffEt": "10:00",
       "kickoffAt": "2027-01-02T15:00:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Premier League",
       "competitionSource": "Premier League",
       "home": "Liverpool",
@@ -391,6 +400,7 @@
       "kickoffUk": "15:00",
       "kickoffEt": "10:00",
       "kickoffAt": "2027-01-02T15:00:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Premier League",
       "competitionSource": "Premier League",
       "home": "Nottingham Forest",
@@ -416,6 +426,7 @@
       "kickoffUk": "15:00",
       "kickoffEt": "10:00",
       "kickoffAt": "2027-01-02T15:00:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Premier League",
       "competitionSource": "Premier League",
       "home": "Sunderland",
@@ -441,6 +452,7 @@
       "kickoffUk": "15:15",
       "kickoffEt": "10:15",
       "kickoffAt": "2027-01-02T15:15:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "La Liga",
       "competitionSource": "La Liga",
       "home": "Levante",
@@ -466,6 +478,7 @@
       "kickoffUk": "16:00",
       "kickoffEt": "11:00",
       "kickoffAt": "2027-01-02T16:00:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Ligue 1",
       "competitionSource": "Ligue 1",
       "home": "Brest",
@@ -491,6 +504,7 @@
       "kickoffUk": "17:00",
       "kickoffEt": "12:00",
       "kickoffAt": "2027-01-02T17:00:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Serie A",
       "competitionSource": "Serie A",
       "home": "Roma",
@@ -516,6 +530,7 @@
       "kickoffUk": "17:30",
       "kickoffEt": "12:30",
       "kickoffAt": "2027-01-02T17:30:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Premier League",
       "competitionSource": "Premier League",
       "home": "Bournemouth",
@@ -541,6 +556,7 @@
       "kickoffUk": "17:30",
       "kickoffEt": "12:30",
       "kickoffAt": "2027-01-02T17:30:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "La Liga",
       "competitionSource": "La Liga",
       "home": "Real Sociedad",
@@ -566,6 +582,7 @@
       "kickoffUk": "19:45",
       "kickoffEt": "14:45",
       "kickoffAt": "2027-01-02T19:45:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Serie A",
       "competitionSource": "Serie A",
       "home": "Monza",
@@ -591,6 +608,7 @@
       "kickoffUk": "20:00",
       "kickoffEt": "15:00",
       "kickoffAt": "2027-01-02T20:00:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "La Liga",
       "competitionSource": "La Liga",
       "home": "Espanyol",
@@ -614,8 +632,8 @@
       "standoutWatch": {
         "US": "ESPN Select / ESPN Unlimited",
         "CA": "TBC",
-        "UK": "Premier Sports or Disney+; Saturday-night slot suggests Disney+, but pick TBC",
-        "Europe": "Spain: TBC"
+        "UK": "Premier Sports and ESPN on Disney+",
+        "Europe": "Spain: TBC · France: ESPN on Disney+"
       }
     },
     {
@@ -624,6 +642,7 @@
       "kickoffUk": "20:00",
       "kickoffEt": "15:00",
       "kickoffAt": "2027-01-02T20:00:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Ligue 1",
       "competitionSource": "Ligue 1",
       "home": "Lorient",
@@ -649,6 +668,7 @@
       "kickoffUk": "20:00",
       "kickoffEt": "15:00",
       "kickoffAt": "2027-01-02T20:00:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Ligue 1",
       "competitionSource": "Ligue 1",
       "home": "Monaco",
@@ -674,6 +694,7 @@
       "kickoffUk": "20:00",
       "kickoffEt": "15:00",
       "kickoffAt": "2027-01-02T20:00:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Ligue 1",
       "competitionSource": "Ligue 1",
       "home": "Toulouse",
@@ -699,6 +720,7 @@
       "kickoffUk": "20:00",
       "kickoffEt": "15:00",
       "kickoffAt": "2027-01-02T20:00:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Ligue 1",
       "competitionSource": "Ligue 1",
       "home": "Troyes",
@@ -724,6 +746,7 @@
       "kickoffUk": "20:30",
       "kickoffEt": "15:30",
       "kickoffAt": "2027-01-02T20:30:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Primeira Liga",
       "competitionSource": "Primeira Liga",
       "home": "Sporting CP",
@@ -749,6 +772,7 @@
       "kickoffUk": "11:30",
       "kickoffEt": "06:30",
       "kickoffAt": "2027-01-03T11:30:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Serie A",
       "competitionSource": "Serie A",
       "home": "Inter",
@@ -774,6 +798,7 @@
       "kickoffUk": "13:00",
       "kickoffEt": "08:00",
       "kickoffAt": "2027-01-03T13:00:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "La Liga",
       "competitionSource": "La Liga",
       "home": "Villarreal",
@@ -799,6 +824,7 @@
       "kickoffUk": "14:00",
       "kickoffEt": "09:00",
       "kickoffAt": "2027-01-03T14:00:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Premier League",
       "competitionSource": "Premier League",
       "home": "Chelsea",
@@ -824,6 +850,7 @@
       "kickoffUk": "14:00",
       "kickoffEt": "09:00",
       "kickoffAt": "2027-01-03T14:00:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Serie A",
       "competitionSource": "Serie A",
       "home": "Como",
@@ -849,6 +876,7 @@
       "kickoffUk": "14:00",
       "kickoffEt": "09:00",
       "kickoffAt": "2027-01-03T14:00:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Ligue 1",
       "competitionSource": "Ligue 1",
       "home": "Le Mans",
@@ -874,6 +902,7 @@
       "kickoffUk": "14:00",
       "kickoffEt": "09:00",
       "kickoffAt": "2027-01-03T14:00:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Serie A",
       "competitionSource": "Serie A",
       "home": "Udinese",
@@ -899,6 +928,7 @@
       "kickoffUk": "15:15",
       "kickoffEt": "10:15",
       "kickoffAt": "2027-01-03T15:15:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "La Liga",
       "competitionSource": "La Liga",
       "home": "Real Madrid",
@@ -924,6 +954,7 @@
       "kickoffUk": "15:30",
       "kickoffEt": "10:30",
       "kickoffAt": "2027-01-03T15:30:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Primeira Liga",
       "competitionSource": "Primeira Liga",
       "home": "Moreirense",
@@ -949,6 +980,7 @@
       "kickoffUk": "16:15",
       "kickoffEt": "11:15",
       "kickoffAt": "2027-01-03T16:15:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Ligue 1",
       "competitionSource": "Ligue 1",
       "home": "Lille",
@@ -974,6 +1006,7 @@
       "kickoffUk": "16:15",
       "kickoffEt": "11:15",
       "kickoffAt": "2027-01-03T16:15:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Ligue 1",
       "competitionSource": "Ligue 1",
       "home": "Paris FC",
@@ -999,6 +1032,7 @@
       "kickoffUk": "16:30",
       "kickoffEt": "11:30",
       "kickoffAt": "2027-01-03T16:30:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Premier League",
       "competitionSource": "Premier League",
       "home": "Manchester City",
@@ -1032,6 +1066,7 @@
       "kickoffUk": "17:00",
       "kickoffEt": "12:00",
       "kickoffAt": "2027-01-03T17:00:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Serie A",
       "competitionSource": "Serie A",
       "home": "Parma",
@@ -1057,6 +1092,7 @@
       "kickoffUk": "17:30",
       "kickoffEt": "12:30",
       "kickoffAt": "2027-01-03T17:30:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "La Liga",
       "competitionSource": "La Liga",
       "home": "Malaga",
@@ -1082,6 +1118,7 @@
       "kickoffUk": "17:30",
       "kickoffEt": "12:30",
       "kickoffAt": "2027-01-03T17:30:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "La Liga",
       "competitionSource": "La Liga",
       "home": "Racing Santander",
@@ -1107,6 +1144,7 @@
       "kickoffUk": "18:00",
       "kickoffEt": "13:00",
       "kickoffAt": "2027-01-03T18:00:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Taça de Portugal",
       "competitionSource": "Taca de Portugal",
       "home": "Gil Vicente",
@@ -1132,6 +1170,7 @@
       "kickoffUk": "19:45",
       "kickoffEt": "14:45",
       "kickoffAt": "2027-01-03T19:45:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Serie A",
       "competitionSource": "Serie A",
       "home": "Bologna",
@@ -1157,6 +1196,7 @@
       "kickoffUk": "19:45",
       "kickoffEt": "14:45",
       "kickoffAt": "2027-01-03T19:45:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Ligue 1",
       "competitionSource": "Ligue 1",
       "home": "Lens",
@@ -1182,6 +1222,7 @@
       "kickoffUk": "20:00",
       "kickoffEt": "15:00",
       "kickoffAt": "2027-01-03T20:00:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "La Liga",
       "competitionSource": "La Liga",
       "home": "Celta Vigo",
@@ -1207,6 +1248,7 @@
       "kickoffUk": "20:30",
       "kickoffEt": "15:30",
       "kickoffAt": "2027-01-03T20:30:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Primeira Liga",
       "competitionSource": "Primeira Liga",
       "home": "Vitoria Guimaraes",
@@ -1232,6 +1274,7 @@
       "kickoffUk": "20:00",
       "kickoffEt": "15:00",
       "kickoffAt": "2027-01-04T20:00:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "La Liga",
       "competitionSource": "La Liga",
       "home": "Real Betis",
@@ -1257,6 +1300,7 @@
       "kickoffUk": "20:15",
       "kickoffEt": "15:15",
       "kickoffAt": "2027-01-04T20:15:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Primeira Liga",
       "competitionSource": "Primeira Liga",
       "home": "Estoril Praia",
@@ -1282,6 +1326,7 @@
       "kickoffUk": "17:30",
       "kickoffEt": "12:30",
       "kickoffAt": "2027-01-05T17:30:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Serie A",
       "competitionSource": "Serie A",
       "home": "Genoa",
@@ -1307,6 +1352,7 @@
       "kickoffUk": "17:30",
       "kickoffEt": "12:30",
       "kickoffAt": "2027-01-05T17:30:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Serie A",
       "competitionSource": "Serie A",
       "home": "Venezia",
@@ -1332,6 +1378,7 @@
       "kickoffUk": "19:30",
       "kickoffEt": "14:30",
       "kickoffAt": "2027-01-05T19:30:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Premier League",
       "competitionSource": "Premier League",
       "home": "Arsenal",
@@ -1357,6 +1404,7 @@
       "kickoffUk": "19:30",
       "kickoffEt": "14:30",
       "kickoffAt": "2027-01-05T19:30:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Premier League",
       "competitionSource": "Premier League",
       "home": "Brighton",
@@ -1382,6 +1430,7 @@
       "kickoffUk": "19:30",
       "kickoffEt": "14:30",
       "kickoffAt": "2027-01-05T19:30:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Premier League",
       "competitionSource": "Premier League",
       "home": "Everton",
@@ -1407,6 +1456,7 @@
       "kickoffUk": "19:30",
       "kickoffEt": "14:30",
       "kickoffAt": "2027-01-05T19:30:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Premier League",
       "competitionSource": "Premier League",
       "home": "Nottingham Forest",
@@ -1432,6 +1482,7 @@
       "kickoffUk": "19:45",
       "kickoffEt": "14:45",
       "kickoffAt": "2027-01-05T19:45:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Serie A",
       "competitionSource": "Serie A",
       "home": "AC Milan",
@@ -1457,6 +1508,7 @@
       "kickoffUk": "20:00",
       "kickoffEt": "15:00",
       "kickoffAt": "2027-01-05T20:00:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Copa del Rey",
       "competitionSource": "Copa del Rey",
       "home": "Rayo Majadahonda",
@@ -1481,6 +1533,7 @@
       "kickoffUk": "20:15",
       "kickoffEt": "15:15",
       "kickoffAt": "2027-01-05T20:15:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Taça da Liga",
       "competitionSource": "Taca da Liga",
       "home": "Porto",
@@ -1514,6 +1567,7 @@
       "kickoffUk": "20:15",
       "kickoffEt": "15:15",
       "kickoffAt": "2027-01-05T20:15:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Premier League",
       "competitionSource": "Premier League",
       "home": "Sunderland",
@@ -1539,6 +1593,7 @@
       "kickoffUk": "11:30",
       "kickoffEt": "06:30",
       "kickoffAt": "2027-01-06T11:30:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Serie A",
       "competitionSource": "Serie A",
       "home": "Juventus",
@@ -1564,6 +1619,7 @@
       "kickoffUk": "14:00",
       "kickoffEt": "09:00",
       "kickoffAt": "2027-01-06T14:00:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Serie A",
       "competitionSource": "Serie A",
       "home": "Frosinone",
@@ -1589,6 +1645,7 @@
       "kickoffUk": "14:00",
       "kickoffEt": "09:00",
       "kickoffAt": "2027-01-06T14:00:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Serie A",
       "competitionSource": "Serie A",
       "home": "Lecce",
@@ -1614,6 +1671,7 @@
       "kickoffUk": "15:30",
       "kickoffEt": "10:30",
       "kickoffAt": "2027-01-06T15:30:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Copa del Rey",
       "competitionSource": "Copa del Rey",
       "home": "Antequera",
@@ -1638,6 +1696,7 @@
       "kickoffUk": "17:00",
       "kickoffEt": "12:00",
       "kickoffAt": "2027-01-06T17:00:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Serie A",
       "competitionSource": "Serie A",
       "home": "Atalanta",
@@ -1663,6 +1722,7 @@
       "kickoffUk": "17:45",
       "kickoffEt": "12:45",
       "kickoffAt": "2027-01-06T17:45:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Copa del Rey",
       "competitionSource": "Copa del Rey",
       "home": "Athletic Club",
@@ -1688,6 +1748,7 @@
       "kickoffUk": "19:30",
       "kickoffEt": "14:30",
       "kickoffAt": "2027-01-06T19:30:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Premier League",
       "competitionSource": "Premier League",
       "home": "Crystal Palace",
@@ -1713,6 +1774,7 @@
       "kickoffUk": "19:30",
       "kickoffEt": "14:30",
       "kickoffAt": "2027-01-06T19:30:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Premier League",
       "competitionSource": "Premier League",
       "home": "Fulham",
@@ -1738,6 +1800,7 @@
       "kickoffUk": "19:30",
       "kickoffEt": "14:30",
       "kickoffAt": "2027-01-06T19:30:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Premier League",
       "competitionSource": "Premier League",
       "home": "Ipswich Town",
@@ -1771,6 +1834,7 @@
       "kickoffUk": "19:45",
       "kickoffEt": "14:45",
       "kickoffAt": "2027-01-06T19:45:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Serie A",
       "competitionSource": "Serie A",
       "home": "Lazio",
@@ -1804,6 +1868,7 @@
       "kickoffUk": "20:00",
       "kickoffEt": "15:00",
       "kickoffAt": "2027-01-06T20:00:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Copa del Rey",
       "competitionSource": "Copa del Rey",
       "home": "CE Europa",
@@ -1828,6 +1893,7 @@
       "kickoffUk": "20:15",
       "kickoffEt": "15:15",
       "kickoffAt": "2027-01-06T20:15:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Premier League",
       "competitionSource": "Premier League",
       "home": "Leeds United",
@@ -1853,6 +1919,7 @@
       "kickoffUk": "20:15",
       "kickoffEt": "15:15",
       "kickoffAt": "2027-01-06T20:15:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Taça da Liga",
       "competitionSource": "Taca da Liga",
       "home": "Sporting CP",
@@ -1878,6 +1945,7 @@
       "kickoffUk": "17:30",
       "kickoffEt": "12:30",
       "kickoffAt": "2027-01-07T17:30:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Serie A",
       "competitionSource": "Serie A",
       "home": "Sassuolo",
@@ -1903,6 +1971,7 @@
       "kickoffUk": "18:00",
       "kickoffEt": "13:00",
       "kickoffAt": "2027-01-07T18:00:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Copa del Rey",
       "competitionSource": "Copa del Rey",
       "home": "Castellon",
@@ -1927,6 +1996,7 @@
       "kickoffUk": "19:00",
       "kickoffEt": "14:00",
       "kickoffAt": "2027-01-07T19:00:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Copa del Rey",
       "competitionSource": "Copa del Rey",
       "home": "Tenerife",
@@ -1951,6 +2021,7 @@
       "kickoffUk": "19:45",
       "kickoffEt": "14:45",
       "kickoffAt": "2027-01-07T19:45:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Serie A",
       "competitionSource": "Serie A",
       "home": "Napoli",
@@ -1976,6 +2047,7 @@
       "kickoffUk": "20:00",
       "kickoffEt": "15:00",
       "kickoffAt": "2027-01-07T20:00:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Premier League",
       "competitionSource": "Premier League",
       "home": "Manchester United",
@@ -2001,6 +2073,7 @@
       "kickoffUk": "20:00",
       "kickoffEt": "15:00",
       "kickoffAt": "2027-01-07T20:00:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Copa del Rey",
       "competitionSource": "Copa del Rey",
       "home": "Sporting Gijon",
@@ -2025,6 +2098,7 @@
       "kickoffUk": "20:00",
       "kickoffEt": "15:00",
       "kickoffAt": "2027-01-07T20:00:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Copa del Rey",
       "competitionSource": "Copa del Rey",
       "home": "Valencia",
@@ -2050,6 +2124,7 @@
       "kickoffUk": "19:30",
       "kickoffEt": "14:30",
       "kickoffAt": "2027-01-08T19:30:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Bundesliga",
       "competitionSource": "Bundesliga",
       "home": "Borussia Dortmund",
@@ -2075,6 +2150,7 @@
       "kickoffUk": "19:30",
       "kickoffEt": "14:30",
       "kickoffAt": "2027-01-08T19:30:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "FA Cup",
       "competitionSource": "FA Cup",
       "home": "Wolverhampton Wanderers",
@@ -2099,6 +2175,7 @@
       "kickoffUk": "19:45",
       "kickoffEt": "14:45",
       "kickoffAt": "2027-01-08T19:45:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "FA Cup",
       "competitionSource": "FA Cup",
       "home": "Bradford City",
@@ -2123,6 +2200,7 @@
       "kickoffUk": "20:00",
       "kickoffEt": "15:00",
       "kickoffAt": "2027-01-08T20:00:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "La Liga",
       "competitionSource": "La Liga",
       "home": "Elche",
@@ -2148,6 +2226,7 @@
       "kickoffUk": "20:00",
       "kickoffEt": "15:00",
       "kickoffAt": "2027-01-08T20:00:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Coupe de France",
       "competitionSource": "Coupe de France",
       "home": "Marseille Endoume",
@@ -2172,6 +2251,7 @@
       "kickoffUk": "12:15",
       "kickoffEt": "07:15",
       "kickoffAt": "2027-01-09T12:15:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "FA Cup",
       "competitionSource": "FA Cup",
       "home": "Sunderland",
@@ -2196,6 +2276,7 @@
       "kickoffUk": "13:00",
       "kickoffEt": "08:00",
       "kickoffAt": "2027-01-09T13:00:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "La Liga",
       "competitionSource": "La Liga",
       "home": "Atletico Madrid",
@@ -2221,6 +2302,7 @@
       "kickoffUk": "14:00",
       "kickoffEt": "09:00",
       "kickoffAt": "2027-01-09T14:00:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Coupe de France",
       "competitionSource": "Coupe de France",
       "home": "Clermont",
@@ -2245,6 +2327,7 @@
       "kickoffUk": "14:00",
       "kickoffEt": "09:00",
       "kickoffAt": "2027-01-09T14:00:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Serie A",
       "competitionSource": "Serie A",
       "home": "Monza",
@@ -2270,6 +2353,7 @@
       "kickoffUk": "14:00",
       "kickoffEt": "09:00",
       "kickoffAt": "2027-01-09T14:00:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Coupe de France",
       "competitionSource": "Coupe de France",
       "home": "Strasbourg",
@@ -2295,6 +2379,7 @@
       "kickoffUk": "14:30",
       "kickoffEt": "09:30",
       "kickoffAt": "2027-01-09T14:30:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Bundesliga",
       "competitionSource": "Bundesliga",
       "home": "Eintracht Frankfurt",
@@ -2320,6 +2405,7 @@
       "kickoffUk": "14:30",
       "kickoffEt": "09:30",
       "kickoffAt": "2027-01-09T14:30:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Bundesliga",
       "competitionSource": "Bundesliga",
       "home": "Hoffenheim",
@@ -2345,6 +2431,7 @@
       "kickoffUk": "14:30",
       "kickoffEt": "09:30",
       "kickoffAt": "2027-01-09T14:30:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Bundesliga",
       "competitionSource": "Bundesliga",
       "home": "Koln",
@@ -2370,6 +2457,7 @@
       "kickoffUk": "14:30",
       "kickoffEt": "09:30",
       "kickoffAt": "2027-01-09T14:30:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Bundesliga",
       "competitionSource": "Bundesliga",
       "home": "Paderborn",
@@ -2395,6 +2483,7 @@
       "kickoffUk": "14:30",
       "kickoffEt": "09:30",
       "kickoffAt": "2027-01-09T14:30:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Bundesliga",
       "competitionSource": "Bundesliga",
       "home": "VfB Stuttgart",
@@ -2420,6 +2509,7 @@
       "kickoffUk": "15:00",
       "kickoffEt": "10:00",
       "kickoffAt": "2027-01-09T15:00:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "FA Cup",
       "competitionSource": "FA Cup",
       "home": "Fulham",
@@ -2445,6 +2535,7 @@
       "kickoffUk": "15:00",
       "kickoffEt": "10:00",
       "kickoffAt": "2027-01-09T15:00:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "FA Cup",
       "competitionSource": "FA Cup",
       "home": "Ipswich Town",
@@ -2470,6 +2561,7 @@
       "kickoffUk": "15:15",
       "kickoffEt": "10:15",
       "kickoffAt": "2027-01-09T15:15:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "La Liga",
       "competitionSource": "La Liga",
       "home": "Deportivo La Coruna",
@@ -2495,6 +2587,7 @@
       "kickoffUk": "17:00",
       "kickoffEt": "12:00",
       "kickoffAt": "2027-01-09T17:00:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Coupe de France",
       "competitionSource": "Coupe de France",
       "home": "Brest",
@@ -2520,6 +2613,7 @@
       "kickoffUk": "17:00",
       "kickoffEt": "12:00",
       "kickoffAt": "2027-01-09T17:00:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Coupe de France",
       "competitionSource": "Coupe de France",
       "home": "Lens",
@@ -2545,6 +2639,7 @@
       "kickoffUk": "17:00",
       "kickoffEt": "12:00",
       "kickoffAt": "2027-01-09T17:00:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Coupe de France",
       "competitionSource": "Coupe de France",
       "home": "Lille",
@@ -2570,6 +2665,7 @@
       "kickoffUk": "17:00",
       "kickoffEt": "12:00",
       "kickoffAt": "2027-01-09T17:00:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Serie A",
       "competitionSource": "Serie A",
       "home": "Roma",
@@ -2603,6 +2699,7 @@
       "kickoffUk": "17:15",
       "kickoffEt": "12:15",
       "kickoffAt": "2027-01-09T17:15:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "FA Cup",
       "competitionSource": "FA Cup",
       "home": "Nottingham Forest",
@@ -2628,6 +2725,7 @@
       "kickoffUk": "17:30",
       "kickoffEt": "12:30",
       "kickoffAt": "2027-01-09T17:30:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Bundesliga",
       "competitionSource": "Bundesliga",
       "home": "Borussia Monchengladbach",
@@ -2653,6 +2751,7 @@
       "kickoffUk": "17:45",
       "kickoffEt": "12:45",
       "kickoffAt": "2027-01-09T17:45:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "FA Cup",
       "competitionSource": "FA Cup",
       "home": "Aston Villa",
@@ -2677,6 +2776,7 @@
       "kickoffUk": "17:45",
       "kickoffEt": "12:45",
       "kickoffAt": "2027-01-09T17:45:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "FA Cup",
       "competitionSource": "FA Cup",
       "home": "Leeds United",
@@ -2702,6 +2802,7 @@
       "kickoffUk": "19:45",
       "kickoffEt": "14:45",
       "kickoffAt": "2027-01-09T19:45:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Serie A",
       "competitionSource": "Serie A",
       "home": "Bologna",
@@ -2727,6 +2828,7 @@
       "kickoffUk": "20:00",
       "kickoffEt": "15:00",
       "kickoffAt": "2027-01-09T20:00:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Coupe de France",
       "competitionSource": "Coupe de France",
       "home": "Concarneau",
@@ -2751,6 +2853,7 @@
       "kickoffUk": "20:00",
       "kickoffEt": "15:00",
       "kickoffAt": "2027-01-09T20:00:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "FA Cup",
       "competitionSource": "FA Cup",
       "home": "Exeter City",
@@ -2775,6 +2878,7 @@
       "kickoffUk": "20:00",
       "kickoffEt": "15:00",
       "kickoffAt": "2027-01-09T20:00:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "La Liga",
       "competitionSource": "La Liga",
       "home": "Real Madrid",
@@ -2800,6 +2904,7 @@
       "kickoffUk": "20:15",
       "kickoffEt": "15:15",
       "kickoffAt": "2027-01-09T20:15:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Taça da Liga",
       "competitionSource": "Taca da Liga",
       "home": "TBC",
@@ -2822,6 +2927,7 @@
       "kickoffUk": "11:30",
       "kickoffEt": "06:30",
       "kickoffAt": "2027-01-10T11:30:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Serie A",
       "competitionSource": "Serie A",
       "home": "Como",
@@ -2847,6 +2953,7 @@
       "kickoffUk": "12:00",
       "kickoffEt": "07:00",
       "kickoffAt": "2027-01-10T12:00:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "FA Cup",
       "competitionSource": "FA Cup",
       "home": "Coventry City",
@@ -2871,6 +2978,7 @@
       "kickoffUk": "13:00",
       "kickoffEt": "08:00",
       "kickoffAt": "2027-01-10T13:00:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "La Liga",
       "competitionSource": "La Liga",
       "home": "Alaves",
@@ -2896,6 +3004,7 @@
       "kickoffUk": "13:30",
       "kickoffEt": "08:30",
       "kickoffAt": "2027-01-10T13:30:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "FA Cup",
       "competitionSource": "FA Cup",
       "home": "Mansfield Town",
@@ -2920,6 +3029,7 @@
       "kickoffUk": "14:00",
       "kickoffEt": "09:00",
       "kickoffAt": "2027-01-10T14:00:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Coupe de France",
       "competitionSource": "Coupe de France",
       "home": "Bayonne",
@@ -2944,6 +3054,7 @@
       "kickoffUk": "14:00",
       "kickoffEt": "09:00",
       "kickoffAt": "2027-01-10T14:00:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Coupe de France",
       "competitionSource": "Coupe de France",
       "home": "Chambly",
@@ -2968,6 +3079,7 @@
       "kickoffUk": "14:00",
       "kickoffEt": "09:00",
       "kickoffAt": "2027-01-10T14:00:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Serie A",
       "competitionSource": "Serie A",
       "home": "Fiorentina",
@@ -2993,6 +3105,7 @@
       "kickoffUk": "14:00",
       "kickoffEt": "09:00",
       "kickoffAt": "2027-01-10T14:00:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Coupe de France",
       "competitionSource": "Coupe de France",
       "home": "Lorient",
@@ -3017,6 +3130,7 @@
       "kickoffUk": "14:00",
       "kickoffEt": "09:00",
       "kickoffAt": "2027-01-10T14:00:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Serie A",
       "competitionSource": "Serie A",
       "home": "Parma",
@@ -3042,6 +3156,7 @@
       "kickoffUk": "14:30",
       "kickoffEt": "09:30",
       "kickoffAt": "2027-01-10T14:30:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "FA Cup",
       "competitionSource": "FA Cup",
       "home": "Brentford",
@@ -3067,6 +3182,7 @@
       "kickoffUk": "14:30",
       "kickoffEt": "09:30",
       "kickoffAt": "2027-01-10T14:30:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Bundesliga",
       "competitionSource": "Bundesliga",
       "home": "Werder Bremen",
@@ -3092,6 +3208,7 @@
       "kickoffUk": "15:15",
       "kickoffEt": "10:15",
       "kickoffAt": "2027-01-10T15:15:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "La Liga",
       "competitionSource": "La Liga",
       "home": "Espanyol",
@@ -3117,6 +3234,7 @@
       "kickoffUk": "15:15",
       "kickoffEt": "10:15",
       "kickoffAt": "2027-01-10T15:15:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "La Liga",
       "competitionSource": "La Liga",
       "home": "Valencia",
@@ -3142,6 +3260,7 @@
       "kickoffUk": "15:30",
       "kickoffEt": "10:30",
       "kickoffAt": "2027-01-10T15:30:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Primeira Liga",
       "competitionSource": "Primeira Liga",
       "home": "Alverca",
@@ -3167,6 +3286,7 @@
       "kickoffUk": "15:30",
       "kickoffEt": "10:30",
       "kickoffAt": "2027-01-10T15:30:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Primeira Liga",
       "competitionSource": "Primeira Liga",
       "home": "Nacional",
@@ -3192,6 +3312,7 @@
       "kickoffUk": "16:30",
       "kickoffEt": "11:30",
       "kickoffAt": "2027-01-10T16:30:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "FA Cup",
       "competitionSource": "FA Cup",
       "home": "Chelsea",
@@ -3217,6 +3338,7 @@
       "kickoffUk": "16:30",
       "kickoffEt": "11:30",
       "kickoffAt": "2027-01-10T16:30:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Bundesliga",
       "competitionSource": "Bundesliga",
       "home": "Hamburger SV",
@@ -3242,6 +3364,7 @@
       "kickoffUk": "17:00",
       "kickoffEt": "12:00",
       "kickoffAt": "2027-01-10T17:00:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Serie A",
       "competitionSource": "Serie A",
       "home": "Torino",
@@ -3267,6 +3390,7 @@
       "kickoffUk": "17:30",
       "kickoffEt": "12:30",
       "kickoffAt": "2027-01-10T17:30:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "La Liga",
       "competitionSource": "La Liga",
       "home": "Athletic Club",
@@ -3292,6 +3416,7 @@
       "kickoffUk": "18:00",
       "kickoffEt": "13:00",
       "kickoffAt": "2027-01-10T18:00:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Primeira Liga",
       "competitionSource": "Primeira Liga",
       "home": "Academico de Viseu",
@@ -3317,6 +3442,7 @@
       "kickoffUk": "18:00",
       "kickoffEt": "13:00",
       "kickoffAt": "2027-01-10T18:00:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Primeira Liga",
       "competitionSource": "Primeira Liga",
       "home": "Arouca",
@@ -3342,6 +3468,7 @@
       "kickoffUk": "18:00",
       "kickoffEt": "13:00",
       "kickoffAt": "2027-01-10T18:00:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Primeira Liga",
       "competitionSource": "Primeira Liga",
       "home": "Rio Ave",
@@ -3367,6 +3494,7 @@
       "kickoffUk": "19:45",
       "kickoffEt": "14:45",
       "kickoffAt": "2027-01-10T19:45:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Serie A",
       "competitionSource": "Serie A",
       "home": "Inter",
@@ -3400,6 +3528,7 @@
       "kickoffUk": "20:00",
       "kickoffEt": "15:00",
       "kickoffAt": "2027-01-10T20:00:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "La Liga",
       "competitionSource": "La Liga",
       "home": "Osasuna",
@@ -3425,6 +3554,7 @@
       "kickoffUk": "20:10",
       "kickoffEt": "15:10",
       "kickoffAt": "2027-01-10T20:10:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Coupe de France",
       "competitionSource": "Coupe de France",
       "home": "Thaon",
@@ -3449,6 +3579,7 @@
       "kickoffUk": "20:30",
       "kickoffEt": "15:30",
       "kickoffAt": "2027-01-10T20:30:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Primeira Liga",
       "competitionSource": "Primeira Liga",
       "home": "Braga",
@@ -3474,6 +3605,7 @@
       "kickoffUk": "17:30",
       "kickoffEt": "12:30",
       "kickoffAt": "2027-01-11T17:30:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Serie A",
       "competitionSource": "Serie A",
       "home": "Cagliari",
@@ -3499,6 +3631,7 @@
       "kickoffUk": "18:45",
       "kickoffEt": "13:45",
       "kickoffAt": "2027-01-11T18:45:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Primeira Liga",
       "competitionSource": "Primeira Liga",
       "home": "Famalicao",
@@ -3524,6 +3657,7 @@
       "kickoffUk": "19:30",
       "kickoffEt": "14:30",
       "kickoffAt": "2027-01-11T19:30:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "FA Cup",
       "competitionSource": "FA Cup",
       "home": "Blackburn Rovers",
@@ -3548,6 +3682,7 @@
       "kickoffUk": "19:45",
       "kickoffEt": "14:45",
       "kickoffAt": "2027-01-11T19:45:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Serie A",
       "competitionSource": "Serie A",
       "home": "Udinese",
@@ -3573,6 +3708,7 @@
       "kickoffUk": "20:00",
       "kickoffEt": "15:00",
       "kickoffAt": "2027-01-11T20:00:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "La Liga",
       "competitionSource": "La Liga",
       "home": "Sevilla",
@@ -3598,6 +3734,7 @@
       "kickoffUk": "20:15",
       "kickoffEt": "15:15",
       "kickoffAt": "2027-01-11T20:15:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Primeira Liga",
       "competitionSource": "Primeira Liga",
       "home": "Estrela da Amadora",
@@ -3623,6 +3760,7 @@
       "kickoffUk": "17:30",
       "kickoffEt": "12:30",
       "kickoffAt": "2027-01-12T17:30:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Bundesliga",
       "competitionSource": "Bundesliga",
       "home": "RB Leipzig",
@@ -3648,6 +3786,7 @@
       "kickoffUk": "19:30",
       "kickoffEt": "14:30",
       "kickoffAt": "2027-01-12T19:30:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Bundesliga",
       "competitionSource": "Bundesliga",
       "home": "Augsburg",
@@ -3673,6 +3812,7 @@
       "kickoffUk": "19:30",
       "kickoffEt": "14:30",
       "kickoffAt": "2027-01-12T19:30:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Bundesliga",
       "competitionSource": "Bundesliga",
       "home": "Koln",
@@ -3698,6 +3838,7 @@
       "kickoffUk": "19:30",
       "kickoffEt": "14:30",
       "kickoffAt": "2027-01-12T19:30:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Bundesliga",
       "competitionSource": "Bundesliga",
       "home": "Mainz",
@@ -3723,6 +3864,7 @@
       "kickoffUk": "20:00",
       "kickoffEt": "15:00",
       "kickoffAt": "2027-01-12T20:00:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Carabao Cup",
       "competitionSource": "Carabao Cup",
       "home": "Everton",
@@ -3748,6 +3890,7 @@
       "kickoffUk": "20:00",
       "kickoffEt": "15:00",
       "kickoffAt": "2027-01-12T20:00:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Coppa Italia",
       "competitionSource": "Coppa Italia",
       "home": "Roma",
@@ -3772,6 +3915,7 @@
       "kickoffUk": "17:30",
       "kickoffEt": "12:30",
       "kickoffAt": "2027-01-13T17:30:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Bundesliga",
       "competitionSource": "Bundesliga",
       "home": "Elversberg",
@@ -3797,6 +3941,7 @@
       "kickoffUk": "19:30",
       "kickoffEt": "14:30",
       "kickoffAt": "2027-01-13T19:30:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Bundesliga",
       "competitionSource": "Bundesliga",
       "home": "Bayern Munich",
@@ -3830,6 +3975,7 @@
       "kickoffUk": "19:30",
       "kickoffEt": "14:30",
       "kickoffAt": "2027-01-13T19:30:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Bundesliga",
       "competitionSource": "Bundesliga",
       "home": "Freiburg",
@@ -3855,6 +4001,7 @@
       "kickoffUk": "19:30",
       "kickoffEt": "14:30",
       "kickoffAt": "2027-01-13T19:30:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Bundesliga",
       "competitionSource": "Bundesliga",
       "home": "Union Berlin",
@@ -3880,6 +4027,7 @@
       "kickoffUk": "20:00",
       "kickoffEt": "15:00",
       "kickoffAt": "2027-01-13T20:00:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Coppa Italia",
       "competitionSource": "Coppa Italia",
       "home": "AC Milan",
@@ -3905,6 +4053,7 @@
       "kickoffUk": "20:00",
       "kickoffEt": "15:00",
       "kickoffAt": "2027-01-13T20:00:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Carabao Cup",
       "competitionSource": "Carabao Cup",
       "home": "Liverpool",
@@ -3936,6 +4085,7 @@
       "kickoffUk": "19:30",
       "kickoffEt": "14:30",
       "kickoffAt": "2027-01-14T19:30:00Z",
+      "kickoffUnconfirmed": false,
       "competition": "Bundesliga",
       "competitionSource": "Bundesliga",
       "home": "Schalke 04",
@@ -4261,11 +4411,15 @@
         },
         {
           "label": "Injuries",
-          "text": "Lamine Yamal is expected back on 2 January after a month out with a hamstring injury. Pedri and Xavi Espart are close to full fitness, Frenkie de Jong is nearing a return, and Andreas Christensen remains out, according to a report citing Mundo Deportivo (All Football). Treat as reported, not club-confirmed.",
+          "text": "Lamine Yamal is expected back on 2 January after a month out with a hamstring injury. Pedri and Xavi Espart are close to full fitness, Frenkie de Jong is nearing a return, and Andreas Christensen remains out, according to a report citing Mundo Deportivo (All Football). Treat as reported, not club-confirmed. Update 1 January 2027: Flick confirmed that Yamal and Eric Garcia are available for the derby; he had not decided whether Yamal would start. Gerard Martín is unavailable. Christensen and de Jong could return to group training next week (OneFootball).",
           "sources": [
             {
               "label": "All Football",
               "url": "https://m.dongqiudi.com/en/news/541207"
+            },
+            {
+              "label": "OneFootball",
+              "url": "https://onefootball.com/en/news/flick-talks-lamine-balde-eric-joan-garcia-de-jong-christensen-espart-pesquer-ahead-of-espanyol-vs-barcelona-44055711"
             }
           ]
         },
@@ -4445,98 +4599,6 @@
               "url": "https://www.fanpage.it/sport/calcio/coppa-italia-2026-27-inter-genoa-apre-il-tabellone-degli-ottavi-partite-orari-e-calendario/"
             }
           ]
-        },
-        {
-          "label": "",
-          "text": "Liverpool vs Crystal Palace, Wed 13 Jan, 20:00 UK / 15:00 ET. Carabao Cup semi-final, first leg, at Anfield. It was ranked 8th before the scope expansion. Palace are 19th on 13 in the league but have not conceded in the cup (BetBrothers; Crystal Palace FC).",
-          "sources": [
-            {
-              "label": "BetBrothers",
-              "url": "https://betbrothers.uk/news/carabao-cup-semi-finals-2027-dates-tv/"
-            },
-            {
-              "label": "Crystal Palace FC",
-              "url": "https://www.cpfc.co.uk/news/announcement/carabao-cup-semi-final-dates-confirmed-palace-liverpool/"
-            }
-          ]
-        },
-        {
-          "label": "",
-          "text": "Málaga vs Elche, Sun 3 Jan, 17:30 UK / 12:30 ET. Málaga are bottom of La Liga on 5 points with no wins; Elche are 19th on 12 and Levante 18th on 13 (BBC Sport table).",
-          "sources": [
-            {
-              "label": "BBC Sport table",
-              "url": "https://www.bbc.co.uk/sport/football/spanish-la-liga/table"
-            }
-          ]
-        },
-        {
-          "label": "",
-          "text": "Estoril vs Marítimo, Mon 4 Jan, 20:15 UK / 15:15 ET. A postponed league game between the bottom two: Estoril 18th on 7, Marítimo 17th on 9 (BBC Sport table).",
-          "sources": [
-            {
-              "label": "BBC Sport table",
-              "url": "https://www.bbc.co.uk/sport/football/portuguese-primeira-liga/table"
-            }
-          ]
-        },
-        {
-          "label": "",
-          "text": "Parma vs Venezia, Sun 10 Jan, 14:00 UK / 09:00 ET. Both are on 11 points at the bottom of Serie A (BBC Sport table). Parma are reported to be planning a busy January window (All Football, citing ParmaLive).",
-          "sources": [
-            {
-              "label": "BBC Sport table",
-              "url": "https://www.bbc.co.uk/sport/football/italian-serie-a/table"
-            },
-            {
-              "label": "All Football, citing ParmaLive",
-              "url": "https://m.dongqiudi.com/it/news/563806"
-            }
-          ]
-        },
-        {
-          "label": "",
-          "text": "Union Berlin vs Paderborn, Wed 13 Jan, 19:30 UK / 14:30 ET. Union are 17th on 7 points, one above bottom club Mönchengladbach (6). Gladbach are seven points from 15th and 16th, and their managing director says the club wants to act early in the January window (BBC Sport table; Sport1).",
-          "sources": [
-            {
-              "label": "BBC Sport table",
-              "url": "https://www.bbc.co.uk/sport/football/german-bundesliga/table"
-            },
-            {
-              "label": "Sport1",
-              "url": "https://www.sport1.de/news/fussball/bundesliga/2026/12/gladbach-strebt-fruehe-winter-transfers-an"
-            }
-          ]
-        },
-        {
-          "label": "",
-          "text": "Brighton vs Manchester United, Sat 2 Jan, 12:30 UK / 07:30 ET. Brighton are third on 34. United are 15th on 17 after back-to-back 2-0 wins under Mauricio Pochettino, having been bottom on Christmas Day (Al Jazeera / Reuters).",
-          "sources": [
-            {
-              "label": "Al Jazeera / Reuters",
-              "url": "https://www.aljazeera.com/sports/2026/12/31/manchester-united-sunderland-rashford-fernandes-pochettino-new-year-confidence"
-            }
-          ]
-        },
-        {
-          "label": "",
-          "text": "Lens vs Paris Saint-Germain, Sun 3 Jan, 19:45 UK / 14:45 ET. PSG lead Ligue 1 on 35 points, nine clear of Marseille (BBC Sport table).",
-          "sources": [
-            {
-              "label": "BBC Sport table",
-              "url": "https://www.bbc.co.uk/sport/football/french-ligue-one/table"
-            }
-          ]
-        },
-        {
-          "label": "",
-          "text": "Sporting Braga vs FC Porto, Sun 10 Jan, 20:30 UK / 15:30 ET. Porto lead; Braga are fifth on 27 (BBC Sport table).",
-          "sources": [
-            {
-              "label": "BBC Sport table",
-              "url": "https://www.bbc.co.uk/sport/football/portuguese-primeira-liga/table"
-            }
-          ]
         }
       ],
       "fixtureId": "20270109-roma-ac-milan",
@@ -4544,7 +4606,92 @@
       "date": "2027-01-09"
     }
   ],
-  "alsoWorthALook": [],
+  "alsoWorthALook": [
+    {
+      "text": "Liverpool vs Crystal Palace, Wed 13 Jan, 20:00 UK / 15:00 ET. Carabao Cup semi-final, first leg, at Anfield. It was ranked 8th before the scope expansion. Palace are 19th on 13 in the league but have not conceded in the cup (BetBrothers; Crystal Palace FC).",
+      "sources": [
+        {
+          "label": "BetBrothers",
+          "url": "https://betbrothers.uk/news/carabao-cup-semi-finals-2027-dates-tv/"
+        },
+        {
+          "label": "Crystal Palace FC",
+          "url": "https://www.cpfc.co.uk/news/announcement/carabao-cup-semi-final-dates-confirmed-palace-liverpool/"
+        }
+      ]
+    },
+    {
+      "text": "Málaga vs Elche, Sun 3 Jan, 17:30 UK / 12:30 ET. Málaga are bottom of La Liga on 5 points with no wins; Elche are 19th on 12 and Levante 18th on 13 (BBC Sport table).",
+      "sources": [
+        {
+          "label": "BBC Sport table",
+          "url": "https://www.bbc.co.uk/sport/football/spanish-la-liga/table"
+        }
+      ]
+    },
+    {
+      "text": "Estoril vs Marítimo, Mon 4 Jan, 20:15 UK / 15:15 ET. A postponed league game between the bottom two: Estoril 18th on 7, Marítimo 17th on 9 (BBC Sport table).",
+      "sources": [
+        {
+          "label": "BBC Sport table",
+          "url": "https://www.bbc.co.uk/sport/football/portuguese-primeira-liga/table"
+        }
+      ]
+    },
+    {
+      "text": "Parma vs Venezia, Sun 10 Jan, 14:00 UK / 09:00 ET. Both are on 11 points at the bottom of Serie A (BBC Sport table). Parma are reported to be planning a busy January window (All Football, citing ParmaLive).",
+      "sources": [
+        {
+          "label": "BBC Sport table",
+          "url": "https://www.bbc.co.uk/sport/football/italian-serie-a/table"
+        },
+        {
+          "label": "All Football, citing ParmaLive",
+          "url": "https://m.dongqiudi.com/it/news/563806"
+        }
+      ]
+    },
+    {
+      "text": "Union Berlin vs Paderborn, Wed 13 Jan, 19:30 UK / 14:30 ET. Union are 17th on 7 points, one above bottom club Mönchengladbach (6). Gladbach are seven points from 15th and 16th, and their managing director says the club wants to act early in the January window (BBC Sport table; Sport1).",
+      "sources": [
+        {
+          "label": "BBC Sport table",
+          "url": "https://www.bbc.co.uk/sport/football/german-bundesliga/table"
+        },
+        {
+          "label": "Sport1",
+          "url": "https://www.sport1.de/news/fussball/bundesliga/2026/12/gladbach-strebt-fruehe-winter-transfers-an"
+        }
+      ]
+    },
+    {
+      "text": "Brighton vs Manchester United, Sat 2 Jan, 12:30 UK / 07:30 ET. Brighton are third on 34. United are 15th on 17 after back-to-back 2-0 wins under Mauricio Pochettino, having been bottom on Christmas Day (Al Jazeera / Reuters).",
+      "sources": [
+        {
+          "label": "Al Jazeera / Reuters",
+          "url": "https://www.aljazeera.com/sports/2026/12/31/manchester-united-sunderland-rashford-fernandes-pochettino-new-year-confidence"
+        }
+      ]
+    },
+    {
+      "text": "Lens vs Paris Saint-Germain, Sun 3 Jan, 19:45 UK / 14:45 ET. PSG lead Ligue 1 on 35 points, nine clear of Marseille (BBC Sport table).",
+      "sources": [
+        {
+          "label": "BBC Sport table",
+          "url": "https://www.bbc.co.uk/sport/football/french-ligue-one/table"
+        }
+      ]
+    },
+    {
+      "text": "Sporting Braga vs FC Porto, Sun 10 Jan, 20:30 UK / 15:30 ET. Porto lead; Braga are fifth on 27 (BBC Sport table).",
+      "sources": [
+        {
+          "label": "BBC Sport table",
+          "url": "https://www.bbc.co.uk/sport/football/portuguese-primeira-liga/table"
+        }
+      ]
+    }
+  ],
   "howToWatch": {
     "fallbackRegion": "UK",
     "localeMap": {
@@ -4815,13 +4962,13 @@
             "sources": []
           },
           "UK": {
-            "outlet": "Premier Sports; Disney+ (Saturday night games) (Radio Times)",
+            "outlet": "Premier Sports and ESPN on Disney+ (every remaining match from 2 January 2027) (LALIGA)",
             "status": "verified",
-            "detail": "Premier Sports; Disney+ (Saturday night games) (Radio Times)",
+            "detail": "Premier Sports and ESPN on Disney+ (every remaining match from 2 January 2027) (LALIGA)",
             "sources": [
               {
-                "label": "Radio Times",
-                "url": "https://www.radiotimes.com/tv/sport/football/watch-la-liga-uk/"
+                "label": "LALIGA",
+                "url": "https://www.laliga.com/en-GB/news/laliga-disney-and-premier-sports-join-forces-to-bring-every-laliga-ea-sports-match-to-fans-in-the-uk-and-ireland"
               }
             ]
           },
@@ -4844,10 +4991,15 @@
             "sources": []
           },
           "FR": {
-            "outlet": "TBC",
-            "status": "unconfirmed",
-            "detail": "TBC",
-            "sources": []
+            "outlet": "ESPN on Disney+ (every match from January 2027) (LALIGA)",
+            "status": "verified",
+            "detail": "ESPN on Disney+ (every match from January 2027) (LALIGA)",
+            "sources": [
+              {
+                "label": "LALIGA",
+                "url": "https://www.laliga.com/en-GB/news/laliga-disney-and-premier-sports-join-forces-to-bring-every-laliga-ea-sports-match-to-fans-in-the-uk-and-ireland"
+              }
+            ]
           },
           "PT": {
             "outlet": "TBC",
@@ -4878,10 +5030,15 @@
             "sources": []
           },
           "UK": {
-            "outlet": "TBC",
-            "status": "unconfirmed",
-            "detail": "TBC",
-            "sources": []
+            "outlet": "Premier Sports (listed among its live competitions; individual ties TBC) (LALIGA)",
+            "status": "verified",
+            "detail": "Premier Sports (listed among its live competitions; individual ties TBC) (LALIGA)",
+            "sources": [
+              {
+                "label": "LALIGA",
+                "url": "https://www.laliga.com/en-GB/news/laliga-disney-and-premier-sports-join-forces-to-bring-every-laliga-ea-sports-match-to-fans-in-the-uk-and-ireland"
+              }
+            ]
           },
           "ES": {
             "outlet": "Movistar for seven last-16 ties; CE Europa v Real Madrid on La 1 and TV3 (Sport Aragón)",
@@ -5471,8 +5628,8 @@
         "match": "Espanyol v Barcelona (La Liga, 2 Jan, 20:00 UK)",
         "US": "ESPN Select / ESPN Unlimited",
         "CA": "TBC",
-        "UK": "Premier Sports or Disney+; Saturday-night slot suggests Disney+, but pick TBC",
-        "Europe": "Spain: TBC",
+        "UK": "Premier Sports and ESPN on Disney+",
+        "Europe": "Spain: TBC · France: ESPN on Disney+",
         "sources": []
       },
       {
@@ -5683,10 +5840,6 @@
     },
     {
       "kind": "tv",
-      "label": "La Liga · FR: TBC"
-    },
-    {
-      "kind": "tv",
       "label": "La Liga · PT: TBC"
     },
     {
@@ -5694,8 +5847,8 @@
       "label": "Copa del Rey · CA: TBC"
     },
     {
-      "kind": "tv",
-      "label": "Copa del Rey · UK: TBC"
+      "kind": "tv-pick",
+      "label": "Copa del Rey · UK: Premier Sports (listed among its live competitions; individual ties TBC) (LALIGA)"
     },
     {
       "kind": "tv",
@@ -5967,11 +6120,7 @@
     },
     {
       "kind": "tv-pick",
-      "label": "Espanyol v Barcelona (La Liga, 2 Jan, 20:00 UK) · UK: Premier Sports or Disney+; Saturday-night slot suggests Disney+, but pick TBC"
-    },
-    {
-      "kind": "tv-pick",
-      "label": "Espanyol v Barcelona (La Liga, 2 Jan, 20:00 UK) · Europe: Spain: TBC"
+      "label": "Espanyol v Barcelona (La Liga, 2 Jan, 20:00 UK) · Europe: Spain: TBC · France: ESPN on Disney+"
     },
     {
       "kind": "tv-pick",
@@ -6010,5 +6159,5 @@
       "label": "Liverpool v Crystal Palace (Carabao Cup, 13 Jan, 20:00 UK) · Europe: TBC"
     }
   ],
-  "changelog": "# Changelog: match calendar 1–14 January 2027\n\n## 31 December 2026: scope expansion\nRequested by the Pitch & Purse Chief of Staff. The live site's match calendar will be fed from these files, so the window now covers every club in the 2026/27 top flights of the Premier League, La Liga, Bundesliga, Serie A, Ligue 1 and Primeira Liga.\n\n- **fixtures.csv:** grew from 97 to 150 rows. Added 53 fixtures: all remaining top-flight league matches in the window, plus domestic cup ties involving a top-flight club.\n  - Premier League: Leeds v Everton (1 Jan), Nottingham Forest v Fulham, Chelsea v Newcastle, Nottingham Forest v Hull, Fulham v Tottenham, Ipswich v Coventry.\n  - FA Cup: Wolves v Everton, Coventry v Barrow, Mansfield v Tottenham, Brentford v Hull, Blackburn v Newcastle.\n  - La Liga: Levante v Valencia, Málaga v Elche, Racing v Athletic, Deportivo v Rayo, Valencia v Málaga.\n  - Copa del Rey: Athletic v Deportivo, Tenerife v Sevilla, Valencia v Alavés.\n  - Serie A: 12 matches, including Parma v Venezia and Fiorentina v Lazio.\n  - Bundesliga: Frankfurt v Schalke, Bremen v Union, Augsburg v Mönchengladbach, Elversberg v Frankfurt, Union v Paderborn, Schalke v Bremen.\n  - Ligue 1: Lorient v Auxerre, Toulouse v Angers, Paris FC v Le Havre.\n  - Coupe de France: Strasbourg v Le Havre, Clermont v Le Mans, Lorient v Les Ulis, Bayonne v Nice.\n  - Primeira Liga: 9 matches, including Estoril v Marítimo.\n  - `covered_clubs` now lists every top-flight club in the match. Every club in each league's BBC Sport table appears at least once.\n  - Left out: Farense v Académica (Taça de Portugal, 3 Jan), because both clubs are in the second tier. Wolves, a Championship club, appear only as hosts of Everton in the FA Cup.\n- **matches-to-watch.md:** re-ranked with relegation battles in scope. Ipswich Town v Coventry City (relegation battle) enters at 7. Roma v AC Milan moves from 7 to 8. Liverpool v Crystal Palace (Carabao Cup semi-final) drops out of the top eight to \"Also worth a look\", alongside other relegation fixtures.\n- **how-to-watch.md:** standout table updated for the new ranking. Added a note that rights are sold by competition, so each league row covers all of that league's clubs.\n- **Page:** updated in place to match.\n- No API-Football requests were used. Nothing was written to the site or any database.\n\n## 31 December 2026: first version\nCalendar for clubs in 2026-27 European competitions only: 97 matches, eight ranked matches to watch.\n"
+  "changelog": "# Changelog: match calendar 1–14 January 2027\n\n## 1 January 2027: refresh\n- **how-to-watch.md:** La Liga in the UK now confirmed on both Premier Sports and ESPN on Disney+ for every remaining match from 2 January; updated the Espanyol v Barcelona listing. Added France (ESPN on Disney+) for La Liga and confirmed Premier Sports for the Copa del Rey in the UK ([LALIGA](https://www.laliga.com/en-GB/news/laliga-disney-and-premier-sports-join-forces-to-bring-every-laliga-ea-sports-match-to-fans-in-the-uk-and-ireland)).\n- **matches-to-watch.md:** Barcelona injury news updated for Espanyol v Barcelona: Hansi Flick confirmed Lamine Yamal is available; Gerard Martín is out ([OneFootball](https://onefootball.com/en/news/flick-talks-lamine-balde-eric-joan-garcia-de-jong-christensen-espart-pesquer-ahead-of-espanyol-vs-barcelona-44055711)).\n- **fixtures.csv:** no fixture changes found when checked against ESPN and BBC Sport. FA Cup fourth-round draw (11 January) and Copa del Rey quarter-final draw (8 January) have not yet taken place.\n- **Page:** updated in place to match (https://cursor.com/canvas/store-30fcf467-1ea5-4b14-ab5a-36c8b5a7ccca/5026bc80-5f23-4f32-97d5-38558ce588ca).\n- No API-Football requests were used. Nothing was written to the site or any database.\n\n## 31 December 2026: scope expansion\nRequested by the Pitch & Purse Chief of Staff. The live site's match calendar will be fed from these files, so the window now covers every club in the 2026/27 top flights of the Premier League, La Liga, Bundesliga, Serie A, Ligue 1 and Primeira Liga.\n\n- **fixtures.csv:** grew from 97 to 150 rows. Added 53 fixtures: all remaining top-flight league matches in the window, plus domestic cup ties involving a top-flight club.\n  - Premier League: Leeds v Everton (1 Jan), Nottingham Forest v Fulham, Chelsea v Newcastle, Nottingham Forest v Hull, Fulham v Tottenham, Ipswich v Coventry.\n  - FA Cup: Wolves v Everton, Coventry v Barrow, Mansfield v Tottenham, Brentford v Hull, Blackburn v Newcastle.\n  - La Liga: Levante v Valencia, Málaga v Elche, Racing v Athletic, Deportivo v Rayo, Valencia v Málaga.\n  - Copa del Rey: Athletic v Deportivo, Tenerife v Sevilla, Valencia v Alavés.\n  - Serie A: 12 matches, including Parma v Venezia and Fiorentina v Lazio.\n  - Bundesliga: Frankfurt v Schalke, Bremen v Union, Augsburg v Mönchengladbach, Elversberg v Frankfurt, Union v Paderborn, Schalke v Bremen.\n  - Ligue 1: Lorient v Auxerre, Toulouse v Angers, Paris FC v Le Havre.\n  - Coupe de France: Strasbourg v Le Havre, Clermont v Le Mans, Lorient v Les Ulis, Bayonne v Nice.\n  - Primeira Liga: 9 matches, including Estoril v Marítimo.\n  - `covered_clubs` now lists every top-flight club in the match. Every club in each league's BBC Sport table appears at least once.\n  - Left out: Farense v Académica (Taça de Portugal, 3 Jan), because both clubs are in the second tier. Wolves, a Championship club, appear only as hosts of Everton in the FA Cup.\n- **matches-to-watch.md:** re-ranked with relegation battles in scope. Ipswich Town v Coventry City (relegation battle) enters at 7. Roma v AC Milan moves from 7 to 8. Liverpool v Crystal Palace (Carabao Cup semi-final) drops out of the top eight to \"Also worth a look\", alongside other relegation fixtures.\n- **how-to-watch.md:** standout table updated for the new ranking. Added a note that rights are sold by competition, so each league row covers all of that league's clubs.\n- **Page:** updated in place to match.\n- No API-Football requests were used. Nothing was written to the site or any database.\n\n## 31 December 2026: first version\nCalendar for clubs in 2026-27 European competitions only: 97 matches, eight ranked matches to watch.\n"
 }

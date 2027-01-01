@@ -1,10 +1,21 @@
 {
-  "window": "2027-01-01_to_01-14",
-  "file": "/data/match-calendar/2027-01-01_to_01-14.json",
-  "from": "2027-01-01",
-  "to": "2027-01-14",
-  "fixtureCount": 150,
   "windows": [
-    "2027-01-01_to_01-14"
-  ]
+    {
+      "window": "2027-01-01_to_01-14",
+      "file": "/data/match-calendar/2027-01-01_to_01-14.json",
+      "from": "2027-01-01",
+      "to": "2027-01-14",
+      "fixtureCount": 150
+    },
+    {
+      "window": "2027-01-15_to_01-28",
+      "file": "/data/match-calendar/2027-01-15_to_01-28.json",
+      "from": "2027-01-15",
+      "to": "2027-01-28",
+      "fixtureCount": 187
+    }
+  ],
+  "fixtureCount": 337,
+  "from": "2027-01-01",
+  "to": "2027-01-28"
 }
