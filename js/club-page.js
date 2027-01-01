@@ -851,7 +851,7 @@ function rumourRow(r) {
       <div class="r-dir ${r.direction==='in'?'in':'out'}">${r.direction==='in'?'Incoming':'Outgoing'}</div>${itemTypeBadge(r)}
       <div style="font-weight:600">${escapeHtml(r.player)}</div>
       <div class="caption">${escapeHtml(r.detail || '')}</div>
-      <div class="caption">${r.stage ? 'Stage: ' + escapeHtml(r.stage) + ' · ' : ''}${sourceLink(r.source)}${r.created_at ? ' · ' + escapeHtml(String(r.created_at).slice(0,10)) : ''}</div>
+      <div class="caption">${r.stage ? 'Stage: ' + escapeHtml(r.stage) + ' · ' : ''}${sourceLinks(r)}${r.created_at ? ' · ' + escapeHtml(String(r.created_at).slice(0,10)) : ''}</div>
     </div>
     ${rumourBadge(r)}
   </div>`;

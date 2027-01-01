@@ -1,0 +1,355 @@
+{
+  "date": "2027-01-01",
+  "approved_by": "Hamilton, Jan 1 2027 09:34 MT (La Liga Source Monitor chat)",
+  "rule": "Official incl. club-confirmed injuries = NEWS; everything else RUMOR",
+  "items": [
+    {
+      "id": "2027-01-01-laliga-01",
+      "type": "news",
+      "label": "NEWS",
+      "player": "JJ Gabriel",
+      "from_club": "Manchester United",
+      "to_club": "Real Madrid",
+      "clubs": [
+        "Real Madrid"
+      ],
+      "leagues": [
+        "La Liga"
+      ],
+      "summary": "Joined Real Madrid from Manchester United (aged 16) and will start with Castilla. United keep a sell-on clause and matching rights.",
+      "sources": [
+        "https://x.com/realmadrid/status/2138682531264209282"
+      ],
+      "reported": "2026-12-31",
+      "date": "2027-01-01"
+    },
+    {
+      "id": "2027-01-01-laliga-02",
+      "type": "news",
+      "label": "NEWS",
+      "player": "Endrick",
+      "from_club": "Real Madrid",
+      "to_club": "Real Madrid",
+      "clubs": [
+        "Real Madrid"
+      ],
+      "leagues": [
+        "La Liga"
+      ],
+      "summary": "Injury (club-confirmed): fractured first metatarsal in his left foot, needs surgery, out 3–5 months. That rules out a January exit.",
+      "sources": [
+        "https://x.com/FabrizioRomano/status/2138693175141417157"
+      ],
+      "reported": "2026-12-31",
+      "date": "2027-01-01"
+    },
+    {
+      "id": "2027-01-01-laliga-03",
+      "type": "news",
+      "label": "NEWS",
+      "player": "Thiago Pitarch",
+      "from_club": "Real Madrid",
+      "to_club": "Racing Santander",
+      "clubs": [
+        "Real Madrid",
+        "Racing Santander"
+      ],
+      "leagues": [
+        "La Liga"
+      ],
+      "summary": "Joined Racing Santander on loan until June, with no purchase option.",
+      "sources": [
+        "https://x.com/realmadrid/status/2137849134761541702"
+      ],
+      "reported": "2026-12-29",
+      "date": "2027-01-01"
+    },
+    {
+      "id": "2027-01-01-laliga-04",
+      "type": "news",
+      "label": "NEWS",
+      "player": "Ilias Akhomach",
+      "from_club": "Villarreal",
+      "to_club": "Valencia",
+      "clubs": [
+        "Valencia",
+        "Villarreal"
+      ],
+      "leagues": [
+        "La Liga"
+      ],
+      "summary": "Joined Valencia on loan with a mandatory purchase; contracted to 2031. Fee about €3.5–4m plus add-ons.",
+      "sources": [
+        "https://x.com/valenciacf/status/2137998853437534522"
+      ],
+      "reported": "2026-12-29",
+      "date": "2027-01-01"
+    },
+    {
+      "id": "2027-01-01-laliga-05",
+      "type": "news",
+      "label": "NEWS",
+      "player": "Ilyes Hamache",
+      "from_club": "Cambuur",
+      "to_club": "Villarreal",
+      "clubs": [
+        "Villarreal"
+      ],
+      "leagues": [
+        "La Liga"
+      ],
+      "summary": "Signed from Cambuur until 2032 for about €8–8.5m.",
+      "sources": [
+        "https://x.com/VillarrealCF/status/2137580213194174783"
+      ],
+      "reported": "2026-12-28",
+      "date": "2027-01-01"
+    },
+    {
+      "id": "2027-01-01-laliga-06",
+      "type": "news",
+      "label": "NEWS",
+      "player": "Carl Starfelt",
+      "from_club": "Celta Vigo",
+      "to_club": "Celta Vigo",
+      "clubs": [
+        "Celta Vigo"
+      ],
+      "leagues": [
+        "La Liga"
+      ],
+      "summary": "Injury (club-confirmed): thigh tendon injury, no return date given.",
+      "sources": [
+        "https://x.com/RCCelta/status/2137979734935957991"
+      ],
+      "reported": "2026-12-29",
+      "date": "2027-01-01"
+    },
+    {
+      "id": "2027-01-01-laliga-07",
+      "type": "news",
+      "label": "NEWS",
+      "player": "Eder García",
+      "from_club": "Córdoba",
+      "to_club": "Athletic Club",
+      "clubs": [
+        "Athletic Club"
+      ],
+      "leagues": [
+        "La Liga"
+      ],
+      "summary": "Recalled early from his loan at Córdoba after Prados's injury.",
+      "sources": [
+        "https://x.com/AthleticClub/status/2137553022389543170"
+      ],
+      "reported": "2026-12-28",
+      "date": "2027-01-01"
+    },
+    {
+      "id": "2027-01-01-laliga-08",
+      "type": "rumor",
+      "label": "RUMOR",
+      "player": "Camello, Óscar Valentín and Pathé Ciss",
+      "from_club": "Rayo Vallecano",
+      "to_club": "",
+      "clubs": [
+        "Rayo Vallecano"
+      ],
+      "leagues": [
+        "La Liga"
+      ],
+      "summary": "Contract status: all three are out of contract in June 2027 and can agree pre-contracts elsewhere from 1 January.",
+      "sources": [
+        "https://x.com/mundodeportivo/status/2138944894534041894"
+      ],
+      "reported": "2027-01-01",
+      "date": "2027-01-01"
+    },
+    {
+      "id": "2027-01-01-laliga-09",
+      "type": "rumor",
+      "label": "RUMOR",
+      "player": "Jude Bellingham",
+      "from_club": "Real Madrid",
+      "to_club": "Real Madrid",
+      "clubs": [
+        "Real Madrid"
+      ],
+      "leagues": [
+        "La Liga"
+      ],
+      "summary": "Reportedly agreed an extension to 2032, with an announcement expected in early January.",
+      "sources": [
+        "https://x.com/diarioas/status/2138210173080727654"
+      ],
+      "reported": "2026-12-31",
+      "date": "2027-01-01"
+    },
+    {
+      "id": "2027-01-01-laliga-10",
+      "type": "rumor",
+      "label": "RUMOR",
+      "player": "Thibaut Courtois",
+      "from_club": "Real Madrid",
+      "to_club": "Real Madrid",
+      "clubs": [
+        "Real Madrid"
+      ],
+      "leagues": [
+        "La Liga"
+      ],
+      "summary": "Injury report (not club-confirmed): expected to miss about three weeks with a right ankle injury.",
+      "sources": [
+        "https://x.com/MarioCortegana/status/2138600539654963463"
+      ],
+      "reported": "2026-12-31",
+      "date": "2027-01-01"
+    },
+    {
+      "id": "2027-01-01-laliga-11",
+      "type": "rumor",
+      "label": "RUMOR",
+      "player": "Artem Dovbyk",
+      "from_club": "Roma",
+      "to_club": "Valencia",
+      "clubs": [
+        "Valencia",
+        "Roma"
+      ],
+      "leagues": [
+        "La Liga"
+      ],
+      "summary": "Loan verbally agreed, subject to a medical: Valencia pay a €500k loan fee and his wages, with an optional buyout of about €17–18m. Expected in Valencia on 2 January.",
+      "sources": [
+        "https://x.com/FabrizioRomano/status/2138587559949123707"
+      ],
+      "reported": "2026-12-31",
+      "date": "2027-01-01"
+    },
+    {
+      "id": "2027-01-01-laliga-12",
+      "type": "rumor",
+      "label": "RUMOR",
+      "player": "Romelu Lukaku",
+      "from_club": "Fenerbahçe",
+      "to_club": "Celta Vigo",
+      "clubs": [
+        "Celta Vigo"
+      ],
+      "leagues": [
+        "La Liga"
+      ],
+      "summary": "No full agreement yet, per his agent. Celta have made their maximum salary offer and the decision is the player's; his Fenerbahçe exit is imminent.",
+      "sources": [
+        "https://x.com/MatteMoretto/status/2138927519709405483"
+      ],
+      "reported": "2027-01-01",
+      "date": "2027-01-01"
+    },
+    {
+      "id": "2027-01-01-laliga-13",
+      "type": "rumor",
+      "label": "RUMOR",
+      "player": "Roberto Fernández",
+      "from_club": "Espanyol",
+      "to_club": "Everton",
+      "clubs": [
+        "Espanyol",
+        "Everton"
+      ],
+      "leagues": [
+        "La Liga"
+      ],
+      "summary": "Everton have formally put the €35m release clause on the table and have permission to talk to him. He wants to play the Barcelona derby before deciding.",
+      "sources": [
+        "https://x.com/sport/status/2138948346824036546",
+        "https://x.com/David_Ornstein/status/2138708040216142097"
+      ],
+      "reported": "2027-01-01",
+      "date": "2027-01-01"
+    },
+    {
+      "id": "2027-01-01-laliga-14",
+      "type": "rumor",
+      "label": "RUMOR",
+      "player": "Andoni Gorosabel",
+      "from_club": "Athletic Club",
+      "to_club": "Sevilla",
+      "clubs": [
+        "Sevilla",
+        "Espanyol",
+        "Athletic Club"
+      ],
+      "leagues": [
+        "La Liga"
+      ],
+      "summary": "Sevilla are close to signing him; he is currently on loan at Espanyol from Athletic Club.",
+      "sources": [
+        "https://x.com/MatteMoretto/status/2138626613856121067"
+      ],
+      "reported": "2026-12-31",
+      "date": "2027-01-01"
+    },
+    {
+      "id": "2027-01-01-laliga-15",
+      "type": "rumor",
+      "label": "RUMOR",
+      "player": "Alejandro Balde",
+      "from_club": "Barcelona",
+      "to_club": "Barcelona",
+      "clubs": [
+        "Barcelona"
+      ],
+      "leagues": [
+        "La Liga"
+      ],
+      "summary": "Staying in January, according to his agent Jorge Mendes.",
+      "sources": [
+        "https://x.com/FabrizioRomano/status/2137840043775660505"
+      ],
+      "reported": "2026-12-29",
+      "date": "2027-01-01"
+    },
+    {
+      "id": "2027-01-01-laliga-16",
+      "type": "rumor",
+      "label": "RUMOR",
+      "player": "Germán Valera",
+      "from_club": "Elche",
+      "to_club": "Atlético Madrid",
+      "clubs": [
+        "Atlético Madrid",
+        "Elche"
+      ],
+      "leagues": [
+        "La Liga"
+      ],
+      "summary": "Atlético want him as a backup option for €3m or less.",
+      "sources": [
+        "https://x.com/marca/status/2137883322051178660"
+      ],
+      "reported": "2026-12-29",
+      "date": "2027-01-01"
+    },
+    {
+      "id": "2027-01-01-laliga-17",
+      "type": "rumor",
+      "label": "RUMOR",
+      "player": "Alexander Sørloth",
+      "from_club": "Atlético Madrid",
+      "to_club": "Fenerbahçe",
+      "clubs": [
+        "Atlético Madrid"
+      ],
+      "leagues": [
+        "La Liga"
+      ],
+      "summary": "Fenerbahçe have reportedly opened talks; Atlético want about €25m. Single source.",
+      "sources": [
+        "https://x.com/relevo/status/2138376853362557016"
+      ],
+      "reported": "2026-12-30",
+      "date": "2027-01-01"
+    }
+  ]
+}

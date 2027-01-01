@@ -1,0 +1,305 @@
+{
+  "date": "2027-01-01",
+  "approved_by": "Hamilton, Jan 1 2027 09:33 MT (Rumor Quality chat)",
+  "items": [
+    {
+      "id": "2027-01-01-pl-01",
+      "type": "news",
+      "label": "NEWS",
+      "player": "JJ Gabriel",
+      "from_club": "Manchester United",
+      "to_club": "Real Madrid",
+      "clubs": [
+        "Manchester United",
+        "Real Madrid"
+      ],
+      "leagues": [
+        "Premier League",
+        "La Liga"
+      ],
+      "summary": "Done deal: both clubs issued statements. United received more than the £300k compensation, plus a sell-on clause and matching rights.",
+      "score": 10,
+      "sources": [
+        "https://x.com/FabrizioRomano/status/2138650267809886577"
+      ],
+      "date": "2027-01-01"
+    },
+    {
+      "id": "2027-01-01-pl-02",
+      "type": "rumor",
+      "label": "RUMOR",
+      "player": "Roberto Fernández",
+      "from_club": "Espanyol",
+      "to_club": "Everton",
+      "clubs": [
+        "Everton",
+        "Espanyol"
+      ],
+      "leagues": [
+        "Premier League",
+        "La Liga"
+      ],
+      "summary": "Bid: Everton have offered the €35m (about £29.1m) release clause and Espanyol have given permission to talk. The decision is the player's; the clause rises on 15 January.",
+      "score": 10,
+      "sources": [
+        "https://x.com/David_Ornstein/status/2138708040216142097"
+      ],
+      "date": "2027-01-01"
+    },
+    {
+      "id": "2027-01-01-pl-03",
+      "type": "news",
+      "label": "NEWS",
+      "player": "Max Dowman",
+      "from_club": "Arsenal",
+      "to_club": "Arsenal",
+      "clubs": [
+        "Arsenal"
+      ],
+      "leagues": [
+        "Premier League"
+      ],
+      "summary": "Signed his first professional contract, to June 2029 with an option to 2031.",
+      "score": 10,
+      "sources": [
+        "https://x.com/FabrizioRomano/status/2138607123479351421"
+      ],
+      "date": "2027-01-01"
+    },
+    {
+      "id": "2027-01-01-pl-04",
+      "type": "news",
+      "label": "NEWS",
+      "player": "Daniel Farke",
+      "from_club": "Leeds United",
+      "to_club": "Leeds United",
+      "clubs": [
+        "Leeds United"
+      ],
+      "leagues": [
+        "Premier League"
+      ],
+      "summary": "Manager renewal: new deal to 2029 confirmed.",
+      "score": 9,
+      "sources": [
+        "https://x.com/FabrizioRomano/status/2138637135557321064"
+      ],
+      "date": "2027-01-01"
+    },
+    {
+      "id": "2027-01-01-pl-05",
+      "type": "rumor",
+      "label": "RUMOR",
+      "player": "Alejandro Garnacho",
+      "from_club": "Aston Villa",
+      "to_club": "",
+      "clubs": [
+        "Aston Villa",
+        "Chelsea",
+        "Roma"
+      ],
+      "leagues": [
+        "Premier League",
+        "Serie A"
+      ],
+      "summary": "Talks: his camp is working on a January exit from his Aston Villa loan (from Chelsea). Roma have had two direct calls with his agents; Saudi and Turkish clubs are interested. He won't return to Chelsea.",
+      "score": 9,
+      "sources": [
+        "https://x.com/FabrizioRomano/status/2138922677385789482"
+      ],
+      "date": "2027-01-01"
+    },
+    {
+      "id": "2027-01-01-pl-06",
+      "type": "rumor",
+      "label": "RUMOR",
+      "player": "Robinio Vaz",
+      "from_club": "Hull City",
+      "to_club": "Roma",
+      "clubs": [
+        "Hull City",
+        "Roma"
+      ],
+      "leagues": [
+        "Premier League",
+        "Serie A"
+      ],
+      "summary": "Hull plan to end his loan early and send him back to Roma. Hull's coach said on record he hasn't seen Vaz since 19 December.",
+      "score": 9,
+      "sources": [
+        "https://x.com/FabrizioRomano/status/2138962703574237213"
+      ],
+      "date": "2027-01-01"
+    },
+    {
+      "id": "2027-01-01-pl-07",
+      "type": "rumor",
+      "label": "RUMOR",
+      "player": "Danny Welbeck",
+      "from_club": "Chelsea",
+      "to_club": "Chelsea",
+      "clubs": [
+        "Chelsea"
+      ],
+      "leagues": [
+        "Premier League"
+      ],
+      "summary": "Staying at Chelsea: no January sale planned.",
+      "score": 9,
+      "sources": [
+        "https://x.com/Matt_Law_DT/status/2138621429692457144"
+      ],
+      "date": "2027-01-01"
+    },
+    {
+      "id": "2027-01-01-pl-08",
+      "type": "rumor",
+      "label": "RUMOR",
+      "player": "Maxi Araújo",
+      "from_club": "Sporting CP",
+      "to_club": "Nottingham Forest",
+      "clubs": [
+        "Nottingham Forest",
+        "Sporting CP"
+      ],
+      "leagues": [
+        "Premier League",
+        "Primeira Liga"
+      ],
+      "summary": "Talks: official talks reported at around £40m. Sporting want more than €40m.",
+      "score": 8,
+      "sources": [
+        "https://x.com/mcgrathmike/status/2138200941207732491"
+      ],
+      "date": "2027-01-01"
+    },
+    {
+      "id": "2027-01-01-pl-09",
+      "type": "rumor",
+      "label": "RUMOR",
+      "player": "Alex Scott",
+      "from_club": "Bournemouth",
+      "to_club": "Arsenal",
+      "clubs": [
+        "Arsenal",
+        "Bournemouth",
+        "Chelsea"
+      ],
+      "leagues": [
+        "Premier League"
+      ],
+      "summary": "Interest: Arsenal interested, with Chelsea also keen. Bournemouth want to keep him this winter unless a significant offer arrives.",
+      "score": 7,
+      "sources": [
+        "https://x.com/JacobsBen/status/2138596227004727689"
+      ],
+      "date": "2027-01-01"
+    },
+    {
+      "id": "2027-01-01-pl-10",
+      "type": "rumor",
+      "label": "RUMOR",
+      "player": "Rayan Aït-Nouri",
+      "from_club": "Manchester City",
+      "to_club": "",
+      "clubs": [
+        "Manchester City"
+      ],
+      "leagues": [
+        "Premier League"
+      ],
+      "summary": "Seeking an exit from Manchester City; no destination named.",
+      "score": 7,
+      "sources": [
+        "https://x.com/JacobsBen/status/2138967537455116385"
+      ],
+      "date": "2027-01-01"
+    },
+    {
+      "id": "2027-01-01-pl-11",
+      "type": "rumor",
+      "label": "RUMOR",
+      "player": "Antonio Nusa",
+      "from_club": "RB Leipzig",
+      "to_club": "Arsenal",
+      "clubs": [
+        "Arsenal",
+        "RB Leipzig"
+      ],
+      "leagues": [
+        "Premier League",
+        "Bundesliga"
+      ],
+      "summary": "Summer target for Arsenal. Leipzig won't sell in January.",
+      "score": 7,
+      "sources": [
+        "https://x.com/Plettigoal/status/2138368330310238607"
+      ],
+      "date": "2027-01-01"
+    },
+    {
+      "id": "2027-01-01-pl-12",
+      "type": "rumor",
+      "label": "RUMOR",
+      "player": "Jeremie Frimpong",
+      "from_club": "Liverpool",
+      "to_club": "Liverpool",
+      "clubs": [
+        "Liverpool"
+      ],
+      "leagues": [
+        "Premier League"
+      ],
+      "summary": "Plans to stay at Liverpool in January.",
+      "score": 7,
+      "sources": [
+        "https://x.com/Plettigoal/status/2138357812573163528"
+      ],
+      "date": "2027-01-01"
+    },
+    {
+      "id": "2027-01-01-pl-13",
+      "type": "rumor",
+      "label": "RUMOR",
+      "player": "Rio Ngumoha",
+      "from_club": "Liverpool",
+      "to_club": "Bayern Munich",
+      "clubs": [
+        "Liverpool",
+        "Bayern Munich"
+      ],
+      "leagues": [
+        "Premier League",
+        "Bundesliga"
+      ],
+      "summary": "Talks reported, disputed: Plettenberg reports Bayern officially told Liverpool of their interest and the clubs are in direct contact about a January or summer move. Ben Jacobs disputes any club-to-club contact as of Thursday afternoon and says Liverpool won't welcome a January approach.",
+      "score": 6,
+      "sources": [
+        "https://x.com/Plettigoal/status/2138660253344620633",
+        "https://x.com/JacobsBen/status/2138664137140158971"
+      ],
+      "disputed": true,
+      "date": "2027-01-01"
+    },
+    {
+      "id": "2027-01-01-pl-14",
+      "type": "rumor",
+      "label": "RUMOR",
+      "player": "Max Aarons",
+      "from_club": "Bournemouth",
+      "to_club": "West Bromwich Albion",
+      "clubs": [
+        "Bournemouth"
+      ],
+      "leagues": [
+        "Premier League"
+      ],
+      "summary": "Interest from West Brom and other Championship clubs.",
+      "score": 6,
+      "sources": [
+        "https://x.com/JacobsBen/status/2138643845374222447"
+      ],
+      "date": "2027-01-01"
+    }
+  ]
+}
