@@ -1,10 +1,11 @@
 {
   "slug": "real-madrid",
-  "sourceFile": "real-madrid-2026-12-31.md",
-  "sourceDate": "2026-12-31",
+  "sourceFile": "real-madrid-2027-01-01.md",
+  "sourceDate": "2027-01-01",
   "club": "Real Madrid CF",
   "academy": "La Fábrica (Ciudad Real Madrid, Valdebebas); Real Madrid Castilla (B team, Primera Federación, 8th in Group II after 17 games, per Transfermarkt); Real Madrid C; Juvenil A",
-  "reportDate": "31 December 2026",
+  "reportDate": "1 January 2027 (daily event check; previous version 31 December 2026)",
+  "competitions": "La Liga (2nd with 43 points after 18 games, per The Sporting Page table, checked 31 Dec 2026); UEFA Champions League, 1st in the league phase with 18 points (Cadena SER, 10 Dec 2026); Copa del Rey",
   "methodHref": "/academy-method.html",
   "prospects": [
     {
@@ -16,7 +17,7 @@
       "currentLevel": "2",
       "ceiling": "3",
       "readiness": "C",
-      "timeline": "Debut: 2027-28 (cup), at the earliest. Regular squad player: 2029-30 or later, most likely as a back-up. Starter: not projected before 2030-31. Courtois is out of contract in 2027 but Lunin (contract to 2030) is also in the squad (Pitch & Purse).",
+      "timeline": "Debut: 2027/28 (cup), at the earliest. Regular squad player: 2029/30 or later, most likely as a back-up. Starter: not projected before 2030/31. Courtois is out of contract in 2027 but Lunin (contract to 2030) is also in the squad (Pitch & Purse).",
       "estimate": "Pitch & Purse estimate: CL 2 · CE 3 · Tier C."
     },
     {
@@ -28,7 +29,7 @@
       "currentLevel": "2",
       "ceiling": "4",
       "readiness": "B",
-      "timeline": "Debut: 2026-27 (cup) or 2027-28. Regular squad player: 2028-29, possibly after a loan. Starter: 2029-30 or later. Rüdiger is out of contract in 2027 (Pitch & Purse), but the club has bought heavily in defence.",
+      "timeline": "Debut: 2026/27 (cup) or 2027/28. Regular squad player: 2028/29, possibly after a loan. Starter: 2029/30 or later. Rüdiger is out of contract in 2027 (Pitch & Purse), but the club has bought heavily in defence.",
       "estimate": "Pitch & Purse estimate: CL 2 · CE 4 · Tier B."
     },
     {
@@ -40,8 +41,8 @@
       "currentLevel": "2",
       "ceiling": "3",
       "readiness": "C",
-      "timeline": "Debut: 2027-28 (cup). Squad player: 2029-30 or later. Starter: not projected.",
-      "estimate": "Pitch & Purse estimate: CL 2 · CE 3 · Tier C. Debut: 2027-28 (cup). Squad player: 2029-30 or later. Starter: not projected."
+      "timeline": "Debut: 2027/28 (cup). Squad player: 2029/30 or later. Starter: not projected.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 3 · Tier C. Debut: 2027/28 (cup). Squad player: 2029/30 or later. Starter: not projected."
     },
     {
       "name": "Jesús Fortea",
@@ -52,8 +53,8 @@
       "currentLevel": "2",
       "ceiling": "3",
       "readiness": "C",
-      "timeline": "Debut: 2027-28 (cup). Squad player: 2029-30 or later, or at another club. Starter: not projected at Real Madrid, where Alexander-Arnold, Dumfries and a converted Valverde are ahead of him (elgoldigital).",
-      "estimate": "Pitch & Purse estimate: CL 2 · CE 3 · Tier C. Debut: 2027-28 (cup). Squad player: 2029-30 or later, or at another club. Starter: not projected at Real Madrid, where Alexander-Arnold, Dumfries and a converted Valverde are ahead of him (elgoldigital)."
+      "timeline": "Debut: 2027/28 (cup). Squad player: 2029/30 or later, or at another club. Starter: not projected at Real Madrid, where Alexander-Arnold, Dumfries and a converted Valverde are ahead of him (elgoldigital).",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 3 · Tier C. Debut: 2027/28 (cup). Squad player: 2029/30 or later, or at another club. Starter: not projected at Real Madrid, where Alexander-Arnold, Dumfries and a converted Valverde are ahead of him (elgoldigital)."
     },
     {
       "name": "Jorge Cestero",
@@ -64,8 +65,8 @@
       "currentLevel": "2",
       "ceiling": "2",
       "readiness": "C",
-      "timeline": "Debut: 2027-28 or later. Squad player: not projected before 2029-30.",
-      "estimate": "Pitch & Purse estimate: CL 2 · CE 2 · Tier C. Debut: 2027-28 or later. Squad player: not projected before 2029-30."
+      "timeline": "Debut: 2027/28 or later. Squad player: not projected before 2029/30.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 2 · Tier C. Debut: 2027/28 or later. Squad player: not projected before 2029/30."
     },
     {
       "name": "Cherif Fofana (joined from México FC, age 14)",
@@ -76,8 +77,8 @@
       "currentLevel": "2",
       "ceiling": "3",
       "readiness": "D",
-      "timeline": "Debut: 2028-29 or later. Squad player: not projected before 2030-31.",
-      "estimate": "Pitch & Purse estimate: CL 2 · CE 3 · Tier D. Debut: 2028-29 or later. Squad player: not projected before 2030-31."
+      "timeline": "Debut: 2028/29 or later. Squad player: not projected before 2030/31.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 3 · Tier D. Debut: 2028/29 or later. Squad player: not projected before 2030/31."
     },
     {
       "name": "Pol Fortuny",
@@ -88,8 +89,8 @@
       "currentLevel": "2",
       "ceiling": "2",
       "readiness": "C",
-      "timeline": "Debut: 2027-28 (cup). Squad player: not projected.",
-      "estimate": "Pitch & Purse estimate: CL 2 · CE 2 · Tier C. Debut: 2027-28 (cup). Squad player: not projected."
+      "timeline": "Debut: 2027/28 (cup). Squad player: not projected.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 2 · Tier C. Debut: 2027/28 (cup). Squad player: not projected."
     },
     {
       "name": "Daniel Yáñez",
@@ -100,8 +101,8 @@
       "currentLevel": "2",
       "ceiling": "3",
       "readiness": "C",
-      "timeline": "Debut: 2027-28 (cup). Squad player: 2029-30 or later.",
-      "estimate": "Pitch & Purse estimate: CL 2 · CE 3 · Tier C. Debut: 2027-28 (cup). Squad player: 2029-30 or later."
+      "timeline": "Debut: 2027/28 (cup). Squad player: 2029/30 or later.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 3 · Tier C. Debut: 2027/28 (cup). Squad player: 2029/30 or later."
     },
     {
       "name": "Alexis Ciria (joined from Sevilla, age 18)",
@@ -112,8 +113,8 @@
       "currentLevel": "2",
       "ceiling": "3",
       "readiness": "C",
-      "timeline": "Debut: 2027-28 (cup). Squad player: 2029-30 or later.",
-      "estimate": "Pitch & Purse estimate: CL 2 · CE 3 · Tier C. Debut: 2027-28 (cup). Squad player: 2029-30 or later."
+      "timeline": "Debut: 2027/28 (cup). Squad player: 2029/30 or later.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 3 · Tier C. Debut: 2027/28 (cup). Squad player: 2029/30 or later."
     },
     {
       "name": "Ángel Carvajal",
@@ -126,6 +127,18 @@
       "readiness": "A",
       "timeline": "Debut: debuted 17 December 2026. Regular squad player: not projected at Real Madrid. Starter: not projected.",
       "estimate": "Pitch & Purse estimate: CL 3 · CE 2 · Tier A."
+    },
+    {
+      "name": "JJ Gabriel (joined from Manchester United, age 16)",
+      "position": "AM/W",
+      "age": "16 (DOB not found)",
+      "currentLevelText": "Joining the academy; Castilla registration reported from January",
+      "contract": "Three-year deal (BBC Sport, 31 Dec 2026)",
+      "currentLevel": "1",
+      "ceiling": "4",
+      "readiness": "D",
+      "timeline": "He is 16, with no senior minutes, and has not yet played for Real Madrid. Debut: not projected before 2028/29. Regular squad player: 2030/31 or later. Starter: not projected. These timelines are estimates.",
+      "estimate": "Pitch & Purse estimate: CL 1 · CE 4 · Tier D. He is 16, with no senior minutes, and has not yet played for Real Madrid. Debut: not projected before 2028/29. Regular squad player: 2030/31 or later. Starter: not projected. These timelines are estimates."
     }
   ],
   "groups": [
@@ -164,6 +177,7 @@
       "prospects": [
         "Pol Fortuny",
         "Daniel Yáñez",
+        "JJ Gabriel (joined from Manchester United, age 16)",
         "Alexis Ciria (joined from Sevilla, age 18)"
       ],
       "note": null
@@ -180,10 +194,10 @@
     {
       "title": "Graduates and pathway players",
       "items": [
-        "Thiago Pitarch (CM, 19). A Castilla midfielder who \"ha subido al primer equipo varias veces\" in 2025-26 (AS, 28 Jul 2026). Racing de Santander's announcement of his loan says he has played \"12 partidos en Primera y seis en Champions\" (El País, 29 Dec 2026, quoting Racing's post). That is past the 10-appearance threshold, so he is pathway history. This season he has played only 75 minutes in three games, and on 29 December 2026 Real Madrid announced his loan to Racing until the end of the season (El País). Contract: Pitch & Purse lists 2030 (Pitch & Purse).",
-        "Gonzalo García (ST). Came through the academy from infantil level and reached the first team in 2025-26 (AS). Sold to Fulham for a reported €40m in summer 2026 (PSRwatch). Pathway history (sold).",
-        "Manuel Ángel (CM, 21). Castilla captain who debuted for the first team in 2025-26 (AS). Sold to Fulham for a reported €4m (PSRwatch). Pathway history (sold).",
-        "Raúl Asencio (CB, 23) came through the youth ranks and Castilla but has not played an official game in 2026-27 because of injuries (Grada3, 30 Dec 2026). He is a first-team squad member (contract to 2029, Pitch & Purse), so he is pathway history.",
+        "Thiago Pitarch (CM, 19). A Castilla midfielder who \"ha subido al primer equipo varias veces\" in 2025/26 (AS, 28 Jul 2026). Racing de Santander's announcement of his loan says he has played \"12 partidos en Primera y seis en Champions\" (El País, 29 Dec 2026, quoting Racing's post). That is past the 10-appearance threshold, so he is pathway history. This season he has played only 75 minutes in three games, and on 29 December 2026 Real Madrid announced his loan to Racing until the end of the season (El País). Contract: Pitch & Purse lists 2030 (Pitch & Purse).",
+        "Gonzalo García (ST). Came through the academy from infantil level and reached the first team in 2025/26 (AS). Sold to Fulham for a reported €40m in summer 2026 (PSRwatch). Pathway history (sold).",
+        "Manuel Ángel (CM, 21). Castilla captain who debuted for the first team in 2025/26 (AS). Sold to Fulham for a reported €4m (PSRwatch). Pathway history (sold).",
+        "Raúl Asencio (CB, 23) came through the youth ranks and Castilla but has not played an official game in 2026/27 because of injuries (Grada3, 30 Dec 2026). He is a first-team squad member (contract to 2029, Pitch & Purse), so he is pathway history.",
         "Álvaro Carreras (LB, 23) was in Real Madrid's youth ranks from 2017 to 2020 and returned from Benfica in 2025; he has 564 minutes in 13 games this season (Grada3). Pathway history."
       ]
     },

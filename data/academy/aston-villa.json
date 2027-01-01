@@ -1,10 +1,11 @@
 {
   "slug": "aston-villa",
-  "sourceFile": "aston-villa-2026-12-31.md",
-  "sourceDate": "2026-12-31",
+  "sourceFile": "aston-villa-2027-01-01.md",
+  "sourceDate": "2027-01-01",
   "club": "Aston Villa FC",
   "academy": "Bodymoor Heath; U21s and U18s",
-  "reportDate": "31 December 2026",
+  "reportDate": "1 January 2027 (daily event check; previous version 31 December 2026)",
+  "competitions": "Premier League (8th with 28 points after 18 games, per The Sporting Page table, checked 31 Dec 2026); UEFA Champions League, qualified as 2025/26 Europa League winners (BBC Sport); domestic cups",
   "methodHref": "/academy-method.html",
   "prospects": [
     {
@@ -16,8 +17,8 @@
       "currentLevel": "2",
       "ceiling": "2",
       "readiness": "C",
-      "timeline": "Debut: not projected before 2027-28. Squad player: not projected.",
-      "estimate": "Pitch & Purse estimate: CL 2 · CE 2 · Tier C. Debut: not projected before 2027-28. Squad player: not projected."
+      "timeline": "Debut: not projected before 2027/28. Squad player: not projected.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 2 · Tier C. Debut: not projected before 2027/28. Squad player: not projected."
     },
     {
       "name": "Leon Routh",
@@ -28,8 +29,8 @@
       "currentLevel": "2",
       "ceiling": "2",
       "readiness": "C",
-      "timeline": "Debut: not projected before 2027-28.",
-      "estimate": "Pitch & Purse estimate: CL 2 · CE 2 · Tier C. Debut: not projected before 2027-28."
+      "timeline": "Debut: not projected before 2027/28.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 2 · Tier C. Debut: not projected before 2027/28."
     },
     {
       "name": "Travis Patterson",
@@ -40,8 +41,8 @@
       "currentLevel": "2",
       "ceiling": "2",
       "readiness": "C",
-      "timeline": "Debut: not projected before 2027-28.",
-      "estimate": "Pitch & Purse estimate: CL 2 · CE 2 · Tier C. Debut: not projected before 2027-28."
+      "timeline": "Debut: not projected before 2027/28.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 2 · Tier C. Debut: not projected before 2027/28."
     },
     {
       "name": "Max Jenner",
@@ -52,8 +53,8 @@
       "currentLevel": "2",
       "ceiling": "2",
       "readiness": "C",
-      "timeline": "Debut: 2027-28 or later.",
-      "estimate": "Pitch & Purse estimate: CL 2 · CE 2 · Tier C. Debut: 2027-28 or later."
+      "timeline": "Debut: 2027/28 or later.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 2 · Tier C. Debut: 2027/28 or later."
     },
     {
       "name": "Jamaldeen Jimoh-Aloba (joined from West Brom, age 16)",
@@ -64,7 +65,7 @@
       "currentLevel": "3",
       "ceiling": "3",
       "readiness": "B",
-      "timeline": "Debut: already debuted. Regular squad player: 2027-28 to 2028-29, probably after a loan. Starter: not projected before 2029-30.",
+      "timeline": "Debut: already debuted. Regular squad player: 2027/28 to 2028/29, probably after a loan. Starter: not projected before 2029/30.",
       "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier B."
     },
     {
@@ -76,8 +77,20 @@
       "currentLevel": "2",
       "ceiling": "2",
       "readiness": "C",
-      "timeline": "Debut: not projected before 2027-28. A further loan is more likely.",
-      "estimate": "Pitch & Purse estimate: CL 2 · CE 2 · Tier C. Debut: not projected before 2027-28. A further loan is more likely."
+      "timeline": "Debut: not projected before 2027/28. A further loan is more likely.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 2 · Tier C. Debut: not projected before 2027/28. A further loan is more likely."
+    },
+    {
+      "name": "Daniel Adediran",
+      "position": "ST",
+      "age": "17 (30/09/2009)",
+      "currentLevelText": "U18; some PL2, UEFA Youth League and U18 Premier League minutes; first pro deal 31 Dec 2026",
+      "contract": "First professional contract (length not stated)",
+      "currentLevel": "1",
+      "ceiling": "3",
+      "readiness": "D",
+      "timeline": "He is still mainly at U18 level, with some older-age-group minutes. Debut: not projected before 2028/29. Regular squad player and starter: not projected. These timelines are estimates.",
+      "estimate": "Pitch & Purse estimate: CL 1 · CE 3 · Tier D. He is still mainly at U18 level, with some older-age-group minutes. Debut: not projected before 2028/29. Regular squad player and starter: not projected. These timelines are estimates."
     }
   ],
   "groups": [
@@ -119,7 +132,8 @@
     {
       "position": "Strikers",
       "prospects": [
-        "Rory Wilson (joined from Rangers, age 16)"
+        "Rory Wilson (joined from Rangers, age 16)",
+        "Daniel Adediran"
       ],
       "note": null
     }
@@ -128,9 +142,9 @@
     {
       "title": "Graduates and pathway players",
       "items": [
-        "George Hemmings (CM/W, 19). Born 4 March 2007. Joined from Nottingham Forest in January 2024, aged 16. He has 18 senior appearances in total, including 14 in 2026-27, as of 26 December 2026 (Wikipedia). Sky Sports says he \"started all seven games to begin 2026/27 before a knee injury curtailed his progress\" and that he signed a new five-year deal (Sky Sports, 26 Nov 2026). Pathway history under rule 2.",
+        "George Hemmings (CM/W, 19). Born 4 March 2007. Joined from Nottingham Forest in January 2024, aged 16. He has 18 senior appearances in total, including 14 in 2026/27, as of 26 December 2026 (Wikipedia). Sky Sports says he \"started all seven games to begin 2026/27 before a knee injury curtailed his progress\" and that he signed a new five-year deal (Sky Sports, 26 Nov 2026). Pathway history under rule 2.",
         "Brian Madjo (ST, 17). Born 12 January 2009. Joined from Metz on 12 January 2026, aged 17, for a fee reported to be up to €12m. He had already played senior football for Metz, so he was not in youth football on arrival, and he is now a first-team player. He has 8 league appearances and 2 goals as of 30 December 2026, and became Villa's youngest Premier League scorer on 2 December 2026 (Wikipedia). Pathway history: clearly in the first-team squad, and not an academy prospect under rule 1.",
-        "Earlier academy output: Villa's U18s won the FA Youth Cup in 2024-25 (Wikipedia, George Hemmings)."
+        "Earlier academy output: Villa's U18s won the FA Youth Cup in 2024/25 (Wikipedia, George Hemmings)."
       ]
     },
     {
@@ -144,7 +158,7 @@
     {
       "title": "How the head coach uses youth",
       "items": [
-        "Emery gave Hemmings regular starts at the start of 2026-27 (Sky Sports).",
+        "Emery gave Hemmings regular starts at the start of 2026/27 (Sky Sports).",
         "On Madjo, Emery said: \"Brian Madjo is a young player and a potential talent… Now he's in his first stage for this process.\" (Express & Star, 21 Dec 2026)",
         "Pathway verdict (Pitch & Purse assessment): Villa have promoted young players this season, but the two clearest examples, Hemmings and Madjo, were recruited as teenagers rather than developed from childhood at Bodymoor Heath. The current U21 group has little first-team exposure, and the U21s are near the bottom of PL2. The pathway is open to exceptional teenagers, but the prospect pool behind the first team looks thin."
       ]
