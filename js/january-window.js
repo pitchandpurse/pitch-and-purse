@@ -25,7 +25,7 @@ async function boot() {
     </section>`).join('');
 
   const confirmedHtml = confirmedRows.length
-    ? confirmedRows.map(r => `<div class="rumour" style="display:grid;grid-template-columns:1fr auto;gap:10px;"><div><a href="/clubs/${clubSlugFromName(r.club_name, directory)}">${escapeHtml(r.club_name)}</a> · ${escapeHtml(r.player)} · ${r.direction === 'in' ? 'in' : 'out'}<div class="caption">${escapeHtml(r.detail || '')}</div><div class="caption">${sourceLink(r.source)} · ${escapeHtml(String(r.created_at || '').slice(0, 10))}</div></div>${rumourBadge(r)}</div>`).join('')
+    ? confirmedRows.map(r => `<div class="rumour" style="display:grid;grid-template-columns:1fr auto;gap:10px;"><div><a href="/clubs/${clubSlugFromName(r.club_name, directory)}">${escapeHtml(r.club_name)}</a> · ${escapeHtml(r.player)} · ${r.direction === 'in' ? 'in' : 'out'}<div class="caption">${escapeHtml(r.detail || '')}</div><div class="caption">${sourceLinks(r)} · ${escapeHtml(String(r.created_at || '').slice(0, 10))}</div></div>${rumourBadge(r)}</div>`).join('')
     : '<p class="empty">No current rumors yet</p>';
 
   const clubs = {};
@@ -51,7 +51,7 @@ async function boot() {
     stages[stage].push(r);
   });
   const stageHtml = Object.keys(stages).length
-    ? Object.keys(stages).sort().map(stage => `<section class="window-card"><h2>${escapeHtml(stage)}</h2>${stages[stage].map(r => `<div class="rumour" style="display:grid;grid-template-columns:1fr auto;gap:10px;"><div><a href="/clubs/${clubSlugFromName(r.club_name, directory)}">${escapeHtml(r.club_name)}</a> · ${escapeHtml(r.player)}<div class="caption">${escapeHtml(r.detail || '')}</div><div class="caption">${sourceLink(r.source)} · ${escapeHtml(String(r.created_at || '').slice(0, 10))}</div></div>${rumourBadge(r)}</div>`).join('')}</section>`).join('')
+    ? Object.keys(stages).sort().map(stage => `<section class="window-card"><h2>${escapeHtml(stage)}</h2>${stages[stage].map(r => `<div class="rumour" style="display:grid;grid-template-columns:1fr auto;gap:10px;"><div><a href="/clubs/${clubSlugFromName(r.club_name, directory)}">${escapeHtml(r.club_name)}</a> · ${escapeHtml(r.player)}<div class="caption">${escapeHtml(r.detail || '')}</div><div class="caption">${sourceLinks(r)} · ${escapeHtml(String(r.created_at || '').slice(0, 10))}</div></div>${rumourBadge(r)}</div>`).join('')}</section>`).join('')
     : '<p class="empty">No current rumors yet</p>';
 
   host.innerHTML = `

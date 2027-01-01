@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-31",
-  "itemCount": 48,
+  "updated": "2027-01-01",
+  "itemCount": 79,
   "files": [
     {
       "file": "/data/news-rumors/2026-12-30.json",
@@ -15,6 +15,16 @@
     {
       "file": "/data/news-rumors/2026-12-31.json",
       "date": "2026-12-31",
+      "itemCount": 14
+    },
+    {
+      "file": "/data/news-rumors/2027-01-01-laliga.json",
+      "date": "2027-01-01",
+      "itemCount": 17
+    },
+    {
+      "file": "/data/news-rumors/2027-01-01-pl.json",
+      "date": "2027-01-01",
       "itemCount": 14
     }
   ]

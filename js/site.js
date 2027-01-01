@@ -275,13 +275,21 @@ function parseRq(value) {
   return { tier: 'T' + match[1], score: Number(match[2]), label: 'T' + match[1] + '/' + match[2] };
 }
 
+function itemScore(r) {
+  if (!r) return null;
+  const parsed = parseRq(r.rq || r.rq_label);
+  const raw = r.score ?? r.rq_score ?? r.rqScore ?? (parsed && parsed.score);
+  if (raw == null || raw === '') return null;
+  const n = Number(raw);
+  return Number.isFinite(n) ? n : null;
+}
+
 function reliabilityOf(r) {
   const parsed = parseRq(r && (r.rq || r.rq_label));
-  const score = r && (r.rq_score ?? r.rqScore ?? (parsed && parsed.score));
-  if (score != null && score !== '') {
-    const n = Number(score);
-    if (n >= 8) return 'high';
-    if (n >= 5) return 'medium';
+  const score = itemScore(r);
+  if (score != null) {
+    if (score >= 8) return 'high';
+    if (score >= 5) return 'medium';
     return 'low';
   }
   const tier = String((r && (r.rq_tier || r.rqTier || (parsed && parsed.tier))) || '').toUpperCase();
@@ -295,7 +303,13 @@ function reliabilityTierLabel(r) {
   const parsed = parseRq(r && (r.rq || r.rq_label));
   if (parsed) return parsed.label;
   if (r && r.rq_tier && r.rq_score != null && r.rq_score !== '') return `${r.rq_tier}/${r.rq_score}`;
+  const score = r && r.score;
+  if (score != null && score !== '') return String(score);
   return '';
+}
+
+function disputedFlag(r) {
+  return r && r.disputed ? '<span class="disputed-flag">Disputed</span>' : '';
 }
 
 function reliabilityLabel(rel) {
@@ -314,6 +328,7 @@ function rumourBadge(r) {
   return `<div class="rq-badge">
     <span class="item-type ${kind}">${kind === 'news' ? 'NEWS' : 'RUMOR'}</span>
     ${kind === 'rumor' ? `<span class="rel-badge rel-${rel}">${reliabilityLabel(rel)}${tier ? ' · ' + escapeHtml(tier) : ''}</span>` : `<span class="pill ${r && r.status === 'confirmed' ? 'news' : ''}">${r && r.status === 'confirmed' ? 'Official' : 'Reported'}</span>`}
+    ${disputedFlag(r)}
     ${denied ? '<span class="denied-flag">Denied</span>' : ''}
     ${stage ? `<span class="rq-meta">${escapeHtml(stage)}</span>` : ''}
   </div>`;
@@ -327,8 +342,8 @@ function itemClubChip(name, directory, size) {
 
 function itemIdentityHtml(r, directory) {
   const player = String((r && r.player) || '').trim();
-  const from = r && r.from_club;
-  const to = r && r.to_club;
+  const from = String((r && r.from_club) || '').trim();
+  const to = String((r && r.to_club) || '').trim();
   let clubs = '';
   if (from && to && slugify(from) !== slugify(to)) {
     clubs = `${itemClubChip(from, directory)}<span class="home-club-arrow">→</span>${itemClubChip(to, directory)}`;
@@ -338,11 +353,15 @@ function itemIdentityHtml(r, directory) {
       const text = String(name || '').trim();
       if (text && !names.includes(text)) names.push(text);
     };
-    add(r && r.club_name);
-    ((r && r.clubs) || []).forEach(add);
     add(from);
+    ((r && r.clubs) || []).forEach(add);
+    add(r && r.club_name);
     add(to);
     clubs = names.slice(0, 3).map(name => itemClubChip(name, directory)).join('<span class="home-club-sep">·</span>');
+    const detail = String((r && (r.detail || r.summary)) || '');
+    if (from && !to && /exit/i.test(detail)) {
+      clubs += `${clubs ? '<span class="home-club-sep">·</span>' : ''}<span>exit sought</span>`;
+    }
   }
   if (!player && !clubs) return '';
   return `<span class="home-identity">${player ? `<strong>${escapeHtml(player)}</strong>` : ''}${player && clubs ? '<span class="home-club-sep">·</span>' : ''}${clubs}</span>`;
@@ -350,11 +369,12 @@ function itemIdentityHtml(r, directory) {
 
 function itemCard(r, directory) {
   const kind = itemKind(r);
-  const rel = reliabilityOf(r);
+  const rel = kind === 'rumor' ? reliabilityOf(r) : 'pending';
   const slug = clubSlugFromName(r.club_name, directory);
   const listed = ((directory && directory.clubs) || []).find(c => c.slug === slug);
   const coming = listed && listed.page === 'placeholder' ? ' · Team page coming' : '';
   const tier = reliabilityTierLabel(r);
+  const identity = itemIdentityHtml(r, directory);
   const clubBit = r.club_name
     ? `${crestHtml(r.club_name, 24, slug)} <a href="/clubs/${escapeHtml(slug)}">${escapeHtml(r.club_name)}${coming}</a>`
     : '';
@@ -362,11 +382,12 @@ function itemCard(r, directory) {
     <div class="item-meta">
       <span class="item-type ${kind}">${kind === 'news' ? 'NEWS' : 'RUMOR'}</span>
       ${kind === 'rumor' ? `<span class="rel-badge rel-${rel}">${reliabilityLabel(rel)}${tier ? ' · ' + escapeHtml(tier) : ''}</span>` : ''}
+      ${disputedFlag(r)}
       ${r.status === 'denied' ? '<span class="denied-flag">Denied</span>' : ''}
       ${r.stage ? `<span class="status-pill">${escapeHtml(r.stage)}</span>` : ''}
     </div>
     <div class="item-headline">${escapeHtml(r.detail || r.player || 'Report')}</div>
-    <div class="item-meta">${clubBit}${clubBit ? ' · ' : ''}${escapeHtml(r.player || '')}</div>
+    <div class="item-meta">${identity || `${clubBit}${clubBit ? ' · ' : ''}${escapeHtml(r.player || '')}`}</div>
     <div class="item-meta">${sourceLinks(r)} · ${escapeHtml(String(r.created_at || '').slice(0, 10))}</div>
   </article>`;
 }
@@ -403,6 +424,7 @@ function normalizeFileItem(item, batchDate, directory) {
   const clubs = rumourClubNames(item);
   const clubName = primaryClubName({ ...item, clubs }, directory);
   const sources = Array.isArray(item.sources) ? item.sources.filter(Boolean) : [];
+  const score = item.score ?? item.rq_score ?? (parsed && parsed.score) ?? null;
   return {
     id: item.id,
     feed_source: 'file',
@@ -419,11 +441,100 @@ function normalizeFileItem(item, batchDate, directory) {
     source_urls: sources,
     created_at: date ? `${date}T12:00:00Z` : '',
     updated_at: date ? `${date}T12:00:00Z` : '',
+    score: score,
     rq: parsed ? parsed.label : (item.rq || ''),
     rq_tier: parsed ? parsed.tier : (item.rq_tier || null),
-    rq_score: parsed ? parsed.score : (item.rq_score ?? null),
+    rq_score: score,
+    disputed: !!item.disputed,
+    reported: item.reported || null,
     direction: item.to_club && clubName && slugify(item.to_club) === slugify(clubName) ? 'in' : 'out'
   };
+}
+
+function playerNameTokens(name) {
+  return slugify(name).split('-').filter(Boolean);
+}
+
+function samePlayerName(a, b) {
+  const left = slugify(a);
+  const right = slugify(b);
+  if (!left || !right) return false;
+  if (left === right) return true;
+  const ta = playerNameTokens(a);
+  const tb = playerNameTokens(b);
+  const [shorter, longer] = ta.length <= tb.length ? [ta, tb] : [tb, ta];
+  return shorter.length === 1 && shorter[0].length >= 5 && longer.includes(shorter[0]);
+}
+
+function rumourStamp(row) {
+  return Date.parse((row && (row.updated_at || row.created_at)) || '') || 0;
+}
+
+function mergeRumourPair(primary, extra, directory) {
+  const sources = [];
+  const addSource = (value) => {
+    const text = String(value || '').trim();
+    if (text && !sources.includes(text)) sources.push(text);
+  };
+  [primary, extra].forEach(row => {
+    (row.source_urls || []).forEach(addSource);
+    if (Array.isArray(row.sources)) row.sources.forEach(addSource);
+    addSource(row.source);
+  });
+  const clubs = [];
+  [...rumourClubNames(primary), ...rumourClubNames(extra)].forEach(name => {
+    if (name && !clubs.includes(name)) clubs.push(name);
+  });
+  const leagues = [];
+  [...(primary.leagues || []), ...(extra.leagues || [])].forEach(name => {
+    if (name && !leagues.includes(name)) leagues.push(name);
+  });
+  const details = [];
+  [primary.detail, extra.detail, primary.summary, extra.summary].forEach(text => {
+    const value = String(text || '').trim();
+    if (value && !details.includes(value)) details.push(value);
+  });
+  const score = primary.score ?? extra.score ?? primary.rq_score ?? extra.rq_score ?? null;
+  const kind = primary.item_type === 'news' || extra.item_type === 'news' ? 'news' : (primary.item_type || extra.item_type || 'rumor');
+  const merged = {
+    ...primary,
+    player: String(primary.player || '').length >= String(extra.player || '').length ? primary.player : extra.player,
+    clubs,
+    leagues,
+    from_club: primary.from_club || extra.from_club || null,
+    to_club: primary.to_club || extra.to_club || null,
+    detail: details.join(' '),
+    source: sources[0] || '',
+    source_urls: sources,
+    score,
+    rq_score: score ?? primary.rq_score ?? extra.rq_score ?? null,
+    rq: primary.rq || extra.rq || '',
+    rq_tier: primary.rq_tier || extra.rq_tier || null,
+    disputed: !!(primary.disputed || extra.disputed),
+    item_type: kind,
+    status: kind === 'news' ? 'confirmed' : (primary.status || extra.status || 'reported'),
+    created_at: rumourStamp(primary) >= rumourStamp(extra) ? primary.created_at : extra.created_at,
+    updated_at: rumourStamp(primary) >= rumourStamp(extra) ? (primary.updated_at || primary.created_at) : (extra.updated_at || extra.created_at)
+  };
+  merged.club_name = primaryClubName(merged, directory) || primary.club_name || extra.club_name || '';
+  merged.direction = merged.to_club && merged.club_name && slugify(merged.to_club) === slugify(merged.club_name) ? 'in' : 'out';
+  return merged;
+}
+
+function dedupeRumoursByPlayer(rows, directory) {
+  const groups = [];
+  (Array.isArray(rows) ? rows : []).forEach(row => {
+    const group = groups.find(entries => samePlayerName(entries[0].player, row.player));
+    if (group) group.push(row);
+    else groups.push([row]);
+  });
+  return groups.map(group => {
+    group.sort((a, b) => rumourStamp(b) - rumourStamp(a) || String(b.id || '').localeCompare(String(a.id || '')));
+    const newest = rumourStamp(group[0]);
+    const current = group.filter(row => rumourStamp(row) === newest);
+    current.sort((a, b) => Number(b.score != null) - Number(a.score != null) || String(a.id || '').localeCompare(String(b.id || '')));
+    return current.slice(1).reduce((merged, row) => mergeRumourPair(merged, row, directory), current[0]);
+  });
 }
 
 function rumourDedupeKey(row) {
@@ -480,7 +591,7 @@ async function loadMergedNewsRumors(directory) {
     seen.add(loose);
     merged.push(row);
   });
-  const rows = filterCurrentRumours(merged, dir).sort((a, b) =>
+  const rows = dedupeRumoursByPlayer(filterCurrentRumours(merged, dir), dir).sort((a, b) =>
     (Date.parse(b.created_at) || 0) - (Date.parse(a.created_at) || 0)
   );
   newsFeedCache = { failed: supabase.failed && !fileRows.length, rows, fileCount: fileRows.length };

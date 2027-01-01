@@ -1187,10 +1187,10 @@ async function renderHomeModules(rumourRows) {
   const rumors = rows.filter(r => itemKind(r) === 'rumor');
   const rowHtml = (r) => {
     const kind = itemKind(r);
-    const rel = reliabilityOf(r);
+    const rel = kind === 'rumor' ? reliabilityOf(r) : 'pending';
     const tier = reliabilityTierLabel(r);
     const identity = itemIdentityHtml(r, directory);
-    return `<div class="home-row ${kind} rel-${rel}"><div class="home-row-top"><span class="item-type ${kind}">${kind === 'news' ? 'NEWS' : 'RUMOR'}</span>${identity}${kind === 'rumor' ? `<span class="rel-badge rel-${rel}">${reliabilityLabel(rel)}${tier ? ' · ' + escapeHtml(tier) : ''}</span>` : ''}${r.status === 'denied' ? '<span class="denied-flag">Denied</span>' : ''}</div><span class="home-summary">${escapeHtml(r.detail || r.player || 'Report')}</span><span class="caption">${sourceLinks(r)}</span></div>`;
+    return `<div class="home-row ${kind} rel-${rel}"><div class="home-row-top"><span class="item-type ${kind}">${kind === 'news' ? 'NEWS' : 'RUMOR'}</span>${identity}${kind === 'rumor' ? `<span class="rel-badge rel-${rel}">${reliabilityLabel(rel)}${tier ? ' · ' + escapeHtml(tier) : ''}</span>` : ''}${disputedFlag(r)}${r.status === 'denied' ? '<span class="denied-flag">Denied</span>' : ''}</div><span class="home-summary">${escapeHtml(r.detail || r.player || 'Report')}</span><span class="caption">${sourceLinks(r)}</span></div>`;
   };
   document.getElementById('latestNews').innerHTML = news.length ? news.slice(0, 6).map(rowHtml).join('') + `<p class="caption">${news.length} current news item${news.length === 1 ? '' : 's'}</p>` : '<p class="empty">No current news yet</p>';
   document.getElementById('latestRumors').innerHTML = rumors.length ? rumors.slice(0, 6).map(rowHtml).join('') + `<p class="caption">${rumors.length} current rumor${rumors.length === 1 ? '' : 's'}</p>` : '<p class="empty">No current rumors yet</p>';

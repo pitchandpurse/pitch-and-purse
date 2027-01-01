@@ -10,6 +10,8 @@ data/news-rumors/current.json so the site can load every batch.
 
 Internal `note` fields are stripped from the published copies.
 Dates come from each item id (YYYY-MM-DD-…) or from the filename.
+The site keeps the newest item per player and merges same-day
+duplicates so one current card can carry every source.
 """
 from __future__ import annotations
 

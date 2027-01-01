@@ -266,7 +266,7 @@ img { max-width: 100%; }
   padding: 2px 7px;
   text-decoration: none;
 }
-.pill, .item-type, .rel-badge, .status-pill, .placeholder-flag, .denied-flag {
+.pill, .item-type, .rel-badge, .status-pill, .placeholder-flag, .denied-flag, .disputed-flag {
   display: inline-flex;
   align-items: center;
   gap: 4px;
@@ -285,6 +285,7 @@ img { max-width: 100%; }
 .rel-low { color: var(--lowText); background: var(--lowSoft); }
 .rel-pending, .rel-unrated { color: var(--pendingText); background: var(--pendingSoft); }
 .denied-flag { color: var(--pendingText); background: var(--pendingSoft); }
+.disputed-flag { color: var(--cautionText); background: var(--cautionSoft); }
 .placeholder-flag { color: var(--blue); background: var(--blueSoft); }
 .finance-warn { color: var(--amber); background: var(--amberSoft); }
 .finance-ok { color: var(--green); background: var(--greenSoft); }
