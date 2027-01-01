@@ -1,10 +1,11 @@
 {
   "slug": "manchester-united",
-  "sourceFile": "manchester-united-2026-12-31.md",
-  "sourceDate": "2026-12-31",
+  "sourceFile": "manchester-united-2027-01-01.md",
+  "sourceDate": "2027-01-01",
   "club": "Manchester United FC",
   "academy": "Carrington; U21s and U18s",
-  "reportDate": "31 December 2026",
+  "reportDate": "1 January 2027 (daily event check; previous version 31 December 2026)",
+  "competitions": "Premier League (15th with 17 points after 18 games, per The Sporting Page table, checked 31 Dec 2026); UEFA Champions League (BBC Sport); domestic cups",
   "methodHref": "/academy-method.html",
   "prospects": [
     {
@@ -16,8 +17,8 @@
       "currentLevel": "2",
       "ceiling": "2",
       "readiness": "C",
-      "timeline": "Debut: 2028-29 or later. Squad player: not projected before 2030. Starter: not projected.",
-      "estimate": "Pitch & Purse estimate: CL 2 · CE 2 · Tier C. Debut: 2028-29 or later. Squad player: not projected before 2030. Starter: not projected."
+      "timeline": "Debut: 2028/29 or later. Squad player: not projected before 2030. Starter: not projected.",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 2 · Tier C. Debut: 2028/29 or later. Squad player: not projected before 2030. Starter: not projected."
     },
     {
       "name": "Dan Armer",
@@ -28,7 +29,7 @@
       "currentLevel": "2",
       "ceiling": "3",
       "readiness": "B",
-      "timeline": "Debut: second half of 2026-27 (cup) or 2027-28. Regular squad player: 2028-29. Starter: 2029-30 or later. Maguire, Martínez and Shaw are all out of contract in 2027 (Football-Contracts).",
+      "timeline": "Debut: second half of 2026/27 (cup) or 2027/28. Regular squad player: 2028/29. Starter: 2029/30 or later. Maguire, Martínez and Shaw are all out of contract in 2027 (Football-Contracts).",
       "estimate": "Pitch & Purse estimate: CL 2 · CE 3 · Tier B."
     },
     {
@@ -40,7 +41,7 @@
       "currentLevel": "3",
       "ceiling": "3",
       "readiness": "B",
-      "timeline": "Debut: already debuted (16 March 2025). Regular squad player: 2027-28, if he stays. Starter: 2028-29 or later. His future at United is uncertain.",
+      "timeline": "Debut: already debuted (16 March 2025). Regular squad player: 2027/28, if he stays. Starter: 2028/29 or later. His future at United is uncertain.",
       "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier B."
     },
     {
@@ -52,7 +53,7 @@
       "currentLevel": "2",
       "ceiling": "3",
       "readiness": "B",
-      "timeline": "Debut: 2027. Regular squad player: 2028-29. Starter: 2029-30 or later.",
+      "timeline": "Debut: 2027. Regular squad player: 2028/29. Starter: 2029/30 or later.",
       "estimate": "Pitch & Purse estimate: CL 2 · CE 3 · Tier B."
     },
     {
@@ -64,19 +65,19 @@
       "currentLevel": "2",
       "ceiling": "3",
       "readiness": "B",
-      "timeline": "Debut: 2027. Regular squad player: 2028-29. Starter: 2029-30 or later.",
+      "timeline": "Debut: 2027. Regular squad player: 2028/29. Starter: 2029/30 or later.",
       "estimate": "Pitch & Purse estimate: CL 2 · CE 3 · Tier B."
     },
     {
       "name": "Jack Fletcher (joined from Man City, age 16)",
       "position": "AM/CM",
       "age": "19 (19/03/2007)",
-      "currentLevelText": "Senior debutant; 2026-27 status not confirmed",
+      "currentLevelText": "Senior debutant; 2026/27 status not confirmed",
       "contract": "To 30 June 2027 (Transfermarkt)",
       "currentLevel": "3",
       "ceiling": "3",
       "readiness": "B",
-      "timeline": "Debut: already debuted. Regular squad player: 2027-28 to 2028-29. Starter: not projected before 2029-30.",
+      "timeline": "Debut: already debuted. Regular squad player: 2027/28 to 2028/29. Starter: not projected before 2029/30.",
       "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier B."
     },
     {
@@ -88,7 +89,7 @@
       "currentLevel": "1",
       "ceiling": "4",
       "readiness": "C",
-      "timeline": "Debut: 2027 (cup) to 2027-28. Regular squad player: 2029-30. Starter: 2030-31 or later.",
+      "timeline": "Debut: 2027 (cup) to 2027/28. Regular squad player: 2029/30. Starter: 2030/31 or later.",
       "estimate": "Pitch & Purse estimate: CL 1 · CE 4 · Tier C."
     },
     {
@@ -100,8 +101,8 @@
       "currentLevel": "1",
       "ceiling": "3",
       "readiness": "D",
-      "timeline": "Debut: 2028-29 or later.",
-      "estimate": "Pitch & Purse estimate: CL 1 · CE 3 · Tier D. Debut: 2028-29 or later."
+      "timeline": "Debut: 2028/29 or later.",
+      "estimate": "Pitch & Purse estimate: CL 1 · CE 3 · Tier D. Debut: 2028/29 or later."
     }
   ],
   "groups": [
@@ -154,9 +155,9 @@
       "title": "Graduates and pathway players",
       "items": [
         "Kobbie Mainoo (CM). An academy graduate in the first-team squad, contracted to 2031 (Football-Contracts; Pitch & Purse). Pathway history.",
-        "Shea Lacey (W/AM, 19). Born 14 April 2007. He has 17 senior appearances in total, including 13 in 2026-27 (7 league, 1 EFL Cup, 5 Champions League), as of 27 December 2026 (Wikipedia). That is past the 10-appearance threshold, so under rule 2 he is pathway history. He scored on his first senior start, in the Carabao Cup against Brighton on 16 September 2026 (Wikipedia).",
+        "Shea Lacey (W/AM, 19). Born 14 April 2007. He has 17 senior appearances in total, including 13 in 2026/27 (7 league, 1 EFL Cup, 5 Champions League), as of 27 December 2026 (Wikipedia). That is past the 10-appearance threshold, so under rule 2 he is pathway history. He scored on his first senior start, in the Carabao Cup against Brighton on 16 September 2026 (Wikipedia).",
         "Tyler Fletcher (CM, 19). Born 19 March 2007. Joined from Manchester City in July 2023, aged 16, with his twin brother Jack. He has 4 senior appearances in total as of 30 December 2026 (Wikipedia). United in Focus says he was \"United's only graduate in 2026, becoming the 258th academy player to achieve that milestone\" (United in Focus, 29 Dec 2026). U21 boss Adam Lawrence said Fletcher \"has been with the first team 95 per cent from the start of pre-season to now\" and \"would feel like a first-team player\" (Manchester Evening News, 17 Dec 2026). He is below 10 appearances, but on this reporting he is treated as pathway history under rule 2's \"clearly in the first-team squad\" clause.",
-        "JJ Gabriel (AM, 16) walked out on United in September 2026 and has a verbal agreement to join Real Madrid (BBC Sport, 17 Nov 2026). He is not listed as a prospect."
+        "JJ Gabriel (AM, 16) walked out on United in September 2026 and had a verbal agreement to join Real Madrid (BBC Sport, 17 Nov 2026). On 31 December 2026 Real Madrid announced that the two clubs had agreed his move into Real Madrid's academy, on a three-year deal (BBC Sport, 31 Dec 2026; OKDIARIO, 31 Dec 2026). He is a permanent departure from the United academy and is not listed as a prospect."
       ]
     },
     {
