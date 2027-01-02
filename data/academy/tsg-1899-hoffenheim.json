@@ -1,10 +1,11 @@
 {
   "slug": "tsg-1899-hoffenheim",
-  "sourceFile": "hoffenheim-2026-12-31.md",
-  "sourceDate": "2026-12-31",
+  "sourceFile": "hoffenheim-2027-01-02.md",
+  "sourceDate": "2027-01-02",
   "club": "TSG 1899 Hoffenheim",
   "academy": "TSG-Akademie; U19 (U19 DFB-Nachwuchsliga and UEFA Youth League) and Hoffenheim II / U23 (3. Liga, 6th on Transfermarkt) (Transfermarkt II)",
-  "reportDate": "31 December 2026",
+  "reportDate": "2 January 2027 (daily event check; previous version 31 December 2026)",
+  "competitions": "Bundesliga (9th with 19 points after 14 games, per The Sporting Page table, checked 31 Dec 2026); UEFA Europa League (Bundesliga, 18 Dec 2026); domestic cups",
   "methodHref": "/academy-method.html",
   "prospects": [
     {
@@ -16,8 +17,8 @@
       "currentLevel": "2",
       "ceiling": "3",
       "readiness": "C",
-      "timeline": "Debut: 2028-29 or later. Squad player: 2029-30. Starter: not projected before 2030-31. Baumann (36) is contracted to 2028 (Pitch & Purse).",
-      "estimate": "Pitch & Purse estimate: CL 2 · CE 3 · Tier C. Debut: 2028-29 or later. Squad player: 2029-30. Starter: not projected before 2030-31. Baumann (36) is contracted to 2028 (Pitch & Purse)."
+      "timeline": "Debut: 2028/29 or later. Squad player: 2029/30. Starter: not projected before 2030/31. Baumann (36) is contracted to 2028 (Pitch & Purse).",
+      "estimate": "Pitch & Purse estimate: CL 2 · CE 3 · Tier C. Debut: 2028/29 or later. Squad player: 2029/30. Starter: not projected before 2030/31. Baumann (36) is contracted to 2028 (Pitch & Purse)."
     },
     {
       "name": "Tristan Spranger",
@@ -28,8 +29,8 @@
       "currentLevel": "3",
       "ceiling": "2",
       "readiness": "C",
-      "timeline": "Debut: 2028-29 or later. Squad player: not projected before 2029-30. Starter: not projected.",
-      "estimate": "Pitch & Purse estimate: CL 3 · CE 2 · Tier C. Debut: 2028-29 or later. Squad player: not projected before 2029-30. Starter: not projected."
+      "timeline": "Debut: 2028/29 or later. Squad player: not projected before 2029/30. Starter: not projected.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 2 · Tier C. Debut: 2028/29 or later. Squad player: not projected before 2029/30. Starter: not projected."
     },
     {
       "name": "Maximilian Theuer",
@@ -40,8 +41,8 @@
       "currentLevel": "3",
       "ceiling": "3",
       "readiness": "C",
-      "timeline": "Debut: 2027-28 or 2028-29. Regular squad player: 2029-30. Starter: not projected before 2030-31.",
-      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier C. Debut: 2027-28 or 2028-29. Regular squad player: 2029-30. Starter: not projected before 2030-31."
+      "timeline": "Debut: 2027/28 or 2028/29. Regular squad player: 2029/30. Starter: not projected before 2030/31.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier C. Debut: 2027/28 or 2028/29. Regular squad player: 2029/30. Starter: not projected before 2030/31."
     },
     {
       "name": "Luis Engelns (joined from SC Paderborn, age 18)",
@@ -52,8 +53,8 @@
       "currentLevel": "3",
       "ceiling": "3",
       "readiness": "C",
-      "timeline": "Hoffenheim debut: 2027-28. Regular squad player: 2028-29. Starter: not projected before 2029-30.",
-      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier C. Hoffenheim debut: 2027-28. Regular squad player: 2028-29. Starter: not projected before 2029-30."
+      "timeline": "Hoffenheim debut: 2027/28. Regular squad player: 2028/29. Starter: not projected before 2029/30.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier C. Hoffenheim debut: 2027/28. Regular squad player: 2028/29. Starter: not projected before 2029/30."
     },
     {
       "name": "Tiago Poller",
@@ -64,8 +65,8 @@
       "currentLevel": "3",
       "ceiling": "3",
       "readiness": "B",
-      "timeline": "Debut: 2027-28. Regular squad player: 2028-29. Starter: not projected before 2029-30.",
-      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier B. Debut: 2027-28. Regular squad player: 2028-29. Starter: not projected before 2029-30."
+      "timeline": "Debut: 2027/28. Regular squad player: 2028/29. Starter: not projected before 2029/30.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier B. Debut: 2027/28. Regular squad player: 2028/29. Starter: not projected before 2029/30."
     },
     {
       "name": "Oskar Hencke",
@@ -76,8 +77,8 @@
       "currentLevel": "3",
       "ceiling": "2",
       "readiness": "C",
-      "timeline": "Debut: 2027-28. Regular squad player: not projected before 2029-30. Starter: not projected.",
-      "estimate": "Pitch & Purse estimate: CL 3 · CE 2 · Tier C. Debut: 2027-28. Regular squad player: not projected before 2029-30. Starter: not projected."
+      "timeline": "Debut: 2027/28. Regular squad player: not projected before 2029/30. Starter: not projected.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 2 · Tier C. Debut: 2027/28. Regular squad player: not projected before 2029/30. Starter: not projected."
     },
     {
       "name": "Jykese Fields (joined from Norwich City, age 16)",
@@ -88,20 +89,20 @@
       "currentLevel": "3",
       "ceiling": "3",
       "readiness": "B",
-      "timeline": "Debut: made. Regular squad player: 2028-29. Starter: not projected before 2029-30.",
-      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier B. Debut: made. Regular squad player: 2028-29. Starter: not projected before 2029-30."
+      "timeline": "Debut: made. Regular squad player: 2028/29. Starter: not projected before 2029/30.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier B. Debut: made. Regular squad player: 2028/29. Starter: not projected before 2029/30."
     },
     {
       "name": "Max Moerstedt",
       "position": "ST",
       "age": "20 (15/01/2006)",
-      "currentLevelText": "First-team squad; winter loan to Hertha agreed orally",
+      "currentLevelText": "Loan to Hertha BSC confirmed, 2 January 2027",
       "contract": "To summer 2030 (ntv)",
       "currentLevel": "4",
       "ceiling": "3",
       "readiness": "B",
-      "timeline": "Debut: made, as a first-team squad player with limited minutes. Regular squad player: 2027-28, after the loan. Starter: not projected before 2028-29.",
-      "estimate": "Pitch & Purse estimate: CL 4 · CE 3 · Tier B. Debut: made, as a first-team squad player with limited minutes. Regular squad player: 2027-28, after the loan. Starter: not projected before 2028-29."
+      "timeline": "Debut: made, as a first-team squad player with limited minutes. Regular squad player: 2027/28, after the loan. Starter: not projected before 2028/29.",
+      "estimate": "Pitch & Purse estimate: CL 4 · CE 3 · Tier B. Debut: made, as a first-team squad player with limited minutes. Regular squad player: 2027/28, after the loan. Starter: not projected before 2028/29."
     }
   ],
   "groups": [
@@ -154,7 +155,7 @@
     {
       "title": "Graduates and pathway players",
       "items": [
-        "Natnael Abraha (RB/CB, 18, born 14 Mar 2008; joined from Eintracht Frankfurt, age 17). Moved from Frankfurt in summer 2025. Started his Bundesliga debut at Bremen on 31 October 2026 and debuted in the Europa League days later. Fussball Europa lists 6 senior appearances in 2026-27 (4 Bundesliga, 1 Europa League, 1 DFB-Pokal) and 6 third-division games (Fussball Europa; TSG Hoffenheim, 2 Nov 2026). On 29 December 2026 the club described him as \"an established member of the first-team squad\" (TSG Hoffenheim, 29 Dec 2026). Pathway history under the \"clearly in the first-team squad\" clause, although he is under 10 appearances. This is a judgment call. Contract to 30 June 2028 (Fussball Europa; Transfermarkt stats); Pitch & Purse club data lists 2031 (Pitch & Purse). Hoffenheim announced a long-term extension on 31 July 2026 without stating a year (TSG Hoffenheim, 31 Jul 2026). Kicker, as cited by Transfermarkt and n-tv, reported that the new deal runs to 2031 instead of the previous 2028 (Transfermarkt news, 31 Jul 2026; n-tv). Both dates shown; unresolved. The Wage & Finance Checker (31 Dec 2026) considers 2031 most likely, but that figure traces only to Kicker; 2028 was his previous deal.",
+        "Natnael Abraha (RB/CB, 18, born 14 Mar 2008; joined from Eintracht Frankfurt, age 17). Moved from Frankfurt in summer 2025. Started his Bundesliga debut at Bremen on 31 October 2026 and debuted in the Europa League days later. Fussball Europa lists 6 senior appearances in 2026/27 (4 Bundesliga, 1 Europa League, 1 DFB-Pokal) and 6 third-division games (Fussball Europa; TSG Hoffenheim, 2 Nov 2026). On 29 December 2026 the club described him as \"an established member of the first-team squad\" (TSG Hoffenheim, 29 Dec 2026). Pathway history under the \"clearly in the first-team squad\" clause, although he is under 10 appearances. This is a judgment call. Contract to 30 June 2028 (Fussball Europa; Transfermarkt stats); Pitch & Purse club data lists 2031 (Pitch & Purse). Hoffenheim announced a long-term extension on 31 July 2026 without stating a year (TSG Hoffenheim, 31 Jul 2026). Kicker, as cited by Transfermarkt and n-tv, reported that the new deal runs to 2031 instead of the previous 2028 (Transfermarkt news, 31 Jul 2026; n-tv). Both dates shown; unresolved. The Wage & Finance Checker (31 Dec 2026) considers 2031 most likely, but that figure traces only to Kicker; 2028 was his previous deal.",
         "Valentin Lässig (CB, 23) debuted in the same Bremen game and has 2 Bundesliga appearances and 1 goal (Wikipedia). At 23 he is past academy age and is listed only as pathway context."
       ]
     },

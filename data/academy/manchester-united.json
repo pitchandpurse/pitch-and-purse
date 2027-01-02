@@ -1,10 +1,10 @@
 {
   "slug": "manchester-united",
-  "sourceFile": "manchester-united-2027-01-01.md",
-  "sourceDate": "2027-01-01",
+  "sourceFile": "manchester-united-2027-01-02.md",
+  "sourceDate": "2027-01-02",
   "club": "Manchester United FC",
   "academy": "Carrington; U21s and U18s",
-  "reportDate": "1 January 2027 (daily event check; previous version 31 December 2026)",
+  "reportDate": "2 January 2027 (daily event check; previous version 1 January 2027)",
   "competitions": "Premier League (15th with 17 points after 18 games, per The Sporting Page table, checked 31 Dec 2026); UEFA Champions League (BBC Sport); domestic cups",
   "methodHref": "/academy-method.html",
   "prospects": [
@@ -103,6 +103,30 @@
       "readiness": "D",
       "timeline": "Debut: 2028/29 or later.",
       "estimate": "Pitch & Purse estimate: CL 1 · CE 3 · Tier D. Debut: 2028/29 or later."
+    },
+    {
+      "name": "Victor Musa (joined from Bradford City, age 16)",
+      "position": "ST",
+      "age": "20 (05/09/2006)",
+      "currentLevelText": "U21; first senior matchday squad, 2 January 2027",
+      "contract": "Not found",
+      "currentLevel": "3",
+      "ceiling": "3",
+      "readiness": "A",
+      "timeline": "He is in the first-team matchday picture, but has not been reported as having played. Debut: 2026/27, if he is used from the bench, otherwise 2027/28. Estimate. Regular squad player: 2027/28 to 2028/29. Estimate. Starter: not projected before 2029/30. Estimate.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 3 · Tier A. He is in the first-team matchday picture, but has not been reported as having played."
+    },
+    {
+      "name": "Chido Obi (joined from Arsenal, age 16)",
+      "position": "ST",
+      "age": "19 (29/11/2007)",
+      "currentLevelText": "Recalled from Willem II loan; back with the academy",
+      "contract": "Not found",
+      "currentLevel": "3",
+      "ceiling": "4",
+      "readiness": "B",
+      "timeline": "He has senior exposure, including a parent-club debut, but the loan ended early and he is back with the academy rather than in the first-team squad. Debut: already debuted (February 2025). Regular squad player: 2027/28 to 2028/29, more likely after another loan. Estimate. Starter: not projected before 2029/30. Estimate.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 4 · Tier B. He has senior exposure, including a parent-club debut, but the loan ended early and he is back with the academy rather than in the first-team squad."
     }
   ],
   "groups": [
@@ -146,8 +170,11 @@
     },
     {
       "position": "Strikers",
-      "prospects": [],
-      "note": "No strong prospect identified close to the first team in the sources reviewed."
+      "prospects": [
+        "Victor Musa (joined from Bradford City, age 16)",
+        "Chido Obi (joined from Arsenal, age 16)"
+      ],
+      "note": null
     }
   ],
   "pathway": [
