@@ -1,10 +1,10 @@
 {
   "slug": "real-madrid",
-  "sourceFile": "real-madrid-2027-01-01.md",
-  "sourceDate": "2027-01-01",
+  "sourceFile": "real-madrid-2027-01-02.md",
+  "sourceDate": "2027-01-02",
   "club": "Real Madrid CF",
   "academy": "La Fábrica (Ciudad Real Madrid, Valdebebas); Real Madrid Castilla (B team, Primera Federación, 8th in Group II after 17 games, per Transfermarkt); Real Madrid C; Juvenil A",
-  "reportDate": "1 January 2027 (daily event check; previous version 31 December 2026)",
+  "reportDate": "2 January 2027 (daily event check; previous version 1 January 2027)",
   "competitions": "La Liga (2nd with 43 points after 18 games, per The Sporting Page table, checked 31 Dec 2026); UEFA Champions League, 1st in the league phase with 18 points (Cadena SER, 10 Dec 2026); Copa del Rey",
   "methodHref": "/academy-method.html",
   "prospects": [
@@ -60,13 +60,13 @@
       "name": "Jorge Cestero",
       "position": "CM",
       "age": "20 (24/03/2006)",
-      "currentLevelText": "Castilla",
+      "currentLevelText": "Promoted to the first-team squad (Mourinho, 2 January 2027); senior debut not found; stays a prospect and moves to pathway history on debut or regular squad involvement",
       "contract": "To 30 June 2028 (Transfermarkt)",
-      "currentLevel": "2",
+      "currentLevel": "3",
       "ceiling": "2",
-      "readiness": "C",
-      "timeline": "Debut: 2027/28 or later. Squad player: not projected before 2029/30.",
-      "estimate": "Pitch & Purse estimate: CL 2 · CE 2 · Tier C. Debut: 2027/28 or later. Squad player: not projected before 2029/30."
+      "readiness": "A",
+      "timeline": "He has been promoted into the first-team squad and is expected on the bench, but a debut is not yet reported. He stays a prospect and moves to pathway history on debut or regular squad involvement. Debut: 2026/27, if he is used from the bench. Estimate. Regular squad player: 2027/28 to 2028/29. Estimate. Starter: not projected before 2029/30. Estimate.",
+      "estimate": "Pitch & Purse estimate: CL 3 · CE 2 · Tier A. He has been promoted into the first-team squad and is expected on the bench, but a debut is not yet reported. He stays a prospect and moves to pathway history on debut or regular squad involvement."
     },
     {
       "name": "Cherif Fofana (joined from México FC, age 14)",
