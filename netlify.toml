@@ -11,6 +11,10 @@
 [functions."af-sync"]
   schedule = "*/5 * * * *"
 
+# Daily football-data.org season sync. Writes Netlify Blobs; no site rebuild.
+[functions."fd-sync"]
+  schedule = "0 6 * * *"
+
 # Pretty URLs. /clubs must be listed before /clubs/* so the index is not swallowed.
 # The same rewrites are also in _redirects. Netlify applies netlify.toml first.
 [[redirects]]
@@ -41,6 +45,11 @@
 [[redirects]]
   from = "/news-rumors"
   to = "/news-rumors.html"
+  status = 200
+
+[[redirects]]
+  from = "/api/season-fixtures"
+  to = "/.netlify/functions/season-fixtures"
   status = 200
 
 [[redirects]]

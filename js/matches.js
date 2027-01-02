@@ -182,15 +182,85 @@ async function loadWindowCalendar() {
   }
 }
 
+function fixtureDateKey(fixture) {
+  if (fixture.date) return fixture.date;
+  const kickoff = fixtureKickoff(fixture);
+  if (!kickoff) return '';
+  return new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/London', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date(kickoff));
+}
+
+function overlayWindowOnSeason(seasonFixtures, windowCal) {
+  const windowFixtures = (windowCal && windowCal.fixtures) || [];
+  const used = new Set();
+  const merged = (seasonFixtures || []).map(raw => {
+    const hit = windowFixtures.find(w =>
+      fixtureDateKey(w) === fixtureDateKey(raw) &&
+      namesMatch(fixtureName(w, 'home'), fixtureName(raw, 'home')) &&
+      namesMatch(fixtureName(w, 'away'), fixtureName(raw, 'away'))
+    );
+    if (!hit) return { ...raw };
+    used.add(hit.id);
+    return {
+      ...raw,
+      matchdayId: hit.id,
+      venue: hit.venueUnconfirmed ? 'TBC' : (hit.venue || raw.venue),
+      venueSource: hit.venueSource,
+      venueUnconfirmed: !!hit.venueUnconfirmed,
+      notes: hit.notes || '',
+      tbc: !!hit.tbc,
+      kickoffUnconfirmed: !!hit.kickoffUnconfirmed,
+      ukSaturdayBlackout: !!hit.ukSaturdayBlackout,
+      standoutWatch: hit.standoutWatch,
+      howToWatch: hit.howToWatch,
+      window: hit.window,
+      featuredRank: hit.featuredRank,
+      featuredStakes: hit.featuredStakes,
+      kickoffUk: hit.kickoffUk || raw.kickoffUk,
+      kickoffEt: hit.kickoffEt,
+      home: hit.tbc ? hit.home : fixtureName(raw, 'home'),
+      away: hit.tbc ? hit.away : fixtureName(raw, 'away')
+    };
+  });
+  windowFixtures.forEach(w => {
+    if (!used.has(w.id)) merged.push({ ...w, overlayOnly: true });
+  });
+  const fixtures = sortFixturesChronologically(merged);
+  return {
+    window: windowCal ? windowCal.window : 'season',
+    windows: (windowCal && windowCal.windows) || [],
+    source: 'football-data.org v4',
+    fixtures,
+    competitions: Array.from(new Set(fixtures.map(fixtureCompetition))),
+    featured: (windowCal && windowCal.featured) || [],
+    howToWatch: (windowCal && windowCal.howToWatch) || { fallbackRegion: 'UK' },
+    season: true
+  };
+}
+
+function featuredFixtureIds(calendar) {
+  const ids = new Set();
+  (calendar.featured || []).forEach(item => {
+    if (!item.fixtureId) return;
+    ids.add(item.fixtureId);
+    const hit = (calendar.fixtures || []).find(f => f.id === item.fixtureId || f.matchdayId === item.fixtureId);
+    if (hit) ids.add(hit.id);
+  });
+  return ids;
+}
+
+function monthKeyFromFixture(fixture, zone) {
+  return formatKickoff(fixtureKickoff(fixture), zone).date.slice(0, 7);
+}
+
 async function loadFixtureBundle() {
-  const [calendar, directory, season] = await Promise.all([
+  const [windowCal, directory, season] = await Promise.all([
     loadWindowCalendar(),
     loadDirectory(),
     loadSeasonFixtures()
   ]);
-  const windowFixtures = calendar ? calendar.fixtures : [];
-  const fixtures = season ? mergeFixtureLists(season, windowFixtures) : windowFixtures;
-  if (calendar) calendar.fixtures = fixtures;
+  let calendar = windowCal;
+  if (season) calendar = overlayWindowOnSeason(season, windowCal);
+  const fixtures = calendar ? calendar.fixtures : [];
   return {
     calendar,
     directory,
@@ -335,7 +405,11 @@ async function bootCalendar() {
   const region = defaultRegion(bundle.watch);
   if (regionSel) regionSel.value = region;
   const featured = featuredFrom(bundle.calendar);
-  const featuredIds = new Set(featured.map(f => f.fixtureId));
+  const featuredIds = featuredFixtureIds(bundle.calendar);
+  const months = Array.from(new Set(fixtures.map(f => monthKeyFromFixture(f, zone)).filter(Boolean))).sort();
+  const todayMonth = new Intl.DateTimeFormat('en-CA', { timeZone: zone, year: 'numeric', month: '2-digit' }).format(new Date()).slice(0, 7);
+  let monthIndex = Math.max(0, months.indexOf(todayMonth) === -1 ? months.findIndex(m => m >= todayMonth) : months.indexOf(todayMonth));
+  if (monthIndex < 0) monthIndex = 0;
 
   const compSel = document.getElementById('compFilter');
   if (compSel) {
@@ -343,12 +417,30 @@ async function bootCalendar() {
     compSel.innerHTML = '<option>All</option>' + comps.map(c => `<option>${escapeHtml(c)}</option>`).join('');
   }
 
+  function monthFixtures() {
+    const month = months[monthIndex];
+    return fixtures.filter(f => monthKeyFromFixture(f, zone) === month);
+  }
+
+  function fillDayFilter() {
+    const localDays = Array.from(new Set(monthFixtures().map(f => f.kickoffUnconfirmed ? f.date : formatKickoff(fixtureKickoff(f), zone).date))).sort();
+    document.getElementById('dayFilter').innerHTML = '<option value="All">All</option>' + localDays.map(d => `<option value="${d}">${d}</option>`).join('');
+  }
+
   function render() {
+    const month = months[monthIndex] || '';
+    const label = month ? new Intl.DateTimeFormat(navigator.language || 'en-GB', { month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(month + '-01T00:00:00Z')) : '';
+    const monthLabel = document.getElementById('monthLabel');
+    if (monthLabel) monthLabel.textContent = label;
+    const prev = document.getElementById('monthPrev');
+    const next = document.getElementById('monthNext');
+    if (prev) prev.disabled = monthIndex <= 0;
+    if (next) next.disabled = monthIndex >= months.length - 1;
     const comp = document.getElementById('compFilter').value;
     const club = document.getElementById('clubFilter').value;
     const day = document.getElementById('dayFilter').value;
     const regionNow = regionSel.value;
-    const rows = fixtures.filter(f => {
+    const rows = monthFixtures().filter(f => {
       const local = formatKickoff(fixtureKickoff(f), zone);
       if (comp !== 'All' && fixtureCompetition(f) !== comp) return false;
       if (club !== 'All' && fixtureName(f, 'home') !== club && fixtureName(f, 'away') !== club) return false;
@@ -358,23 +450,27 @@ async function bootCalendar() {
     const ordered = sortFixturesChronologically(rows);
     const days = Array.from(new Set(ordered.map(f => formatKickoff(fixtureKickoff(f), zone).date))).sort();
     const windowLabel = ((bundle.calendar && bundle.calendar.windows) || []).map(w => `${w.from} to ${w.to}`).join(' and ') || 'the loaded Matchday windows';
-    host.innerHTML = `<p class="caption">Times in ${escapeHtml(zone)}. ${ordered.length} fixtures from ${escapeHtml(windowLabel)}. Featured matches from each window are listed by kick-off.</p>` + days.map(d => {
+    const sourceNote = bundle.calendar.season
+      ? `${ordered.length} fixtures in ${label}. Season data from football-data.org, with the Matchday windows overlaid.`
+      : `${ordered.length} fixtures from ${escapeHtml(windowLabel)}.`;
+    host.innerHTML = `<p class="caption">Times in ${escapeHtml(zone)}. ${sourceNote} Featured matches from each window are listed by kick-off.</p>` + days.map(d => {
       const dayRows = ordered.filter(f => (f.date || formatKickoff(fixtureKickoff(f), zone).date) === d || formatKickoff(fixtureKickoff(f), zone).date === d);
-      const label = fixtureDayLabel(dayRows[0], zone);
-      return `<section class="cal-day"><h2>${escapeHtml(label)}</h2>${dayRows.map(f => {
+      const dayLabel = fixtureDayLabel(dayRows[0], zone);
+      return `<section class="cal-day"><h2>${escapeHtml(dayLabel)}</h2>${dayRows.map(f => {
         const home = fixtureName(f, 'home');
         const away = fixtureName(f, 'away');
         const league = fixtureCompetition(f);
         const line = howToWatchLine(f, regionNow, bundle.watch);
-        const watchClass = featuredIds.has(fixtureId(f)) ? ' watch' : '';
+        const watchClass = featuredIds.has(fixtureId(f)) || featuredIds.has(f.matchdayId) ? ' watch' : '';
+        const score = f.goalsHome == null || f.goalsAway == null ? '' : ` · ${f.goalsHome}–${f.goalsAway}`;
         return `<a class="cal-row${watchClass}" href="/matches/${encodeURIComponent(fixtureId(f))}">
           <span class="money">${escapeHtml(fixtureTimeLabel(f, zone))}</span>
-          <span>${crestHtml(home, 24, calendarSlug(home, bundle.directory))} <strong>${escapeHtml(home)}</strong> v ${crestHtml(away, 24, calendarSlug(away, bundle.directory))} <strong>${escapeHtml(away)}</strong>
+          <span>${crestHtml(home, 24, calendarSlug(home, bundle.directory))} <strong>${escapeHtml(home)}</strong> v ${crestHtml(away, 24, calendarSlug(away, bundle.directory))} <strong>${escapeHtml(away)}</strong>${escapeHtml(score)}
           ${f.tbc ? '<div class="how-to-watch">Taça da Liga final · teams TBC</div>' : ''}
           ${f.kickoffUnconfirmed ? '<div class="how-to-watch">Kick-off TBC</div>' : ''}
           ${f.venueUnconfirmed ? '<div class="how-to-watch">Venue TBC</div>' : ''}
           ${line ? `<div class="how-to-watch">${escapeHtml(line)}</div>` : ''}</span>
-          <span>${escapeHtml(league)}${featuredIds.has(fixtureId(f)) ? ' · Watch' : ''}</span>
+          <span>${escapeHtml(league)}${watchClass ? ' · Watch' : ''}</span>
         </a>`;
       }).join('')}</section>`;
     }).join('') || '<p class="empty">No fixtures match these filters.</p>';
@@ -382,9 +478,12 @@ async function bootCalendar() {
 
   const clubs = Array.from(new Set(fixtures.flatMap(f => [fixtureName(f, 'home'), fixtureName(f, 'away')]))).sort();
   document.getElementById('clubFilter').innerHTML = '<option value="All">All clubs</option>' + clubs.map(c => `<option>${escapeHtml(c)}</option>`).join('');
-  const localDays = Array.from(new Set(fixtures.map(f => f.kickoffUnconfirmed ? f.date : formatKickoff(fixtureKickoff(f), zone).date))).sort();
-  document.getElementById('dayFilter').innerHTML = '<option value="All">All</option>' + localDays.map(d => `<option value="${d}">${d}</option>`).join('');
+  fillDayFilter();
   ['compFilter', 'clubFilter', 'dayFilter', 'regionFilter'].forEach(id => document.getElementById(id).addEventListener('change', render));
+  const prev = document.getElementById('monthPrev');
+  const next = document.getElementById('monthNext');
+  if (prev) prev.addEventListener('click', () => { if (monthIndex > 0) { monthIndex -= 1; fillDayFilter(); render(); } });
+  if (next) next.addEventListener('click', () => { if (monthIndex < months.length - 1) { monthIndex += 1; fillDayFilter(); render(); } });
   render();
 }
 
@@ -424,7 +523,7 @@ async function bootMatch() {
     host.innerHTML = comingSoonFixtures();
     return;
   }
-  const fixture = bundle.fixtures.find(f => String(fixtureId(f)) === String(id));
+  const fixture = bundle.fixtures.find(f => String(fixtureId(f)) === String(id) || String(f.matchdayId || '') === String(id));
   if (!fixture) {
     host.innerHTML = '<p class="empty">This match is not in the current Matchday window.</p>';
     return;
@@ -434,7 +533,7 @@ async function bootMatch() {
   const local = formatKickoff(fixtureKickoff(fixture));
   const league = fixtureCompetition(fixture);
   const region = defaultRegion(bundle.watch);
-  const featured = (bundle.featured || []).find(m => m.fixtureId === fixtureId(fixture));
+  const featured = (bundle.featured || []).find(m => m.fixtureId === fixtureId(fixture) || m.fixtureId === fixture.matchdayId);
   const rumours = (await loadMergedNewsRumors(bundle.directory)).rows || [];
   const related = rumours.filter(r => rumourTouchesClub(r, home, bundle.directory) || rumourTouchesClub(r, away, bundle.directory) || namesMatch(r.club_name, home) || namesMatch(r.club_name, away)).slice(0, 6);
   host.innerHTML = `
@@ -444,7 +543,7 @@ async function bootMatch() {
       ${crestHtml(away, 64, calendarSlug(away, bundle.directory))}
     </div>
     <p class="caption">${escapeHtml(fixtureDayLabel(fixture, visitorZone()))} · ${escapeHtml(fixtureTimeLabel(fixture, visitorZone()))} · ${escapeHtml(league)} · ${escapeHtml(fixture.venueUnconfirmed ? 'Venue TBC' : (fixture.venue || 'Venue TBC'))}</p>
-    <p class="caption">UK ${escapeHtml(fixture.kickoffUk || 'TBC')} · ET ${escapeHtml(fixture.kickoffEt || 'TBC')}${fixture.notes ? ' · ' + escapeHtml(fixture.notes) : ''}${fixture.tbc ? ' · Teams TBC' : ''}</p>
+    <p class="caption">UK ${escapeHtml(fixture.kickoffUk || 'TBC')} · ET ${escapeHtml(fixture.kickoffEt || 'TBC')}${fixture.notes ? ' · ' + escapeHtml(fixture.notes) : ''}${fixture.tbc ? ' · Teams TBC' : ''}${fixture.goalsHome == null || fixture.goalsAway == null ? '' : ' · ' + escapeHtml(fixture.goalsHome) + '–' + escapeHtml(fixture.goalsAway)}</p>
     ${storylineHtml(featured)}
     <section class="module"><h2>How to watch</h2>${howToWatchDetails(fixture, bundle.watch, region)}</section>
     <section class="module"><h2>Related news and rumors</h2>${related.length ? related.map(r => itemCard(r, bundle.directory)).join('') : '<p class="empty">No stored news or rumors for these clubs.</p>'}</section>
